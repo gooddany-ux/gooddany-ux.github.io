@@ -136,6 +136,12 @@
       "href": "/lectura/coleccion-r26.html#comprobaciones-de-la-mision",
       "fecha_editorial": "2026-12-11",
       "alcance": "Comprobación verdadera y falsa conservadas en dos misiones de un prototipo."
+    },
+    "presupuesto_de_pasos": {
+      "href": "/lectura/coleccion-r26.html#presupuesto-de-pasos",
+      "corte_instalado": "R288-LOCAL-CC-AUT4-20261211",
+      "fecha_editorial": "2026-12-11",
+      "alcance": "Reserva persistente, tres consultas de prueba y recuperación con el cupo agotado."
     }
   },
   "predio_y_plano": {
