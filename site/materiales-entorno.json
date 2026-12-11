@@ -1,0 +1,1984 @@
+{
+  "edicion": "R12",
+  "observado_utc": "2026-11-22T19:38:35.517261+00:00",
+  "metodo": "Lectura estática y de catálogo; localización de ejecutable y módulo sin iniciar motores, renders o conexiones a tiendas.",
+  "secciones": [
+    {
+      "id": "fisica-alcance",
+      "titulo": "Qué significa física en CC: modelos, propiedades y límites",
+      "parrafos": [
+        "CC no tiene un único cálculo que demuestre toda la física del edificio. El código distingue propiedades de materiales, predimensionamiento, comportamiento de piezas, análisis estructural, iluminación y balances ambientales. Cada método tiene supuestos, entradas, incertidumbre y ámbito de aplicación.",
+        "La representación PBR produce apariencia; una ficha de fabricante describe un producto; una estimación física utiliza propiedades y condiciones; un análisis estructural evalúa un modelo. Ninguno sustituye automáticamente a los otros.",
+        "Esta lectura documenta métodos del código; no valida las fórmulas, sus normas de referencia o la seguridad de una solución concreta."
+      ],
+      "columnas": [
+        "Nivel o motor",
+        "Qué procesa",
+        "Qué produce",
+        "Qué no acredita"
+      ],
+      "filas": [
+        [
+          "fisica_materiales",
+          "Rangos de reflectancia/absortancia, durabilidad y mantenimiento de catálogo",
+          "Propiedades o falta de dato; la ficha específica debe prevalecer",
+          "Ensayo de laboratorio, ficha aprobada o uso efectivo de todos sus consumidores"
+        ],
+        [
+          "fisica_gruesa",
+          "Geometría y criterios de soporte para propuestas",
+          "Ajustes de losa, trabe, apoyo o sistemas propuestos",
+          "Diseño estructural ejecutivo de cualquier edificio"
+        ],
+        [
+          "fisica_elementos",
+          "Peso y situación de piezas, volados y cristal/viento",
+          "Medidas, márgenes, supuestos y estados pasa/ajusta/requiere_estudio/detiene",
+          "Certificación de fabricante ni aprobación profesional"
+        ],
+        [
+          "estructura_analisis / OpenSees",
+          "Modelo analítico, cargas, casos y proceso externo configurado",
+          "Resultados que necesitan identidad y revisión",
+          "Corrección automática universal de todo elemento hasta cumplimiento"
+        ],
+        [
+          "Balance térmico, sol y luz",
+          "Clima, orientaciones, aberturas, materiales y modelo disponible",
+          "Estimaciones y resultados del método utilizado",
+          "Confort real medido o simulación multizona completa por defecto"
+        ],
+        [
+          "Ruido, olfato y tacto",
+          "Fuentes, relaciones espaciales y propiedades disponibles",
+          "Indicadores y avisos de percepción",
+          "Simulación acústica/CFD/biomecánica completa"
+        ],
+        [
+          "Blender / PBR",
+          "Escena, luces, cámara y materiales visuales",
+          "Representación y render",
+          "Prueba de constructibilidad o comportamiento físico de obra"
+        ]
+      ],
+      "lista": [
+        "Llamada localizada: color_solar referencia fisica_materiales; esto no demuestra que todas las propiedades estén conectadas a todos los balances.",
+        "Física y constructibilidad se relacionan, pero la segunda también necesita secuencia, montaje, tolerancias, materiales comerciales y coordinación de oficios."
+      ]
+    },
+    {
+      "id": "materiales-catalogados",
+      "titulo": "Materiales registrados: familias, usos, medidas y ficha física",
+      "parrafos": [
+        "Se localizaron 64 materiales en catalogo_tendencias_materiales_cc y 64 fichas en propiedades_fisicas_materiales_cc. Tener ficha no significa que cada propiedad esté medida o confirmada.",
+        "El estado físico observado en estas fichas se conserva en la tabla. Sus rangos y mantenimiento son información de referencia; la edición del fabricante y la especificación aprobada del proyecto requieren cotejo.",
+        "El catálogo también declara 12 estilos de este catálogo, 19 paletas y 14 paletas exteriores. No son necesariamente el mismo catálogo de estilos arquitectónicos descrito en otra sección.",
+        "Material de catálogo, producto comercial con marca/modelo, SKU de tienda y material PBR son identidades diferentes. El vínculo debe demostrarse antes de atribuir a la escena un producto comprado concreto."
+      ],
+      "columnas": [
+        "ID",
+        "Material",
+        "Familia",
+        "Uso declarado",
+        "Medidas comerciales declaradas",
+        "Estado de ficha física",
+        "Vida útil declarada (años)",
+        "Mantenimiento declarado"
+      ],
+      "filas": [
+        [
+          "VID-01",
+          "Cristal claro (incoloro) templado",
+          "vidrio",
+          "[\"ventanas\", \"canceles a jardín\", \"puertas de cristal\", \"canceles de baño\", \"barandales (laminado)\"]",
+          "{\"espesores_mm\": [6, 9, 10, 12], \"nota\": \"6 mm en ventanas Eurovent S35-S70; 8-10 mm en canceles de baño; 10-12.7 mm en barandal\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-02",
+          "Cristal esmerilado al ácido (satinado)",
+          "vidrio",
+          "[\"baños (ventana y cancel de WC)\", \"puertas de clóset de cristal\", \"divisorios con privacidad\", \"ventanas a colindancia\"]",
+          "{\"espesores_mm\": [6, 9, 10], \"nota\": \"templado después del grabado; superficie lisa al tacto, no se mancha como el arenado\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-03",
+          "Película esmerilada sobre cristal claro (económica)",
+          "vidrio",
+          "[\"cuando el presupuesto no da para esmerilado al ácido\"]",
+          "{\"rollos\": \"60 cm a 1.52 m de ancho\", \"nota\": \"se cambia sin cambiar el cristal\"}",
+          "por_confirmar",
+          "[3, 7]",
+          "{\"frecuencia_meses\": 3, \"que\": \"la película se cambia al despegarse o rayarse\"}"
+        ],
+        [
+          "VID-04",
+          "Filtrasol / Solargray (gris medio, control solar)",
+          "vidrio",
+          "[\"fachadas poniente y sur\", \"ventanales grandes de sala y recámara principal\", \"domos\"]",
+          "{\"espesores_mm\": [6, 9.5], \"transmision_luz_visible\": \"~45-55 % (serie gris; ver ficha Vitro)\", \"fabricante\": \"Vitro\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-05",
+          "Filtraplus (gris oscuro, 'vidrio negro')",
+          "vidrio",
+          "[\"fachadas contemporáneas de alto contraste\", \"cubos de escalera\", \"cancel de cochera\"]",
+          "{\"espesores_mm\": [6, 9.5], \"transmision_luz_visible\": \"baja (serie gris oscura, ~5-30 %)\", \"fabricante\": \"Vitro\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-06",
+          "Solarbronze (bronce cálido)",
+          "vidrio",
+          "[\"fachadas con piedra o madera\", \"estilo cálido\"]",
+          "{\"espesores_mm\": [3, 6, 9.5], \"transmision_luz_visible\": \"68 % (3 mm), 53 % (6 mm), 36 % (9.5 mm)\", \"fabricante\": \"Vitro\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-07",
+          "Cristal acanalado / estriado (reeded)",
+          "vidrio",
+          "[\"puertas de alacena y vitrinas\", \"divisorio baño-vestidor\", \"puerta de cocina\", \"canceles interiores con privacidad parcial\"]",
+          "{\"espesores_mm\": [4, 6, 8], \"estria_mm\": \"8-20\", \"nota\": \"debe templarse si va en puerta o cancel\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-08",
+          "Cristal templado-laminado para barandal y domo",
+          "vidrio",
+          "[\"barandal de escalera, balcón y vacío (criterio CC)\", \"domos\"]",
+          "{\"espesores_mm\": [\"6+6 con PVB\", \"10\", \"12.7\"], \"nota\": \"perfil U de piso para 10-12.7 mm (Glassfit)\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza; revisar sellos y vinil cada 12 meses\"}"
+        ],
+        [
+          "VID-09",
+          "Espejo (con o sin luz LED perimetral)",
+          "vidrio",
+          "[\"baños (sobre lavamanos)\", \"vestidor\", \"recibidor\"]",
+          "{\"espesores_mm\": [4, 6], \"nota\": \"espejo de luz trasera sobre bastidor separado 2-3 cm\"}",
+          "por_confirmar",
+          "[15, 30]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpieza sin abrasivos; el azogue se mancha con humedad\"}"
+        ],
+        [
+          "ALU-01",
+          "Ventana fija y batiente/proyección Serie 35 (Eurovent)",
+          "aluminio",
+          "[\"ventanas de baño, cocina y recámaras\", \"fijos sobre puertas\"]",
+          "{\"perfil_mm\": \"39 × 45 (fijo S35)\", \"cristal_mm\": 6, \"area_max_fijo_m2\": 4.0}",
+          "por_confirmar",
+          "[20, 30]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar rieles y desagües, revisar felpas, vinil y sellos\"}"
+        ],
+        [
+          "ALU-02",
+          "Ventana corrediza Serie 50/60 (Eurovent)",
+          "aluminio",
+          "[\"ventanas medianas y grandes de recámara y estancia\"]",
+          "{\"perfil_mm\": \"57 × 51 (S50); 70 × 56 (S60)\", \"cristal_mm\": \"6 (doble 12 en S50)\"}",
+          "por_confirmar",
+          "[20, 30]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar rieles y desagües, revisar felpas, vinil y sellos\"}"
+        ],
+        [
+          "ALU-03",
+          "Puerta-ventana corrediza Serie 70 / ventanal de piso a techo",
+          "aluminio",
+          "[\"salida de sala o comedor a jardín o terraza\", \"recámara principal a balcón\"]",
+          "{\"perfil_mm\": \"71 × 45 (fijo S70)\", \"altura\": \"de piso a lecho bajo de losa o de cerramiento (CC: altura libre 3.00 en PB)\", \"nota\": \"hojas mayores de 2.40 de alto: revisar con el fabricante\"}",
+          "por_confirmar",
+          "[20, 30]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar rieles y desagües, revisar felpas, rodamientos y sellos\"}"
+        ],
+        [
+          "ALU-04",
+          "Pintura electrostática negro mate (acabado de perfil)",
+          "aluminio",
+          "[\"toda la cancelería del estilo minimalista CC\", \"jaladeras y perfiles de mueble\"]",
+          "{\"nota\": \"es pintura, no metal a la vista: en render es dieléctrico\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 6, \"que\": \"lavar con agua y jabón neutro; el negro mate al sol pierde tono\"}"
+        ],
+        [
+          "ALU-05",
+          "Perfil U de piso para barandal de cristal (Glassfit SV-1501/1701)",
+          "aluminio",
+          "[\"barandal de cristal de escalera, balcón y vacío\"]",
+          "{\"largo_m\": 5.0, \"cristal_mm\": \"10-12.7\", \"acabado\": \"natural anodizado (pintable negro)\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar calzas y sellador del cristal del barandal\"}"
+        ],
+        [
+          "ALU-06",
+          "Celosía de lamas de aluminio (tipo C40 / Celoscreen)",
+          "aluminio",
+          "[\"protección solar poniente\", \"frente de cochera\", \"tendedero oculto\", \"remate de fachada\"]",
+          "{\"lama_mm\": \"40-200 de peralte, según modelo\", \"nota\": \"ver ficha del fabricante\"}",
+          "por_confirmar",
+          "[20, 30]",
+          "{\"frecuencia_meses\": 12, \"que\": \"lavar lamas; revisar tornillería y anclas (viento)\"}"
+        ],
+        [
+          "ALU-07",
+          "Panel de aluminio compuesto (ACM)",
+          "aluminio",
+          "[\"remates y marcos de fachada\", \"plafones exteriores\", \"volumen volado\"]",
+          "{\"hoja_m\": \"1.22 × 2.44 / 1.22 × 4.88 (habitual)\", \"espesor_mm\": 4}",
+          "por_confirmar",
+          "[20, 30]",
+          "{\"frecuencia_meses\": 12, \"que\": \"lavar; revisar sellos de juntas cada 24 meses\"}"
+        ],
+        [
+          "ACE-01",
+          "PTR y tubular negro (portón, puerta principal, marcos)",
+          "acero",
+          "[\"portón de cochera (herrería CC)\", \"puerta principal y de azotea\", \"marcos de jardinera\", \"estructura de pérgola\"]",
+          "{\"secciones_pulg\": [\"1×1\", \"2×1\", \"2×2\", \"4×2\", \"4×4\"], \"calibres\": \"14 y 11\"}",
+          "por_confirmar",
+          "[20, 40]",
+          "{\"frecuencia_meses\": 24, \"que\": \"lijar puntos de óxido, anticorrosivo y esmalte (al exterior cada 2 a 3 años)\"}"
+        ],
+        [
+          "ACE-02",
+          "Portón de PTR forrado con lambrín WPC o duela de aluminio",
+          "acero",
+          "[\"portón de cochera contemporáneo\"]",
+          "{\"nota\": \"bastidor PTR 4×2 con forro de lamas horizontales; altura a cerramiento\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar óxido del bastidor y fijación del forro; lavar el forro\"}"
+        ],
+        [
+          "ACE-03",
+          "Soleras verticales negras (barandal o celosía)",
+          "acero",
+          "[\"alternativa al barandal de cristal\", \"celosía de escalera a doble altura\"]",
+          "{\"solera_pulg\": [\"1×1/4\", \"2×1/4\", \"1 1/2×3/16\"], \"separacion_max_m\": 0.1}",
+          "por_confirmar",
+          "[20, 40]",
+          "{\"frecuencia_meses\": 24, \"que\": \"anticorrosivo y esmalte en puntos de óxido\"}"
+        ],
+        [
+          "ACE-04",
+          "Escalera de placa doblada o con zanca central",
+          "acero",
+          "[\"escalera protagonista en doble altura\"]",
+          "{\"placa_mm\": \"6-9\", \"nota\": \"calcula el estructurista; huella forrada de madera o porcelanato madera\"}",
+          "por_confirmar",
+          "[50, 80]",
+          "{\"frecuencia_meses\": 60, \"que\": \"retocar pintura de huellas y zanca\"}"
+        ],
+        [
+          "ACE-05",
+          "Acero corten (acento)",
+          "acero",
+          "[\"muro de acceso\", \"jardinera exterior\", \"número de la casa\"]",
+          "{\"placa_mm\": \"3-6\"}",
+          "por_confirmar",
+          "[40, 80]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar que el escurrimiento de óxido no manche pisos ni muros; drenar el agua estancada\"}"
+        ],
+        [
+          "ACE-06",
+          "Acero inoxidable cepillado",
+          "acero",
+          "[\"tarja y campana\", \"herrajes de cancel y barandal de botones\"]",
+          "{\"nota\": \"304 en interiores\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 3, \"que\": \"limpiar con productos para inoxidable\"}"
+        ],
+        [
+          "LAM-01",
+          "Lambrín de PVC de ensamble, acabado madera (maple, cedro, nogal, parota) o liso",
+          "lambrin",
+          "[\"muro de acento de sala, cabecera de recámara, muro de TV\", \"plafón de terraza cubierta\", \"baños fuera de la zona de regadera\"]",
+          "{\"pieza_cm\": \"16.8 × 290\", \"liso_cm\": \"30 × 290\", \"accesorios\": \"unión H, remate U, cornisa 3 cm\"}",
+          "por_confirmar",
+          "[10, 20]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar; no lleva sol directo (el PVC amarillea con UV)\"}"
+        ],
+        [
+          "LAM-02",
+          "Panel WPC ranurado interior (tipo 'ripado', slat)",
+          "lambrin",
+          "[\"muro de TV, cabecera, recibidor\", \"muro que dobla al plafón (gesto Pinterest)\", \"frente de isla\"]",
+          "{\"pieza_cm\": \"17 × 290 (16 útil)\", \"espesor_cm\": 2, \"colores\": \"más de 30, maderas y negro\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpieza en seco\"}"
+        ],
+        [
+          "LAM-03",
+          "Lambrín WPC exterior (teka)",
+          "lambrin",
+          "[\"fachada: volumen o franja de madera\", \"forro de portón\", \"plafón exterior\"]",
+          "{\"pieza_cm\": \"20 × 290\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 6, \"que\": \"lavar; el color se aclara y agrisa al sol en 1 a 2 años\"}"
+        ],
+        [
+          "LAM-04",
+          "Placa de PVC tipo mármol (UV marble sheet)",
+          "lambrin",
+          "[\"muro de lavamanos fuera de la zona húmeda directa\", \"muro de TV\", \"cabecera\", \"frente de barra\"]",
+          "{\"hoja_m\": \"1.22 × 2.44\", \"espesor_mm\": 3, \"tambien\": \"122 × 60 cm adhesiva\", \"colores\": \"blanco nevado, negro ónix, gris humo, arena, white-gold\"}",
+          "por_confirmar",
+          "[10, 15]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar; no en zona húmeda directa\"}"
+        ],
+        [
+          "LAM-05",
+          "Lambrín de MDF o madera sobre fieltro acústico (de carpintero)",
+          "lambrin",
+          "[\"sala de TV, estudio, cabecera de piso a techo\"]",
+          "{\"tabla_cm\": \"2-4 de frente, separación 1-2\", \"nota\": \"a medida; mismo acabado que la carpintería CP\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 24, \"que\": \"aspirar el fieltro; retocar barniz\"}"
+        ],
+        [
+          "LAM-06",
+          "Panel de bamboo-carbón con acabado espejo negro",
+          "lambrin",
+          "[\"acento muy puntual (recibidor, barra)\"]",
+          "{\"hoja_cm\": \"122 × 244 y 122 × 60\"}",
+          "por_confirmar",
+          "[10, 15]",
+          "{\"frecuencia_meses\": 6, \"que\": \"limpiar sin abrasivos (raya)\"}"
+        ],
+        [
+          "LAM-07",
+          "Panel 3D de poliestireno",
+          "lambrin",
+          "[\"no recomendado salvo petición del cliente\"]",
+          "{\"pieza_cm\": \"306 × 12; 120 × 28\"}",
+          "por_confirmar",
+          "[5, 10]",
+          "{\"frecuencia_meses\": 12, \"que\": \"pintar; es combustible: nunca junto a parrilla, chimenea o luminaria caliente\"}"
+        ],
+        [
+          "PIS-01",
+          "Porcelanato 60 × 120 mate, color arena, greige o gris claro (base CC)",
+          "piso",
+          "[\"toda la planta interior (P-1)\", \"se corta para zoclo Z-1\"]",
+          "{\"formato_cm\": [\"60 × 120\", \"59.6 × 119.4\"], \"junta_mm\": \"2-3 (rectificado)\"}",
+          "por_confirmar",
+          "[50, 75]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar y resanar juntas; limpieza con pH neutro\"}"
+        ],
+        [
+          "PIS-02",
+          "Porcelanato 60 × 60 blanco mate",
+          "piso",
+          "[\"alternativa económica de P-1\"]",
+          "{\"formato_cm\": [\"60 × 60\", \"60.5 × 60.5\"]}",
+          "por_confirmar",
+          "[50, 75]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar y resanar juntas\"}"
+        ],
+        [
+          "PIS-03",
+          "Porcelanato o cerámico tipo madera (duela)",
+          "piso",
+          "[\"recámaras\", \"estudio\", \"estancia cálida\", \"huella de escalera\"]",
+          "{\"formato_cm\": [\"20 × 120\", \"20 × 60\", \"18 × 55\", \"15 × 50\"]}",
+          "por_confirmar",
+          "[50, 75]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar y resanar juntas\"}"
+        ],
+        [
+          "PIS-04",
+          "Porcelanato tipo mármol, gran formato",
+          "piso",
+          "[\"estancia de residencia\", \"baño principal\", \"recibidor\"]",
+          "{\"formato_cm\": [\"59.6 × 119.4\", \"80 × 160\"]}",
+          "por_confirmar",
+          "[50, 75]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar y resanar juntas; el pulido raya con arena\"}"
+        ],
+        [
+          "PIS-05",
+          "Porcelanato tipo cemento",
+          "piso",
+          "[\"estilo industrial suave\", \"terrazas cubiertas\"]",
+          "{\"formato_cm\": [\"60 × 120\"]}",
+          "por_confirmar",
+          "[50, 75]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar y resanar juntas\"}"
+        ],
+        [
+          "PIS-06",
+          "Porcelanato exterior antiderrapante",
+          "piso",
+          "[\"terraza, balcón, patio de servicio\"]",
+          "{\"formato_cm\": [\"60 × 60\", \"60 × 120\"], \"nota\": \"clase antiderrapante para exterior; mismo tono que el interior para continuidad\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 12, \"que\": \"resanar juntas y revisar pendiente y coladeras antes de lluvias\"}"
+        ],
+        [
+          "MUR-01",
+          "Aplanado + textura extrafina Sika + pintura vinílica (M-1)",
+          "muro",
+          "[\"todos los muros interiores y plafones salvo acentos\", \"baños fuera de la zona de azulejo\"]",
+          "{\"nota\": \"en baños, vinílica lavable o esmalte acrílico mate (por confirmar)\"}",
+          "por_confirmar",
+          "[5, 10]",
+          "{\"frecuencia_meses\": 60, \"que\": \"repintar (interior cada 5 a 10 años)\"}"
+        ],
+        [
+          "MUR-02",
+          "Azulejo de regadera y de lavamanos (M-2)",
+          "muro",
+          "[\"muros de la regadera (a todo lo ancho)\", \"muro del lavamanos\"]",
+          "{\"formato_cm\": [\"30 × 60\", \"60 × 120\", \"7.5 × 30 (subway)\", \"mosaico 5 × 5 en piso de regadera\"], \"nota\": \"colocación vertical u horizontal a hueso\"}",
+          "por_confirmar",
+          "[50, 75]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar juntas y silicón de la regadera\"}"
+        ],
+        [
+          "MUR-03",
+          "Microcemento",
+          "muro",
+          "[\"muro de acento\", \"mueble de baño de obra\", \"piso de baño (con sellador)\"]",
+          "{\"espesor_mm\": \"2-3\", \"nota\": \"sin juntas; requiere aplicador especializado\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 24, \"que\": \"resellar (cada 2 a 3 años; en piso o baño, cada año)\"}"
+        ],
+        [
+          "MUR-04",
+          "Piedra laja de la región asentada con mortero, aparente (muro de piedra; la piedra braza es solo de cimentación)",
+          "muro",
+          "[\"muro de acceso\", \"muro que atraviesa interior-exterior\", \"jardinera\"]",
+          "{\"pieza_cm\": \"lajas de 20 a 40 de largo en hiladas de alto variable asentadas con mortero (por confirmar el despiece con el Arq.)\", \"nota\": \"Indicación del Arq. 10-oct-2026 16:42: «Los muros de piedra brasa, yo no los pongo. Esos son solamente para la cimentación. Si quieres poner un muro de piedra, sí sería de laja.» Antes (08:17 y 08:40) se había tomado piedra braza irregular; banco local de Uruapan\"}",
+          "por_confirmar",
+          "[80, 100]",
+          "{\"frecuencia_meses\": 24, \"que\": \"revisar juntas de mortero; sellador hidrófugo opcional\"}"
+        ],
+        [
+          "MUR-05",
+          "Travertino (placa o porcelanato que lo imita)",
+          "muro",
+          "[\"muro de acento\", \"mueble de baño\", \"mesa de centro\"]",
+          "{\"formato_cm\": [\"60 × 120 (porcelanato)\", \"40 × 60\"]}",
+          "por_confirmar",
+          "[50, 100]",
+          "{\"frecuencia_meses\": 24, \"que\": \"resellar poros; no ácidos\"}"
+        ],
+        [
+          "MUR-06",
+          "Celosía de barro o concreto",
+          "muro",
+          "[\"patio de servicio\", \"cubo de escalera\", \"fachada mexicana contemporánea\"]",
+          "{\"pieza_cm\": \"20 × 20 a 30 × 30 (habitual)\"}",
+          "por_confirmar",
+          "[50, 80]",
+          "{\"frecuencia_meses\": 24, \"que\": \"revisar piezas sueltas y juntas; lavar hongos en temporada de lluvias\"}"
+        ],
+        [
+          "MUR-07",
+          "Aplanado fino exterior con pintura grafito mate",
+          "muro",
+          "[\"paño oscuro de fachada (caja, volado o remetimiento que se quiere hundir)\", \"fondo de celosía o de jardinera\", \"remate de pretil\"]",
+          "{\"nota\": \"aplanado de mortero cemento-cal con textura extrafina y pintura vinílica o elastomérica exterior mate de color grafito (por confirmar marca y código de color); no lleva brillo para no marcar las ondas del aplanado\"}",
+          "por_confirmar",
+          "[5, 8]",
+          "{\"frecuencia_meses\": 60, \"que\": \"repintar; el grafito al sol pierde tono antes que un color claro\"}"
+        ],
+        [
+          "PLA-01",
+          "Plafón aplanado, texturizado y vinílica (PL-1)",
+          "plafon",
+          "[\"todos los locales\"]",
+          "{\"nota\": \"base CC\"}",
+          "por_confirmar",
+          "[8, 12]",
+          "{\"frecuencia_meses\": 96, \"que\": \"repintar\"}"
+        ],
+        [
+          "PLA-02",
+          "Foseta perimetral con tira LED (tablaroca)",
+          "plafon",
+          "[\"sala, recámara principal, pasillo\"]",
+          "{\"foseta_cm\": \"10-15 de ancho, bajada 10-20\", \"led\": \"2700-3000 K\"}",
+          "por_confirmar",
+          "[20, 30]",
+          "{\"frecuencia_meses\": 60, \"que\": \"revisar fisuras de juntas; la tira LED se cambia aparte\"}"
+        ],
+        [
+          "PLA-03",
+          "Plafón con lambrín (PVC, WPC o duela de aluminio)",
+          "plafon",
+          "[\"terraza cubierta, cochera, volado de acceso\", \"baño (PVC)\"]",
+          "{\"pieza_cm\": \"16.8-30 × 290\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 12, \"que\": \"lavar; revisar fijaciones (el viento lo succiona bajo un volado)\"}"
+        ],
+        [
+          "DOM-01",
+          "Domo de cristal templado-laminado sobre bastidor",
+          "domo",
+          "[\"escalera\", \"pasillo central\", \"baño sin ventana\"]",
+          "{\"nota\": \"pendiente 2-5 %, criterio CC: cristal templado\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 6, \"que\": \"limpiar; revisar sellos, pendiente y desagüe del bastidor antes de lluvias\"}"
+        ],
+        [
+          "DOM-02",
+          "Tragaluz lineal junto a muro (luz rasante)",
+          "domo",
+          "[\"sobre muro de acento con piedra o lambrín\"]",
+          "{\"ancho_cm\": \"20-40\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 6, \"que\": \"limpiar; revisar sellos y desagüe antes de lluvias\"}"
+        ],
+        [
+          "CAR-01",
+          "MDF termolaminado blanco o arena mate (closets y cocina)",
+          "carpinteria",
+          "[\"clósets piso a techo\", \"cocina\", \"mueble de baño\"]",
+          "{\"tablero_mm\": [16, 19]}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 12, \"que\": \"ajustar bisagras y correderas; sellar cantos junto a tarja\"}"
+        ],
+        [
+          "CAR-02",
+          "MDF termolaminado o chapa en madera (nogal, roble)",
+          "carpinteria",
+          "[\"frentes de cocina bicolor\", \"mueble de TV flotado\", \"puertas interiores\"]",
+          "{\"tablero_mm\": [16, 19]}",
+          "por_confirmar",
+          "[15, 30]",
+          "{\"frecuencia_meses\": 12, \"que\": \"ajustar herrajes; retocar barniz de la chapa\"}"
+        ],
+        [
+          "CAR-03",
+          "Frentes sin jaladera (gola o push) o jaladera de perfil negro",
+          "carpinteria",
+          "[\"cocina y clósets minimalistas\"]",
+          "{\"nota\": \"gola de aluminio negro o natural\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 12, \"que\": \"ajustar push y correderas\"}"
+        ],
+        [
+          "CAR-04",
+          "Puerta interior lisa de piso a techo, al ras del muro",
+          "carpinteria",
+          "[\"recámaras y baños de residencia\"]",
+          "{\"nota\": \"CC: 1.00 libre en habitables, 0.95 en servicio; dala de cerramiento si es piso a techo\"}",
+          "por_confirmar",
+          "[25, 40]",
+          "{\"frecuencia_meses\": 24, \"que\": \"ajustar bisagras ocultas\"}"
+        ],
+        [
+          "CAR-05",
+          "Cubierta de cuarzo, granito o piedra sinterizada",
+          "carpinteria",
+          "[\"cocina e isla\", \"mueble de baño\"]",
+          "{\"espesor_cm\": [2, 3, \"faldón 6-10 a inglete\"]}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 12, \"que\": \"granito: resellar cada 12 meses; cuarzo y sinterizado sin sellador\"}"
+        ],
+        [
+          "BAR-01",
+          "Barandal de cristal templado en perfil U de piso (sin pasamanos o con pasamanos de acero)",
+          "barandal",
+          "[\"escalera, vacíos, balcones (criterio CC)\"]",
+          "{\"altura_m\": \"0.90 (por confirmar con Daniel)\", \"cristal\": \"VID-08\", \"perfil\": \"ALU-05\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar calzas, sellos y fijación del perfil; limpiar\"}"
+        ],
+        [
+          "BAR-02",
+          "Barandal de cristal con botones de acero inoxidable",
+          "barandal",
+          "[\"escalera volada sin perfil de piso\"]",
+          "{\"cristal_mm\": \"10-12 templado-laminado\"}",
+          "por_confirmar",
+          "[30, 50]",
+          "{\"frecuencia_meses\": 12, \"que\": \"revisar apriete de botones y empaques\"}"
+        ],
+        [
+          "ESC-01",
+          "Escalera volada empotrada (huellas de concreto forradas)",
+          "escalera",
+          "[\"escalera protagonista en vacío o junto a muro de acento\"]",
+          "{\"huella_m\": 0.28, \"peralte_m\": \"≤ 0.18 (CC 0.176)\", \"ancho_m\": 1.0, \"forro\": \"PIS-03 o madera\"}",
+          "por_confirmar",
+          "[50, 80]",
+          "{\"frecuencia_meses\": 24, \"que\": \"revisar fisuras en el empotre de huellas\"}"
+        ],
+        [
+          "ILU-01",
+          "Tira LED cálida bajo huella, en foseta o detrás de cabecera",
+          "iluminacion",
+          "[\"escalera, sala, recámara\"]",
+          "{\"temperatura_K\": [2700, 3000]}",
+          "por_confirmar",
+          "[8, 15]",
+          "{\"frecuencia_meses\": 60, \"que\": \"cambiar la fuente o el driver (dura menos que la tira)\"}"
+        ],
+        [
+          "JAR-01",
+          "Jardinera interior (bajo escalera o en remate visual)",
+          "jardinera",
+          "[\"bajo escalera (patrón CC)\", \"remate de pasillo\", \"junto a ventanal\"]",
+          "{\"capas\": \"coladera, firme, impermeabilizante, grava, tierra y vegetación (criterio CC)\", \"borde_cm\": \"15-45 de alto\"}",
+          "por_confirmar",
+          "[10, 15]",
+          "{\"frecuencia_meses\": 6, \"que\": \"revisar drenaje y que no haya filtración; la impermeabilización interior dura 10 a 15 años\"}"
+        ],
+        [
+          "PIS-07",
+          "Piso vinílico rígido SPC de clic, veta madera (flotante, resistente al agua)",
+          "piso",
+          "[\"recámaras\", \"estudio\", \"estancia\", \"remodelación sobre piso existente sin demoler\", \"baño fuera de la regadera\"]",
+          "{\"tabla_cm\": [\"18.2 × 122\", \"22.8 × 122\"], \"m2_caja\": [2.2, 2.5], \"espesor_mm\": \"4 a 5 (incluye bajo piso integrado) ★\", \"capa_uso_mm\": \"0.3 a 0.5\", \"clase_uso\": \"23 residencial; 31–33 comercial (EN ISO 10874)\", \"nota\": \"flotante de clic; junta perimetral de dilatación bajo zoclo; calefacción radiante máx. 27 °C (ficha Tarkett)\"}",
+          "por_confirmar",
+          "[15, 25]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar en seco o húmedo; no encharcar las juntas\"}"
+        ],
+        [
+          "PIS-08",
+          "Piso vinílico autoadherible LVT (loseta o tabla), económico",
+          "piso",
+          "[\"remodelación rápida\", \"cuarto de servicio\", \"vivienda en renta\"]",
+          "{\"formato_cm\": [\"30.48 × 30.48\", \"15.24 × 91.44\", \"30.48 × 91.44\", \"45.7 × 45.7\"], \"rollo\": \"60 cm × 2.8 m\", \"nota\": \"pegado sobre firme liso y seco; la planicidad del firme se nota a través del vinil\"}",
+          "por_confirmar",
+          "[5, 10]",
+          "{\"frecuencia_meses\": 12, \"que\": \"cambiar piezas despegadas\"}"
+        ],
+        [
+          "PIS-09",
+          "Alfombra de rollo (bucle o corte) de polipropileno o lana, con bajo alfombra",
+          "piso",
+          "[\"recámara principal\", \"sala de TV\", \"estudio\", \"cuarto de juegos\"]",
+          "{\"venta\": \"por metro lineal del rollo ★ (ancho habitual 3.66 o 4.00 m, MERCADO)\", \"fibras\": [\"polipropileno (económica, lavable)\", \"lana (cálida, natural)\", \"nylon (alto tránsito) ★\"], \"bajo_alfombra\": [\"Polipad 6.35 mm\", \"polietileno 1/8\\\"\"], \"nota\": \"se tensa con tiras de agarre perimetrales\"}",
+          "por_confirmar",
+          "[8, 10]",
+          "{\"frecuencia_meses\": 12, \"que\": \"lavado profundo\"}"
+        ],
+        [
+          "PIS-10",
+          "Alfombra modular en loseta (carpet tile)",
+          "piso",
+          "[\"estudio u oficina en casa\", \"cuarto de juegos\", \"sala de cine\"]",
+          "{\"loseta_cm\": \"50 × 50 ★\", \"nota\": \"se cambia por pieza; colocación con adhesivo removible (MERCADO)\"}",
+          "por_confirmar",
+          "[10, 15]",
+          "{\"frecuencia_meses\": 12, \"que\": \"lavado profundo; cambiar losetas manchadas\"}"
+        ],
+        [
+          "MUR-08",
+          "Papel tapiz vinílico o no tejido, lavable (lino, textil, veta, mármol o patrón)",
+          "muro",
+          "[\"cabecera de recámara\", \"muro de acento de sala o comedor\", \"vestidor\", \"medio baño sin regadera\"]",
+          "{\"rollo_m\": [\"0.53 × 9.5\", \"0.53 × 10.0\", \"0.521 × 5.03\"], \"nota\": \"pegado con adhesivo de la marca sobre muro sellado y liso; casado del patrón: comprar 10–15 % más ★\"}",
+          "por_confirmar",
+          "[10, 15]",
+          "{\"frecuencia_meses\": 12, \"que\": \"limpiar; revisar uniones despegadas\"}"
+        ],
+        [
+          "MUR-09",
+          "Papel tapiz autoadherible (vinil adhesivo), para cambio rápido",
+          "muro",
+          "[\"frente de mueble o closet\", \"muro de recámara infantil\", \"vivienda en renta\"]",
+          "{\"rollo_m\": \"0.45 × 2.74 (1.25 m²)\", \"nota\": \"se despega; sobre superficie lisa y sin polvo\"}",
+          "por_confirmar",
+          "[3, 5]",
+          "{\"frecuencia_meses\": 12, \"que\": \"cambiar al despegarse\"}"
+        ],
+        [
+          "MUR-10",
+          "Panel acústico de fieltro PET (muro o cabecera), liso o ranurado",
+          "muro",
+          "[\"sala de TV o cine\", \"estudio\", \"cabecera de recámara\", \"comedor con eco\", \"doble altura\"]",
+          "{\"espesor_mm\": \"9 a 25 ★\", \"panel_cm\": [\"61 × 122\", \"122 × 122\", \"122 × 244\"], \"nrc\": \"0.75–0.90 (1\\\", ficha FeltWorks)\", \"fuego\": \"ASTM E84 clase A\", \"fijacion\": \"clip Z, adhesivo o tornillo; junta de 5 cm entre paneles grandes\"}",
+          "por_confirmar",
+          "[10, 15]",
+          "{\"frecuencia_meses\": 12, \"que\": \"aspirar\"}"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "tiendas-marcas",
+      "titulo": "Tiendas, distribuidores y marcas: qué está realmente registrado",
+      "parrafos": [
+        "El catálogo de compra inspeccionado contiene 11 tiendas o distribuidores, 17 productos explícitos y 72 vínculos de tienda por origen. Estos son registros de catálogo; no una conexión de inventario o precio en vivo.",
+        "Los nombres escritos por voz se cotejaron con los datos: The Home Depot, Dica, Tuboplus, Truper y BTicino. La existencia de una marca en una especificación no implica que tenga un SKU de compra capturado.",
+        "No se consultaron las páginas de proveedores en esta entrega. Las URL se transcriben del catálogo y pueden cambiar; su acceso, stock y precio actual no están verificados."
+      ],
+      "columnas": [
+        "ID de tienda",
+        "Nombre",
+        "Plantilla de búsqueda registrada",
+        "Vínculos observados",
+        "Ejemplos de URL registradas",
+        "Qué significa SKU en ese registro"
+      ],
+      "filas": [
+        [
+          "home_depot_mx",
+          "The Home Depot México",
+          "https://www.homedepot.com.mx/s/{q}",
+          58,
+          "https://www.homedepot.com.mx/p/berelex-pintura-berel-berelex-vinil-acrilica-interior-exterior-1l-color-blanco-semimate-berelex-708925; https://www.homedepot.com.mx/p/berelex-pintura-berel-berelex-vinil-acrilica-interior-exterior-4l-color-blanco-semimate-berelex-709023",
+          "SKU: número de artículo de homedepot.com.mx (en la ficha del producto aparece como «SKU»; el «Modelo» es la clave del fabricante)"
+        ],
+        [
+          "ibe_uruapan",
+          "IBE Uruapan (distribuidor Tecnolite)",
+          "Sin plantilla de búsqueda declarada",
+          0,
+          "Sin URL de producto en el conjunto inspeccionado",
+          "Código Tecnolite del catálogo 2026"
+        ],
+        [
+          "cyberpuerta_mx",
+          "Cyberpuerta.mx (distribuidor en línea de Tecnolite)",
+          "Sin plantilla de búsqueda declarada",
+          0,
+          "Sin URL de producto en el conjunto inspeccionado",
+          "Código Tecnolite (la tienda trae su propio SKU en la ficha)"
+        ],
+        [
+          "tecnolite_oficial",
+          "Tecnolite (precio publicado)",
+          "Sin plantilla de búsqueda declarada",
+          0,
+          "Sin URL de producto en el conjunto inspeccionado",
+          "Código Tecnolite"
+        ],
+        [
+          "liverpool_morelia",
+          "Liverpool Morelia",
+          "Sin plantilla de búsqueda declarada",
+          0,
+          "Sin URL de producto en el conjunto inspeccionado",
+          "Código de producto de Liverpool"
+        ],
+        [
+          "distribuidor_local",
+          "Distribuidor o ferretería de Uruapan",
+          "Sin plantilla de búsqueda declarada",
+          0,
+          "Sin URL de producto en el conjunto inspeccionado",
+          "Clave interna del distribuidor"
+        ],
+        [
+          "comex_en_linea",
+          "Comex en línea",
+          "Sin plantilla de búsqueda declarada",
+          6,
+          "https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-19-litros; https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-4-litros",
+          "SKU de comex.com.mx (cambia con el color: el capturado es el del color de omisión)"
+        ],
+        [
+          "construrama",
+          "Construrama",
+          "Sin plantilla de búsqueda declarada",
+          4,
+          "https://www.construrama.com/c/sika-estuka-acrilico-f-27-kg-cubeta/p/0401020004; https://www.construrama.com/c/sika-estuka-acrilico-m-29-kg-cubeta/p/0401020005",
+          "Código de producto de construrama.com (el precio depende de la tienda Construrama)"
+        ],
+        [
+          "sodimac_mx",
+          "Sodimac México",
+          "Sin plantilla de búsqueda declarada",
+          1,
+          "https://www.sodimac.com.mx/sodimac-mx/product/918261/fester-acriton-green-shield-10-anos-19l/918261",
+          "SKU de sodimac.com.mx"
+        ],
+        [
+          "liverpool",
+          "Liverpool en línea",
+          "Sin plantilla de búsqueda declarada",
+          2,
+          "https://www.liverpool.com.mx/tienda/pdp/calentador-instant%c3%a1neo-plenus-11-lp-11-l-gas-lp/1121888714; https://www.liverpool.com.mx/tienda/pdp/calentador-instant%c3%a1neo-plenus-11-nat-11-l-gas-natural/1121889028",
+          "Código de producto de liverpool.com.mx (el mismo en tienda física)"
+        ],
+        [
+          "tienda_iusa_oficial",
+          "Tienda oficial IUSA",
+          "Sin plantilla de búsqueda declarada",
+          1,
+          "https://www.tiendaiusa.com/cable-thw-ls-thhw-ls-ce-rohs-6-awg-rollo-100m-ele-iusa-212",
+          "SKU de tiendaiusa.com (el mismo para todos los colores)"
+        ]
+      ],
+      "lista": [
+        "Tuboplus: mencionado en 10 archivos de catálogo cotejados; referencias: cc-arquitectura-planos/assets/autonomia_cc.json, cc-arquitectura-planos/assets/contenido_laminas_cc.json, cc-arquitectura-planos/assets/isometricos_cc.json, cc-arquitectura-planos/assets/matrices_decision_cc.json, cc-arquitectura-planos/assets/piloto_automatico_cc.json, cc-arquitectura-planos/assets/conocimiento_oficios/fichas_material.json, cc-arquitectura-planos/assets/conocimiento_oficios/fuentes.json, cc-arquitectura-planos/assets/conocimiento_oficios/hechos_fontaneria.json, cc-arquitectura-planos/assets/criterios/instalaciones.json, cc-arquitectura-planos/assets/patrones_genero/tipos_plano_ingenierias_cc.json. Esto no acredita catálogo completo ni integración comercial activa.",
+        "BTicino: mencionado en 1 archivos de catálogo cotejados; referencias: cc-arquitectura-planos/assets/origen_obra_cc.json. Esto no acredita catálogo completo ni integración comercial activa.",
+        "Truper: mencionado en 4 archivos de catálogo cotejados; referencias: cc-arquitectura-planos/assets/diseno_material_integral.json, cc-arquitectura-planos/assets/electrica_cc.json, cc-arquitectura-planos/assets/patrones_acomodo_cc.json, cc-arquitectura-planos/assets/criterios/instalaciones.json. Esto no acredita catálogo completo ni integración comercial activa.",
+        "Dica: mencionado en 5 archivos de catálogo cotejados; referencias: cc-arquitectura-planos/assets/diseno_material_integral.json, cc-arquitectura-planos/assets/criterios/instalaciones.json, cc-arquitectura-planos/assets/presupuesto/referencias/CDMX-CIM240-2026-10.json, cc-arquitectura-planos/assets/presupuesto/referencias/CDMX-CIS55-2026-10.json, cc-arquitectura-planos/assets/presupuesto/referencias/CDMX-CRE340-2026-10.json. Esto no acredita catálogo completo ni integración comercial activa."
+      ]
+    },
+    {
+      "id": "sku-trazabilidad",
+      "titulo": "SKU y productos: identidad interna, fabricante y comercio",
+      "parrafos": [
+        "El código separa sku_cc estable, código de fabricante y SKU de tienda. No son intercambiables: una referencia puede cambiar con presentación, color o distribuidor.",
+        "La ficha comercial común toma datos técnicos de su origen y agrega referencias de compra, conceptos, acabados y render. Lo no respaldado queda por confirmar. Los precios de tienda con fecha y fuente no entran solos a la base de precios del despacho.",
+        "La tabla incluye los 72 vínculos de tiendas_por_origen. No es el censo completo de fichas federadas, no equivale a SKU distintos y no se ha comprobado la correspondencia técnica de cada producto.",
+        "Se detectó un comentario antiguo al inicio de productos_comerciales.py que dice que no hay base de precios. Contradice la base única ya observada y el desarrollo posterior del propio módulo. Se documenta la discrepancia; no se modificó código del producto en esta entrega."
+      ],
+      "columnas": [
+        "Referencia de origen",
+        "Tienda",
+        "SKU registrado",
+        "Modelo/texto de tienda",
+        "URL registrada",
+        "Fecha de precio de referencia",
+        "Fuente declarada"
+      ],
+      "filas": [
+        [
+          "cc:PROP-BEREL-BERELEX",
+          "home_depot_mx",
+          "708925",
+          "Modelo: Berelex | PINTURA BEREL BERELEX VINIL ACRÍLICA INTERIOR/EXTERIOR 1L COLOR BLANCO SEMIMATE",
+          "https://www.homedepot.com.mx/p/berelex-pintura-berel-berelex-vinil-acrilica-interior-exterior-1l-color-blanco-semimate-berelex-708925",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "cc:PROP-BEREL-BERELEX",
+          "home_depot_mx",
+          "709023",
+          "Modelo: Berelex | PINTURA BEREL BERELEX VINIL ACRÍLICA INTERIOR/EXTERIOR 4L COLOR BLANCO SEMIMATE",
+          "https://www.homedepot.com.mx/p/berelex-pintura-berel-berelex-vinil-acrilica-interior-exterior-4l-color-blanco-semimate-berelex-709023",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "cc:PROP-BEREL-BERELEX",
+          "home_depot_mx",
+          "709750",
+          "Modelo: Berelex | PINTURA BEREL BERELEX VINIL ACRÍLICA INTERIOR/EXTERIOR 19L COLOR BLANCO SEMIMATE",
+          "https://www.homedepot.com.mx/p/berelex-pintura-berel-berelex-vinil-acrilica-interior-exterior-19l-color-blanco-semimate-berelex-709750",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "cc:PROP-CALIDRA-CAL",
+          "home_depot_mx",
+          "568409",
+          "Modelo: (sin dato en ficha) | CAL PARA CONSTRUCCIÓN HIDRATADA USO EN MORTEROS SACO 25 KG",
+          "https://www.homedepot.com.mx/p/calidra-cal-para-construccion-hidratada-uso-en-morteros-saco-25-kg-568409",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "cc:PROP-CREST-PORCELANICO",
+          "home_depot_mx",
+          "174826",
+          "Modelo: Crest porcelanato 20 kg | ADHESIVO PARA PISO PORCELANATO USO INTERIOR 20 KG ALTA ADHERENCIA SOBRE MORTERO",
+          "https://www.homedepot.com.mx/p/crest-adhesivo-para-piso-porcelanato-uso-interior-20-kg-alta-adherencia-sobre-mortero-crest-porcelanato-20-kg-174826",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-HELVEX-MIURA16-TCC",
+          "home_depot_mx",
+          "161768",
+          "Modelo: Wc miura16 tcc | SANITARIO DE DOS PIEZAS MIURA ALARGADO BLANCO CERO CONTACTO",
+          "https://www.homedepot.com.mx/p/helvex-sanitario-de-dos-piezas-miura-alargado-blanco-cero-contacto-wc-miura16-tcc-161768",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-TINACO-PLUS-450",
+          "home_depot_mx",
+          "177076",
+          "Modelo: 500470 | TINACO VERTICAL 450L POLIETILENO CON TAPA EQUIPADO",
+          "https://www.homedepot.com.mx/p/rotoplas-tinaco-vertical-450l-polietileno-con-tapa-equipado-500470-177076",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-TINACO-PLUS-800",
+          "home_depot_mx",
+          "190889",
+          "Modelo: 500471 | TINACO VERTICAL 800L POLIETILENO CON TAPA EQUIPADO",
+          "https://www.homedepot.com.mx/p/rotoplas-tinaco-vertical-800l-polietileno-con-tapa-equipado-500471-190889",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-TINACO-PLUS-1100",
+          "home_depot_mx",
+          "170455",
+          "Modelo: 500472 | TINACO ELEVADO 1100L POLIETILENO CON TAPA",
+          "https://www.homedepot.com.mx/p/rotoplas-tinaco-elevado-1100l-polietileno-con-tapa-500472-170455",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-TINACO-PLUS-2500",
+          "home_depot_mx",
+          "190891",
+          "Modelo: 500475 | TINACO ELEVADO 2500L POLIETILENO CON TAPA EQUIPADO",
+          "https://www.homedepot.com.mx/p/rotoplas-tinaco-elevado-2500l-polietileno-con-tapa-equipado-500475-190891",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-1200",
+          "home_depot_mx",
+          "124823",
+          "Modelo: 510160 | CISTERNA SUPERFICIAL 1200L POLIETILENO CON TAPA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-1200l-polietileno-con-tapa-510160-124823",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-1200",
+          "home_depot_mx",
+          "124822",
+          "Modelo: 510159 | CISTERNA SUPERFICIAL 1200L POLIETILENO DE ALTA DENSIDAD CON TAPA Y BOMBA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-1200l-polietileno-de-alta-densidad-con-tapa-y-bomba-510159-124822",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-2800",
+          "home_depot_mx",
+          "124824",
+          "Modelo: 124824 | CISTERNA SUPERFICIAL 2800L POLIETILENO CON TAPA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-2800l-polietileno-con-tapa-124824-124824",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-2800",
+          "home_depot_mx",
+          "124826",
+          "Modelo: 510157 | CISTERNA SUPERFICIAL 2800L POLIETILENO CON TAPA EQUIPADA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-2800l-polietileno-con-tapa-equipada-510157-124826",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-5000",
+          "home_depot_mx",
+          "124821",
+          "Modelo: 510156 | CISTERNA SUPERFICIAL 5000L POLIETILENO CON TAPA ANTIBACTERIAL",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-5000l-polietileno-con-tapa-antibacterial-510156-124821",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-5000",
+          "home_depot_mx",
+          "124818",
+          "Modelo: 510155 | CISTERNA 5000 L NM EQUIPADA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-5000-l-nm-equipada-510155-124818",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-10000",
+          "home_depot_mx",
+          "124820",
+          "Modelo: 510154 | CISTERNA SUPERFICIAL 10000L POLIETILENO CON TAPA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-10000l-polietileno-con-tapa-510154-124820",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-CISTERNA-10000",
+          "home_depot_mx",
+          "124819",
+          "Modelo: 510161 | CISTERNA SUPERFICIAL 10000L POLIETILENO CON TAPA EQUIPADA",
+          "https://www.homedepot.com.mx/p/rotoplas-cisterna-superficial-10000l-polietileno-con-tapa-equipada-510161-124819",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-CALOREX-PLENUS-07",
+          "home_depot_mx",
+          "171961",
+          "Modelo: Plenus 07 | CALENTADOR DE AGUA INSTANTÁNEO 7 L/MINUTO GAS LP PARA 1 SERVICIO",
+          "https://www.homedepot.com.mx/p/calorex-calentador-de-agua-instantaneo-7-l-minuto-gas-lp-para-1-servicio-plenus-07-171961",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-CALOREX-PLENUS-13",
+          "home_depot_mx",
+          "170994",
+          "Modelo: Plenus 13 | CALENTADOR DE AGUA INSTANTÁNEO 13 L/MINUTO GAS LP PARA 2 SERVICIOS",
+          "https://www.homedepot.com.mx/p/calorex-calentador-de-agua-instantaneo-13-l-minuto-gas-lp-para-2-servicios-plenus-13-170994",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-CALOREX-PLENUS-13",
+          "home_depot_mx",
+          "171036",
+          "Modelo: Plenus 13 | CALENTADOR DE AGUA INSTANTÁNEO 13 L/MINUTO GAS NATURAL PARA 2 SERVICIOS",
+          "https://www.homedepot.com.mx/p/calorex-calentador-de-agua-instantaneo-13-l-minuto-gas-natural-para-2-servicios-plenus-13-171036",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AL-L",
+          "home_depot_mx",
+          "943651",
+          "Modelo: 1-al-l55 | MANGUERA FLEXIBLE PARA AGUA DE ACERO 0.55M 3/8\" X 1/2\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-agua-de-acero-055m-3-8-x-1-2-1-al-l55-943651",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AB-D",
+          "home_depot_mx",
+          "522388",
+          "Modelo: Ab-d60 | MANGUERA FLEXIBLE PARA BOILER DE ACERO 0.6M 1/2\" X 3/4\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-boiler-de-acero-06m-1-2-x-3-4-ab-d60-522388",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AB-D",
+          "home_depot_mx",
+          "522416",
+          "Modelo: Ab-d80 | MANGUERA FLEXIBLE PARA AGUA DE ACERO 0.8M 1/2\" X 3/4\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-agua-de-acero-08m-1-2-x-3-4-ab-d80-522416",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AL-T",
+          "home_depot_mx",
+          "567201",
+          "Modelo: Al-t55 | CONECTOR FLEXIBLE T PARA LAVABO DE ACERO INOXIDABLE 1/2 X 1/2 X 1/2\"",
+          "https://www.homedepot.com.mx/p/coflex-conector-flexible-t-para-lavabo-de-acero-inoxidable-1-2-x-1-2-x-1-2-al-t55-567201",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "193471",
+          "Modelo: 1-ag-b60 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE ACERO 0.60M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-acero-060m-3-8-1-ag-b60-193471",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "589745",
+          "Modelo: 1-ag-b100 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE ACERO 1M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-acero-1m-3-8-1-ag-b100-589745",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "145141",
+          "Modelo: Ag-b145 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE ACERO 1.45M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-acero-145m-3-8-ag-b145-145141",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "194333",
+          "Modelo: Ag-b150 | MANGUERA FLEXIBLE PARA GAS NATURAL Y LP DE ACERO INOXIDABLE 1.5M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-natural-y-lp-de-acero-inoxidable-15m-3-8-ag-b150-194333",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "195146",
+          "Modelo: 1-ag-b200 | MANGUERA FLEXIBLE PARA GAS LP/NATURAL DE ACERO 2M 3/8\" X 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-natural-de-acero-2m-3-8-x-3-8-1-ag-b200-195146",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "196516",
+          "Modelo: Ag-b300 | MANGUERA FLEXIBLE PARA GAS NATURAL Y LP DE ACERO 3M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-natural-y-lp-de-acero-3m-3-8-ag-b300-196516",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-AG-B",
+          "home_depot_mx",
+          "566247",
+          "Modelo: Ag-b500 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE ACERO 5M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-acero-5m-3-8-ag-b500-566247",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-VG-B",
+          "home_depot_mx",
+          "154655",
+          "Modelo: Vg-b100 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE PVC 1M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-pvc-1m-3-8-vg-b100-154655",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-VG-B",
+          "home_depot_mx",
+          "516157",
+          "Modelo: Vg-b150 | MANGUERA FLEXIBLE PARA GAS NATURAL Y LP DE VINILO REFORZADO 1.5M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-natural-y-lp-de-vinilo-reforzado-15m-3-8-vg-b150-516157",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-VG-B",
+          "home_depot_mx",
+          "154656",
+          "Modelo: Vg-b200 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE VINILO 2M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-vinilo-2m-3-8-vg-b200-154656",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-VG-B",
+          "home_depot_mx",
+          "516165",
+          "Modelo: Vg-b300 | MANGUERA FLEXIBLE PARA GAS LP/NATURAL DE PVC 3M 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-natural-de-pvc-3m-3-8-vg-b300-516165",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-VG-B",
+          "home_depot_mx",
+          "516173",
+          "Modelo: Vg-b500 | MANGUERA FLEXIBLE PARA GAS LP Y NATURAL DE VINILO REFORZADO 5M 3/8\" X 3/8\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-lp-y-natural-de-vinilo-reforzado-5m-3-8-x-3-8-vg-b500-516173",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-COFLEX-PC-G",
+          "home_depot_mx",
+          "201162",
+          "Modelo: 2-pc-g36 | MANGUERA FLEXIBLE PARA GAS DE ACERO 0.91M 1/2\"",
+          "https://www.homedepot.com.mx/p/coflex-manguera-flexible-para-gas-de-acero-091m-1-2-2-pc-g36-201162",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-14",
+          "home_depot_mx",
+          "168590",
+          "Modelo: 168590 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 14 AWG BLANCO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-14-awg-blanco-100m-deslizable-168590-168590",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-14",
+          "home_depot_mx",
+          "168587",
+          "Modelo: 168587 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 14 AWG NEGRO 100M EN CARRETE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-14-awg-negro-100m-en-carrete-168587-168587",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-14",
+          "home_depot_mx",
+          "168588",
+          "Modelo: 168588 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 14 AWG ROJO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-14-awg-rojo-100m-deslizable-168588-168588",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-14",
+          "home_depot_mx",
+          "168591",
+          "Modelo: 168591 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 14 AWG VERDE 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-14-awg-verde-100m-deslizable-168591-168591",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-12",
+          "home_depot_mx",
+          "162828",
+          "Modelo: Thw-ls/thhw-ls ce rohs | CABLE ELÉCTRICO THHW-LS CALIBRE 12 AWG BLANCO 100M",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thhw-ls-calibre-12-awg-blanco-100m-thw-ls-thhw-ls-ce-rohs-162828",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-12",
+          "home_depot_mx",
+          "162827",
+          "Modelo: Thw-ls/thhw-ls ce rohs | CABLE ELÉCTRICO THHW-LS CALIBRE 12 NEGRO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thhw-ls-calibre-12-negro-100m-deslizable-thw-ls-thhw-ls-ce-rohs-162827",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-12",
+          "home_depot_mx",
+          "162831",
+          "Modelo: Ce rohs | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 12 AWG ROJO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-12-awg-rojo-100m-deslizable-ce-rohs-162831",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-12",
+          "home_depot_mx",
+          "162830",
+          "Modelo: Thw-ls/thhw-ls ce rohs | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 12 AWG VERDE 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-12-awg-verde-100m-deslizable-thw-ls-thhw-ls-ce-rohs-162830",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-10",
+          "home_depot_mx",
+          "168595",
+          "Modelo: 168595 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 10 AWG BLANCO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-10-awg-blanco-100m-deslizable-168595-168595",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-10",
+          "home_depot_mx",
+          "168592",
+          "Modelo: 168592 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 10 AWG ROJO 100M EN CARRETE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-10-awg-rojo-100m-en-carrete-168592-168592",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-10",
+          "home_depot_mx",
+          "168594",
+          "Modelo: 168594 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 10 AWG VERDE 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-10-awg-verde-100m-deslizable-168594-168594",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-8",
+          "home_depot_mx",
+          "162725",
+          "Modelo: 399351 | CABLE ELÉCTRICO THW-LS THHW-LS CALIBRE 8 AWG BLANCO 100M",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-8-awg-blanco-100m-399351-162725",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-8",
+          "home_depot_mx",
+          "162726",
+          "Modelo: 162726 | CABLE ELÉCTRICO THW-LS THHW-LS CALIBRE 8 AWG NEGRO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-8-awg-negro-100m-deslizable-162726-162726",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-8",
+          "home_depot_mx",
+          "162722",
+          "Modelo: 399352 | CABLE ELÉCTRICO THW-LS/THHW-LS CALIBRE 8 AWG ROJO 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-thhw-ls-calibre-8-awg-rojo-100m-deslizable-399352-162722",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-8",
+          "home_depot_mx",
+          "162730",
+          "Modelo: 162730 | CABLE ELÉCTRICO THW-LS CALIBRE 8 AWG VERDE 100M DESLIZABLE",
+          "https://www.homedepot.com.mx/p/iusa-cable-electrico-thw-ls-calibre-8-awg-verde-100m-deslizable-162730-162730",
+          "2026-11-12",
+          "homedepot.com.mx"
+        ],
+        [
+          "cc:PROP-CEMEX-EXTRA-CPC30R-RS-25",
+          "home_depot_mx",
+          "457420",
+          "Cpc 30r rs",
+          "https://www.homedepot.com.mx/p/cemex-cemento-extra-gris-cemex-25-kg-cpc-30r-rs-457420",
+          "2026-11-12",
+          "homedepot.com.mx (ficha; 134.90 c/u desde 40 pzas)"
+        ],
+        [
+          "cc:PROP-FESTER-ACRITON-12",
+          "home_depot_mx",
+          "243882",
+          "(ficha sin campo Modelo)",
+          "https://www.homedepot.com.mx/p/fester-impermeabilizante-acrilico-acriton-12-anos-renovable-secado-extra-rapido-blanco-19-l-243882",
+          "2026-11-12",
+          "homedepot.com.mx (ficha)"
+        ],
+        [
+          "cc:PROP-COMEX-VINIMEX-TOTAL-INT",
+          "comex_en_linea",
+          "19A0275432",
+          "Vinimex® TOTAL Ultralavable 19 Litros",
+          "https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-19-litros",
+          "2026-11-12",
+          "comex.com.mx (JSON-LD de la ficha; producto único int/ext; el SKU cambia con el color)"
+        ],
+        [
+          "cc:PROP-COMEX-VINIMEX-TOTAL-INT",
+          "comex_en_linea",
+          "19A0475432",
+          "Vinimex® TOTAL Ultralavable 4 Litros",
+          "https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-4-litros",
+          "2026-11-12",
+          "comex.com.mx (JSON-LD de la ficha; producto único int/ext; el SKU cambia con el color)"
+        ],
+        [
+          "cc:PROP-COMEX-VINIMEX-TOTAL-EXT",
+          "comex_en_linea",
+          "19A0275432",
+          "Vinimex® TOTAL Ultralavable 19 Litros",
+          "https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-19-litros",
+          "2026-11-12",
+          "comex.com.mx (JSON-LD de la ficha; mismo producto que -INT: «máxima resistencia al exterior y a los rayos UV»)"
+        ],
+        [
+          "cc:PROP-COMEX-VINIMEX-TOTAL-EXT",
+          "comex_en_linea",
+          "19A0475432",
+          "Vinimex® TOTAL Ultralavable 4 Litros",
+          "https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-4-litros",
+          "2026-11-12",
+          "comex.com.mx (JSON-LD de la ficha; mismo producto que -INT)"
+        ],
+        [
+          "cc:PROP-COMEX-SELLADOR-5X1",
+          "comex_en_linea",
+          "19A0208100",
+          "Sellador 5x1® Clásico 19 Litros",
+          "https://www.comex.com.mx/selladores/sellador-5x1-clasico-19-litros",
+          "2026-11-12",
+          "comex.com.mx (JSON-LD de la ficha)"
+        ],
+        [
+          "cc:PROP-COMEX-SELLADOR-5X1",
+          "comex_en_linea",
+          "19A0408100",
+          "Sellador 5x1® Clásico 4 Litros",
+          "https://www.comex.com.mx/selladores/sellador-5x1-clasico-4-litros",
+          "2026-11-12",
+          "comex.com.mx (JSON-LD de la ficha)"
+        ],
+        [
+          "cc:PROP-COMEX-IMPAC-ULTRA-12",
+          "home_depot_mx",
+          "130177",
+          "(ficha sin campo Modelo; marca Impac) Impermeabilizante acrílico Ultra 12 años fotosensible aislante térmico blanco",
+          "https://www.homedepot.com.mx/p/impac-impermeabilizante-acrilico-ultra-12-12-anos-fotosensible-aislante-termico-blanco-19-l-130177",
+          "2026-11-12",
+          "homedepot.com.mx (ficha)"
+        ],
+        [
+          "cc:PROP-SIKA-ESTUKA-ACRILICO",
+          "construrama",
+          "0401020004",
+          "Sika, Estuka Acrílico F 27 Kg, Cubeta",
+          "https://www.construrama.com/c/sika-estuka-acrilico-f-27-kg-cubeta/p/0401020004",
+          "2026-11-12",
+          "construrama.com (la ficha muestra Cod. de fabricante CMA0401020004; precio depende de la tienda)"
+        ],
+        [
+          "cc:PROP-SIKA-ESTUKA-ACRILICO",
+          "construrama",
+          "0401020005",
+          "Sika, Estuka Acrílico M 29 Kg, Cubeta",
+          "https://www.construrama.com/c/sika-estuka-acrilico-m-29-kg-cubeta/p/0401020005",
+          "2026-11-12",
+          "construrama.com (la ficha muestra Cod. de fabricante CMA0401020005; precio depende de la tienda)"
+        ],
+        [
+          "cc:PROP-CEMEX-TOLTECA-CPC30R",
+          "construrama",
+          "0103000002",
+          "Cemex, Cemento Gris Tolteca CPC 30 50Kg, Saco",
+          "https://www.construrama.com/catalogo/cemento/cemento-gris/cemento-gris/tolteca-cemento-gris-cpc30r-extra-50-kg-saco/p/0103000002",
+          "2026-11-12",
+          "construrama.com (precio depende de la tienda; la ficha muestra $1.00 de relleno)"
+        ],
+        [
+          "cc:PROP-CEMEX-TOLTECA-CPC30R",
+          "construrama",
+          "0803041639",
+          "Cemex, Cemento Gris Tolteca CPC 30 50Kg, Saco",
+          "https://www.construrama.com/catalogo/cemento/cemento-gris/cemento-gris/cemex-cemento-tolteca-gris-extra-cpc30r-50-kg-saco/p/0803041639",
+          "2026-11-12",
+          "construrama.com (segunda ficha del mismo producto; Cod. de fabricante CMA0803041639)"
+        ],
+        [
+          "cc:PROP-FESTER-ACRITON-10",
+          "sodimac_mx",
+          "918261",
+          "Fester Acriton Green Shield 10 Años 19 Litros",
+          "https://www.sodimac.com.mx/sodimac-mx/product/918261/fester-acriton-green-shield-10-anos-19l/918261",
+          "2026-11-12",
+          "sodimac.com.mx (ficha)"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-TANQUE-VERTICAL-500",
+          "home_depot_mx",
+          "235553",
+          "500503",
+          "https://www.homedepot.com.mx/p/rotoplas-tinaco-vertical-500l-polietileno-con-tapa-click-500503-235553",
+          "2026-11-12",
+          "homedepot.com.mx (ficha)"
+        ],
+        [
+          "fichas_fabricante:PRD-ROTOPLAS-TANQUE-VERTICAL-1000",
+          "home_depot_mx",
+          "242107",
+          "500523",
+          "https://www.homedepot.com.mx/p/rotoplas-tinaco-vertical-1000l-polietileno-con-tapa-y-2-accesorios-500523-242107",
+          "2026-11-12",
+          "homedepot.com.mx (ficha)"
+        ],
+        [
+          "fichas_fabricante:PRD-CALOREX-PLENUS-11",
+          "liverpool",
+          "1121888714",
+          "PLENUS 11 LP (ficha sin modelo de fabricante)",
+          "https://www.liverpool.com.mx/tienda/pdp/calentador-instant%c3%a1neo-plenus-11-lp-11-l-gas-lp/1121888714",
+          "2026-11-12",
+          "liverpool.com.mx (Código de producto; lista 7619.00)"
+        ],
+        [
+          "fichas_fabricante:PRD-CALOREX-PLENUS-11",
+          "liverpool",
+          "1121889028",
+          "PLENUS 11 NAT (ficha sin modelo de fabricante)",
+          "https://www.liverpool.com.mx/tienda/pdp/calentador-instant%c3%a1neo-plenus-11-nat-11-l-gas-natural/1121889028",
+          "2026-11-12",
+          "liverpool.com.mx (Código de producto; lista 7619.00)"
+        ],
+        [
+          "fichas_fabricante:PRD-IUSA-THW-LS-6",
+          "tienda_iusa_oficial",
+          "ELE-IUSA-212",
+          "Cable THW-LS/THHW-LS CE RoHS 6 AWG IUSA, Rollo 100m",
+          "https://www.tiendaiusa.com/cable-thw-ls-thhw-ls-ce-rohs-6-awg-rollo-100m-ele-iusa-212",
+          "2026-11-12",
+          "tiendaiusa.com (tienda oficial enlazada desde iusa.com.mx; lista 6935.00)"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "entorno-local",
+      "titulo": "Funcionamiento local y herramientas externas: dónde corre cada parte",
+      "parrafos": [
+        "El sistema canónico está en C: y usa su intérprete Python configurado. La web pública que estás leyendo es documentación por ediciones: no expone el servidor local, el disco, los expedientes ni el escritorio.",
+        "Se localizó el ejecutable en Blender 5.2. No se inició Blender ni se ejecutó un render. Su versión exacta en ejecución y las dependencias efectivas requieren una comprobación adicional.",
+        "La ruta de render_jobs localiza Blender, prepara el trabajo y sus identidades; el worker de visualización interpreta la escena para el render. Si no se encuentra Blender, existe un mecanismo alternativo bpy sujeto a sus restricciones. Que el trabajo sea compilable no demuestra que pueda renderizarse.",
+        "El catálogo de herramientas busca rutas configuradas, PATH y carpetas habituales; no instala automáticamente herramientas ausentes. Este apartado no acredita que todas estén instaladas en esta PC."
+      ],
+      "columnas": [
+        "Componente",
+        "Dónde / para qué se usa",
+        "Conexión o intercambio",
+        "Comprobación de esta entrega"
+      ],
+      "filas": [
+        [
+          "Python de CC",
+          "Motor y servicios del sistema",
+          "Órdenes, expediente y libros",
+          "Intérprete canónico utilizado para lecturas; sin ejecutar motores"
+        ],
+        [
+          "Visor de oficina",
+          "Servicio local de la PC",
+          "Interfaz hacia servicios/órdenes del producto",
+          "No se reinició ni se ensayó aquí"
+        ],
+        [
+          "Blender",
+          "Aplicación/proceso local o lanzador alternativo compatible",
+          "Trabajo de escena, worker, .blend e imágenes",
+          "Ejecutable localizado; sin render nuevo"
+        ],
+        [
+          "OpenSees",
+          "Proceso externo especializado configurado",
+          "Modelo/archivos y resultados del runner",
+          "Ruta de subprocess documentada; sin análisis nuevo"
+        ],
+        [
+          "ODA / AutoCAD",
+          "Conversión CAD cuando se configura y está disponible",
+          "DXF → DWG y flujo de intercambio",
+          "No se acredita conversión DWG actual"
+        ],
+        [
+          "COLMAP / Brush",
+          "Reconstrucción de sitio si están disponibles",
+          "Fotografías/trabajo externo",
+          "Ruta de herramientas inspeccionada; sin reconstrucción"
+        ],
+        [
+          "Bibliotecas y SQLite",
+          "Archivos y bases locales/federadas",
+          "Consultas, metadatos e identidades",
+          "Lecturas documentadas; no una única base física"
+        ],
+        [
+          "IA y servicios de red",
+          "Dependen del proveedor, configuración y autorización",
+          "Consulta/asistencia local o externa según vía",
+          "No se atribuye ejecución remota por tener un conector"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "opencv-alcance",
+      "titulo": "OpenCV: uso localizado y disponibilidad del intérprete",
+      "parrafos": [
+        "sitio_fotos._cuadros_video importa cv2 bajo demanda: abre un vídeo, toma fotogramas a intervalos y usa una medida de nitidez basada en Laplaciano para descartar cuadros borrosos.",
+        "La comprobación importlib.util.find_spec en el intérprete canónico devolvió cv2_localizable=False. No se importó cv2 ni se instaló nada. Esto describe ese intérprete y ese momento; no otros entornos o programas de la PC.",
+        "lector_archivos declara lectura raster con Pillow/NumPy, e idea_croquis_imagen describe su propia ruta con Pillow/NumPy/SciPy. No se debe afirmar que toda la percepción, lectura de planos o diseño de CC depende de OpenCV.",
+        "La etiqueta OPENCV como modelo de cámara en una orden COLMAP no demuestra por sí misma que el paquete Python cv2 esté instalado o en uso.",
+        "El análisis de imágenes, la geometría espacial, la percepción por habitantes y el render de Blender son procesos diferentes que intercambian información mediante contratos; no un único motor de visión."
+      ],
+      "columnas": [],
+      "filas": [],
+      "lista": []
+    },
+    {
+      "id": "fuentes-materiales-local",
+      "titulo": "Fuentes de física, productos y ejecución local",
+      "parrafos": [
+        "Huellas de los archivos inspeccionados. Los comentarios de propósito pueden estar desactualizados: se contrastan con código, catálogos y evidencia. Una llamada localizada no acredita que su resultado llegó a un entregable."
+      ],
+      "columnas": [
+        "Referencia relativa",
+        "SHA-256"
+      ],
+      "filas": [
+        [
+          "cc-arquitectura-planos/assets/productos_compra_cc.json",
+          "cb0f118ace68dec0731bcd275245c050b897244c8d166c8194f8d4d18cf2014c"
+        ],
+        [
+          "cc-arquitectura-planos/assets/compra_comercial_cc.json",
+          "391fbf06bb60d960ce2ec70265e56df0c2a22406b24e9c57f527d412e3ea957c"
+        ],
+        [
+          "cc-arquitectura-planos/assets/catalogo_tendencias_materiales_cc.json",
+          "d533b260990a7c2aaee505fbe333c8a64cc5ec1dfae37a70b1651f3b2459a3e2"
+        ],
+        [
+          "cc-arquitectura-planos/assets/propiedades_fisicas_materiales_cc.json",
+          "2dc888ab436fe8c34a923607c79dfe76d065fb0b22c19df65ad780c9cdfcce76"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/productos_comerciales.py",
+          "0372f8133ca42f742b51ae96c3764767a43249c2dfad8cab6c3f7ef86410aa83"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/compra_comercial.py",
+          "5ca6055eac9d05a818747ab10ec5b5f70a4bdf142be7f4103c542a6c9df06a2d"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/fisica_materiales.py",
+          "7a51f75b2d39649268b49c57997133428d30abf84e96e16ed470df5ba6a8488c"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/fisica_gruesa.py",
+          "62af98cf5aeec2a146b70db06c4753d9aa37bc93d9dcce075401e73df3367726"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/fisica_elementos.py",
+          "3b3c7d08b0766e21c88839009af1c4c29abb84a1234426c80162023ce217db76"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/color_solar.py",
+          "0b5419ad8cd0c1e35adeda5764236945b0e2ad10f8b6452a6e7c98662d37bbf5"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/sitio_fotos.py",
+          "deb48e895f2fdf0aa16deb67ddda1e10efa63d87d24a427d0ed8b752b8d547da"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/lector_archivos.py",
+          "26d1ed17a1b97a2e02d29b1d131e4ea49ab7739bfd69582eabacc42d9e3fd561"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/idea_croquis_imagen.py",
+          "fade96ac95953440cad0ce44119a0217601227021d4e6d092ba97da382974446"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/render_jobs.py",
+          "0ad8c299772e61846f44fd0992c042d310a4714b30d48ade9728920fbe2c00f5"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/tools.py",
+          "c86bc274aabf5c40fb5c7a0a7ec81a74a0bcfdeb58c2dbfa8f9d96b826035774"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/estructura_analisis.py",
+          "b00d58668589239963495b90f35770fe2e1243f802afc49217f55457e1a6ad0a"
+        ],
+        [
+          "cc-modelado-visualizacion/scripts/blender_worker.py",
+          "be241c1f9b11199a1873f9a523b53f7123ccb4ec81023e4e5ab323a4121d2562"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "opensees-orquestacion",
+      "titulo": "OpenSees y orquestación de programas: entradas, regreso y autoridad",
+      "parrafos": [
+        "OpenSees es el motor externo de análisis estructural de esta ruta; no constituye por sí solo el núcleo entero de CC. estructura_modelo arma el modelo neutro, estructura_analisis escribe modelo.json y lanza opensees_runner como proceso separado, y lee resultados.json al terminar.",
+        "El ejecutable Python dedicado de la ruta prevista se localizó; openseespy localizable en esa consulta: True. No se ejecutó el solver ni se validó un modelo nuevo. Localizar paquete y ejecutable no acredita funcionamiento numérico.",
+        "El runner declara elementos, casos de carga, análisis modal y unidades. La devolución se combina y utiliza en rutas de diseño y documentación. No equivale a un ajuste ilimitado del edificio hasta aprobar ni a una firma estructural.",
+        "CC puede orquestar mediante archivos, procesos, APIs locales o complementos según el conector. Cada vía conserva requisitos propios: programa instalado, formato, licencia, configuración y evidencia de ida y vuelta.",
+        "El catálogo comercial y las pruebas de ida/vuelta sin programa receptor no demuestran interoperabilidad contra su aplicación real. La revisión anterior mantiene ese límite."
+      ],
+      "columnas": [
+        "Programa / vía",
+        "Qué inicia CC",
+        "Qué recibe o compara",
+        "Aplicación del regreso"
+      ],
+      "filas": [
+        [
+          "OpenSees / proceso externo",
+          "Modelo neutro y runner en Python especializado",
+          "Resultados por caso y procedencia",
+          "Diseño/revisión posterior; aprobación profesional separada"
+        ],
+        [
+          "SAP2000 / archivo S2K",
+          "Exportación del modelo para revisión",
+          "Regreso comparado según contrato",
+          "Cambios propuestos; verificar el caso real"
+        ],
+        [
+          "Archicad / JSON local + Tapir",
+          "Consulta del programa abierto, inventario y selección",
+          "Identidades, cajas y diferencias",
+          "El puente no rediseña ni guarda el PLN; propone órdenes CC"
+        ],
+        [
+          "Archicad y otros BIM / IFC",
+          "Archivo con identidades y propiedades admitidas",
+          "Comparación del IFC de regreso",
+          "Vista previa y órdenes autorizadas; puede perder información"
+        ],
+        [
+          "AutoCAD / DXF-DWG",
+          "Archivo y conversión si hay herramienta",
+          "Identidades XDATA y geometría reconocida",
+          "Sólo cambios admitidos como propuestas"
+        ],
+        [
+          "Programación de obra / MSPDI",
+          "Calendario y actividades identificadas",
+          "Avances y replaneación informada",
+          "No convertir fechas modificadas en cambios automáticos sin revisión"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "nucleo-lenguajes",
+      "titulo": "Núcleo y lenguajes: quién decide, dibuja, guarda y muestra",
+      "parrafos": [
+        "La autoridad de proyecto se articula en órdenes y transacciones: la solicitud llega por una entrada, se valida, el servicio llama al motor y el cambio se compromete mediante Project. state.json identifica la revisión y los libros del snapshot; los espejos no deben actuar como otra fuente de verdad.",
+        "El sistema combina lenguajes y formatos. No es necesario que cada parte use el mismo lenguaje: las fronteras deben conservar unidades, identidades, revisión, esquema, errores y resultados. Un JSON es formato de intercambio, no un motor de razonamiento.",
+        "La tabla identifica tecnologías en las fuentes inspeccionadas; no es un censo de cada dependencia nativa ni una auditoría completa de la instalación."
+      ],
+      "columnas": [
+        "Parte",
+        "Lenguaje o formato identificado",
+        "Función"
+      ],
+      "filas": [
+        [
+          "Motor, órdenes, cálculos y servicios",
+          "Python",
+          "Validación, coordinación, algoritmos y persistencia"
+        ],
+        [
+          "Visor e interacción web",
+          "JavaScript, HTML y CSS",
+          "Presentación, controles y vista 3D del navegador"
+        ],
+        [
+          "Bases de datos e índices",
+          "SQL / SQLite",
+          "Precios, búsqueda e información estructurada según su autoridad"
+        ],
+        [
+          "Contratos y configuración",
+          "JSON y esquemas",
+          "Intercambio entre servicios, jobs, catálogos y aplicaciones"
+        ],
+        [
+          "Worker Blender",
+          "Python con bpy en el entorno de Blender",
+          "Construcción de escena, materiales, cámara y render"
+        ],
+        [
+          "OpenSees de esta ruta",
+          "Python del runner + openseespy",
+          "Configura y ejecuta el análisis externo; no se inventaría aquí todo el código nativo del solver"
+        ],
+        [
+          "IFC, DXF, S2K, XML/MSPDI, GLB/USDZ",
+          "Formatos de modelos y entregables",
+          "Intercambio con pérdidas y comprobaciones por formato"
+        ],
+        [
+          "Gemini y otros adaptadores",
+          "Python / HTTP / JSON o paquetes de archivos",
+          "Asistencia externa o intercambio según la vía; no cambia la autoridad de escritura"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "motor-3d-render",
+      "titulo": "Motor 3D y render: de la geometría al entregable visual",
+      "parrafos": [
+        "scene.py compila escenas desde la geometría utilizada para planos y valida recetas de material. El visor 3D del navegador y el render final son consumidores diferentes de la información; no deben confundirse por mostrar ambos una casa.",
+        "El trabajo de render incluye geometría, apariencia, cámara y recursos anclados al expediente. render_jobs valida, fija identidades y prepara el worker. El ejecutable Blender o la alternativa compatible procesa el trabajo según sus condiciones.",
+        "Los perfiles de render contienen valores por omisión y procedimientos del despacho; una orden puede sustituirlos. El motor final, resolución, muestras, dispositivo y tiempos dependen del trabajo realmente enviado, no de una promesa única para cualquier proyecto.",
+        "El perfil CC documenta aspecto día-azul y luz de costado; las rutas de calibración, iluminación y acabado deben contrastarse con el job. No se ha medido en esta entrega un render ni un tiempo de extremo a extremo."
+      ],
+      "columnas": [
+        "Etapa",
+        "Entrada",
+        "Salida o verificación"
+      ],
+      "filas": [
+        [
+          "Geometría común",
+          "Snapshot de muros, losas, vanos y elementos",
+          "Modelo con identidades y revisión"
+        ],
+        [
+          "Compilación de escena",
+          "Geometría, apariencia, biblioteca y materiales",
+          "Escena/job; comprobar recursos disponibles"
+        ],
+        [
+          "Cámara e iluminación",
+          "Cámara acordada, sol, entorno y perfil",
+          "Configuración concreta por vista"
+        ],
+        [
+          "Calibración",
+          "Prueba y medidas del procedimiento",
+          "Ajustes registrados; no aprobación automática de todo render"
+        ],
+        [
+          "Render",
+          "Trabajo validado y worker Blender",
+          "Archivos generados, estado y evidencia del job"
+        ],
+        [
+          "Postproducción",
+          "Render base conservado y propósito de edición",
+          "Candidata/resultado con guardias y revisión"
+        ],
+        [
+          "Entrega",
+          "Vistas, resolución y marca solicitadas",
+          "Archivos realmente generados; no toda salida posible se produce siempre"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "gemini-comunicador-postpro",
+      "titulo": "Gemini, comunicador y postproducción: tres conexiones distintas",
+      "parrafos": [
+        "La presencia de un adaptador Gemini no prueba que una cuenta, API, cuota o modelo estén activos. Deben distinguirse texto por API, intercambio de archivos y edición de imágenes asistida en web.",
+        "interprete_gemini implementa una llamada de texto con contrato JSON y control de gasto. No se probó aquí una solicitud real ni se publican claves o configuraciones de cuenta.",
+        "intercambio_ia organiza carpetas de entrada/salida y bitácora de autor, huella y fecha. El resolvedor vigente puede traducir rutas históricas a C:. Depositar una respuesta no aplica por sí solo cambios al proyecto ni mantiene conversaciones permanentes entre aplicaciones.",
+        "gemini_web de render prepara y recibe archivos locales para edición asistida. Declara expresamente que no abre sesión, no envía imágenes ni consume servicios por sí mismo. La operación en navegador y sus autorizaciones siguen siendo otra etapa.",
+        "postpro_cc diferencia acabado interno en Python y cadenas de proveedores externos configurados. Las candidatas IA pasan controles geométricos; esos controles no sustituyen revisión visual ni garantizan que toda deformación sea detectada. Los errores, indisponibilidad y salida interna deben conservar su estado real."
+      ],
+      "columnas": [
+        "Vía",
+        "Qué enlaza",
+        "Qué falta comprobar para decir que funcionó"
+      ],
+      "filas": [
+        [
+          "API Gemini de texto",
+          "Entrada con esquema → respuesta JSON → consumidor autorizado",
+          "Respuesta real, uso/gasto, interpretación y decisión"
+        ],
+        [
+          "Comunicador de archivos",
+          "Paquete CC → carpeta IA → recepción y bitácora",
+          "Entrega, lectura por la otra IA y respuesta ligada a revisión"
+        ],
+        [
+          "Gemini web de imagen",
+          "Render base → paquete/instrucción → candidata recibida",
+          "Operación real, procedencia, identidad y revisión de candidata"
+        ],
+        [
+          "Postproducción interna",
+          "Imagen → tratamiento editorial local → archivo",
+          "Archivo abierto, calidad visual, color y profundidad de bits"
+        ],
+        [
+          "Postproducción externa",
+          "Candidata de proveedor → guardia geométrica → revisión",
+          "Conservación de cámara y arquitectura, aprobación y entrega"
+        ]
+      ],
+      "lista": [
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/estructura_modelo.py · SHA-256 cd464e92355ea23c5817b3122ebd934bb694969027836bfde8109390010eccd8",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/opensees_runner.py · SHA-256 f42ef04cd331333152e79ce43059014c9572b131e7678864031f3ef41b1b4cab",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/scene.py · SHA-256 7523b9fd8d28a2b927335672677ea34c3d4f8d39052af0c817019558777d61e4",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/interoperabilidad.py · SHA-256 454a5884474d7a59abef344915094d32b88ed64f4e3bc09463807db5564f505d",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/puente_programas.py · SHA-256 a11e05296bf28c175571c2bb36d885fe53f0d3a76157444b5d3c38677ccfca6c",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/puente_archicad.py · SHA-256 ed047032b7a3234a1dc1188d30a1871accea56e5c0a886cabf4b1ebb41c40a9f",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/intercambio_ia.py · SHA-256 6ebbc6c34f82ee712f7633562671bcaec53ecc6f8a2b68a1322a38fa46fe921a",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/interprete_gemini.py · SHA-256 72aa192e3b5677f377f6162248bec846d3d8ee954b91a39c2c722b4bea8178c6",
+        "Referencia: cc-render-experto/scripts/gemini_web.py · SHA-256 d661f05daf3d509744e3f50c046acb0b9d611cae39f489b5b8e1738a919297a0",
+        "Referencia: cc-render-experto/scripts/postpro_cc.py · SHA-256 84820e50ac8fa13d6554f777f2fd366e620003fd00f628155bdebf4a15ee07ce",
+        "Referencia: cc-modelado-visualizacion/assets/perfil_render_cc.json · SHA-256 a04641513f5dce305d8ae3f7caf3ad74f1ed40fc03302fc10e8a30dbb9a12633",
+        "Referencia: cc-arquitectura-planos/scripts/visor_web/escena_real.js · SHA-256 19d0df4b6ae9db75a03472182b421499ac825eed2605918b8ee5dfb19be247b2"
+      ]
+    },
+    {
+      "id": "dibujo-plantas-alzados",
+      "titulo": "Cómo dibuja plantas, cortes, alzados y fachadas",
+      "parrafos": [
+        "La representación técnica se construye a partir de geometría y datos del expediente, no de una imagen renderizada. El módulo de planta produce primitivas; los cortes separan lo cortado y lo visible; las elevaciones proyectan desde fuera. Sus consumidores preparan la lámina y el archivo.",
+        "En elevations, el plano exterior se coloca separado de la pieza más saliente y no debe atravesar sólidos. La orientación real y el lindero intervienen en el nombre de la fachada. Se localizó una jerarquía de silueta y planos próximos/intermedios/lejanos, más terreno, ejes, cotas y niveles.",
+        "La lectura de fachadas contempla representación técnica y una apariencia gráfica CC con acabados y sombras de dibujo. Son recursos de representación: no equivalen a simulación de iluminación ni al render fotográfico de Blender.",
+        "Diseñar la fachada es decidir sus elementos y relaciones; dibujar el alzado es representar una solución; renderizar es producir una imagen desde una escena y cámara. Una operación no acredita que las otras hayan quedado resueltas.",
+        "Se detectó otro encabezado histórico desactualizado: elevations dice que no trata cubiertas inclinadas, pero el código actual declara MALLAS_EXACTAS para roof y gable y proyecta sus mallas y siluetas. Por eso se documenta esa capacidad localizada sin afirmar soporte universal de cualquier cubierta, moldura o geometría. Cada pieza debe cotejarse en planta, sección, alzado y escena."
+      ],
+      "columnas": [
+        "Vista / etapa",
+        "Qué recibe y hace",
+        "Características localizadas",
+        "Qué debe comprobarse"
+      ],
+      "filas": [
+        [
+          "Planta — plan_view",
+          "Lee geometría y cota de corte y genera primitivas",
+          "Muros cortados, poché, vanos, símbolos, muebles, escaleras, losas superiores, cotas y ejes opcionales",
+          "Altura de corte, nivel, símbolos y elementos visibles"
+        ],
+        [
+          "Corte — sections",
+          "Construye modelo de sección y separa corte/proyección",
+          "Partes, terreno, niveles, ejes y jerarquía de lo cortado y lo visto",
+          "Traza, profundidad, materiales y coordinación vertical"
+        ],
+        [
+          "Alzado/fachada — elevations",
+          "Proyecta desde el exterior hacia el edificio",
+          "Silueta, planos de profundidad, acabados, cotas y nombres por orientación",
+          "Que no atraviese sólidos, jerarquía y representación de cada pieza"
+        ],
+        [
+          "Símbolos y mobiliario",
+          "Consume vistas y catálogo del elemento",
+          "Representación 2D según vista y configuración",
+          "Correspondencia entre símbolo, medida y elemento real"
+        ],
+        [
+          "Lámina — sheet / publishing",
+          "Acomoda vistas, tablas, escalas y datos",
+          "Marco, cajetín y configuración de hojas",
+          "Formato CC efectivo, prioridad del dibujo, textos y legibilidad"
+        ],
+        [
+          "Exportación",
+          "Escribe representación en el formato solicitado",
+          "PDF / DXF y DWG por vía de conversión cuando procede",
+          "Abrir el archivo y revisar geometría, escala, capas y contenido"
+        ],
+        [
+          "Coordinación 2D–3D",
+          "Reutiliza identidades y revisión del modelo",
+          "Plantas, cortes, fachada y escena relacionados",
+          "Misma revisión y cobertura de todos los tipos de elementos"
+        ]
+      ],
+      "lista": [
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/plan_view.py · SHA-256 867b5506a2561b7d909a3d76634eaa5469b9111d7e38ec411cdcb19db2b5aa41",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/sections.py · SHA-256 d2e7f65b06bce3554d48897e66f878dcc52474679288d1f2041b24d430bd9b9e",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/elevations.py · SHA-256 e5423ba5bbdbaced21dac45ec318f534b8d2e8212ca838ff883decd0a63709f0",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/sheet.py · SHA-256 bc7180f55bce0c5bd592cf7cded10b4d9d306d385a82adb7f232a9a44871b87b",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/publishing.py · SHA-256 488e28fa5e69b2b97366ccccdca72678ab117dfaaa17f87eaafae7a9b23bcb49",
+        "Referencia: cc-arquitectura-planos/scripts/cc_core/furniture_views.py · SHA-256 3cf0cc64e47af0e81ecc48be3891180a4d953ef3fca0c11f48c8eb208c693bc3"
+      ]
+    }
+  ],
+  "resumen": {
+    "materiales": 64,
+    "fichas_fisicas": 64,
+    "tiendas": 11,
+    "vinculos_tienda": 72,
+    "productos_explicitos": 17,
+    "cv2_localizable": false,
+    "blender_carpetas": [
+      "Blender 5.2"
+    ],
+    "opensees_python_localizado": true,
+    "openseespy_localizable": true
+  }
+}

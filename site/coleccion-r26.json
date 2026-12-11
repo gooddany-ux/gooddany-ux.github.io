@@ -1,0 +1,98 @@
+{
+  "edicion_web": "CC-WEB-20261207-R26",
+  "fecha_corte": "2026-12-07",
+  "revision_registrada": "R288-LOCAL-CC-LOTE2-20261207",
+  "coleccion": {
+    "edicion": "R26",
+    "tomos": [
+      {
+        "titulo": "Arquitectura general y gobierno",
+        "alcance": "Organigrama, responsabilidades y arquitectura integral.",
+        "lectura_web": "/lectura/mapa.html"
+      },
+      {
+        "titulo": "Ingeniería de software e integraciones",
+        "alcance": "Núcleo, lenguajes, coordenadas, visor e intercambio.",
+        "lectura_web": "/lectura/nucleo-lenguajes.html"
+      },
+      {
+        "titulo": "Diseño, evaluación y aprendizaje",
+        "alcance": "Director, variantes, juicio y trabajo nocturno.",
+        "lectura_web": "/lectura/aprendizaje.html"
+      },
+      {
+        "titulo": "Uso, interfaz y lectura de planos",
+        "alcance": "Recorrido del encargo, sitio, diagnóstico y entrega.",
+        "lectura_web": "/lectura/recorrido.html"
+      },
+      {
+        "titulo": "Referencia técnica, módulos y pruebas",
+        "alcance": "Áreas, componentes, órdenes, formatos y control por impacto.",
+        "lectura_web": "/lectura/guia-tematica.html"
+      },
+      {
+        "titulo": "Evidencia, tesis y validación profesional",
+        "alcance": "Método, alcance de pruebas y evaluación con usuarios externos.",
+        "lectura_web": "/lectura/estado-instalacion.html"
+      },
+      {
+        "titulo": "Bibliotecas, datos y conocimiento",
+        "alcance": "Fuentes, lectores, glosarios y referencias de diseño.",
+        "lectura_web": "/lectura/precios-bibliotecas-leyes.html"
+      },
+      {
+        "titulo": "Catálogo de variables y medidores",
+        "alcance": "Fichas con medidas, fórmulas, fuentes y localizadores.",
+        "lectura_web": "#variables"
+      },
+      {
+        "titulo": "Mercado y competencia",
+        "alcance": "Comparación por tarea y demanda residencial.",
+        "lectura_web": null
+      },
+      {
+        "titulo": "Modelo comercial, SaaS e inversión",
+        "alcance": "Piloto, escenarios económicos y condiciones para escalar.",
+        "lectura_web": null
+      },
+      {
+        "titulo": "Marco normativo y expediente jurídico",
+        "alcance": "Capas normativas y material reservado para consulta profesional.",
+        "lectura_web": null
+      },
+      {
+        "titulo": "DRO, colegios y demostración profesional",
+        "alcance": "Validación con profesionales y alcance territorial.",
+        "lectura_web": null
+      },
+      {
+        "titulo": "Publicidad y ventas",
+        "alcance": "Propuesta, demostración y primer piloto.",
+        "lectura_web": "/lectura/brief-publicidad.html"
+      }
+    ]
+  },
+  "inventario_registrado": {
+    "modulos": 1639,
+    "entradas_de_datos": 2982
+  },
+  "catalogo": {
+    "filas": 575,
+    "ejes": 40,
+    "claves_medidor": 42,
+    "sentidos_tablero_tecnico": 5
+  },
+  "geografia": {
+    "municipios_michoacan_para_sugerencia": 113
+  },
+  "pruebas_por_impacto": {
+    "archivos": 303,
+    "casos": 4416,
+    "pendientes": [
+      "Mapa de interfaz",
+      "Mapa central",
+      "Cobertura declarada de HTML y CSS del monitor",
+      "Validación con render real en curso"
+    ]
+  }
+}

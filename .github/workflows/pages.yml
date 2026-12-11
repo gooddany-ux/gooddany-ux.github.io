@@ -1,0 +1,35 @@
+name: Publicar documentación de CC
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: cc-documentacion-pages
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Comprobar publicación en raíz
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          test -z "$BASE_PATH" || { echo 'Este sitio conserva rutas desde raíz: usar sitio de usuario/dominio propio o adaptar antes.'; exit 1; }
+          test -f site/index.html
+          test ! -d site/server
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment

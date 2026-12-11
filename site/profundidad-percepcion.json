@@ -1,0 +1,981 @@
+{
+  "edicion": "R11",
+  "observado_utc": "2026-11-22T19:22:29.201119+00:00",
+  "metodo": "Catálogos y AST de sólo lectura; analizador estático nativo sin caché; no prueba funcional del producto.",
+  "secciones": [
+    {
+      "id": "sentidos-catalogo",
+      "titulo": "Los sentidos de CC: catálogo actual, despacho y alcance",
+      "parrafos": [
+        "El catálogo actual contiene 38 sentidos, no 32. Son categorías de lectura y comprobación del programa; no equivalen a sentidos biológicos, conciencia o simulaciones físicas completas.",
+        "La tabla relaciona cada sentido con su descripción, módulo declarado, etapa, dueño, preconfiguraciones y función de despacho localizada mediante AST. La presencia en el despacho no prueba que se haya ejecutado en la revisión de un proyecto.",
+        "El lector decide qué pedir por preconfiguración, alcance, sentidos extra y activaciones automáticas. El nombre completo no garantiza todos los sentidos: su lista básica tiene 27. Las activaciones, interruptores y dependencias deben observarse en el turno real.",
+        "Se conservan los nombres y descripciones del catálogo. Sus costos bajo/medio/alto son etiquetas declaradas, no tiempos medidos."
+      ],
+      "columnas": [
+        "Sentido",
+        "Qué lee según catálogo",
+        "Módulo declarado",
+        "Función declarada",
+        "Etapa",
+        "Dueño declarado",
+        "Listas básicas",
+        "Despacho localizado",
+        "Línea"
+      ],
+      "filas": [
+        [
+          "identidad",
+          "qué es cada local: clase espacial, tipo en español, zona (social, privada, servicio, circulación, exterior) y su clase de disciplina (instalaciones, acabados, acomodo)",
+          "nucleo_espacial + locales",
+          "clase, tipo_base, zona_sintaxis; locales.clase",
+          "casa",
+          "percepción (arquitectura central)",
+          "instantaneo; generador; creatividad; juez; local; completo; nocturno; habitante",
+          "_s_identidad",
+          907
+        ],
+        [
+          "terreno",
+          "lote, norte, frentes y aristas que dan afuera",
+          "expediente_espacial",
+          "construir: terreno, norte, exterior.fachadas",
+          "sitio",
+          "coordinación única (etapa A)",
+          "juez; completo; nocturno",
+          "_s_terreno",
+          919
+        ],
+        [
+          "exterior",
+          "jardines, patios, terrazas y cómo se liga cada local con el exterior",
+          "nucleo_espacial",
+          "modelo: espacios exteriores, vecinos y vanos",
+          "sitio",
+          "percepción (arquitectura central)",
+          "creatividad; juez; local; completo; nocturno",
+          "_s_exterior",
+          929
+        ],
+        [
+          "clima",
+          "rumbo de los vanos, horas de sol en verano e invierno, carácter térmico y ventilación cruzada por local",
+          "nucleo_espacial + solar",
+          "clima_por_orientacion",
+          "sitio",
+          "percepción (arquitectura central)",
+          "creatividad; juez; local; completo; nocturno",
+          "_s_clima",
+          947
+        ],
+        [
+          "volumen",
+          "volumen, alturas medias, doble altura y lectura volumétrica de la casa",
+          "nucleo_espacial + lectura_volumetrica",
+          "volumen_casa, medir",
+          "casa",
+          "percepción (arquitectura central)",
+          "juez; completo; nocturno",
+          "_s_volumen",
+          951
+        ],
+        [
+          "forma",
+          "esbeltez, proporciones, losas, operaciones volumétricas, cubierta (lo mide Creatividad; aquí se consume)",
+          "forma_proporcion",
+          "forma_y_proporcion",
+          "casa",
+          "Creatividad (FP-R01)",
+          "completo; nocturno",
+          "_s_forma",
+          956
+        ],
+        [
+          "vertical",
+          "qué cae sobre qué, húmedos sobre secos, dobles alturas, escaleras, muros sobre muros y la ruta calle→azotea",
+          "percepcion_espacial + nucleo_espacial",
+          "entre_niveles, muros_alineados, recorrido_azotea",
+          "casa",
+          "percepción (arquitectura central)",
+          "generador; creatividad; juez; completo; nocturno",
+          "_s_vertical",
+          961
+        ],
+        [
+          "recorrido",
+          "la secuencia de llegada: compresión, expansión, qué se ve al abrir la puerta",
+          "nucleo_espacial",
+          "recorrido_perceptivo, eje_bienvenida, vistas_clave",
+          "casa",
+          "percepción (arquitectura central)",
+          "completo; nocturno",
+          "_s_recorrido",
+          968
+        ],
+        [
+          "tipologia",
+          "a qué diagrama se parece, zonificación y fichas por tipo",
+          "nucleo_espacial + diagramas_espacio",
+          "diagramas_cercanos, cumple_zonificacion, tabla_espacios",
+          "casa",
+          "percepción (arquitectura central)",
+          "juez; completo; nocturno",
+          "_s_tipologia",
+          973
+        ],
+        [
+          "zonas",
+          "áreas social, privada, servicio, circulación y exterior por nivel; gradiente de privacidad",
+          "percepcion_espacial",
+          "_zonas",
+          "nivel",
+          "percepción (arquitectura central)",
+          "generador; juez; local; completo; nocturno",
+          "_s_zonas",
+          978
+        ],
+        [
+          "sintaxis",
+          "profundidad desde la calle, integración (Hillier), recámaras de paso, inalcanzables",
+          "nucleo_espacial",
+          "modelo.sintaxis",
+          "nivel",
+          "percepción (arquitectura central)",
+          "generador; creatividad; juez; local; completo; nocturno",
+          "_s_sintaxis",
+          987
+        ],
+        [
+          "circulacion",
+          "% de circulación y área útil por nivel",
+          "habitabilidad_planta + nucleo_espacial",
+          "medir",
+          "nivel",
+          "percepción (arquitectura central)",
+          "generador; creatividad; juez; completo; nocturno",
+          "_s_circulacion",
+          991
+        ],
+        [
+          "transito",
+          "rutas entre puertas esquivando muebles, franja libre, estrechos y locales sin camino",
+          "nucleo_espacial + superficie_transitable",
+          "mapa_transito",
+          "nivel",
+          "percepción (arquitectura central)",
+          "juez; completo; nocturno",
+          "_s_transito",
+          1016
+        ],
+        [
+          "luz",
+          "luz natural propia o prestada por el ámbito, sus orientaciones y si llega por dos lados (una sola medida)",
+          "nucleo_espacial",
+          "modelo.luz + clima.rumbos",
+          "nivel",
+          "percepción (arquitectura central)",
+          "instantaneo; generador; creatividad; juez; local; completo; nocturno",
+          "_s_luz",
+          1027
+        ],
+        [
+          "vision",
+          "lo que se ve desde cada local, integración visual, escala, apertura y desajustes contra el perfil del tipo",
+          "percepcion_espacial",
+          "percibir (isovistas, VGA, escala, perfiles)",
+          "nivel",
+          "percepción (arquitectura central)",
+          "creatividad; local; completo; nocturno",
+          "_s_vision",
+          1041
+        ],
+        [
+          "fichas",
+          "cierre, vecinos, lindero, forma, volumen, ruta, lo que lo habita y lo que expresa",
+          "nucleo_espacial",
+          "ficha",
+          "local",
+          "percepción (arquitectura central)",
+          "instantaneo; creatividad; juez; local; completo; nocturno",
+          "_s_fichas",
+          1057
+        ],
+        [
+          "suelo",
+          "suelo útil, huecos y losas que lo soportan",
+          "suelo_espacial",
+          "leer",
+          "local",
+          "coordinación única (M04)",
+          "local; completo; nocturno",
+          "_s_suelo",
+          1061
+        ],
+        [
+          "muebles",
+          "muebles: ocupación, paso entre puertas, muebles que tapan ventanas o puertas",
+          "coherencia_vertical + nucleo_espacial",
+          "revisar, ficha.habita",
+          "local",
+          "percepción (arquitectura central)",
+          "creatividad; juez; local; completo; nocturno",
+          "_s_muebles",
+          1073
+        ],
+        [
+          "privacidad",
+          "qué locales quedan a la vista al entrar, con las puertas abiertas y con las suyas cerradas",
+          "nucleo_espacial",
+          "isovista desde la entrada (puertas abiertas y cerradas)",
+          "local",
+          "percepción (arquitectura central)",
+          "local; completo; nocturno",
+          "_s_privacidad",
+          1082
+        ],
+        [
+          "vanos",
+          "cada vano con sus dos lados, a qué da, si es vidrio y a quién ilumina",
+          "nucleo_espacial",
+          "modelo.vanos (lado_de_vano)",
+          "elemento",
+          "percepción (arquitectura central)",
+          "instantaneo; creatividad; juez; local; completo; nocturno; habitante",
+          "_s_vanos",
+          1116
+        ],
+        [
+          "habitabilidad",
+          "juicio PH: luz mínima y tope de circulación",
+          "habitabilidad_planta",
+          "medir, juzgar",
+          "juicio",
+          "PN/PH",
+          "generador; juez; completo; nocturno",
+          "_s_habitabilidad",
+          1120
+        ],
+        [
+          "invariantes",
+          "lo que el modelo no pudo leer bien (vanos dudosos, locales inalcanzables, encimados)",
+          "nucleo_espacial",
+          "modelo.invariantes",
+          "juicio",
+          "percepción (arquitectura central)",
+          "generador; juez; local; completo; nocturno",
+          "_s_invariantes",
+          1126
+        ],
+        [
+          "tresd",
+          "líneas de visión y sombras en 3D sobre los sólidos de la escena; sin escenario dado, PE-R03 arma uno con las posturas y los jardines (solo vistas)",
+          "evaluacion_espacial_3d + visibilidad_nativa",
+          "vistas, sombras",
+          "juicio",
+          "escena 3D",
+          "nocturno",
+          "_s_tresd",
+          1130
+        ],
+        [
+          "celdas",
+          "la previsualización en celdas: secuencia, umbral, remate, apertura y exterior por orientación",
+          "vivencia_espacial + criterio_externo_luz_dos_lados",
+          "leer, orientaciones",
+          "alcance",
+          "Motores / Creatividad",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "Rama de entrada: _es_celdas → leer_celdas",
+          1499
+        ],
+        [
+          "geometria",
+          "retículas y crujías por nivel (también giradas), locales girados, rincones agudos, pisos a varias cotas con escalones por puerta y el percentil de área de cada local contra 1000 espacios comparativos (referencia, no norma)",
+          "geometria_creativa",
+          "leer: retículas, crujías, locales girados, rincones agudos, pisos y escalones, referencia",
+          "nivel",
+          "percepción (arquitectura central); lectura de geometría creativa (GC-R01)",
+          "creatividad; juez; completo; nocturno",
+          "_s_geometria",
+          1203
+        ],
+        [
+          "mirada",
+          "lo que ve quien está en la cama, el sofá, el comedor, la cocina o el escritorio: calidad de lo que remata la vista, baño visto, contraluz en la TV, liga de la cocina con lo social y la vista al exterior según EN 17037",
+          "percepcion_ojos",
+          "mirada (posturas reales y su cono)",
+          "local",
+          "percepción (arquitectura central)",
+          "local; completo; nocturno; habitante",
+          "_ojos('mirada')",
+          1152
+        ],
+        [
+          "remate",
+          "qué remata el eje de llegada (jardín, cielo, muro, servicio) y si la ventana del remate está descentrada",
+          "percepcion_ojos",
+          "remate (llegada por la puerta principal)",
+          "local",
+          "percepción (arquitectura central)",
+          "completo; nocturno; habitante",
+          "_ojos('remate')",
+          1152
+        ],
+        [
+          "cielo",
+          "la luz diurna en cada punto del plano de trabajo por vanos, franjas y domos, con volados, bardas y vecinos; el fondo del local en penumbra aunque cumpla el 17.5 %",
+          "percepcion_ojos",
+          "cielo (factor de luz diurna por punto)",
+          "local",
+          "percepción (arquitectura central)",
+          "local; completo; nocturno; habitante",
+          "_ojos('cielo')",
+          1152
+        ],
+        [
+          "confort",
+          "cabecera de la cama contra un muro ruidoso, salida del humo de la estufa y sol directo sobre la TV con el trazador 3D",
+          "percepcion_ojos + evaluacion_espacial_3d",
+          "confort (cabeceras, humo, sol en la pantalla)",
+          "local",
+          "percepción (arquitectura central)",
+          "completo; nocturno; habitante",
+          "_ojos('confort')",
+          1152
+        ],
+        [
+          "abatimiento",
+          "lo que abre y lo que choca: cada puerta abatible a 90° (muro, columna, otra puerta, lindero, muebles y sanitarios), las ventanas que abren hacia dentro, las hojas de clósets y gabinetes y el pasillo que se parte con una puerta abierta",
+          "percepcion_abatimiento",
+          "leer (lee auditoria_comun puerta.barrido_libre y calidad_automatica.abatimientos)",
+          "local",
+          "percepción (arquitectura central); mide auditoria_comun y calidad_automatica",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_abatimiento",
+          1163
+        ],
+        [
+          "escalera",
+          "la escalera segura: cabezada libre sobre cada peldaño y descanso (lo que choca y lo que solo roza el borde), contrahuella, peralte mínimo, huella, ancho, 2p + h y tramo de norma, arranque y llegada al N.P.T., y el hueco del nivel de llegada sin muro ni barandal (o con barandal más bajo que el del despacho)",
+          "percepcion_escalera",
+          "leer (lee calidad_automatica.cabezada_escaleras, patrones_acomodo.escaleras, patron_cc.revisar_escaleras y los criterios CC; mide los bordes del hueco)",
+          "casa",
+          "percepción (arquitectura central); mide calidad_automatica, patrones_acomodo, patron_cc y los criterios CC",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_escalera",
+          1170
+        ],
+        [
+          "privacidad_exterior",
+          "la privacidad hacia fuera: por cada ventana de recámara o baño que da a la calle, a la colindancia o a otra ventana sin antepecho ni vidrio que la cubra, qué cama, inodoro, regadera o tina se ve desde fuera; y la ventana con vista directa a la colindancia más cerca del límite",
+          "percepcion_privacidad_ext",
+          "leer (lee calidad_automatica.privacidad y lo cruza con los obstáculos de percepcion_ojos)",
+          "local",
+          "percepción (arquitectura central); mide calidad_automatica (privacidad) y percepcion_ojos (obstáculos)",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_privacidad_exterior",
+          1178
+        ],
+        [
+          "ruido",
+          "un solo juicio acústico por recámara: muro común con cochera, cocina, lavado o escalera; lo que hay detrás de la cabecera; bomba, presurizador o hidroneumático junto, encima o debajo; ventana cerca de la calle. FUERTE es aviso con remedio; LEVE queda en la lectura",
+          "percepcion_ruido",
+          "leer (lee auditoria_comun ruido.muro_comun, la cabecera de percepcion_ojos.confort y los equipos de mep.instalaciones; mide la ventana cerca de la calle)",
+          "local",
+          "percepción (arquitectura central); mide auditoria_comun (ruido.muro_comun), percepcion_ojos (confort) e instalaciones (equipos)",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_ruido",
+          1185
+        ],
+        [
+          "vista",
+          "VD-R01: si la sala, el comedor y la terraza miran la vista dominante del terreno y la mirada sale libre de la casa; el muro ciego que le da la espalda donde la ley deja abrir (no colindancia, no hacia la cochera); la secuencia de la entrada a la vista (compresión → expansión, umbrales, remate). Sin vista declarada no aplica; con vista sin dirección, la pregunta",
+          "vista_dominante",
+          "leer_percepcion (lee la vista dominante que declaró el Arq. en el encargo, el sitio o el brief; las ventanas del núcleo, los tramos abribles de ajuste_luz y el recorrido perceptivo del núcleo)",
+          "casa",
+          "cerebro creativo (VD-R01); mide nucleo_espacial (vanos, isovistas, recorrido) y ajuste_luz (tramos abribles)",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_vista",
+          1196
+        ],
+        [
+          "olfato",
+          "PE-R05: dónde nace un olor (baño, cocina, lavado, cochera) y si llega directo a donde se come o se duerme: baño que abre a la cocina o el comedor, cochera que abre a un local habitable, cocina que abre a una recámara; baño sin ventana ni domo (FUERTE); cocina o lavado sin salida (LEVE). Calidad: nada detiene",
+          "percepcion_olfato",
+          "leer (lee nucleo_espacial: vecinos con puerta o paso, vanos al exterior y domos)",
+          "local",
+          "percepción (consolidación CC 4-nov-2026); mide nucleo_espacial",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_olfato",
+          1211
+        ],
+        [
+          "tacto",
+          "PE-R06: el piso bajo el pie descalzo: piedra, concreto o cerámica en una recámara con menos de 1 h de sol de invierno o sin ventana (aviso); con sol (leve); madera en baño o lavado (FUERTE); sin material de piso, sin medir. Calidad: nada detiene",
+          "percepcion_tacto",
+          "leer (lee el piso de nucleo_espacial.expresa y el sol de invierno del sentido clima)",
+          "local",
+          "percepción (consolidación CC 4-nov-2026); mide nucleo_espacial y clima",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_tacto",
+          1218
+        ],
+        [
+          "vivida",
+          "VIV-R01: cada espacio vivido desde adentro: 360° a la altura del habitante (caminando 1.60; sentado 1.15 y agachado 1.00 en el modo completo), piso y techo, luz, temperatura ESTIMADA (frío <17, agradable 17–25, algo caliente 25–27, pide aire >27), recorridos, cruces y puntos muertos, vacío o lleno, y las escenas de uso de cada mueble (dormir, bañarse, WC, TV, comer, cocinar, cenar, cochera, entrar, jardín, balcón, azotea, lavar, escritorio). Síntesis 0–100 por espacio (funcional, habitable, atractivo, confort, conexión), conjunto y entorno. Calidad: nada detiene",
+          "percepcion_vivida",
+          "leer (une mirada, confort, clima, olfato, tacto, privacidad_exterior y recorrido de esta lectura con nucleo_espacial: modelo, mapa_transito y volumen; mira con percepcion_ojos.mirar)",
+          "local",
+          "percepción (VIV-R01, 13-nov-2026); consumidores: Diseño autónomo (juicio integral), interiores, iluminación, clima, arquitecto y sitio",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_vivida",
+          1231
+        ],
+        [
+          "laberinto",
+          "LAB-R01: la casa como laberinto en METROS: de la banqueta a cada local y de regreso, cambios de nivel, rodeo, tipo de cada local (callejón, paso, anillo, cruce), la vida diaria de una familia tipo (★ viajes: mandado, visita, mesa, baño de noche, desayuno, ropa, tendido, jardín), el recorrido principal, los muebles que cierran el paso y si hay otra vuelta, los baños y recámaras sin puerta, y la circulación efectiva (pasillos + paso dentro de los locales)",
+          "laberinto_casa",
+          "leer (lee nucleo_espacial.modelo: grafo, sintaxis y el paso libre de los muebles; geo2d.dijkstra)",
+          "casa",
+          "percepción (arquitectura central)",
+          "No aparece en listas básicas; revisar activación automática/explícita",
+          "_s_laberinto",
+          1253
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "personas-posturas",
+      "titulo": "La casa desde cada persona, postura y actividad",
+      "parrafos": [
+        "percepcion_perfiles toma los habitantes declarados en preferences.antropometria.usuarios. Si faltan, puede usar una familia de referencia; esa familia no debe confundirse con los habitantes reales del encargo.",
+        "El perfil contempla estatura, ojo de pie/sentado, codo, alcance y silla de ruedas. Compara vistas por ventana, escala del recinto, cocina, lavabo/espejo, regadera, escalera, clóset y visión desde balcones.",
+        "cadena_persona relaciona perfiles, percepción vivida y viajes diarios del laberinto. También trata diferencias por edad, movilidad, estatura y rol de uso del local. Sus umbrales son criterios de código/catalogo que requieren validación para el caso; no se presentan aquí como normas universales.",
+        "En silla de ruedas no basta cambiar la altura de los ojos: deben comprobarse itinerario continuo, giro, pendientes, niveles, transferencias y alcance. La presencia de indicadores parciales no acredita accesibilidad integral.",
+        "El código distingue lecturas para cliente, arquitecto y constructor. No se ha comprobado aquí su presentación en todos los controles del visor."
+      ],
+      "columnas": [
+        "Escena declarada",
+        "Postura",
+        "Origen o punto",
+        "Criterios declarados"
+      ],
+      "filas": [
+        [
+          "acostado en la cama",
+          "acostado",
+          "cabecera",
+          "vista, no_ve_bano, privacidad, luz, ruido"
+        ],
+        [
+          "durmiendo",
+          "acostado",
+          "cabecera",
+          "ruido, termica_noche, privacidad, tacto"
+        ],
+        [
+          "bañándose",
+          "de pie",
+          "dentro",
+          "privacidad, ventila, tacto, termica_invierno, luz"
+        ],
+        [
+          "sentado en el WC",
+          "sentado",
+          "frente",
+          "privacidad, no_visto_social, ventila, ruido_social"
+        ],
+        [
+          "viendo la televisión",
+          "sentado",
+          "asiento",
+          "tv_contraluz, tv_sol, tv_distancia, no_ve_bano"
+        ],
+        [
+          "comiendo",
+          "sentado",
+          "cabeceras",
+          "vista, no_ve_bano, luz, olor"
+        ],
+        [
+          "cocinando",
+          "de pie",
+          "frente",
+          "ve_social, vista, humo, termica_tarde, luz"
+        ],
+        [
+          "en la cena",
+          "sentado",
+          "cabeceras",
+          "privacidad_noche, no_ve_bano, ruido_privado"
+        ],
+        [
+          "llegando en la cochera",
+          "de pie",
+          "lado",
+          "techada, medida_cochera"
+        ],
+        [
+          "entrando a la casa",
+          "de pie",
+          "puerta_principal",
+          "primera_vista, no_ve_bano, no_ve_privado, compresion_expansion"
+        ],
+        [
+          "saliendo al jardín",
+          "de pie",
+          "puerta_jardin",
+          "vista, conexion_social"
+        ],
+        [
+          "en el balcón o la terraza alta",
+          "de pie",
+          "puerta_balcon",
+          "vista, privacidad_vecino"
+        ],
+        [
+          "en la azotea",
+          "de pie",
+          "azotea",
+          "acceso_azotea"
+        ],
+        [
+          "lavando",
+          "de pie",
+          "frente",
+          "ventila, oculto_social"
+        ],
+        [
+          "trabajando en el escritorio",
+          "sentado",
+          "silla",
+          "vista, luz, ruido"
+        ]
+      ],
+      "lista": [
+        "Familia de referencia del código: papá 1.8 m, mamá 1.6 m, persona alta 1.85 m, hijo de 10 años 1.4 m, hijo de 6 años 1.15 m. No es una caracterización universal de papás, mamás o niños.",
+        "Escenas de uso son análisis geométricos y heurísticos; no experiencia humana medida ni simulación clínica o biomecánica.",
+        "Temperatura estimada, ruido, olor, tacto y percepción visual tienen métodos y límites distintos. Una imagen renderizada tampoco demuestra confort o cumplimiento."
+      ]
+    },
+    {
+      "id": "laberinto-recorridos",
+      "titulo": "Laberinto, llegada y recorridos de la vida diaria",
+      "parrafos": [
+        "laberinto_casa construye una lectura de conectividad entre portales y locales que parte de CALLE y une niveles. Declara Dijkstra para distancias y caminos, y reutiliza mapa_transito para obstáculos de mobiliario.",
+        "La distancia portal a portal usa aproximaciones declaradas y las escaleras pueden tener un costo equivalente. No es siempre la trayectoria geométrica exacta de una persona ni una medición del tiempo real al caminar.",
+        "Mide caminos desde la calle, locales atravesados, rodeo, árbol/anillos, alternativas ante bloqueos y circulación efectiva. Los viajes de familia de referencia incluyen mandado, visita, cocina–comedor, baño de noche, ropa y jardín.",
+        "El módulo de laberinto lee y propone; no elimina puertas o espacios. Otros consumidores pueden usar sus resultados para reamueblar o evaluar propuestas. Esa consecuencia debe atribuirse al consumidor y comprobarse en una revisión."
+      ],
+      "columnas": [
+        "Tramo o decisión",
+        "Lectura que debe relacionarse",
+        "Evidencia necesaria"
+      ],
+      "filas": [
+        [
+          "Calle → acceso → local",
+          "Grafo, portales, nivel y distancia",
+          "Ruta devuelta y geometría de la misma revisión"
+        ],
+        [
+          "Local → mueble en uso",
+          "Superficie libre y escena de actividad",
+          "Despeje real y posición del observador"
+        ],
+        [
+          "Noche / familia",
+          "Privacidad, cruces y cambio de nivel",
+          "Habitantes y asignación de recámaras declarados"
+        ],
+        [
+          "Bloqueo por mueble",
+          "Paso mínimo, alternativa o local sin salida",
+          "Diferenciar planta angosta de obstrucción del mueble"
+        ],
+        [
+          "Exterior e interior",
+          "Vanos, jardín, vistas y llegada",
+          "Conectividad no equivale a visibilidad; comprobar ambas"
+        ],
+        [
+          "Personas con movilidad diferente",
+          "Cadena por persona y antropometría",
+          "Una ruta existente puede seguir siendo inadecuada para esa persona"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "constructibilidad-interna",
+      "titulo": "Constructibilidad: relación entre diseño, soporte y ejecución",
+      "parrafos": [
+        "secuencia_proyecto_obra cruza el orden del proyecto con la secuencia constructiva. El diseño sigue sitio, plataformas, partido, soporte y documentación; la obra sigue trazo, terracerías, cimentación, drenaje, firmes, muros, losas y acabados.",
+        "La auditoría temprana declara revisión de núcleos húmedos apilados, apoyo de muros, claros, empotrados, cotas y desagüe. Advierte y prepara coordinación; no sustituye cálculo estructural ni dimensionamiento de todas las redes.",
+        "El gancho director_gancho_secuencia_constructiva llama esa auditoría y prepara hallazgos no duros y propuestas para arquitectura. criterio_externo_constructibilidad aporta una valoración al optimizador: ordena alternativas y no es por sí solo una compuerta de aprobación.",
+        "También hay vínculos entre fases de obra, preparaciones y láminas. El bloque de secuencia de lámina está documentado como apagado por omisión y requiere su configuración; no se afirma que aparezca en todos los planos actuales."
+      ],
+      "columnas": [
+        "Relación",
+        "Qué se revisa",
+        "Límite"
+      ],
+      "filas": [
+        [
+          "Arquitectura–estructura",
+          "Apoyo, claros y cotas",
+          "Necesita análisis y decisiones del responsable estructural"
+        ],
+        [
+          "Arquitectura–instalaciones",
+          "Húmedos, reservas y salida por gravedad",
+          "No demuestra cálculo hidráulico/sanitario completo"
+        ],
+        [
+          "Obra negra–acabados",
+          "Niveles terminados y de soporte, vanos y espesores",
+          "Necesita fichas, medidas y criterio de proyecto"
+        ],
+        [
+          "Cimentación–losa–albañilería",
+          "Preparaciones y restricciones cruzadas",
+          "Una advertencia no demuestra que el detalle se corrigió"
+        ],
+        [
+          "Planos–programa de obra",
+          "Qué lámina necesita cada fase",
+          "Comprobar que la entrega corresponde a revisión y alcance"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "conexiones-auditadas",
+      "titulo": "Conexiones inspeccionadas: rutas estáticas y candidatos a revisar",
+      "parrafos": [
+        "grafo_cc.construir/ruta/llamadores/aislados; análisis estático nativo con caché desactivada. No ejecuta los motores ni demuestra invocación en un proyecto real.",
+        "El analizador existente examinó 1328 módulos y 39046 funciones. Identificó 36 módulos candidatos a revisión por falta de alcance estático desde sus entradas. No se convierten en errores confirmados ni permisos de borrado.",
+        "La tabla muestra el foco de percepción y constructibilidad. Las raíces del analizador incluyen entradas declaradas como Director, ganchos y órdenes; una ruta que empieza allí no demuestra que ese gancho esté activo en el proceso abierto.",
+        "Las entradas declaradas, callbacks y cargas dinámicas son aproximaciones. Una ruta estática no prueba una ejecución. Un candidato aislado requiere inspección manual y no autoriza borrado.",
+        "No se ejecutó una casa, no se inició una batería de producto y no se modificaron sus motores. Los avisos de sintaxis del analizador y las limitaciones de resolución se conservan como límites del método.",
+        "Control manual de falsos positivos: opensees_runner aparece como candidato, pero estructura_analisis declara su archivo como RUNNER y lo utiliza para el proceso externo; no debe interpretarse como ausencia de integración por no haber un import convencional. pdf_libre tiene reexportaciones declaradas en registro_capacidades. Estos casos necesitan una comprobación específica de su vía de entrada y no se declaran código muerto."
+      ],
+      "columnas": [
+        "Módulo",
+        "Archivo en grafo",
+        "Ruta localizada",
+        "Llamadores directos",
+        "Ruta estática",
+        "Referencias por función"
+      ],
+      "filas": [
+        [
+          "percepcion_espacial",
+          true,
+          true,
+          40,
+          "agentes.director:_leer_juez → percepcion_espacial:leer",
+          "agente_ojos:ficha → percibir; bus_nervioso:_lectura_de → leer; comparacion_preferencias:contrato_medicion_layout → catalogo; comparacion_preferencias:medir_layout → catalogo,leer; conocimiento_creativo:direccion_integral → leer; conocimiento_creativo:percibir_completo → leer_celdas; conversacion:_que_se_ve → leer; creatividad:_mod → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:precalentar → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:mapa → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:_percepcion_externa → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:_medir_bundle → percibir; creatividad:ojos → leer; creatividad:_pide_percepcion → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; cultura_arq:_cargar → leer; nucleo_espacial:_modelo_del_tronco → _firma,_sin_tronco,_tronco_get; nucleo_espacial:_modelo_al_tronco → _firma,_sin_tronco,_tronco_put; nucleo_espacial:percepcion → resumen_nucleo; patrones_acomodo:senales_de → leer; percepcion_abatimiento:_paso → catalogo; percepcion_delta:_umbral → catalogo; percepcion_delta:_es_privado → zona; percepcion_escalera:_criterios → catalogo; percepcion_lecciones:_modulo → root; percepcion_lecciones:_catalogo → catalogo; percepcion_lecciones:_llamar → root; percepcion_ojos:_catalogo → catalogo; percepcion_ojos:escenario_auto → entre_niveles; percepcion_perfiles:_catalogo → catalogo; percepcion_privacidad_ext:_conf → catalogo; percepcion_ruido:_conf → catalogo; percepcion_vivida:_modulo → geoms; percepcion_vivida:_catalogo → catalogo; percepcion_vivida:escenas_de_uso → _uc; percepcion_vivida:leer → _uc; piel_fachada:_percepcion → percibir; pool_cc:percepcion_completa → leer; agentes.director:_leer_juez → leer; agentes.director:_percepcion_observada → leer; @perfil_cc:_ctx_percepcion → leer"
+        ],
+        [
+          "percepcion_vivida",
+          true,
+          true,
+          10,
+          "director_gancho_vivida:examinar → percepcion_vivida:activo",
+          "autonomia:_correr → leer; director_gancho_vivida:_leer → leer; director_gancho_vivida:examinar → activo; percepcion_espacial:_vivida_activo → activo; percepcion_espacial:_s_vivida → leer; percepcion_lecciones:_modulo → root; percepcion_lecciones:_llamar → root; percepcion_perfiles:_noche_hijos → ruta; percepcion_perfiles:_vista_360 → _medido,_seguro,mirar_360; propuestas:clima_casa → termica"
+        ],
+        [
+          "percepcion_perfiles",
+          true,
+          true,
+          6,
+          "director_gancho_vivida:_leer → percepcion_vivida:leer → percepcion_vivida:perfiles → percepcion_perfiles:activo",
+          "fachada_vistas:_personas → personas; percepcion_vivida:_modulo → geoms; percepcion_vivida:perfiles → activo,leer; percepcion_vivida:senales → senales; percepcion_vivida:_para_perfiles → para_motores; percepcion_vivida:texto → texto"
+        ],
+        [
+          "cadena_persona",
+          true,
+          true,
+          4,
+          "agentes.director:_correr → autonomia:correr → autonomia:_correr_coordinado → autonomia:_correr → cadena_ciclo:paso → cadena_persona:bundle_del_caso",
+          "cadena_ciclo:_leer_caso → bundle_del_caso,caso; cadena_ciclo:paso → bundle_del_caso,lecturas; cadena_habitat:sensaciones → criterio,medidas,sentir; cadena_habitat:medir → escenas_del_caso,recorridos"
+        ],
+        [
+          "cadena_habitat",
+          true,
+          true,
+          1,
+          "agentes.director:_correr → autonomia:correr → autonomia:_correr_coordinado → autonomia:_correr → cadena_ciclo:paso → cadena_habitat:activo",
+          "cadena_ciclo:paso → activo,conduccion,criterio,fuentes,medir,quitados,registro,remedios,ruta_registro,tope"
+        ],
+        [
+          "laberinto_casa",
+          true,
+          true,
+          4,
+          "agentes.director:_leer_juez → percepcion_espacial:<mod> → percepcion_espacial:_s_laberinto → laberinto_casa:leer",
+          "autonomia:_correr → leer; percepcion_espacial:_laberinto_activo → activo; percepcion_espacial:_s_laberinto → leer; propuestas:_recorrido_primera_pasada → resumen_candidata"
+        ],
+        [
+          "percepcion_ojos",
+          true,
+          true,
+          23,
+          "director_gancho_vivida:examinar → percepcion_vivida:activo → percepcion_ojos:activo",
+          "agente_ojos:ficha → activo,cielo,remate; conversacion:_que_se_ve → activo,lectura_para_motores; creatividad:_mod → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:precalentar → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:mapa → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:_percepcion_externa → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; creatividad:_banos_vistos → mirar; creatividad:_pide_percepcion → ALIAS,VERSION,_ANILLO,_ANILLOS,_PUNTO,__len__,__name__,activo,conceptos_de,de_expediente,generar_en_lindero,open,politica,previas_con_afinidad,root,sombra,transact; ojos_sol_modelo:datos_plan → _niv,_npt,posturas; patrones_acomodo:juicio → confort,mirada,senales; patrones_acomodo:_muro_de → _frente; percepcion_espacial:_ojos_activo → activo; percepcion_espacial:_s_tresd → escenario_auto; percepcion_espacial:_senales → senales; percepcion_privacidad_ext:_vanos → _niv; percepcion_privacidad_ext:_a_la_vista → _caja,obstaculos_reales; percepcion_privacidad_ext:leer → _npt; percepcion_ruido:leer → _npt; percepcion_vivida:_modulo → geoms; percepcion_vivida:activo → activo; percepcion_vivida:_Fuentes._propio → confort,mirada; percepcion_vivida:_punto_libre → obstaculos_reales; percepcion_vivida:_cono → mirar"
+        ],
+        [
+          "percepcion_ruido",
+          true,
+          true,
+          4,
+          "agentes.director:_correr → autonomia:correr → autonomia:_correr_coordinado → autonomia:_correr → percepcion_ruido:leer",
+          "autonomia:_correr → leer; percepcion_espacial:_ruido_activo → activo; percepcion_espacial:_s_ruido → leer; percepcion_espacial:_senales → senales"
+        ],
+        [
+          "percepcion_olfato",
+          true,
+          true,
+          5,
+          "director_gancho_vivida:_leer → percepcion_vivida:leer → percepcion_vivida:_Fuentes → percepcion_vivida:_Fuentes._propio → percepcion_olfato:leer",
+          "percepcion_espacial:_olfato_activo → activo; percepcion_espacial:_s_olfato → leer; percepcion_espacial:_senales → senales; percepcion_vivida:_modulo → geoms; percepcion_vivida:_Fuentes._propio → leer"
+        ],
+        [
+          "percepcion_tacto",
+          true,
+          true,
+          5,
+          "director_gancho_vivida:_leer → percepcion_vivida:leer → percepcion_vivida:_Fuentes → percepcion_vivida:_Fuentes._propio → percepcion_tacto:leer",
+          "percepcion_espacial:_tacto_activo → activo; percepcion_espacial:_s_tacto → leer; percepcion_espacial:_senales → senales; percepcion_vivida:_modulo → geoms; percepcion_vivida:_Fuentes._propio → leer"
+        ],
+        [
+          "antropometria",
+          true,
+          true,
+          22,
+          "director_gancho_antropometria:examinar → antropometria:activo",
+          "cerramientos_bano:_regadera_techo → activo,medida,num,regadera; coherencia_vertical:_criterio_bano → medida,num; despiece_oficios:_ergonomia → cifra; director_gancho_antropometria:examinar → activo; enmanguerado:_cubierta_z → activo,cifra; fabricacion_medida:_erg → activo,para_herreria; instalaciones_iso:_regadera → activo,regadera; mobiliario_3d:_ergonomia → cifra; mobiliario_3d:_regadera_techo → activo,regadera; ojos_sol_modelo:_activo_erg → activo; ojos_sol_modelo:_ergonomia_local → plano_trabajo_m; percepcion_perfiles:_num → num; percepcion_perfiles:_rango → rango; percepcion_perfiles:_dimensiones → dimensiones; percepcion_perfiles:personas → usuarios; percepcion_perfiles:_cocina → cubierta_cocina; percepcion_perfiles:_bano → regadera; percepcion_vivida:_modulo → geoms; percepcion_vivida:ojo → ojo_m,usuarios; planos_domotica:_altura_montaje → altura_dispositivo; planos_especialidades:_alturas_cocina → activo,alturas_cocina; planos_nucleo_sanitario:nota_cubierta → cubierta_cocina"
+        ],
+        [
+          "secuencia_proyecto_obra",
+          true,
+          true,
+          17,
+          "criterio_externo_constructibilidad:medir_expediente → secuencia_proyecto_obra:puntaje_constructibilidad",
+          "coordinacion_tecnica_vivienda:preparar_obra → fase_de_concepto; criterio_externo_constructibilidad:medir_expediente → puntaje_constructibilidad; director_gancho_secuencia_arranque:examinar → VERSION,protocolo_arranque_proyecto; director_gancho_secuencia_constructiva:examinar → VERSION,auditar_constructibilidad_temprana; etapas_obra:etapa_de → fase_de_concepto; lenguaje_oficio:SECUENCIA → auditar_constructibilidad_temprana,calcular_cotas_obra_negra_y_blanca; lenguaje_oficio:consultar → auditar_constructibilidad_temprana,calcular_cotas_obra_negra_y_blanca; licencia:bloques_cap01 → bloques_lamina; order_secuencia_constructiva:secuencia_constructiva → cfg,informe,resumen; planos_albanileria:_secuencia → activo,bloque_cedula_vanos,generar_bloque_secuencia_lamina; presentacion_formatos:_proceso → vincular_planos_con_programa_obra; programa_obra:_plan_por_nivel → fase_de_concepto,por_nivel; programa_obra:actividades → fase_de_concepto; programa_obra:programar → fases_de_programa; secuencia_cc:SPO → auditar_constructibilidad_temprana,calcular_cotas_obra_negra_y_blanca; seguridad_8d:_fase_nombres → cfg; seguridad_8d:actividades → fase_de_concepto"
+        ],
+        [
+          "criterio_externo_constructibilidad",
+          true,
+          true,
+          0,
+          "criterio_externo_constructibilidad:medir_expediente",
+          "Sin llamador directo localizado"
+        ],
+        [
+          "director_gancho_secuencia_constructiva",
+          true,
+          true,
+          0,
+          "director_gancho_secuencia_constructiva:JEFE",
+          "Sin llamador directo localizado"
+        ]
+      ],
+      "lista": [
+        "Candidato a inspección manual: adn_caballero",
+        "Candidato a inspección manual: afinador_peft",
+        "Candidato a inspección manual: ambientes_modelo",
+        "Candidato a inspección manual: auditoria_paquetes",
+        "Candidato a inspección manual: avance_estimacion_modelo",
+        "Candidato a inspección manual: bases_plantas",
+        "Candidato a inspección manual: censo_datos",
+        "Candidato a inspección manual: contraste",
+        "Candidato a inspección manual: coordinador_tecnico_modelo",
+        "Candidato a inspección manual: cortina_muro",
+        "Candidato a inspección manual: documentos_formatos_modelo",
+        "Candidato a inspección manual: documentos_modelo",
+        "Candidato a inspección manual: embudos",
+        "Candidato a inspección manual: ensayo_paquetes",
+        "Candidato a inspección manual: fronteras_cc",
+        "Candidato a inspección manual: hermeticidad_cc",
+        "Candidato a inspección manual: interruptores_cc",
+        "Candidato a inspección manual: nivel_detalle",
+        "Candidato a inspección manual: nudos_concreto",
+        "Candidato a inspección manual: obra_costos_modelo",
+        "Candidato a inspección manual: ojos_sol",
+        "Candidato a inspección manual: ojos_sol_modelo",
+        "Candidato a inspección manual: opensees_runner",
+        "Candidato a inspección manual: pdf_libre",
+        "Candidato a inspección manual: pdf_mupdf",
+        "Candidato a inspección manual: pool_cc",
+        "Candidato a inspección manual: precios_caballero",
+        "Candidato a inspección manual: proveedores_nube",
+        "Candidato a inspección manual: puertos_cc",
+        "Candidato a inspección manual: referencia_cliente",
+        "Candidato a inspección manual: semillas_reales_cc",
+        "Candidato a inspección manual: sistema_documental_pdf",
+        "Candidato a inspección manual: sistema_documental_s25_docx",
+        "Candidato a inspección manual: taller_3d",
+        "Candidato a inspección manual: taller_3d_import",
+        "Candidato a inspección manual: visualizacion_modelo"
+      ]
+    },
+    {
+      "id": "registro-central",
+      "titulo": "Registro central comprobable: qué existe y cómo evitar omisiones",
+      "parrafos": [
+        "Sí existen registros centrales en CC, aunque la web anterior no los enlazaba con suficiente profundidad. Esta página los reúne por propósito sin reemplazarlos ni crear otra autoridad del producto.",
+        "La consulta pública es una edición derivada: el código, los catálogos y la evidencia de ejecución siguen siendo sus fuentes. Cada afirmación debe conservar alcance, fecha, identidad y estado.",
+        "El registro documental derivado relaciona sentidos, despachos, perfiles, escenas, módulos, rutas y pruebas disponibles. Se genera por lectura de fuentes para no depender de la memoria del usuario. No mide por sí solo todo el funcionamiento del producto."
+      ],
+      "columnas": [
+        "Registro existente",
+        "Para qué sirve",
+        "Límite"
+      ],
+      "filas": [
+        [
+          "AGENTS.md / producto.json",
+          "Guía, inventario y estados declarados",
+          "Manifiesto y código pueden tener cortes distintos"
+        ],
+        [
+          "componentes_cc.json",
+          "Familias, fronteras, capas y dueños propuestos",
+          "Asignación no demuestra ejecución"
+        ],
+        [
+          "registro_capacidades.py",
+          "Metadatos y evidencia de entradas públicas",
+          "Disponible, configurada y probada son estados distintos"
+        ],
+        [
+          "percepcion_cc.json",
+          "Sentidos, preconfiguraciones, criterios y consumidores",
+          "Lista declarada no acredita una corrida"
+        ],
+        [
+          "grafo_cc.py",
+          "Llamadas y alcance estático, incluidas varias cargas dinámicas",
+          "Aproximación; no traza de ejecución"
+        ],
+        [
+          "comportamiento_cc.py",
+          "Componente, comportamiento, conexión y deriva respecto a línea base",
+          "Una línea base histórica no es una auditoría actual"
+        ],
+        [
+          "state, historial e informes del proyecto",
+          "Revisión comprometida, operaciones y resultados",
+          "Se necesita identificar qué motor ejecutó qué decisión"
+        ],
+        [
+          "Bitácora del sistema nervioso",
+          "Eventos, señales y recibos cuando está configurada",
+          "Un evento emitido no demuestra que todos los consumidores terminaron"
+        ]
+      ],
+      "lista": [
+        "Próximo cierre funcional necesario: encargo → habitantes → sentidos realmente ejecutados → medidas y límites → propuesta → cambio autorizado → entregable → comprobación sobre la misma revisión.",
+        "Una matriz de cobertura debe separar declarado, despachado, alcanzable estáticamente, ejecutado, evaluado y aprobado. No se asigna un porcentaje global ficticio de sistema completo."
+      ]
+    },
+    {
+      "id": "fuentes-percepcion",
+      "titulo": "Fuentes, despachos y pruebas disponibles de percepción",
+      "parrafos": [
+        "Se enumeran las fuentes del corte y archivos de prueba localizados. Localizar una prueba no implica haberla ejecutado ni que esté aprobada."
+      ],
+      "columnas": [
+        "Fuente",
+        "SHA-256"
+      ],
+      "filas": [
+        [
+          "cc-arquitectura-planos/assets/percepcion_cc.json",
+          "f7518853fc47b5fef551fdf720b9ca2f111fb3165688154cc75930949a50ec41"
+        ],
+        [
+          "cc-arquitectura-planos/assets/componentes_cc.json",
+          "d84ec9eabd64c50d27384548778444aef0305c9a3b2841410c437fb41fa56e2e"
+        ],
+        [
+          "cc-arquitectura-planos/assets/conexiones_cc_linea_base.json",
+          "894df9b3cf17a47f364dfd8bda54d3da3d6d12b720d68efb1c53700f57d443e2"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/percepcion_espacial.py",
+          "7b677b6713675177fcaa4021444dcd77f63d05084969fb463291c768c5871252"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/percepcion_vivida.py",
+          "fdfc895540593f9ec59d32a14d24eee0648472869d731c0ff372cb934bc02080"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/percepcion_perfiles.py",
+          "a85959774fd7675eb911ee7594998183f21bfa2f5236d2dbebf4e4a55abc6861"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/cadena_persona.py",
+          "83967f241845d624f871469b7e747e1e87b09c6efbb2ac8ab42eee9f9cb42c92"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/laberinto_casa.py",
+          "c91d08eb6f67a5657ed1a5df5dd619b40fb65d04421d201bf373682d944779e6"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/antropometria.py",
+          "8a162b2bb9b47f6f1fca89fc83a7c35a220bc30aa1534c8c272fc9e537794c14"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/secuencia_proyecto_obra.py",
+          "f58e22cb3d46077fda95339688721aa2172b2116d2f1407f023c84f87238daed"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/grafo_cc.py",
+          "7a0daf75abb15469521844f8bcaee6915ed179bdae304928e7fb44106d7ba3c2"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/comportamiento_cc.py",
+          "14cc5592bd6cccd275519ed75a15d5bfbfcf8b9712496fbd3c007554982a7829"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/registro_capacidades.py",
+          "2191438e85fd293e7795a7dae180a006b41e55a6399a03e9b653a73134992aea"
+        ]
+      ],
+      "lista": [
+        "cc-arquitectura-planos/scripts/tests/test_cadena_persona_cdh_r02.py",
+        "cc-arquitectura-planos/scripts/tests/test_fachada_percepcion_union_fes_r10.py",
+        "cc-arquitectura-planos/scripts/tests/test_geometria_creativa_percepcion_gc_r01p.py",
+        "cc-arquitectura-planos/scripts/tests/test_laberinto_casa_lab_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_laberinto_juez_lab_r02.py",
+        "cc-arquitectura-planos/scripts/tests/test_laberinto_libro_lab_r03.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_auto_pe_r04.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_director_uc02.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_escalera_es_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_lecciones_viv_r03.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_ojos_pe_r03.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_olfato_tacto_pe_r05.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_pendiente_kc_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_perfiles_viv_r02.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_privacidad_ext_px_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_ruido_ru_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_unificada_pe_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_percepcion_vivida_viv_r01.py",
+        "cc-arquitectura-planos/scripts/tests/test_semaforo_percepcion_ic_r12.py",
+        "cc-arquitectura-planos/scripts/tests/test_tronco_percepcion_pe_r02.py"
+      ]
+    }
+  ],
+  "sentidos": 38,
+  "despachos": 37,
+  "escenas": 15,
+  "grafo": {
+    "modulos": 1328,
+    "funciones": 39046,
+    "candidatos": 36
+  }
+}

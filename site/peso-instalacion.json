@@ -1,0 +1,269 @@
+{
+  "fecha": "2026-11-24T15:37:21",
+  "raiz": "instalación canónica CC_ARQUITECTURA",
+  "metodo": "Suma st_size de archivos regulares, por primer nivel; metadatos, sin leer contenido. Sin seguir enlaces o puntos de reanálisis.",
+  "unidad_MB": "1000000 bytes",
+  "unidad_GB": "1000000000 bytes",
+  "unidad_MiB": "1048576 bytes",
+  "unidad_GiB": "1073741824 bytes",
+  "bytes": 43610504366,
+  "archivos": 91924,
+  "directorios": 15686,
+  "grupos": [
+    {
+      "carpeta": "desarrollo",
+      "bytes": 18613301666,
+      "archivos": 22034,
+      "directorios": 3533,
+      "porcentaje": 42.68077596578191
+    },
+    {
+      "carpeta": "expedientes",
+      "bytes": 15786162207,
+      "archivos": 15272,
+      "directorios": 5065,
+      "porcentaje": 36.19807300212594
+    },
+    {
+      "carpeta": "PLAZA_PUREPECHA_TRABAJO",
+      "bytes": 2951987259,
+      "archivos": 307,
+      "directorios": 15,
+      "porcentaje": 6.768982156742617
+    },
+    {
+      "carpeta": ".venv",
+      "bytes": 1936942196,
+      "archivos": 21260,
+      "directorios": 2017,
+      "porcentaje": 4.441457910562703
+    },
+    {
+      "carpeta": "TEXTURAS_POLYHAVEN_2K",
+      "bytes": 1051860648,
+      "archivos": 78,
+      "directorios": 26,
+      "porcentaje": 2.411943322581843
+    },
+    {
+      "carpeta": "recursos",
+      "bytes": 886766584,
+      "archivos": 24,
+      "directorios": 12,
+      "porcentaje": 2.0333784185521795
+    },
+    {
+      "carpeta": "historial",
+      "bytes": 637873842,
+      "archivos": 11922,
+      "directorios": 2041,
+      "porcentaje": 1.462661006271931
+    },
+    {
+      "carpeta": "MOBILIARIO_CC",
+      "bytes": 424074666,
+      "archivos": 695,
+      "directorios": 197,
+      "porcentaje": 0.9724140368590206
+    },
+    {
+      "carpeta": "TEXTURAS_POLYHAVEN_4K",
+      "bytes": 396611484,
+      "archivos": 50,
+      "directorios": 13,
+      "porcentaje": 0.9094402593270847
+    },
+    {
+      "carpeta": "documentos",
+      "bytes": 246962588,
+      "archivos": 75,
+      "directorios": 10,
+      "porcentaje": 0.566291519876434
+    },
+    {
+      "carpeta": "cc-arquitectura-planos",
+      "bytes": 208794815,
+      "archivos": 8014,
+      "directorios": 405,
+      "porcentaje": 0.47877184186565475
+    },
+    {
+      "carpeta": "por_integrar",
+      "bytes": 186763169,
+      "archivos": 2770,
+      "directorios": 1445,
+      "porcentaje": 0.42825271506285517
+    },
+    {
+      "carpeta": "HDRI_POLYHAVEN_8K",
+      "bytes": 74846027,
+      "archivos": 2,
+      "directorios": 2,
+      "porcentaje": 0.17162385092329294
+    },
+    {
+      "carpeta": "HDRI_POLYHAVEN",
+      "bytes": 73618091,
+      "archivos": 4,
+      "directorios": 4,
+      "porcentaje": 0.16880816232291682
+    },
+    {
+      "carpeta": "normativa",
+      "bytes": 42532579,
+      "archivos": 34,
+      "directorios": 32,
+      "porcentaje": 0.09752828961354462
+    },
+    {
+      "carpeta": "blender_mcp-v1.0.3",
+      "bytes": 32655148,
+      "archivos": 8975,
+      "directorios": 787,
+      "porcentaje": 0.07487908813423146
+    },
+    {
+      "carpeta": "TEXTURAS_POLYHAVEN_1K_MOBILIARIO",
+      "bytes": 21538628,
+      "archivos": 33,
+      "directorios": 12,
+      "porcentaje": 0.04938862394077728
+    },
+    {
+      "carpeta": "REFERENCIA_PLAZA_PUREPECHA",
+      "bytes": 18990458,
+      "archivos": 65,
+      "directorios": 13,
+      "porcentaje": 0.04354560506941879
+    },
+    {
+      "carpeta": "HERRAMIENTAS_PLAZA",
+      "bytes": 5347748,
+      "archivos": 12,
+      "directorios": 1,
+      "porcentaje": 0.012262522705812268
+    },
+    {
+      "carpeta": "ENTREGAS_CHAT",
+      "bytes": 3830474,
+      "archivos": 21,
+      "directorios": 3,
+      "porcentaje": 0.00878337468389003
+    },
+    {
+      "carpeta": "(archivos de raíz)",
+      "bytes": 2727851,
+      "archivos": 15,
+      "directorios": 0,
+      "porcentaje": 0.006255031992078291
+    },
+    {
+      "carpeta": "cc-modelado-visualizacion",
+      "bytes": 2375858,
+      "archivos": 101,
+      "directorios": 8,
+      "porcentaje": 0.005447903055788291
+    },
+    {
+      "carpeta": "cc-render-experto",
+      "bytes": 2054443,
+      "archivos": 82,
+      "directorios": 15,
+      "porcentaje": 0.004710890254233571
+    },
+    {
+      "carpeta": "proyectos",
+      "bytes": 631912,
+      "archivos": 2,
+      "directorios": 3,
+      "porcentaje": 0.0014489903503447136
+    },
+    {
+      "carpeta": "docs",
+      "bytes": 520622,
+      "archivos": 25,
+      "directorios": 3,
+      "porcentaje": 0.0011937995388237057
+    },
+    {
+      "carpeta": "rendimiento_cc",
+      "bytes": 318872,
+      "archivos": 15,
+      "directorios": 2,
+      "porcentaje": 0.0007311816376253647
+    },
+    {
+      "carpeta": "vistas_generadas",
+      "bytes": 243573,
+      "archivos": 6,
+      "directorios": 1,
+      "porcentaje": 0.0005585191080475017
+    },
+    {
+      "carpeta": "memoria_cc",
+      "bytes": 158354,
+      "archivos": 27,
+      "directorios": 11,
+      "porcentaje": 0.00036310976518642905
+    },
+    {
+      "carpeta": "tests",
+      "bytes": 11776,
+      "archivos": 1,
+      "directorios": 1,
+      "porcentaje": 2.70026686716811e-05
+    },
+    {
+      "carpeta": "test_succeeded_nativo_es_done_para_consultar_el_resultado",
+      "bytes": 278,
+      "archivos": 1,
+      "directorios": 3,
+      "porcentaje": 6.37461098057689e-07
+    },
+    {
+      "carpeta": "test_failed_nativo_sigue_failed",
+      "bytes": 275,
+      "archivos": 1,
+      "directorios": 3,
+      "porcentaje": 6.305820214599441e-07
+    },
+    {
+      "carpeta": "test_queued_no_afirma_terminacion",
+      "bytes": 275,
+      "archivos": 1,
+      "directorios": 3,
+      "porcentaje": 6.305820214599441e-07
+    }
+  ],
+  "enlaces_omitidos": 0,
+  "errores": [
+    {
+      "grupo": "expedientes",
+      "tipo": "PermissionError"
+    },
+    {
+      "grupo": "expedientes",
+      "tipo": "PermissionError"
+    },
+    {
+      "grupo": "expedientes",
+      "tipo": "PermissionError"
+    },
+    {
+      "grupo": "expedientes",
+      "tipo": "PermissionError"
+    },
+    {
+      "grupo": "expedientes",
+      "tipo": "PermissionError"
+    }
+  ],
+  "segundos_medicion": 25.129,
+  "limites": [
+    "Tamaño lógico de archivos; no mide bloques asignados en disco, RAM ni rendimiento.",
+    "Incluye .venv, recursos y expedientes dentro de la raíz. No es tamaño de un instalador comercial mínimo.",
+    "No incluye MEMORIA_CC externa, cachés de usuario, Blender ni otras aplicaciones externas, repositorio Git externo, copias ni respaldos fuera de esta raíz.",
+    "El árbol puede cambiar durante el recorrido; es una observación no atómica.",
+    "No demuestra integridad, instalación validada ni aprobación."
+  ]
+}

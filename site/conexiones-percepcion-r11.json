@@ -1,0 +1,840 @@
+{
+  "observado_utc": "2026-11-22T19:19:40.976385+00:00",
+  "metodo": "grafo_cc.construir/ruta/llamadores/aislados; análisis estático nativo con caché desactivada. No ejecuta los motores ni demuestra invocación en un proyecto real.",
+  "modulos": 1328,
+  "funciones": 39046,
+  "segundos_analizador": 48.007,
+  "foco": [
+    {
+      "modulo": "percepcion_espacial",
+      "presente": true,
+      "ruta_estatica": [
+        "agentes.director:_leer_juez",
+        "percepcion_espacial:leer"
+      ],
+      "llamadores": {
+        "agente_ojos:ficha": [
+          "percibir"
+        ],
+        "bus_nervioso:_lectura_de": [
+          "leer"
+        ],
+        "comparacion_preferencias:contrato_medicion_layout": [
+          "catalogo"
+        ],
+        "comparacion_preferencias:medir_layout": [
+          "catalogo",
+          "leer"
+        ],
+        "conocimiento_creativo:direccion_integral": [
+          "leer"
+        ],
+        "conocimiento_creativo:percibir_completo": [
+          "leer_celdas"
+        ],
+        "conversacion:_que_se_ve": [
+          "leer"
+        ],
+        "creatividad:_mod": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:precalentar": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:mapa": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:_percepcion_externa": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:_medir_bundle": [
+          "percibir"
+        ],
+        "creatividad:ojos": [
+          "leer"
+        ],
+        "creatividad:_pide_percepcion": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "cultura_arq:_cargar": [
+          "leer"
+        ],
+        "nucleo_espacial:_modelo_del_tronco": [
+          "_firma",
+          "_sin_tronco",
+          "_tronco_get"
+        ],
+        "nucleo_espacial:_modelo_al_tronco": [
+          "_firma",
+          "_sin_tronco",
+          "_tronco_put"
+        ],
+        "nucleo_espacial:percepcion": [
+          "resumen_nucleo"
+        ],
+        "patrones_acomodo:senales_de": [
+          "leer"
+        ],
+        "percepcion_abatimiento:_paso": [
+          "catalogo"
+        ],
+        "percepcion_delta:_umbral": [
+          "catalogo"
+        ],
+        "percepcion_delta:_es_privado": [
+          "zona"
+        ],
+        "percepcion_escalera:_criterios": [
+          "catalogo"
+        ],
+        "percepcion_lecciones:_modulo": [
+          "root"
+        ],
+        "percepcion_lecciones:_catalogo": [
+          "catalogo"
+        ],
+        "percepcion_lecciones:_llamar": [
+          "root"
+        ],
+        "percepcion_ojos:_catalogo": [
+          "catalogo"
+        ],
+        "percepcion_ojos:escenario_auto": [
+          "entre_niveles"
+        ],
+        "percepcion_perfiles:_catalogo": [
+          "catalogo"
+        ],
+        "percepcion_privacidad_ext:_conf": [
+          "catalogo"
+        ],
+        "percepcion_ruido:_conf": [
+          "catalogo"
+        ],
+        "percepcion_vivida:_modulo": [
+          "geoms"
+        ],
+        "percepcion_vivida:_catalogo": [
+          "catalogo"
+        ],
+        "percepcion_vivida:escenas_de_uso": [
+          "_uc"
+        ],
+        "percepcion_vivida:leer": [
+          "_uc"
+        ],
+        "piel_fachada:_percepcion": [
+          "percibir"
+        ],
+        "pool_cc:percepcion_completa": [
+          "leer"
+        ],
+        "agentes.director:_leer_juez": [
+          "leer"
+        ],
+        "agentes.director:_percepcion_observada": [
+          "leer"
+        ],
+        "@perfil_cc:_ctx_percepcion": [
+          "leer"
+        ]
+      }
+    },
+    {
+      "modulo": "percepcion_vivida",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_vivida:examinar",
+        "percepcion_vivida:activo"
+      ],
+      "llamadores": {
+        "autonomia:_correr": [
+          "leer"
+        ],
+        "director_gancho_vivida:_leer": [
+          "leer"
+        ],
+        "director_gancho_vivida:examinar": [
+          "activo"
+        ],
+        "percepcion_espacial:_vivida_activo": [
+          "activo"
+        ],
+        "percepcion_espacial:_s_vivida": [
+          "leer"
+        ],
+        "percepcion_lecciones:_modulo": [
+          "root"
+        ],
+        "percepcion_lecciones:_llamar": [
+          "root"
+        ],
+        "percepcion_perfiles:_noche_hijos": [
+          "ruta"
+        ],
+        "percepcion_perfiles:_vista_360": [
+          "_medido",
+          "_seguro",
+          "mirar_360"
+        ],
+        "propuestas:clima_casa": [
+          "termica"
+        ]
+      }
+    },
+    {
+      "modulo": "percepcion_perfiles",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_vivida:_leer",
+        "percepcion_vivida:leer",
+        "percepcion_vivida:perfiles",
+        "percepcion_perfiles:activo"
+      ],
+      "llamadores": {
+        "fachada_vistas:_personas": [
+          "personas"
+        ],
+        "percepcion_vivida:_modulo": [
+          "geoms"
+        ],
+        "percepcion_vivida:perfiles": [
+          "activo",
+          "leer"
+        ],
+        "percepcion_vivida:senales": [
+          "senales"
+        ],
+        "percepcion_vivida:_para_perfiles": [
+          "para_motores"
+        ],
+        "percepcion_vivida:texto": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "modulo": "cadena_persona",
+      "presente": true,
+      "ruta_estatica": [
+        "agentes.director:_correr",
+        "autonomia:correr",
+        "autonomia:_correr_coordinado",
+        "autonomia:_correr",
+        "cadena_ciclo:paso",
+        "cadena_persona:bundle_del_caso"
+      ],
+      "llamadores": {
+        "cadena_ciclo:_leer_caso": [
+          "bundle_del_caso",
+          "caso"
+        ],
+        "cadena_ciclo:paso": [
+          "bundle_del_caso",
+          "lecturas"
+        ],
+        "cadena_habitat:sensaciones": [
+          "criterio",
+          "medidas",
+          "sentir"
+        ],
+        "cadena_habitat:medir": [
+          "escenas_del_caso",
+          "recorridos"
+        ]
+      }
+    },
+    {
+      "modulo": "cadena_habitat",
+      "presente": true,
+      "ruta_estatica": [
+        "agentes.director:_correr",
+        "autonomia:correr",
+        "autonomia:_correr_coordinado",
+        "autonomia:_correr",
+        "cadena_ciclo:paso",
+        "cadena_habitat:activo"
+      ],
+      "llamadores": {
+        "cadena_ciclo:paso": [
+          "activo",
+          "conduccion",
+          "criterio",
+          "fuentes",
+          "medir",
+          "quitados",
+          "registro",
+          "remedios",
+          "ruta_registro",
+          "tope"
+        ]
+      }
+    },
+    {
+      "modulo": "laberinto_casa",
+      "presente": true,
+      "ruta_estatica": [
+        "agentes.director:_leer_juez",
+        "percepcion_espacial:<mod>",
+        "percepcion_espacial:_s_laberinto",
+        "laberinto_casa:leer"
+      ],
+      "llamadores": {
+        "autonomia:_correr": [
+          "leer"
+        ],
+        "percepcion_espacial:_laberinto_activo": [
+          "activo"
+        ],
+        "percepcion_espacial:_s_laberinto": [
+          "leer"
+        ],
+        "propuestas:_recorrido_primera_pasada": [
+          "resumen_candidata"
+        ]
+      }
+    },
+    {
+      "modulo": "percepcion_ojos",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_vivida:examinar",
+        "percepcion_vivida:activo",
+        "percepcion_ojos:activo"
+      ],
+      "llamadores": {
+        "agente_ojos:ficha": [
+          "activo",
+          "cielo",
+          "remate"
+        ],
+        "conversacion:_que_se_ve": [
+          "activo",
+          "lectura_para_motores"
+        ],
+        "creatividad:_mod": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:precalentar": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:mapa": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:_percepcion_externa": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "creatividad:_banos_vistos": [
+          "mirar"
+        ],
+        "creatividad:_pide_percepcion": [
+          "ALIAS",
+          "VERSION",
+          "_ANILLO",
+          "_ANILLOS",
+          "_PUNTO",
+          "__len__",
+          "__name__",
+          "activo",
+          "conceptos_de",
+          "de_expediente",
+          "generar_en_lindero",
+          "open",
+          "politica",
+          "previas_con_afinidad",
+          "root",
+          "sombra",
+          "transact"
+        ],
+        "ojos_sol_modelo:datos_plan": [
+          "_niv",
+          "_npt",
+          "posturas"
+        ],
+        "patrones_acomodo:juicio": [
+          "confort",
+          "mirada",
+          "senales"
+        ],
+        "patrones_acomodo:_muro_de": [
+          "_frente"
+        ],
+        "percepcion_espacial:_ojos_activo": [
+          "activo"
+        ],
+        "percepcion_espacial:_s_tresd": [
+          "escenario_auto"
+        ],
+        "percepcion_espacial:_senales": [
+          "senales"
+        ],
+        "percepcion_privacidad_ext:_vanos": [
+          "_niv"
+        ],
+        "percepcion_privacidad_ext:_a_la_vista": [
+          "_caja",
+          "obstaculos_reales"
+        ],
+        "percepcion_privacidad_ext:leer": [
+          "_npt"
+        ],
+        "percepcion_ruido:leer": [
+          "_npt"
+        ],
+        "percepcion_vivida:_modulo": [
+          "geoms"
+        ],
+        "percepcion_vivida:activo": [
+          "activo"
+        ],
+        "percepcion_vivida:_Fuentes._propio": [
+          "confort",
+          "mirada"
+        ],
+        "percepcion_vivida:_punto_libre": [
+          "obstaculos_reales"
+        ],
+        "percepcion_vivida:_cono": [
+          "mirar"
+        ]
+      }
+    },
+    {
+      "modulo": "percepcion_ruido",
+      "presente": true,
+      "ruta_estatica": [
+        "agentes.director:_correr",
+        "autonomia:correr",
+        "autonomia:_correr_coordinado",
+        "autonomia:_correr",
+        "percepcion_ruido:leer"
+      ],
+      "llamadores": {
+        "autonomia:_correr": [
+          "leer"
+        ],
+        "percepcion_espacial:_ruido_activo": [
+          "activo"
+        ],
+        "percepcion_espacial:_s_ruido": [
+          "leer"
+        ],
+        "percepcion_espacial:_senales": [
+          "senales"
+        ]
+      }
+    },
+    {
+      "modulo": "percepcion_olfato",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_vivida:_leer",
+        "percepcion_vivida:leer",
+        "percepcion_vivida:_Fuentes",
+        "percepcion_vivida:_Fuentes._propio",
+        "percepcion_olfato:leer"
+      ],
+      "llamadores": {
+        "percepcion_espacial:_olfato_activo": [
+          "activo"
+        ],
+        "percepcion_espacial:_s_olfato": [
+          "leer"
+        ],
+        "percepcion_espacial:_senales": [
+          "senales"
+        ],
+        "percepcion_vivida:_modulo": [
+          "geoms"
+        ],
+        "percepcion_vivida:_Fuentes._propio": [
+          "leer"
+        ]
+      }
+    },
+    {
+      "modulo": "percepcion_tacto",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_vivida:_leer",
+        "percepcion_vivida:leer",
+        "percepcion_vivida:_Fuentes",
+        "percepcion_vivida:_Fuentes._propio",
+        "percepcion_tacto:leer"
+      ],
+      "llamadores": {
+        "percepcion_espacial:_tacto_activo": [
+          "activo"
+        ],
+        "percepcion_espacial:_s_tacto": [
+          "leer"
+        ],
+        "percepcion_espacial:_senales": [
+          "senales"
+        ],
+        "percepcion_vivida:_modulo": [
+          "geoms"
+        ],
+        "percepcion_vivida:_Fuentes._propio": [
+          "leer"
+        ]
+      }
+    },
+    {
+      "modulo": "antropometria",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_antropometria:examinar",
+        "antropometria:activo"
+      ],
+      "llamadores": {
+        "cerramientos_bano:_regadera_techo": [
+          "activo",
+          "medida",
+          "num",
+          "regadera"
+        ],
+        "coherencia_vertical:_criterio_bano": [
+          "medida",
+          "num"
+        ],
+        "despiece_oficios:_ergonomia": [
+          "cifra"
+        ],
+        "director_gancho_antropometria:examinar": [
+          "activo"
+        ],
+        "enmanguerado:_cubierta_z": [
+          "activo",
+          "cifra"
+        ],
+        "fabricacion_medida:_erg": [
+          "activo",
+          "para_herreria"
+        ],
+        "instalaciones_iso:_regadera": [
+          "activo",
+          "regadera"
+        ],
+        "mobiliario_3d:_ergonomia": [
+          "cifra"
+        ],
+        "mobiliario_3d:_regadera_techo": [
+          "activo",
+          "regadera"
+        ],
+        "ojos_sol_modelo:_activo_erg": [
+          "activo"
+        ],
+        "ojos_sol_modelo:_ergonomia_local": [
+          "plano_trabajo_m"
+        ],
+        "percepcion_perfiles:_num": [
+          "num"
+        ],
+        "percepcion_perfiles:_rango": [
+          "rango"
+        ],
+        "percepcion_perfiles:_dimensiones": [
+          "dimensiones"
+        ],
+        "percepcion_perfiles:personas": [
+          "usuarios"
+        ],
+        "percepcion_perfiles:_cocina": [
+          "cubierta_cocina"
+        ],
+        "percepcion_perfiles:_bano": [
+          "regadera"
+        ],
+        "percepcion_vivida:_modulo": [
+          "geoms"
+        ],
+        "percepcion_vivida:ojo": [
+          "ojo_m",
+          "usuarios"
+        ],
+        "planos_domotica:_altura_montaje": [
+          "altura_dispositivo"
+        ],
+        "planos_especialidades:_alturas_cocina": [
+          "activo",
+          "alturas_cocina"
+        ],
+        "planos_nucleo_sanitario:nota_cubierta": [
+          "cubierta_cocina"
+        ]
+      }
+    },
+    {
+      "modulo": "secuencia_proyecto_obra",
+      "presente": true,
+      "ruta_estatica": [
+        "criterio_externo_constructibilidad:medir_expediente",
+        "secuencia_proyecto_obra:puntaje_constructibilidad"
+      ],
+      "llamadores": {
+        "coordinacion_tecnica_vivienda:preparar_obra": [
+          "fase_de_concepto"
+        ],
+        "criterio_externo_constructibilidad:medir_expediente": [
+          "puntaje_constructibilidad"
+        ],
+        "director_gancho_secuencia_arranque:examinar": [
+          "VERSION",
+          "protocolo_arranque_proyecto"
+        ],
+        "director_gancho_secuencia_constructiva:examinar": [
+          "VERSION",
+          "auditar_constructibilidad_temprana"
+        ],
+        "etapas_obra:etapa_de": [
+          "fase_de_concepto"
+        ],
+        "lenguaje_oficio:SECUENCIA": [
+          "auditar_constructibilidad_temprana",
+          "calcular_cotas_obra_negra_y_blanca"
+        ],
+        "lenguaje_oficio:consultar": [
+          "auditar_constructibilidad_temprana",
+          "calcular_cotas_obra_negra_y_blanca"
+        ],
+        "licencia:bloques_cap01": [
+          "bloques_lamina"
+        ],
+        "order_secuencia_constructiva:secuencia_constructiva": [
+          "cfg",
+          "informe",
+          "resumen"
+        ],
+        "planos_albanileria:_secuencia": [
+          "activo",
+          "bloque_cedula_vanos",
+          "generar_bloque_secuencia_lamina"
+        ],
+        "presentacion_formatos:_proceso": [
+          "vincular_planos_con_programa_obra"
+        ],
+        "programa_obra:_plan_por_nivel": [
+          "fase_de_concepto",
+          "por_nivel"
+        ],
+        "programa_obra:actividades": [
+          "fase_de_concepto"
+        ],
+        "programa_obra:programar": [
+          "fases_de_programa"
+        ],
+        "secuencia_cc:SPO": [
+          "auditar_constructibilidad_temprana",
+          "calcular_cotas_obra_negra_y_blanca"
+        ],
+        "seguridad_8d:_fase_nombres": [
+          "cfg"
+        ],
+        "seguridad_8d:actividades": [
+          "fase_de_concepto"
+        ]
+      }
+    },
+    {
+      "modulo": "criterio_externo_constructibilidad",
+      "presente": true,
+      "ruta_estatica": [
+        "criterio_externo_constructibilidad:medir_expediente"
+      ],
+      "llamadores": {}
+    },
+    {
+      "modulo": "director_gancho_secuencia_constructiva",
+      "presente": true,
+      "ruta_estatica": [
+        "director_gancho_secuencia_constructiva:JEFE"
+      ],
+      "llamadores": {}
+    }
+  ],
+  "candidatos_aislados": [
+    "adn_caballero",
+    "afinador_peft",
+    "ambientes_modelo",
+    "auditoria_paquetes",
+    "avance_estimacion_modelo",
+    "bases_plantas",
+    "censo_datos",
+    "contraste",
+    "coordinador_tecnico_modelo",
+    "cortina_muro",
+    "documentos_formatos_modelo",
+    "documentos_modelo",
+    "embudos",
+    "ensayo_paquetes",
+    "fronteras_cc",
+    "hermeticidad_cc",
+    "interruptores_cc",
+    "nivel_detalle",
+    "nudos_concreto",
+    "obra_costos_modelo",
+    "ojos_sol",
+    "ojos_sol_modelo",
+    "opensees_runner",
+    "pdf_libre",
+    "pdf_mupdf",
+    "pool_cc",
+    "precios_caballero",
+    "proveedores_nube",
+    "puertos_cc",
+    "referencia_cliente",
+    "semillas_reales_cc",
+    "sistema_documental_pdf",
+    "sistema_documental_s25_docx",
+    "taller_3d",
+    "taller_3d_import",
+    "visualizacion_modelo"
+  ],
+  "limite": "Las entradas declaradas, callbacks y cargas dinámicas son aproximaciones. Una ruta estática no prueba una ejecución. Un candidato aislado requiere inspección manual y no autoriza borrado."
+}

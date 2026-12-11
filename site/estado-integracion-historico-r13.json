@@ -1,0 +1,22 @@
+{
+  "comprobado_utc": "2026-11-22T16:12:34.7522207Z",
+  "alcance": "Tanda 1405 de Acabados y Director; no es auditoría exhaustiva de toda instalación.",
+  "estado": "Preparada y acusada por Claude09:20; ventana condicionada al cierre natural",
+  "adopcion_acreditada": false,
+  "pruebas_tanda_ejecutadas": 0,
+  "ahorro_medido": false,
+  "head_observado": "5795de7b40756cb2cbfc0674617b105875772821",
+  "fuentes_pre_cotejadas": 6,
+  "acuse": "Recepción de Claude observada a las 09:20; ventana condicionada al cierre natural de la batería.",
+  "bateria_al_corte": {
+    "modo": "completa",
+    "estado": "ejecutando",
+    "segundos": 16213.7,
+    "trabajos_totales": 2263,
+    "trabajos_terminados": 1945,
+    "pruebas": 22696,
+    "fallas": 38
+  },
+  "evidencia_sha256": "133661eac48ba60a46f6caef1f01a81a66cd81ec14e7a7a6f1e6ca690c7fef56",
+  "limite": "El progreso es parcial; no acredita cierre verde ni instalación. No se hizo lectura nueva de UI en esa comprobación."
+}

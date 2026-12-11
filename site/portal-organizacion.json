@@ -1,0 +1,5214 @@
+{
+  "esquema": "cc.portal/1",
+  "fecha": "2026-11-22T11:08:10",
+  "organizacion": "13 áreas editoriales para explorar; no reemplazan el organigrama canónico. Los 13 nodos anteriores son piezas de relación y no trece disciplinas formales.",
+  "areas": [
+    {
+      "id": "encargo-sitio",
+      "nombre": "Encargo, sitio y normativa",
+      "capacidades": [
+        0,
+        1,
+        2
+      ],
+      "tema": "Qué se pide y qué condiciones tiene el lugar.",
+      "detalle": [
+        "Texto, voz, documentos e imágenes aportan información con distinto grado de certeza.",
+        "El lindero, ubicación, desniveles y fuentes normativas condicionan el programa.",
+        "Fotografía de contexto y levantamiento métrico son evidencias distintas."
+      ],
+      "modulos": [
+        "lectura_multimodal",
+        "levantamiento",
+        "normativa_uruapan"
+      ]
+    },
+    {
+      "id": "diseno-percepcion",
+      "nombre": "Diseño, percepción y recorridos",
+      "capacidades": [
+        3,
+        7
+      ],
+      "tema": "Del programa a espacios que puedan usarse.",
+      "detalle": [
+        "nucleo_espacial reúne clases de espacios, vanos, relaciones, iluminación geométrica y recorridos.",
+        "percepcion_espacial consulta escalas: sitio, casa, nivel, local y elemento; produce fichas y confirmaciones.",
+        "percepcion_vivida modela miradas a distintas alturas y escenas de uso; analiza recorridos y puntos muertos como criterios del modelo.",
+        "habitabilidad_planta mide área útil, circulación y relación de vanos con locales en la geometría armada.",
+        "Ruido y olores se revisan con relaciones y fuentes declaradas; no equivalen a una simulación acústica certificada o CFD."
+      ],
+      "modulos": [
+        "nucleo_espacial",
+        "percepcion_espacial",
+        "percepcion_vivida",
+        "habitabilidad_planta",
+        "percepcion_ruido",
+        "percepcion_olfato"
+      ]
+    },
+    {
+      "id": "interiores-muebles",
+      "nombre": "Interiores y acomodador de muebles",
+      "capacidades": [
+        4,
+        6,
+        13
+      ],
+      "tema": "Programa de uso, despejes y piezas reales.",
+      "detalle": [
+        "furnish_rooms organiza piezas por función del local, de las más importantes a las secundarias.",
+        "El Planner intenta el despeje previsto y el mínimo; si no cabe, omite y explica. Una omisión requiere revisión del programa.",
+        "asignar_muebles es otra función: vincula modelos de biblioteca a piezas ya colocadas, considerando medidas, estilo y paleta.",
+        "La posición de uso, el barrido de vanos y la circulación deben contrastarse con la geometría y la percepción."
+      ],
+      "modulos": [
+        "furnish_rooms",
+        "furnish",
+        "furnish_search",
+        "asignar_muebles"
+      ]
+    },
+    {
+      "id": "materialidad-fisica",
+      "nombre": "Materialidad, color y física",
+      "capacidades": [
+        4,
+        5,
+        6
+      ],
+      "tema": "Separar apariencia, propiedades y construcción.",
+      "detalle": [
+        "Color observado en imagen, color propuesto, textura PBR y producto comercial son datos diferentes.",
+        "fisica_materiales lee rangos de propiedades físicas, reflectancia/absortancia, vida útil y mantenimiento; las fichas del fabricante prevalecen.",
+        "fisica_gruesa evalúa o ajusta un esbozo dentro del proceso generativo; no sustituye el análisis estructural final.",
+        "fisica_elementos considera efectos de piezas de fachada y sus cargas o condiciones: entrega medidas, límites, incertidumbre y pendientes.",
+        "Una superficie visualmente convincente no demuestra resistencia, impermeabilidad, mantenimiento ni precio."
+      ],
+      "modulos": [
+        "fisica_materiales",
+        "fisica_gruesa",
+        "fisica_elementos",
+        "productos_comerciales",
+        "materiales_contextuales"
+      ]
+    },
+    {
+      "id": "estructuras",
+      "nombre": "Estructuras y cimentación",
+      "capacidades": [
+        8
+      ],
+      "tema": "Del elemento declarado al cálculo y los planos.",
+      "detalle": [
+        "structural_elements representa columnas, trabes y rampas; su geometría no equivale a dimensionamiento aprobado.",
+        "estructura_calculo contiene cálculo/predimensionamiento para el alcance de vivienda y sistemas definidos.",
+        "estructura_modelo construye el modelo analítico; estructura_analisis prepara ejecución OpenSees y combina resultados según su contrato.",
+        "estructura_planos produce plantas de cimentación, losas y detalles según los datos existentes.",
+        "Probar el puente de ida y vuelta, la vigencia de resultados y el diseño con las fuerzas obtenidas es necesario antes de afirmar cálculo integrado del caso.",
+        "Una modificación para satisfacer ingeniería debe conservar las decisiones arquitectónicas autorizadas o regresar a revisión."
+      ],
+      "modulos": [
+        "structural_elements",
+        "estructura_calculo",
+        "estructura_modelo",
+        "estructura_analisis",
+        "estructura_planos"
+      ]
+    },
+    {
+      "id": "instalaciones",
+      "nombre": "Instalaciones e ingenierías de servicio",
+      "capacidades": [
+        9
+      ],
+      "tema": "Símbolos, redes, cálculos y coordinación por sistema.",
+      "detalle": [
+        "instalaciones representa IE eléctrica, IH hidráulica AF/AC, IS drenaje/ventilación, IP pluvial, IG gas e IV voz/datos.",
+        "No todos esos sistemas tienen el mismo alcance de cálculo: representar gas o voz/datos no prueba dimensionamiento completo.",
+        "mep gestiona redes de agua fría/caliente, sanitaria y pluvial con topología, nodos y parámetros.",
+        "instalaciones_electrica contiene luminarias, demanda, servicio, conductores, protecciones y cuadro de cargas según entradas y criterios.",
+        "Las redes se relacionan con planta, pasos constructivos, estructura y cantidades; mep_publishing genera isométricos sin redimensionar por dibujar."
+      ],
+      "modulos": [
+        "instalaciones",
+        "instalaciones_electrica",
+        "mep",
+        "mep_publishing",
+        "colisiones_mep"
+      ]
+    },
+    {
+      "id": "planos",
+      "nombre": "Planos técnicos y representación",
+      "capacidades": [
+        10
+      ],
+      "tema": "Convertir resultados coordinados en documentos revisables.",
+      "detalle": [
+        "Las vistas y hojas configuradas determinan cantidad, composición y escala.",
+        "Planos arquitectónicos, estructurales, instalaciones y acabados consumen distintos datos del expediente común.",
+        "Acotación, cajetín, leyendas, cuadros y legibilidad son requisitos de representación además del cálculo de su disciplina.",
+        "La matriz de familias identifica aportaciones y datos necesarios; no es inventario de láminas ya emitidas."
+      ],
+      "modulos": [
+        "publishing",
+        "plan_view",
+        "sections",
+        "elevations",
+        "estructura_planos",
+        "instalaciones"
+      ]
+    },
+    {
+      "id": "visualizacion",
+      "nombre": "Escena, render, VR y AR",
+      "capacidades": [
+        6,
+        12,
+        13
+      ],
+      "tema": "Representaciones de una misma revisión.",
+      "detalle": [
+        "La escena recibe geometría y materiales; cámaras y trabajos identifican la vista de origen.",
+        "Render y posproducción conservan parámetros, máscaras y relación con el modelo.",
+        "Visor 3D, VR y AR son experiencias distintas y dependen de formato, dispositivo, navegador y conexión.",
+        "Las imágenes o animaciones para marketing deben identificarse si son simulación y no captura de funcionamiento."
+      ],
+      "modulos": [
+        "scene",
+        "render_jobs",
+        "visor_movil",
+        "visor_campo"
+      ]
+    },
+    {
+      "id": "costos-programa",
+      "nombre": "Costos, cantidades y programación",
+      "capacidades": [
+        14,
+        15
+      ],
+      "tema": "Del elemento al concepto, APU y actividad.",
+      "detalle": [
+        "La cuantificación consume geometría; la base de precios aporta fuente, unidad y fecha.",
+        "Una aproximación por m² ayuda en etapas tempranas; un APU detallado necesita conceptos, cantidades y precios cubiertos.",
+        "Programa de obra y simulación 4D dependen de rendimientos, cuadrillas y secuencia; el avance real necesita captura."
+      ],
+      "modulos": [
+        "cuantificacion",
+        "base_precios_cc",
+        "programa_obra",
+        "simulacion_4d"
+      ]
+    },
+    {
+      "id": "obra-operacion",
+      "nombre": "Obra, entrega y operación",
+      "capacidades": [
+        16,
+        17
+      ],
+      "tema": "Del seguimiento de campo al mantenimiento.",
+      "detalle": [
+        "El residente captura foto, avance, medición o nota con su partida y contexto.",
+        "Mediciones y notas pendientes deben confirmarse donde el contrato lo exige antes de asentarse en los libros administrativos.",
+        "Planeado contra real utiliza lo registrado, no un avance supuesto a partir de imágenes.",
+        "La operación incluye manuales y plan de mantenimiento según componentes y fuentes; no una certificación universal de desempeño."
+      ],
+      "modulos": [
+        "captura_obra",
+        "administracion_obra",
+        "obra_planeado_real",
+        "mantenimiento_7d"
+      ]
+    },
+    {
+      "id": "agentes-aprendizaje",
+      "nombre": "Jarvis, agentes y aprendizaje",
+      "capacidades": [
+        18,
+        19,
+        20
+      ],
+      "tema": "Coordinar decisiones y aprender sin duplicar autoridades.",
+      "detalle": [
+        "Los agentes proponen o leen según su rol; el Director coordina y el Juez usa evaluadores existentes.",
+        "Biblioteca, señales de preferencias, ajustes de criterio y entrenamiento de modelos tienen procesos y pruebas distintos.",
+        "El ciclo puede detectar regresiones y pedir intervención; un gancho que lee un estado no tiene por ello permiso de promover o descongelar."
+      ],
+      "modulos": [
+        "agentes/director",
+        "agentes/juez",
+        "agentes/arquitecto",
+        "agentes/estructura",
+        "director_gancho_ciclo_aprendizaje",
+        "aprendizaje_decisiones",
+        "ciclo_aprendizaje"
+      ]
+    },
+    {
+      "id": "datos-bim",
+      "nombre": "Datos, BIM e interoperabilidad",
+      "capacidades": [
+        11
+      ],
+      "tema": "Identidad y relación de la información.",
+      "detalle": [
+        "Un expediente, revisiones y huellas permiten invalidar productos afectados y conservar trazabilidad.",
+        "El catálogo local enumera dimensiones BIM; la auditoría de capacidades y la aceptación del proyecto son evidencias separadas.",
+        "Intercambiar IFC/BCF y verificar IDS exige comprobar la salida y su lectura en el receptor."
+      ],
+      "modulos": [
+        "project",
+        "ciclo_bim",
+        "auditoria_bim",
+        "ifc_export",
+        "bcf_cc"
+      ]
+    },
+    {
+      "id": "gobierno-comercial",
+      "nombre": "Gobierno, presentación y alcance comercial",
+      "capacidades": [
+        21,
+        22
+      ],
+      "tema": "Aprobaciones, marca, privacidad y producto.",
+      "detalle": [
+        "Las guías y catálogos proporcionan criterios; los contratos del código gobiernan operaciones concretas.",
+        "Una presentación o configurador ayuda a explicar el proyecto y no demuestra SaaS operativo, suscripciones ni campañas automáticas.",
+        "Una compuerta técnica no sustituye revisión profesional ni aprobación del cliente."
+      ],
+      "modulos": [
+        "check_engine",
+        "aprobaciones",
+        "marca_despacho",
+        "marca_blanca",
+        "privacidad_datos",
+        "presentacion_cliente"
+      ]
+    }
+  ],
+  "familias_planos": [
+    {
+      "id": "arquitectonico",
+      "nombre": "Plantas arquitectónicas",
+      "responsable": "diseno-percepcion",
+      "aportaciones": [
+        "encargo-sitio",
+        "interiores-muebles",
+        "planos",
+        "datos-bim"
+      ],
+      "modulos": [
+        "plan_view",
+        "publishing"
+      ],
+      "requisitos": [
+        "Revisión y nivel",
+        "Muros, espacios y vanos",
+        "Cotas y niveles",
+        "Mobiliario y despejes",
+        "Nombres y áreas",
+        "Escala y cajetín",
+        "Hallazgos y aprobación aplicable"
+      ],
+      "limite": "Representación de arquitectura; la habitabilidad y la aceptación deben revisarse sobre el caso."
+    },
+    {
+      "id": "cortes",
+      "nombre": "Cortes y fachadas",
+      "responsable": "planos",
+      "aportaciones": [
+        "diseno-percepcion",
+        "materialidad-fisica",
+        "estructuras"
+      ],
+      "modulos": [
+        "sections",
+        "elevations",
+        "publishing"
+      ],
+      "requisitos": [
+        "Línea de corte o orientación",
+        "Niveles y alturas",
+        "Espesores y huecos",
+        "Relación entre niveles",
+        "Materialidad declarada",
+        "Cotas y escala",
+        "Referencia de revisión"
+      ],
+      "limite": "No inferir dimensiones nuevas de una imagen de referencia."
+    },
+    {
+      "id": "azoteas",
+      "nombre": "Azoteas y pendientes",
+      "responsable": "planos",
+      "aportaciones": [
+        "instalaciones",
+        "estructuras",
+        "materialidad-fisica"
+      ],
+      "modulos": [
+        "publishing",
+        "instalaciones"
+      ],
+      "requisitos": [
+        "Contorno y niveles",
+        "Pendientes declaradas",
+        "Bajadas y desagües",
+        "Pretiles y huecos",
+        "Impermeabilización",
+        "Coordinación con estructura",
+        "Leyenda y escala"
+      ],
+      "limite": "Una flecha de pendiente no prueba capacidad de desalojo o detalle constructivo completo."
+    },
+    {
+      "id": "cimentacion",
+      "nombre": "Planta de cimentación",
+      "responsable": "estructuras",
+      "aportaciones": [
+        "encargo-sitio",
+        "instalaciones",
+        "planos"
+      ],
+      "modulos": [
+        "estructura_planos",
+        "estructura_calculo"
+      ],
+      "requisitos": [
+        "Suelo y supuestos",
+        "Cargas y apoyos",
+        "Dimensiones y materiales",
+        "Ejes y cotas",
+        "Cruces de instalaciones",
+        "Detalles y referencias",
+        "Memoria vigente",
+        "Revisión del especialista"
+      ],
+      "limite": "No declarar solución segura sin datos de suelo, alcance del cálculo y revisión."
+    },
+    {
+      "id": "losas",
+      "nombre": "Losas y estructura por nivel",
+      "responsable": "estructuras",
+      "aportaciones": [
+        "diseno-percepcion",
+        "instalaciones",
+        "planos"
+      ],
+      "modulos": [
+        "estructura_planos",
+        "estructura_calculo"
+      ],
+      "requisitos": [
+        "Sistema y tablero",
+        "Apoyos y claros",
+        "Cargas y materiales",
+        "Huecos y pasos",
+        "Secciones y armado",
+        "Relación entre niveles",
+        "Resultados vigentes",
+        "Revisión profesional"
+      ],
+      "limite": "Datos dibujados y elementos calculados deben distinguirse."
+    },
+    {
+      "id": "detalles-estructura",
+      "nombre": "Detalles estructurales",
+      "responsable": "estructuras",
+      "aportaciones": [
+        "materialidad-fisica",
+        "planos"
+      ],
+      "modulos": [
+        "estructura_planos",
+        "structural_elements"
+      ],
+      "requisitos": [
+        "Elemento y clave",
+        "Sección y materiales",
+        "Acero o componente",
+        "Anclajes y encuentros",
+        "Recubrimiento y condiciones",
+        "Referencia de cálculo",
+        "Escala o sin escala indicada"
+      ],
+      "limite": "Un detalle de catálogo no valida por sí solo el elemento del caso."
+    },
+    {
+      "id": "hidraulico",
+      "nombre": "Instalación hidráulica AF/AC",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "interiores-muebles",
+        "estructuras",
+        "costos-programa",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones",
+        "mep",
+        "mep_publishing"
+      ],
+      "requisitos": [
+        "Puntos de consumo",
+        "Fuente y equipos",
+        "Red AF/AC",
+        "Diámetros y materiales",
+        "Cotas y recorridos",
+        "Condiciones de suministro",
+        "Isométrico y símbolos",
+        "Cantidades y revisión"
+      ],
+      "limite": "El dibujo no sustituye las condiciones hidráulicas necesarias."
+    },
+    {
+      "id": "sanitario",
+      "nombre": "Drenaje y ventilación sanitaria",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "interiores-muebles",
+        "estructuras",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones",
+        "mep"
+      ],
+      "requisitos": [
+        "Muebles y descargas",
+        "Conectividad",
+        "Diámetros y materiales",
+        "Pendientes y cotas",
+        "Registros y ventilación",
+        "Cruces y salida",
+        "Isométrico y leyenda"
+      ],
+      "limite": "No asumir cotas de arrastre a partir de altura de símbolo."
+    },
+    {
+      "id": "pluvial",
+      "nombre": "Desalojo pluvial",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "encargo-sitio",
+        "estructuras",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones",
+        "mep"
+      ],
+      "requisitos": [
+        "Superficies aportantes",
+        "Pendientes",
+        "Bajadas y puntos de captación",
+        "Diámetros y materiales",
+        "Destino de descarga",
+        "Cruces y cotas",
+        "Fuente de cálculo"
+      ],
+      "limite": "No confundir superficie de cubierta con capacidad de la red."
+    },
+    {
+      "id": "alumbrado",
+      "nombre": "Alumbrado y controles",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "interiores-muebles",
+        "materialidad-fisica",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones_electrica",
+        "instalaciones"
+      ],
+      "requisitos": [
+        "Uso y área del local",
+        "Luminarias y potencias",
+        "Criterio de iluminación",
+        "Controles y circuitos",
+        "Cuadro de luminarias",
+        "Coordinación con plafones",
+        "Escala y símbolos"
+      ],
+      "limite": "Prototipo de luminaria y estimación de lúmenes no son una fotometría completa."
+    },
+    {
+      "id": "fuerza",
+      "nombre": "Contactos, fuerza y cuadros eléctricos",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "estructuras",
+        "costos-programa",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones_electrica",
+        "instalaciones"
+      ],
+      "requisitos": [
+        "Cargas y equipos",
+        "Servicio y tensión",
+        "Circuitos y fases",
+        "Conductores y canalizaciones",
+        "Protecciones",
+        "Caída de tensión",
+        "Cuadro de cargas y tierras",
+        "Revisión aplicable"
+      ],
+      "limite": "No declarar cumplimiento normativo universal sin cotejar datos y resultados."
+    },
+    {
+      "id": "gas",
+      "nombre": "Representación de gas",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "estructuras",
+        "interiores-muebles",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones"
+      ],
+      "requisitos": [
+        "Suministro y equipos",
+        "Trazado declarado",
+        "Material y dimensiones",
+        "Válvulas y reguladores",
+        "Ventilación y seguridad",
+        "Cruces",
+        "Leyenda y revisión"
+      ],
+      "limite": "La representación IG existe; no se acreditó aquí cálculo integral de gas."
+    },
+    {
+      "id": "datos",
+      "nombre": "Voz y datos",
+      "responsable": "instalaciones",
+      "aportaciones": [
+        "interiores-muebles",
+        "planos"
+      ],
+      "modulos": [
+        "instalaciones"
+      ],
+      "requisitos": [
+        "Puntos y equipos",
+        "Canalizaciones",
+        "Recorridos",
+        "Símbolos y claves",
+        "Relación con energía",
+        "Escala y revisión"
+      ],
+      "limite": "Representar IV no acredita diseño integral de telecomunicaciones."
+    },
+    {
+      "id": "acabados",
+      "nombre": "Acabados e interiorismo",
+      "responsable": "interiores-muebles",
+      "aportaciones": [
+        "materialidad-fisica",
+        "costos-programa",
+        "planos"
+      ],
+      "modulos": [
+        "acabados",
+        "publishing",
+        "productos_comerciales"
+      ],
+      "requisitos": [
+        "Local y superficie",
+        "Clave de material",
+        "Formato y colocación",
+        "Color y textura",
+        "Cuadros y muestras",
+        "Unidades y cantidades",
+        "Producto confirmado o pendiente"
+      ],
+      "limite": "Apariencia, producto y precio deben conservar sus fuentes distintas."
+    },
+    {
+      "id": "carpinteria",
+      "nombre": "Carpintería, cancelería y herrería",
+      "responsable": "interiores-muebles",
+      "aportaciones": [
+        "materialidad-fisica",
+        "estructuras",
+        "planos"
+      ],
+      "modulos": [
+        "publishing",
+        "productos_comerciales"
+      ],
+      "requisitos": [
+        "Elemento y clave",
+        "Dimensiones verificadas",
+        "Material y acabado",
+        "Herrajes o sistema",
+        "Encuentros y operación",
+        "Referencia a planta",
+        "Cédula y revisión"
+      ],
+      "limite": "No certificar fabricación ni vidrio resistente por una imagen o tipología."
+    },
+    {
+      "id": "exteriores",
+      "nombre": "Sitio, exteriores y paisajismo",
+      "responsable": "encargo-sitio",
+      "aportaciones": [
+        "diseno-percepcion",
+        "instalaciones",
+        "materialidad-fisica",
+        "planos"
+      ],
+      "modulos": [
+        "publishing"
+      ],
+      "requisitos": [
+        "Lindero y niveles",
+        "Accesos y recorridos",
+        "Superficies y materiales",
+        "Vegetación y amenidades",
+        "Drenaje y servicios",
+        "Relación con banqueta",
+        "Cotas y revisión"
+      ],
+      "limite": "Contacto visual no acredita transición construible ni accesibilidad resuelta."
+    }
+  ],
+  "agentes": [
+    {
+      "id": "aprendizaje",
+      "descripcion": "AG-R01 · Autoaprendizaje de los agentes: lo que el Arq. acepta o rechaza mueve el orden en que se le proponen las cosas.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/aprendizaje.py",
+      "sha256": "97de5c1acb47b02190dcc49362555f95040d5a3c87205c4ce073513dc6b29867",
+      "entradas": [
+        "huella",
+        "registrar",
+        "leer",
+        "pesos",
+        "factor",
+        "del_proyecto",
+        "filas_del_proyecto",
+        "vigente",
+        "contexto"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "arquitecto",
+      "descripcion": "AG-R01/AG-R02 · Agente Arquitecto: programa, distribución por niveles, decisiones de partido y volados.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/arquitecto.py",
+      "sha256": "d38d5204f59a2525f695ae5f0aae4230fbf5d3754abc68349b294eaed4a223aa",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "derivacion",
+      "descripcion": "AG-R02 · Derivación de trabajos: cada función de CC Arquitectura tiene UN jefe dueño.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/derivacion.py",
+      "sha256": "0c54cc8a5e21e323d6cee1ff80a7528ed2aeef4c608a12a5149dcd068f86f629",
+      "entradas": [
+        "apartado",
+        "apartados",
+        "dueno_criterio",
+        "jefes",
+        "pasos_diagnostico",
+        "inventario",
+        "cobertura",
+        "dueno",
+        "derivar"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "director",
+      "descripcion": "AG-R01/AG-R02 · Director: dirige el funcionamiento interno de CC Arquitectura con sus jefes de área.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/director.py",
+      "sha256": "713b529303ffe0d86346e0b9a86d6b0433dd07a5306ee4ffd0c6236f8a5dfbf0",
+      "entradas": [
+        "disciplinas",
+        "disciplina_de",
+        "organigrama",
+        "omitidos",
+        "evidencia_de_pasos",
+        "id_vigente",
+        "ganchos",
+        "turno",
+        "hallazgos_visibles",
+        "guardar_informe",
+        "estado",
+        "decidir",
+        "autorizar_pasos",
+        "texto"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "entrega",
+      "descripcion": "AG-R02 · Agente de Entrega (etapa 7, «Presupuesto y entrega»): control de calidad, carátula, licencia, IFC y carpeta del\ncliente.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/entrega.py",
+      "sha256": "effef435b7d749cf0c3ff428dd2fbe5be47d8f65e0ec5bf261a8be14cce8b30e",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "estructura",
+      "descripcion": "AG-R02 · Agente de Estructura (etapa 4): sistema constructivo, cimentación, columnas, trabes, losas y memoria de cálculo.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/estructura.py",
+      "sha256": "8d590a8e497a3a0331abaab4c7380e0fe38799f5ee4dde60623e6ecb9036373c",
+      "entradas": [
+        "compuertas",
+        "cochera",
+        "apoyos_nuevos",
+        "preguntas_apoyo",
+        "criterios_por_confirmar"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "evacuacion",
+      "descripcion": "AG-R01 · Ruta de evacuación del juez de restricciones: distancia de recorrido de cada local hasta una salida, con Dijkstra.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/evacuacion.py",
+      "sha256": "7d780d90b1df61e97c3ba5667d0bbe95bdb9ac4df453deabce149c6f9f40badd",
+      "entradas": [
+        "dijkstra",
+        "recorridos",
+        "grafo",
+        "limite_normativo",
+        "revisar"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "fachadas",
+      "descripcion": "AG-R02 · Agente de Fachadas y materiales (etapa 3, «Planos»): envolvente, volumetría, celosías, pérgolas y paleta.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/fachadas.py",
+      "sha256": "baa25e913aa4d3275efb318bda8666798d4bf07e5db1a65972977e1d398a810e",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "gemelo_obra",
+      "descripcion": "AG-R01 · Gemelo digital de obra: SOLO el esqueleto de datos y el punto de enlace (hoja de ruta, punto 4; P2).",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/gemelo_obra.py",
+      "sha256": "2e300c6d27431a2e369f74c2e225588871205b43f27dbc8a9001873abdaa9697",
+      "entradas": [
+        "estructura",
+        "registrar_avance",
+        "estado",
+        "comparar"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "instalaciones",
+      "descripcion": "AG-R02 · Agente de Instalaciones (etapa 5): hidráulica, sanitaria, pluvial, eléctrica, gas y aire acondicionado.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/instalaciones.py",
+      "sha256": "1858be71212589e23a2336fb74d22f1ffcf251cb76fbcd2b2ab40f59230b1db1",
+      "entradas": [
+        "colisiones"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "interiores",
+      "descripcion": "AG-R01/AG-R02 · Agente de Interiores (etapas 2 y 6): amueblado, acomodo, iluminación natural de los locales y paquete de interiorismo.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/interiores.py",
+      "sha256": "bc95e6b760a3b4f8f897845b98ba021efd06dff418eb406553353696c98c3c76",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "juez",
+      "descripcion": "AG-R01 · Juez de restricciones («filtro de realidad»): una sola sentencia sobre la alternativa vigente, armada con los\nevaluadores que ya existen más los dos que faltaban (evacuación y luz natural).",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/juez.py",
+      "sha256": "1b868a25736d0b337f4fc57cb6d120e810a4f4ebdae134538901b734d51c7f92",
+      "entradas": [
+        "juzgar",
+        "tumbos",
+        "generador_de",
+        "publicar",
+        "hallazgos",
+        "etapas_juez",
+        "sentidos_de",
+        "de_etapa",
+        "de_sentencia"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "luz_natural",
+      "descripcion": "AG-R01 · Luz natural del juez de restricciones: lo que faltaba encima de lo que ya se revisa.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/luz_natural.py",
+      "sha256": "b9131191927272b856efca816186af081dc6cb00581116d6b5f57a9357ae2f22",
+      "entradas": [
+        "perfil_ventana",
+        "horas_sol",
+        "fld",
+        "revisar"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "memoria",
+      "descripcion": "AG-R02 · Agente de Memoria y revisión (transversal): criterios del despacho por confirmar, decisiones aprendidas,\nrevisiones, respaldos, versión y conexiones.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/memoria.py",
+      "sha256": "6c2ed101a66fe73fcf892edf2b56db8b31b3e946de6f59a3ed83478dd012df02",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "modelo",
+      "descripcion": "AG-R02 · Agente del Modelo arquitectónico (etapa 2, «Distribución»): muros, vanos, locales, escaleras, rampas y volados\ncoherentes en el expediente.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/modelo.py",
+      "sha256": "00a2eab0b2b728c8696ee57527fe890d85cba80604a4a47a9cddcf810221f8d1",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "normativa",
+      "descripcion": "AG-R01/AG-R02 · Agente de Normativa (transversal; etapas 2 y 3): consume la normativa que ya existe; no la duplica.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/normativa.py",
+      "sha256": "4a2aa600dab6714a5e0d88bf1af9751da5b67f22a1e9ce9107859b12c2f17315",
+      "entradas": [
+        "jurisdiccion",
+        "revisar"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "paisajismo",
+      "descripcion": "AG-R02 · Agente de Paisajismo (etapa 2): jardín, arbolado existente, riego y adopción del diseño de jardín.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/paisajismo.py",
+      "sha256": "91dd35893a8792afa1c52beedd4b67bc59908f838ca1c2cb1344d554abbd9276",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "percepcion_turno",
+      "descripcion": "UNL-R02 · La percepción «juez» dentro del turno del Director: cuándo se pide y quién la ve.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/percepcion_turno.py",
+      "sha256": "7aa1369187d63051dfefbaae7ef00a18f333765e5a3116bf505ebdf23eafc2df",
+      "entradas": [
+        "modo",
+        "percepcion_completa",
+        "de_fondo",
+        "temprana",
+        "si_lista"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "planos",
+      "descripcion": "AG-R02 · Agente de Planos y representación (etapa 3, «Planos»): cortes, vistas, láminas, cotas y exportación DWG.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/planos.py",
+      "sha256": "71e0c86825436148311a66225e7e1585babc5c9beecd934f1907ec755be71d99",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "presentacion",
+      "descripcion": "PR-R01 · Agente de Presentación para cliente (etapa 7, especialista de «Presupuesto y entrega» junto a presupuesto).",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/presentacion.py",
+      "sha256": "672f908762e6ec5af528cd9a4f21c43fe1c527864d027c9ce0d9129cdc035ad7",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "presupuesto",
+      "descripcion": "AG-R02 · Agente de Cantidades y presupuesto (etapa 7): cantidades, precios del despacho, costo de cambios y avance de obra.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/presupuesto.py",
+      "sha256": "d3e5ea15964a78ec43a109ac67e9d34bc87816e9d66d7eacb868660bab9f2012",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "puerta_columna",
+      "descripcion": "PC-R01 · Puerta contra columna: el Modelo negocia el vano cuando el barrido de una puerta invade una columna.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/puerta_columna.py",
+      "sha256": "56417c888e63b9e7e5e6c307b4f323e4990af3aafe29c7e186f64cec3227fcd8",
+      "entradas": [
+        "choques",
+        "resolver",
+        "correcciones",
+        "con_columna"
+      ],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "sitio",
+      "descripcion": "AG-R02 · Agente de Sitio (etapa 1, «Terreno y programa»): lindero, frente a calle, desnivel, niveles y ubicación.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/sitio.py",
+      "sha256": "6621ba45c2cb24f4194eab59d8f1002043e825e6263d547d52423636a061789f",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    },
+    {
+      "id": "visualizacion",
+      "descripcion": "AG-R01/AG-R02 · Agente de Visualización (etapa 6, «Render y 3D»): escena, materiales, cámaras, render y postproducción.",
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/visualizacion.py",
+      "sha256": "7e66ec84e197abe6d89ef2a48c052034008cb95a391f64cd786ad7df587db0c1",
+      "entradas": [],
+      "estado": "Definición presente; no se ejecutó ni validó activación por revisar este archivo."
+    }
+  ],
+  "fuentes": {
+    "acabados": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/acabados.py",
+      "sha256": "b819b57e9135a4d29ce3063a10d43d50eaa26f058fa36909987f6e2c29510313",
+      "entradas": [
+        {
+          "nombre": "filas",
+          "linea": 41
+        },
+        {
+          "nombre": "tabla",
+          "linea": 68
+        },
+        {
+          "nombre": "leyenda",
+          "linea": 91
+        },
+        {
+          "nombre": "secciones_leyenda",
+          "linea": 110
+        },
+        {
+          "nombre": "indice",
+          "linea": 115
+        },
+        {
+          "nombre": "id_material",
+          "linea": 125
+        },
+        {
+          "nombre": "partes_piso",
+          "linea": 130
+        },
+        {
+          "nombre": "criterio_revestimientos",
+          "linea": 315
+        },
+        {
+          "nombre": "muros_con_acabado_explicito",
+          "linea": 322
+        },
+        {
+          "nombre": "partes_zoclo_y_azulejo",
+          "linea": 352
+        },
+        {
+          "nombre": "materiales_medicion",
+          "linea": 449
+        },
+        {
+          "nombre": "es_zoclo",
+          "linea": 456
+        },
+        {
+          "nombre": "largo_zoclo",
+          "linea": 521
+        },
+        {
+          "nombre": "filas_de",
+          "linea": 538
+        },
+        {
+          "nombre": "plafon_interiorismo",
+          "linea": 548
+        },
+        {
+          "nombre": "contenidos_de",
+          "linea": 562
+        },
+        {
+          "nombre": "capas_ficha",
+          "linea": 575
+        },
+        {
+          "nombre": "revisar_humedad",
+          "linea": 589
+        },
+        {
+          "nombre": "muros_textura",
+          "linea": 611
+        }
+      ]
+    },
+    "administracion_obra": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/administracion_obra.py",
+      "sha256": "b6b5877e94520d6affea456745c1cace256897ff0f236ac0e3608a02c619f621",
+      "entradas": [
+        {
+          "nombre": "config",
+          "linea": 42
+        },
+        {
+          "nombre": "intencion",
+          "linea": 66
+        },
+        {
+          "nombre": "asentada",
+          "linea": 72
+        },
+        {
+          "nombre": "verificar",
+          "linea": 109
+        },
+        {
+          "nombre": "resolver_clave",
+          "linea": 148
+        },
+        {
+          "nombre": "ajustar",
+          "linea": 160
+        },
+        {
+          "nombre": "generador",
+          "linea": 201
+        },
+        {
+          "nombre": "anular_generador",
+          "linea": 239
+        },
+        {
+          "nombre": "generadores",
+          "linea": 252
+        },
+        {
+          "nombre": "medido",
+          "linea": 261
+        },
+        {
+          "nombre": "avance_combinado",
+          "linea": 275
+        },
+        {
+          "nombre": "avance_por_nivel",
+          "linea": 299
+        },
+        {
+          "nombre": "orden_cambio",
+          "linea": 376
+        },
+        {
+          "nombre": "resolver_orden",
+          "linea": 407
+        },
+        {
+          "nombre": "ordenes",
+          "linea": 425
+        },
+        {
+          "nombre": "proponer_ordenes",
+          "linea": 442
+        },
+        {
+          "nombre": "destajistas",
+          "linea": 455
+        },
+        {
+          "nombre": "alta_destajista",
+          "linea": 460
+        },
+        {
+          "nombre": "tarifa_destajo",
+          "linea": 482
+        },
+        {
+          "nombre": "rayas",
+          "linea": 501
+        },
+        {
+          "nombre": "saldo_destajista",
+          "linea": 506
+        },
+        {
+          "nombre": "prestamo_destajista",
+          "linea": 528
+        },
+        {
+          "nombre": "recuperar_raya",
+          "linea": 546
+        },
+        {
+          "nombre": "raya",
+          "linea": 565
+        },
+        {
+          "nombre": "liberar_retencion",
+          "linea": 686
+        },
+        {
+          "nombre": "notas",
+          "linea": 712
+        },
+        {
+          "nombre": "nota",
+          "linea": 717
+        },
+        {
+          "nombre": "estado_cuenta",
+          "linea": 782
+        },
+        {
+          "nombre": "finiquito",
+          "linea": 845
+        },
+        {
+          "nombre": "alertas",
+          "linea": 889
+        },
+        {
+          "nombre": "pdf_bitacora",
+          "linea": 1044
+        }
+      ]
+    },
+    "agentes/arquitecto": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/arquitecto.py",
+      "sha256": "d38d5204f59a2525f695ae5f0aae4230fbf5d3754abc68349b294eaed4a223aa",
+      "entradas": [
+        {
+          "nombre": "Arquitecto",
+          "linea": 29
+        }
+      ]
+    },
+    "agentes/director": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/director.py",
+      "sha256": "713b529303ffe0d86346e0b9a86d6b0433dd07a5306ee4ffd0c6236f8a5dfbf0",
+      "entradas": [
+        {
+          "nombre": "disciplinas",
+          "linea": 118
+        },
+        {
+          "nombre": "disciplina_de",
+          "linea": 130
+        },
+        {
+          "nombre": "organigrama",
+          "linea": 144
+        },
+        {
+          "nombre": "omitidos",
+          "linea": 195
+        },
+        {
+          "nombre": "evidencia_de_pasos",
+          "linea": 207
+        },
+        {
+          "nombre": "id_vigente",
+          "linea": 236
+        },
+        {
+          "nombre": "ganchos",
+          "linea": 434
+        },
+        {
+          "nombre": "turno",
+          "linea": 715
+        },
+        {
+          "nombre": "hallazgos_visibles",
+          "linea": 904
+        },
+        {
+          "nombre": "guardar_informe",
+          "linea": 916
+        },
+        {
+          "nombre": "estado",
+          "linea": 930
+        },
+        {
+          "nombre": "decidir",
+          "linea": 937
+        },
+        {
+          "nombre": "autorizar_pasos",
+          "linea": 975
+        },
+        {
+          "nombre": "texto",
+          "linea": 1016
+        }
+      ]
+    },
+    "agentes/estructura": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/estructura.py",
+      "sha256": "8d590a8e497a3a0331abaab4c7380e0fe38799f5ee4dde60623e6ecb9036373c",
+      "entradas": [
+        {
+          "nombre": "compuertas",
+          "linea": 15
+        },
+        {
+          "nombre": "cochera",
+          "linea": 27
+        },
+        {
+          "nombre": "apoyos_nuevos",
+          "linea": 44
+        },
+        {
+          "nombre": "preguntas_apoyo",
+          "linea": 53
+        },
+        {
+          "nombre": "criterios_por_confirmar",
+          "linea": 70
+        },
+        {
+          "nombre": "Estructura",
+          "linea": 74
+        }
+      ]
+    },
+    "agentes/juez": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/juez.py",
+      "sha256": "1b868a25736d0b337f4fc57cb6d120e810a4f4ebdae134538901b734d51c7f92",
+      "entradas": [
+        {
+          "nombre": "juzgar",
+          "linea": 259
+        },
+        {
+          "nombre": "tumbos",
+          "linea": 284
+        },
+        {
+          "nombre": "generador_de",
+          "linea": 292
+        },
+        {
+          "nombre": "publicar",
+          "linea": 298
+        },
+        {
+          "nombre": "hallazgos",
+          "linea": 317
+        },
+        {
+          "nombre": "etapas_juez",
+          "linea": 333
+        },
+        {
+          "nombre": "sentidos_de",
+          "linea": 339
+        },
+        {
+          "nombre": "de_etapa",
+          "linea": 350
+        },
+        {
+          "nombre": "de_sentencia",
+          "linea": 367
+        }
+      ]
+    },
+    "aprendizaje_decisiones": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/aprendizaje_decisiones.py",
+      "sha256": "4b0975ba4a5c3bd9a92c16f6fbf409b4916eb42bf92125faf4e71c18b327f299",
+      "entradas": [
+        {
+          "nombre": "inferir_contexto_aprendizaje",
+          "linea": 20
+        },
+        {
+          "nombre": "proyectar",
+          "linea": 37
+        },
+        {
+          "nombre": "proyectar_con_embrague",
+          "linea": 99
+        }
+      ]
+    },
+    "aprobaciones": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/aprobaciones.py",
+      "sha256": "fee9c46f9486862c8956ad7dffff7200d81c4a5ecbf63be86364e5dc03932e6c",
+      "entradas": [
+        {
+          "nombre": "afirma",
+          "linea": 36
+        },
+        {
+          "nombre": "afirmativo",
+          "linea": 47
+        },
+        {
+          "nombre": "SinRendersSi",
+          "linea": 57
+        },
+        {
+          "nombre": "claves",
+          "linea": 61
+        },
+        {
+          "nombre": "registrar_proyecto",
+          "linea": 76
+        },
+        {
+          "nombre": "registrar",
+          "linea": 89
+        },
+        {
+          "nombre": "valido",
+          "linea": 111
+        },
+        {
+          "nombre": "revocar",
+          "linea": 125
+        },
+        {
+          "nombre": "vigente",
+          "linea": 130
+        },
+        {
+          "nombre": "candado_abierto",
+          "linea": 158
+        },
+        {
+          "nombre": "final_automatico",
+          "linea": 177
+        },
+        {
+          "nombre": "configurar_final_automatico",
+          "linea": 194
+        },
+        {
+          "nombre": "abrir_candado",
+          "linea": 205
+        },
+        {
+          "nombre": "sembrar_candado",
+          "linea": 224
+        },
+        {
+          "nombre": "sembrar_al_arrancar",
+          "linea": 234
+        },
+        {
+          "nombre": "cerrar_candado",
+          "linea": 254
+        },
+        {
+          "nombre": "exigir",
+          "linea": 261
+        }
+      ]
+    },
+    "asignar_muebles": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/asignar_muebles.py",
+      "sha256": "a75943f4fa13ffba1ac9f2ae47e82664b6460f6c6f3465a3ddc253e0fbce8493",
+      "entradas": [
+        {
+          "nombre": "AsignarError",
+          "linea": 100
+        },
+        {
+          "nombre": "activo",
+          "linea": 104
+        },
+        {
+          "nombre": "huella_biblioteca",
+          "linea": 115
+        },
+        {
+          "nombre": "caja_glb",
+          "linea": 184
+        },
+        {
+          "nombre": "archivo",
+          "linea": 251
+        },
+        {
+          "nombre": "leer_gltf",
+          "linea": 284
+        },
+        {
+          "nombre": "ejes",
+          "linea": 302
+        },
+        {
+          "nombre": "caja_cc",
+          "linea": 309
+        },
+        {
+          "nombre": "tolerancia",
+          "linea": 327
+        },
+        {
+          "nombre": "ajuste",
+          "linea": 333
+        },
+        {
+          "nombre": "matriz",
+          "linea": 366
+        },
+        {
+          "nombre": "contexto",
+          "linea": 382
+        },
+        {
+          "nombre": "motivo_fuera",
+          "linea": 422
+        },
+        {
+          "nombre": "admite",
+          "linea": 447
+        },
+        {
+          "nombre": "candidatos",
+          "linea": 480
+        },
+        {
+          "nombre": "asignar",
+          "linea": 559
+        },
+        {
+          "nombre": "rol_material",
+          "linea": 682
+        },
+        {
+          "nombre": "material_cc",
+          "linea": 693
+        },
+        {
+          "nombre": "uv_metros",
+          "linea": 705
+        },
+        {
+          "nombre": "materiales_cc",
+          "linea": 736
+        },
+        {
+          "nombre": "tope_web",
+          "linea": 770
+        },
+        {
+          "nombre": "presupuesto_web",
+          "linea": 781
+        },
+        {
+          "nombre": "ruta",
+          "linea": 832
+        }
+      ]
+    },
+    "auditoria_bim": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/auditoria_bim.py",
+      "sha256": "0fca4c41b9ed8ded9b80db614f5667a704853b8cbcfe999848a6d310aef3ba3a",
+      "entradas": [
+        {
+          "nombre": "catalogo",
+          "linea": 38
+        },
+        {
+          "nombre": "comprobar",
+          "linea": 56
+        },
+        {
+          "nombre": "llamada",
+          "linea": 146
+        },
+        {
+          "nombre": "dimension",
+          "linea": 203
+        },
+        {
+          "nombre": "auditar",
+          "linea": 225
+        },
+        {
+          "nombre": "a_markdown",
+          "linea": 251
+        }
+      ]
+    },
+    "base_precios_cc": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/base_precios_cc.py",
+      "sha256": "a3b830544ac6f6374d05985ec20b25c0e52374ee61bf47802de5c73629eedbfe",
+      "entradas": [
+        {
+          "nombre": "BaseError",
+          "linea": 71
+        },
+        {
+          "nombre": "estructura",
+          "linea": 116
+        },
+        {
+          "nombre": "config_base",
+          "linea": 120
+        },
+        {
+          "nombre": "indices",
+          "linea": 124
+        },
+        {
+          "nombre": "mes",
+          "linea": 128
+        },
+        {
+          "nombre": "factor_inflacion",
+          "linea": 133
+        },
+        {
+          "nombre": "origen_por_omision",
+          "linea": 148
+        },
+        {
+          "nombre": "desgloses_por_omision",
+          "linea": 159
+        },
+        {
+          "nombre": "ruta_base",
+          "linea": 167
+        },
+        {
+          "nombre": "partida_de",
+          "linea": 185
+        },
+        {
+          "nombre": "descripcion_cliente",
+          "linea": 296
+        },
+        {
+          "nombre": "compilar",
+          "linea": 319
+        },
+        {
+          "nombre": "Base",
+          "linea": 485
+        },
+        {
+          "nombre": "abrir",
+          "linea": 805
+        },
+        {
+          "nombre": "con_base",
+          "linea": 829
+        },
+        {
+          "nombre": "registrar_precios_de_tabla",
+          "linea": 842
+        }
+      ]
+    },
+    "bcf_cc": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/bcf_cc.py",
+      "sha256": "e6e33c16c318a01c1136da3c3e04a664efeb22b523c6f80e58f8ec2f103367e5",
+      "entradas": [
+        {
+          "nombre": "guid_ifc",
+          "linea": 91
+        },
+        {
+          "nombre": "topicos",
+          "linea": 101
+        },
+        {
+          "nombre": "escribir",
+          "linea": 200
+        },
+        {
+          "nombre": "ifc_reciente",
+          "linea": 246
+        },
+        {
+          "nombre": "exportar",
+          "linea": 252
+        },
+        {
+          "nombre": "leer",
+          "linea": 365
+        },
+        {
+          "nombre": "seguimiento",
+          "linea": 419
+        },
+        {
+          "nombre": "lamina_de_nombre",
+          "linea": 512
+        },
+        {
+          "nombre": "observaciones_pdf",
+          "linea": 518
+        },
+        {
+          "nombre": "importar_pdf",
+          "linea": 608
+        },
+        {
+          "nombre": "topicos_pdf",
+          "linea": 635
+        },
+        {
+          "nombre": "respuestas",
+          "linea": 658
+        },
+        {
+          "nombre": "aplicar_devuelto",
+          "linea": 677
+        },
+        {
+          "nombre": "deshacer_aplicacion",
+          "linea": 735
+        }
+      ]
+    },
+    "captura_obra": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/captura_obra.py",
+      "sha256": "910a831fcd79c744d2b827f08194742a3e09bfcfa3fa5abfcda3633a55ce7974",
+      "entradas": [
+        {
+          "nombre": "CapturaError",
+          "linea": 38
+        },
+        {
+          "nombre": "carpeta",
+          "linea": 42
+        },
+        {
+          "nombre": "tipo_imagen",
+          "linea": 65
+        },
+        {
+          "nombre": "guardar_foto",
+          "linea": 76
+        },
+        {
+          "nombre": "fotos_de_campo",
+          "linea": 93
+        },
+        {
+          "nombre": "por_confirmar",
+          "linea": 107
+        },
+        {
+          "nombre": "registrar",
+          "linea": 160
+        },
+        {
+          "nombre": "bandeja",
+          "linea": 208
+        },
+        {
+          "nombre": "pendiente",
+          "linea": 219
+        },
+        {
+          "nombre": "evidencia",
+          "linea": 224
+        },
+        {
+          "nombre": "anotar_resolucion",
+          "linea": 231
+        },
+        {
+          "nombre": "conceptos",
+          "linea": 249
+        },
+        {
+          "nombre": "por_elemento",
+          "linea": 259
+        },
+        {
+          "nombre": "rendimientos_de_obra",
+          "linea": 269
+        },
+        {
+          "nombre": "semana",
+          "linea": 281
+        },
+        {
+          "nombre": "catalogo",
+          "linea": 301
+        },
+        {
+          "nombre": "estado",
+          "linea": 329
+        }
+      ]
+    },
+    "check_engine": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/check_engine.py",
+      "sha256": "48d24c49e22761d00cfcefcc802b68ad1341704e8e9165fbd1898fbb97b01306",
+      "entradas": [
+        {
+          "nombre": "AuditBlocked",
+          "linea": 20
+        },
+        {
+          "nombre": "execute_design_audit",
+          "linea": 64
+        },
+        {
+          "nombre": "compuertas",
+          "linea": 428
+        },
+        {
+          "nombre": "aviso_pendientes",
+          "linea": 438
+        },
+        {
+          "nombre": "compuerta",
+          "linea": 471
+        },
+        {
+          "nombre": "estado_entrega",
+          "linea": 495
+        },
+        {
+          "nombre": "sello_entrega",
+          "linea": 530
+        },
+        {
+          "nombre": "compuerta_cotas",
+          "linea": 538
+        },
+        {
+          "nombre": "sellar_borrador",
+          "linea": 551
+        },
+        {
+          "nombre": "revisar_entregable",
+          "linea": 569
+        },
+        {
+          "nombre": "compuertas_estructura",
+          "linea": 621
+        },
+        {
+          "nombre": "ensure_ready",
+          "linea": 894
+        },
+        {
+          "nombre": "revisores_ley",
+          "linea": 924
+        }
+      ]
+    },
+    "ciclo_aprendizaje": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/ciclo_aprendizaje.py",
+      "sha256": "a42e6b8d75b1f0cc1cec373298faa183499d2ccec27237e7067db44f5dba01e1",
+      "entradas": [
+        {
+          "nombre": "reglas",
+          "linea": 54
+        },
+        {
+          "nombre": "conectar",
+          "linea": 64
+        },
+        {
+          "nombre": "apagado",
+          "linea": 80
+        },
+        {
+          "nombre": "carpeta",
+          "linea": 93
+        },
+        {
+          "nombre": "observar",
+          "linea": 241
+        },
+        {
+          "nombre": "evaluar",
+          "linea": 271
+        },
+        {
+          "nombre": "estado_trinquete",
+          "linea": 312
+        },
+        {
+          "nombre": "descongelar",
+          "linea": 316
+        },
+        {
+          "nombre": "ciclo",
+          "linea": 362
+        },
+        {
+          "nombre": "si_toca",
+          "linea": 452
+        },
+        {
+          "nombre": "arrancar_en_segundo_plano",
+          "linea": 485
+        },
+        {
+          "nombre": "examen_si_toca",
+          "linea": 494
+        },
+        {
+          "nombre": "entrenar",
+          "linea": 511
+        },
+        {
+          "nombre": "noche",
+          "linea": 579
+        },
+        {
+          "nombre": "estado",
+          "linea": 584
+        },
+        {
+          "nombre": "main",
+          "linea": 592
+        }
+      ]
+    },
+    "ciclo_bim": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/ciclo_bim.py",
+      "sha256": "d62b5f83909eb4ab1beb20f5a330d73fe2c6e95f48523df7d237070f71ab1399",
+      "entradas": [
+        {
+          "nombre": "CicloBimError",
+          "linea": 69
+        },
+        {
+          "nombre": "huellas",
+          "linea": 119
+        },
+        {
+          "nombre": "aguas_abajo",
+          "linea": 127
+        },
+        {
+          "nombre": "libro",
+          "linea": 142
+        },
+        {
+          "nombre": "activo",
+          "linea": 157
+        },
+        {
+          "nombre": "estado",
+          "linea": 161
+        },
+        {
+          "nombre": "vencidas",
+          "linea": 169
+        },
+        {
+          "nombre": "cambiar",
+          "linea": 188
+        },
+        {
+          "nombre": "revisar",
+          "linea": 215
+        },
+        {
+          "nombre": "siguiente",
+          "linea": 234
+        },
+        {
+          "nombre": "main",
+          "linea": 241
+        }
+      ]
+    },
+    "colisiones_mep": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/colisiones_mep.py",
+      "sha256": "ee083857a3af4dc80f05b95e4ab5b2283ffc4ef6fa2db654c4b2220fd4bc7741",
+      "entradas": [
+        {
+          "nombre": "parametros",
+          "linea": 64
+        },
+        {
+          "nombre": "diametro_m",
+          "linea": 90
+        },
+        {
+          "nombre": "npt_por_nivel",
+          "linea": 159
+        },
+        {
+          "nombre": "tramos",
+          "linea": 293
+        },
+        {
+          "nombre": "clasificar",
+          "linea": 436
+        },
+        {
+          "nombre": "analizar",
+          "linea": 507
+        },
+        {
+          "nombre": "profundidad",
+          "linea": 560
+        },
+        {
+          "nombre": "espesor_entrepiso",
+          "linea": 597
+        },
+        {
+          "nombre": "corregir",
+          "linea": 639
+        },
+        {
+          "nombre": "texto",
+          "linea": 676
+        }
+      ]
+    },
+    "cuantificacion": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/cuantificacion.py",
+      "sha256": "f0538364f088e50bb2d85beb552799e07f0a3b1fc9132d115244e623c56de6f7",
+      "entradas": [
+        {
+          "nombre": "cargar_conceptos",
+          "linea": 67
+        },
+        {
+          "nombre": "clave_variante",
+          "linea": 100
+        },
+        {
+          "nombre": "faltantes",
+          "linea": 758
+        },
+        {
+          "nombre": "contexto_fases_medicion",
+          "linea": 799
+        },
+        {
+          "nombre": "refrescar_contexto_fases",
+          "linea": 859
+        },
+        {
+          "nombre": "calcular",
+          "linea": 886
+        },
+        {
+          "nombre": "aplicar_correcciones",
+          "linea": 1052
+        },
+        {
+          "nombre": "a_csv",
+          "linea": 1108
+        },
+        {
+          "nombre": "a_csv_pendientes",
+          "linea": 1118
+        },
+        {
+          "nombre": "a_xlsx",
+          "linea": 1151
+        },
+        {
+          "nombre": "carpeta",
+          "linea": 1206
+        },
+        {
+          "nombre": "generar",
+          "linea": 1210
+        },
+        {
+          "nombre": "comparar",
+          "linea": 1247
+        },
+        {
+          "nombre": "corregir",
+          "linea": 1264
+        },
+        {
+          "nombre": "medir_acabados",
+          "linea": 1279
+        },
+        {
+          "nombre": "cimbra",
+          "linea": 1424
+        }
+      ]
+    },
+    "director_gancho_ciclo_aprendizaje": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/director_gancho_ciclo_aprendizaje.py",
+      "sha256": "33fd165eee4b313de278e155cba696a564bd71eb3d207c0351b7da31ef0e4294",
+      "entradas": [
+        {
+          "nombre": "examinar",
+          "linea": 25
+        },
+        {
+          "nombre": "gancho_director",
+          "linea": 86
+        }
+      ]
+    },
+    "elevations": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/elevations.py",
+      "sha256": "e5423ba5bbdbaced21dac45ec318f534b8d2e8212ca838ff883decd0a63709f0",
+      "entradas": [
+        {
+          "nombre": "propose_elevations",
+          "linea": 87
+        },
+        {
+          "nombre": "elevation_title",
+          "linea": 135
+        },
+        {
+          "nombre": "build_elevation_model",
+          "linea": 145
+        },
+        {
+          "nombre": "render_elevation",
+          "linea": 536
+        },
+        {
+          "nombre": "validate_elevations",
+          "linea": 610
+        },
+        {
+          "nombre": "elevation_view",
+          "linea": 634
+        },
+        {
+          "nombre": "elevation_pages",
+          "linea": 642
+        }
+      ]
+    },
+    "estructura_analisis": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/estructura_analisis.py",
+      "sha256": "b00d58668589239963495b90f35770fe2e1243f802afc49217f55457e1a6ad0a",
+      "entradas": [
+        {
+          "nombre": "python_opensees",
+          "linea": 28
+        },
+        {
+          "nombre": "disponible",
+          "linea": 35
+        },
+        {
+          "nombre": "correr",
+          "linea": 39
+        },
+        {
+          "nombre": "faltantes",
+          "linea": 95
+        },
+        {
+          "nombre": "fuerzas_torsion_trabe",
+          "linea": 117
+        },
+        {
+          "nombre": "umbral_torsion_kgm",
+          "linea": 160
+        },
+        {
+          "nombre": "adoptar_torsion_opensees",
+          "linea": 187
+        },
+        {
+          "nombre": "analizar",
+          "linea": 380
+        },
+        {
+          "nombre": "distorsiones",
+          "linea": 599
+        },
+        {
+          "nombre": "exportar",
+          "linea": 684
+        },
+        {
+          "nombre": "integrar",
+          "linea": 719
+        }
+      ]
+    },
+    "estructura_calculo": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/estructura_calculo.py",
+      "sha256": "7f6a9540c49a292473d4c95d79dc30f46128c2261bc277acc370a9f0c84bd4e2",
+      "entradas": [
+        {
+          "nombre": "coef",
+          "linea": 95
+        },
+        {
+          "nombre": "as_flexion",
+          "linea": 104
+        },
+        {
+          "nombre": "separacion",
+          "linea": 114
+        },
+        {
+          "nombre": "varillas",
+          "linea": 122
+        },
+        {
+          "nombre": "acero_alcanza",
+          "linea": 137
+        },
+        {
+          "nombre": "agregado_max_mm",
+          "linea": 151
+        },
+        {
+          "nombre": "sep_libre_cm",
+          "linea": 155
+        },
+        {
+          "nombre": "cabe_lecho",
+          "linea": 160
+        },
+        {
+          "nombre": "varillas_en_lecho",
+          "linea": 167
+        },
+        {
+          "nombre": "max_en_lecho",
+          "linea": 185
+        },
+        {
+          "nombre": "desglose_redondeado",
+          "linea": 222
+        },
+        {
+          "nombre": "tipo_muro",
+          "linea": 238
+        },
+        {
+          "nombre": "n_niveles_ley_activo",
+          "linea": 264
+        },
+        {
+          "nombre": "metodo_por_ley",
+          "linea": 269
+        },
+        {
+          "nombre": "sistema_por_ley",
+          "linea": 289
+        },
+        {
+          "nombre": "alto_dala",
+          "linea": 307
+        },
+        {
+          "nombre": "esbeltez_muro",
+          "linea": 317
+        },
+        {
+          "nombre": "dalas_intermedias_activo",
+          "linea": 348
+        },
+        {
+          "nombre": "esbeltez_con_dalas",
+          "linea": 354
+        },
+        {
+          "nombre": "solo_casa_activo",
+          "linea": 386
+        },
+        {
+          "nombre": "muros_envolvente_terreno",
+          "linea": 392
+        },
+        {
+          "nombre": "registro_envolvente",
+          "linea": 426
+        },
+        {
+          "nombre": "muro_de",
+          "linea": 448
+        },
+        {
+          "nombre": "girar_punto",
+          "linea": 505
+        },
+        {
+          "nombre": "girar_geom",
+          "linea": 513
+        },
+        {
+          "nombre": "esquinas_tablero",
+          "linea": 521
+        },
+        {
+          "nombre": "poligono_tablero",
+          "linea": 528
+        },
+        {
+          "nombre": "bordes_tablero",
+          "linea": 535
+        },
+        {
+          "nombre": "bordes_reales",
+          "linea": 556
+        },
+        {
+          "nombre": "angulos_reticula",
+          "linea": 586
+        },
+        {
+          "nombre": "giro_local",
+          "linea": 601
+        },
+        {
+          "nombre": "cargas_losa",
+          "linea": 621
+        },
+        {
+          "nombre": "viva_destino_activo",
+          "linea": 654
+        },
+        {
+          "nombre": "bayonetas_activo",
+          "linea": 658
+        },
+        {
+          "nombre": "tributaria_forma_activo",
+          "linea": 662
+        },
+        {
+          "nombre": "edificio_no_habitacional",
+          "linea": 666
+        },
+        {
+          "nombre": "destino_de_espacio",
+          "linea": 672
+        },
+        {
+          "nombre": "viva_tablero",
+          "linea": 685
+        },
+        {
+          "nombre": "armado_bayonetas",
+          "linea": 717
+        },
+        {
+          "nombre": "delta_momento_borde",
+          "linea": 767
+        },
+        {
+          "nombre": "h_min_tablero",
+          "linea": 802
+        },
+        {
+          "nombre": "partir_tableros_activo",
+          "linea": 821
+        },
+        {
+          "nombre": "trabes_para_partir",
+          "linea": 906
+        },
+        {
+          "nombre": "partes_bajo_losa",
+          "linea": 1143
+        },
+        {
+          "nombre": "tableros_de_losa",
+          "linea": 1157
+        },
+        {
+          "nombre": "disenar_losa",
+          "linea": 1286
+        },
+        {
+          "nombre": "m_un_sentido",
+          "linea": 1383
+        },
+        {
+          "nombre": "calcular",
+          "linea": 1550
+        },
+        {
+          "nombre": "verificar_carga_derivada",
+          "linea": 1815
+        },
+        {
+          "nombre": "bajar_volados",
+          "linea": 1840
+        },
+        {
+          "nombre": "volado_esquina",
+          "linea": 1888
+        },
+        {
+          "nombre": "bajar_tableros",
+          "linea": 1931
+        },
+        {
+          "nombre": "es_diafragma",
+          "linea": 2047
+        },
+        {
+          "nombre": "losas_de",
+          "linea": 2063
+        },
+        {
+          "nombre": "giro_dominante",
+          "linea": 2069
+        },
+        {
+          "nombre": "clasificar",
+          "linea": 2317
+        },
+        {
+          "nombre": "subgrupo_de",
+          "linea": 2351
+        },
+        {
+          "nombre": "disenar_castillos",
+          "linea": 2364
+        },
+        {
+          "nombre": "peralte_castillo",
+          "linea": 2428
+        },
+        {
+          "nombre": "anillo_comercial",
+          "linea": 2440
+        },
+        {
+          "nombre": "anillos_por_pieza",
+          "linea": 2462
+        },
+        {
+          "nombre": "desglose_anillos",
+          "linea": 2472
+        },
+        {
+          "nombre": "espesor_losa_sobre",
+          "linea": 2506
+        },
+        {
+          "nombre": "peraltes_trabes",
+          "linea": 2530
+        },
+        {
+          "nombre": "disenar_trabes",
+          "linea": 2620
+        },
+        {
+          "nombre": "flecha_oculta",
+          "linea": 2808
+        },
+        {
+          "nombre": "lados_columna",
+          "linea": 2827
+        },
+        {
+          "nombre": "disenar_columnas",
+          "linea": 2838
+        },
+        {
+          "nombre": "disenar_escaleras",
+          "linea": 2934
+        },
+        {
+          "nombre": "disenar_escalera",
+          "linea": 2947
+        },
+        {
+          "nombre": "rampa_concreto",
+          "linea": 2967
+        },
+        {
+          "nombre": "base_max_piedra",
+          "linea": 3016
+        },
+        {
+          "nombre": "cimiento_piedra",
+          "linea": 3023
+        },
+        {
+          "nombre": "zapata_corrida",
+          "linea": 3040
+        },
+        {
+          "nombre": "mejoramiento_suelo",
+          "linea": 3099
+        },
+        {
+          "nombre": "contratrabe_t",
+          "linea": 3131
+        },
+        {
+          "nombre": "alternativas",
+          "linea": 3227
+        },
+        {
+          "nombre": "cimiento_piedra_plantilla",
+          "linea": 3233
+        },
+        {
+          "nombre": "cimiento_piedra_alta",
+          "linea": 3310
+        },
+        {
+          "nombre": "forma_t",
+          "linea": 3323
+        },
+        {
+          "nombre": "zapata_columna",
+          "linea": 3365
+        },
+        {
+          "nombre": "disenar_cimentacion",
+          "linea": 3420
+        },
+        {
+          "nombre": "cimentar_envolvente",
+          "linea": 3730
+        },
+        {
+          "nombre": "ficha_cimiento",
+          "linea": 3769
+        },
+        {
+          "nombre": "ligas_lindero",
+          "linea": 3898
+        },
+        {
+          "nombre": "revisar_piezas",
+          "linea": 3945
+        }
+      ]
+    },
+    "estructura_modelo": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/estructura_modelo.py",
+      "sha256": "cd464e92355ea23c5817b3122ebd934bb694969027836bfde8109390010eccd8",
+      "entradas": [
+        {
+          "nombre": "seccion_analitica",
+          "linea": 48
+        },
+        {
+          "nombre": "secciones_pendientes",
+          "linea": 70
+        },
+        {
+          "nombre": "construir",
+          "linea": 82
+        }
+      ]
+    },
+    "estructura_planos": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/estructura_planos.py",
+      "sha256": "06ae45110fd9f7158ae2acc04c4211eaf58205a24d6d50c04821389eb2a9a85e",
+      "entradas": [
+        {
+          "nombre": "structures_of",
+          "linea": 19
+        },
+        {
+          "nombre": "pluma",
+          "linea": 42
+        },
+        {
+          "nombre": "reticula",
+          "linea": 123
+        },
+        {
+          "nombre": "plan_items",
+          "linea": 419
+        },
+        {
+          "nombre": "cuadro_ganchos",
+          "linea": 592
+        },
+        {
+          "nombre": "renglones_nota",
+          "linea": 744
+        },
+        {
+          "nombre": "torsion_representacion",
+          "linea": 829
+        },
+        {
+          "nombre": "pendientes_armado",
+          "linea": 1112
+        },
+        {
+          "nombre": "detalle_seccion",
+          "linea": 1136
+        },
+        {
+          "nombre": "detalle_cimiento",
+          "linea": 1175
+        },
+        {
+          "nombre": "detalle_losa_maciza",
+          "linea": 1341
+        },
+        {
+          "nombre": "detalle_losacero",
+          "linea": 1393
+        },
+        {
+          "nombre": "detalle_armadura",
+          "linea": 1439
+        },
+        {
+          "nombre": "detalle_losa_reticular",
+          "linea": 1476
+        },
+        {
+          "nombre": "detalles",
+          "linea": 1512
+        },
+        {
+          "nombre": "notas_estructurales",
+          "linea": 1669
+        },
+        {
+          "nombre": "juntas_firme_activo",
+          "linea": 1803
+        },
+        {
+          "nombre": "juntas_firme",
+          "linea": 1894
+        },
+        {
+          "nombre": "cuadros",
+          "linea": 2085
+        },
+        {
+          "nombre": "render",
+          "linea": 2254
+        }
+      ]
+    },
+    "fisica_elementos": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/fisica_elementos.py",
+      "sha256": "3b3c7d08b0766e21c88839009af1c4c29abb84a1234426c80162023ce217db76",
+      "entradas": [
+        {
+          "nombre": "volado_largo_activo",
+          "linea": 106
+        },
+        {
+          "nombre": "activo",
+          "linea": 121
+        },
+        {
+          "nombre": "peso_muro",
+          "linea": 140
+        },
+        {
+          "nombre": "momento_referencia",
+          "linea": 155
+        },
+        {
+          "nombre": "volado",
+          "linea": 162
+        },
+        {
+          "nombre": "sistemas_volado",
+          "linea": 215
+        },
+        {
+          "nombre": "respaldo_pedido",
+          "linea": 329
+        },
+        {
+          "nombre": "clasificar_volado",
+          "linea": 341
+        },
+        {
+          "nombre": "jardinera",
+          "linea": 427
+        },
+        {
+          "nombre": "caja_volada",
+          "linea": 470
+        },
+        {
+          "nombre": "densidad_aire",
+          "linea": 514
+        },
+        {
+          "nombre": "presion_viento",
+          "linea": 518
+        },
+        {
+          "nombre": "cristal",
+          "linea": 525
+        },
+        {
+          "nombre": "resumen",
+          "linea": 583
+        },
+        {
+          "nombre": "revisar_elementos",
+          "linea": 599
+        },
+        {
+          "nombre": "revisar_cristales",
+          "linea": 648
+        },
+        {
+          "nombre": "revisar_jardineras",
+          "linea": 679
+        }
+      ]
+    },
+    "fisica_gruesa": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/fisica_gruesa.py",
+      "sha256": "62af98cf5aeec2a146b70db06c4753d9aa37bc93d9dcce075401e73df3367726",
+      "entradas": [
+        {
+          "nombre": "volado_largo_activo",
+          "linea": 77
+        },
+        {
+          "nombre": "losa_ntc_activa",
+          "linea": 94
+        },
+        {
+          "nombre": "activo",
+          "linea": 117
+        },
+        {
+          "nombre": "desde_celdas",
+          "linea": 162
+        },
+        {
+          "nombre": "desde_expediente",
+          "linea": 178
+        },
+        {
+          "nombre": "volado_tipo_activo",
+          "linea": 660
+        },
+        {
+          "nombre": "revisar",
+          "linea": 673
+        },
+        {
+          "nombre": "volados_por_estudiar",
+          "linea": 688
+        },
+        {
+          "nombre": "contrato",
+          "linea": 722
+        }
+      ]
+    },
+    "fisica_materiales": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/fisica_materiales.py",
+      "sha256": "7a51f75b2d39649268b49c57997133428d30abf84e96e16ed470df5ba6a8488c",
+      "entradas": [
+        {
+          "nombre": "activo",
+          "linea": 36
+        },
+        {
+          "nombre": "datos",
+          "linea": 41
+        },
+        {
+          "nombre": "propiedades",
+          "linea": 50
+        },
+        {
+          "nombre": "tono",
+          "linea": 56
+        },
+        {
+          "nombre": "reflectancia_solar",
+          "linea": 84
+        },
+        {
+          "nombre": "absortancia_solar",
+          "linea": 89
+        },
+        {
+          "nombre": "rango_absortancia",
+          "linea": 94
+        },
+        {
+          "nombre": "vida_util",
+          "linea": 99
+        },
+        {
+          "nombre": "mantenimiento",
+          "linea": 104
+        },
+        {
+          "nombre": "faltantes",
+          "linea": 109
+        },
+        {
+          "nombre": "validar",
+          "linea": 115
+        }
+      ]
+    },
+    "furnish": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/furnish.py",
+      "sha256": "c7588413f865ef8e8207bb4b946d9426829748a50d7bd9305ad4081eb7b6fe26",
+      "entradas": [
+        {
+          "nombre": "criterio_libre",
+          "linea": 38
+        },
+        {
+          "nombre": "acomodo_rapido",
+          "linea": 54
+        },
+        {
+          "nombre": "presupuesto_caches_mb",
+          "linea": 83
+        },
+        {
+          "nombre": "sin_escuadra",
+          "linea": 116
+        },
+        {
+          "nombre": "cubre_ventana_m",
+          "linea": 154
+        },
+        {
+          "nombre": "Item",
+          "linea": 168
+        },
+        {
+          "nombre": "rot_facing",
+          "linea": 273
+        },
+        {
+          "nombre": "rot_back_to",
+          "linea": 278
+        },
+        {
+          "nombre": "giro_local",
+          "linea": 283
+        },
+        {
+          "nombre": "WallEdge",
+          "linea": 315
+        },
+        {
+          "nombre": "Planner",
+          "linea": 353
+        },
+        {
+          "nombre": "e_s",
+          "linea": 1139
+        }
+      ]
+    },
+    "furnish_rooms": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/furnish_rooms.py",
+      "sha256": "2421caa2f69f05d882123861adefcbbb162fd042a2efecf2e7566b1e8c2191a4",
+      "entradas": [
+        {
+          "nombre": "muro_forzado",
+          "linea": 23
+        },
+        {
+          "nombre": "concepto_de",
+          "linea": 57
+        },
+        {
+          "nombre": "concepto_activo",
+          "linea": 66
+        },
+        {
+          "nombre": "concepto_acomodo",
+          "linea": 73
+        },
+        {
+          "nombre": "muro_closet",
+          "linea": 98
+        },
+        {
+          "nombre": "tipo_closet",
+          "linea": 105
+        },
+        {
+          "nombre": "es_vestidor",
+          "linea": 110
+        },
+        {
+          "nombre": "rejilla_compartida",
+          "linea": 192
+        },
+        {
+          "nombre": "long_axis_rot",
+          "linea": 270
+        },
+        {
+          "nombre": "sala",
+          "linea": 302
+        },
+        {
+          "nombre": "comedor",
+          "linea": 473
+        },
+        {
+          "nombre": "hay_contrato_cocina",
+          "linea": 739
+        },
+        {
+          "nombre": "evaluar_contrato_cocina",
+          "linea": 744
+        },
+        {
+          "nombre": "cocina",
+          "linea": 805
+        },
+        {
+          "nombre": "recamara",
+          "linea": 1012
+        },
+        {
+          "nombre": "vestidor",
+          "linea": 1355
+        },
+        {
+          "nombre": "estudio",
+          "linea": 1400
+        },
+        {
+          "nombre": "oficina",
+          "linea": 1412
+        },
+        {
+          "nombre": "es_medio_bano",
+          "linea": 1433
+        },
+        {
+          "nombre": "bano",
+          "linea": 1455
+        },
+        {
+          "nombre": "bano_cabe",
+          "linea": 1638
+        },
+        {
+          "nombre": "sanitario_cabe",
+          "linea": 1648
+        },
+        {
+          "nombre": "lavanderia",
+          "linea": 1684
+        },
+        {
+          "nombre": "bodega",
+          "linea": 1787
+        },
+        {
+          "nombre": "cochera",
+          "linea": 1895
+        },
+        {
+          "nombre": "terraza",
+          "linea": 1930
+        },
+        {
+          "nombre": "vestibulo",
+          "linea": 1942
+        },
+        {
+          "nombre": "functions_of",
+          "linea": 1963
+        },
+        {
+          "nombre": "furnish",
+          "linea": 1979
+        },
+        {
+          "nombre": "rincones_agudos",
+          "linea": 2018
+        },
+        {
+          "nombre": "partida_activa",
+          "linea": 2247
+        },
+        {
+          "nombre": "partida_declarada",
+          "linea": 2252
+        },
+        {
+          "nombre": "partida_recinto",
+          "linea": 2263
+        },
+        {
+          "nombre": "programa_exterior",
+          "linea": 2277
+        },
+        {
+          "nombre": "funciones_por_partida",
+          "linea": 2295
+        },
+        {
+          "nombre": "marcar_mueble",
+          "linea": 2306
+        },
+        {
+          "nombre": "exposicion_recinto",
+          "linea": 2316
+        },
+        {
+          "nombre": "jardin_con_diseno",
+          "linea": 2334
+        },
+        {
+          "nombre": "mobiliario_de",
+          "linea": 2347
+        },
+        {
+          "nombre": "resumen_partidas",
+          "linea": 2361
+        },
+        {
+          "nombre": "jardin",
+          "linea": 2373
+        },
+        {
+          "nombre": "balcon",
+          "linea": 2384
+        }
+      ]
+    },
+    "furnish_search": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/furnish_search.py",
+      "sha256": "a1b2f085b52361d92e4e7a922e6017ed08b6891a3250d85eb0df61252349f340",
+      "entradas": [
+        {
+          "nombre": "explorar",
+          "linea": 15
+        },
+        {
+          "nombre": "roles",
+          "linea": 123
+        },
+        {
+          "nombre": "firma",
+          "linea": 145
+        },
+        {
+          "nombre": "medir",
+          "linea": 180
+        },
+        {
+          "nombre": "reparar",
+          "linea": 226
+        }
+      ]
+    },
+    "habitabilidad_planta": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/habitabilidad_planta.py",
+      "sha256": "87467b807af3c01f507f7299e97597b47ba2e9957c31d61ff4857ced769afb46",
+      "entradas": [
+        {
+          "nombre": "patios_activo",
+          "linea": 67
+        },
+        {
+          "nombre": "medir",
+          "linea": 71
+        },
+        {
+          "nombre": "juzgar",
+          "linea": 237
+        },
+        {
+          "nombre": "orden",
+          "linea": 277
+        },
+        {
+          "nombre": "texto",
+          "linea": 288
+        }
+      ]
+    },
+    "ifc_export": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/ifc_export.py",
+      "sha256": "c0bb19bdb8507e9cd1dde31dc1b8d11f215bb14b0fda564f4d7444d035ecbae4",
+      "entradas": [
+        {
+          "nombre": "exportar",
+          "linea": 234
+        },
+        {
+          "nombre": "validar",
+          "linea": 682
+        },
+        {
+          "nombre": "verificar_exportacion",
+          "linea": 693
+        },
+        {
+          "nombre": "generar",
+          "linea": 761
+        },
+        {
+          "nombre": "comparar_ifc",
+          "linea": 1053
+        }
+      ]
+    },
+    "instalaciones": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/instalaciones.py",
+      "sha256": "ebca3aba1855197a4173f677b16b159783b5e4126a7c90ca67e74cc880aabf7d",
+      "entradas": [
+        {
+          "nombre": "mandos_usados",
+          "linea": 104
+        },
+        {
+          "nombre": "marcas_via",
+          "linea": 117
+        },
+        {
+          "nombre": "validate",
+          "linea": 151
+        },
+        {
+          "nombre": "empty",
+          "linea": 182
+        },
+        {
+          "nombre": "get",
+          "linea": 186
+        },
+        {
+          "nombre": "funcion_elemento",
+          "linea": 320
+        },
+        {
+          "nombre": "partidas",
+          "linea": 384
+        },
+        {
+          "nombre": "dibujo_ie",
+          "linea": 546
+        },
+        {
+          "nombre": "jerarquia",
+          "linea": 551
+        },
+        {
+          "nombre": "tamano_simbolo",
+          "linea": 566
+        },
+        {
+          "nombre": "symbol_items",
+          "linea": 579
+        },
+        {
+          "nombre": "curva",
+          "linea": 790
+        },
+        {
+          "nombre": "flecha_flujo",
+          "linea": 804
+        },
+        {
+          "nombre": "line_items",
+          "linea": 826
+        },
+        {
+          "nombre": "plano_electrico",
+          "linea": 898
+        },
+        {
+          "nombre": "numeracion_control",
+          "linea": 912
+        },
+        {
+          "nombre": "numeros_control",
+          "linea": 933
+        },
+        {
+          "nombre": "cableado_tipico",
+          "linea": 967
+        },
+        {
+          "nombre": "llegada",
+          "linea": 979
+        },
+        {
+          "nombre": "llegada_items",
+          "linea": 1006
+        },
+        {
+          "nombre": "contenido_lamina",
+          "linea": 1040
+        },
+        {
+          "nombre": "base_items",
+          "linea": 1052
+        },
+        {
+          "nombre": "vistas_electricas",
+          "linea": 1110
+        },
+        {
+          "nombre": "plan_items",
+          "linea": 1158
+        },
+        {
+          "nombre": "declutter",
+          "linea": 1237
+        },
+        {
+          "nombre": "legend_rows",
+          "linea": 1301
+        },
+        {
+          "nombre": "usados",
+          "linea": 1348
+        },
+        {
+          "nombre": "legend_items",
+          "linea": 1380
+        },
+        {
+          "nombre": "render",
+          "linea": 1412
+        }
+      ]
+    },
+    "instalaciones_electrica": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/instalaciones_electrica.py",
+      "sha256": "fbdee322636c710bb871cec5c98b108a05945cdf80f8d096d1c1d2ae54468923",
+      "entradas": [
+        {
+          "nombre": "catalogo",
+          "linea": 56
+        },
+        {
+          "nombre": "norma",
+          "linea": 61
+        },
+        {
+          "nombre": "tension",
+          "linea": 79
+        },
+        {
+          "nombre": "proteccion_normal",
+          "linea": 91
+        },
+        {
+          "nombre": "calibre_para",
+          "linea": 96
+        },
+        {
+          "nombre": "tierra_para",
+          "linea": 115
+        },
+        {
+          "nombre": "area_mm2",
+          "linea": 127
+        },
+        {
+          "nombre": "tubo_para",
+          "linea": 131
+        },
+        {
+          "nombre": "caida_pct",
+          "linea": 144
+        },
+        {
+          "nombre": "lumenes_requeridos",
+          "linea": 169
+        },
+        {
+          "nombre": "esquemas_de_luz",
+          "linea": 174
+        },
+        {
+          "nombre": "antes_de_circuitos",
+          "linea": 291
+        },
+        {
+          "nombre": "completar_contactos",
+          "linea": 305
+        },
+        {
+          "nombre": "luminarias",
+          "linea": 368
+        },
+        {
+          "nombre": "uso_inmueble",
+          "linea": 534
+        },
+        {
+          "nombre": "equipos_del_proyecto",
+          "linea": 640
+        },
+        {
+          "nombre": "proteccion_equipo",
+          "linea": 707
+        },
+        {
+          "nombre": "demanda_tabla_220_42",
+          "linea": 736
+        },
+        {
+          "nombre": "demanda_nom",
+          "linea": 748
+        },
+        {
+          "nombre": "elegir_servicio",
+          "linea": 816
+        },
+        {
+          "nombre": "va_salida",
+          "linea": 915
+        },
+        {
+          "nombre": "dimensionar",
+          "linea": 929
+        },
+        {
+          "nombre": "revisar_normas_ie",
+          "linea": 1471
+        },
+        {
+          "nombre": "revisar_contactos",
+          "linea": 1551
+        },
+        {
+          "nombre": "sistema_tierra",
+          "linea": 1609
+        },
+        {
+          "nombre": "consumo_estimado",
+          "linea": 1685
+        },
+        {
+          "nombre": "listas",
+          "linea": 1704
+        },
+        {
+          "nombre": "informe",
+          "linea": 1826
+        },
+        {
+          "nombre": "esquema_texto",
+          "linea": 1912
+        },
+        {
+          "nombre": "cuadro_cargas",
+          "linea": 1935
+        },
+        {
+          "nombre": "laminas_separadas",
+          "linea": 1979
+        },
+        {
+          "nombre": "planos_licencia",
+          "linea": 1983
+        },
+        {
+          "nombre": "requiere_revision",
+          "linea": 2074
+        },
+        {
+          "nombre": "revision",
+          "linea": 2085
+        },
+        {
+          "nombre": "firma_estudio_protecciones",
+          "linea": 2130
+        },
+        {
+          "nombre": "validar_datos_protecciones",
+          "linea": 2142
+        },
+        {
+          "nombre": "revision_protecciones",
+          "linea": 2166
+        }
+      ]
+    },
+    "lectura_multimodal": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/lectura_multimodal.py",
+      "sha256": "8cbc54dc8d075b709bb4d32104ce252bea3a473d4cf65b38f6701b5420748efe",
+      "entradas": [
+        {
+          "nombre": "LecturaError",
+          "linea": 117
+        },
+        {
+          "nombre": "parece_instruccion",
+          "linea": 209
+        },
+        {
+          "nombre": "imagen_de",
+          "linea": 217
+        },
+        {
+          "nombre": "soporte",
+          "linea": 247
+        },
+        {
+          "nombre": "proveedor_vlm",
+          "linea": 275
+        },
+        {
+          "nombre": "pedir_vlm",
+          "linea": 391
+        },
+        {
+          "nombre": "a_metros",
+          "linea": 890
+        },
+        {
+          "nombre": "leer",
+          "linea": 1320
+        },
+        {
+          "nombre": "guardar",
+          "linea": 1401
+        },
+        {
+          "nombre": "abrir",
+          "linea": 1440
+        },
+        {
+          "nombre": "corregir",
+          "linea": 1444
+        },
+        {
+          "nombre": "correcciones_humanas",
+          "linea": 1579
+        },
+        {
+          "nombre": "a_programa",
+          "linea": 1586
+        },
+        {
+          "nombre": "delta",
+          "linea": 1695
+        },
+        {
+          "nombre": "ordenes_de_delta",
+          "linea": 1734
+        },
+        {
+          "nombre": "capas",
+          "linea": 1775
+        },
+        {
+          "nombre": "superposicion",
+          "linea": 1791
+        },
+        {
+          "nombre": "verdad_de_geometria",
+          "linea": 1843
+        },
+        {
+          "nombre": "evaluar",
+          "linea": 1910
+        },
+        {
+          "nombre": "carpeta_lectura",
+          "linea": 1979
+        },
+        {
+          "nombre": "mcp_leer",
+          "linea": 2002
+        },
+        {
+          "nombre": "mcp_corregir",
+          "linea": 2025
+        },
+        {
+          "nombre": "estado",
+          "linea": 2049
+        }
+      ]
+    },
+    "levantamiento": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/levantamiento.py",
+      "sha256": "fbf0c63dda12bc82db2d4cff8011a9f80083dd1a665cd04375e8d97583dc04d1",
+      "entradas": [
+        {
+          "nombre": "plantilla_geometria",
+          "linea": 50
+        },
+        {
+          "nombre": "revisar",
+          "linea": 105
+        },
+        {
+          "nombre": "fusionar_partes",
+          "linea": 285
+        },
+        {
+          "nombre": "celdas",
+          "linea": 312
+        },
+        {
+          "nombre": "generar",
+          "linea": 371
+        },
+        {
+          "nombre": "apartar_provisional",
+          "linea": 398
+        },
+        {
+          "nombre": "crear",
+          "linea": 419
+        },
+        {
+          "nombre": "escala",
+          "linea": 477
+        },
+        {
+          "nombre": "superponer",
+          "linea": 483
+        },
+        {
+          "nombre": "pagina_a_imagen",
+          "linea": 513
+        }
+      ]
+    },
+    "mantenimiento_7d": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/mantenimiento_7d.py",
+      "sha256": "b8faaaae15c8baefab74b95e8a7300b246d063ade696ddc83f6cc97e9dfac456",
+      "entradas": [
+        {
+          "nombre": "catalogo",
+          "linea": 33
+        },
+        {
+          "nombre": "claves_acabados",
+          "linea": 50
+        },
+        {
+          "nombre": "plan",
+          "linea": 138
+        },
+        {
+          "nombre": "carpeta",
+          "linea": 176
+        },
+        {
+          "nombre": "generar",
+          "linea": 225
+        }
+      ]
+    },
+    "marca_blanca": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/marca_blanca.py",
+      "sha256": "4fa2b7db40a0c913eed7f19578a47465ff3c23617fc4b43108f12655d70a2cb9",
+      "entradas": [
+        {
+          "nombre": "fijar",
+          "linea": 32
+        },
+        {
+          "nombre": "quitar",
+          "linea": 53
+        },
+        {
+          "nombre": "de",
+          "linea": 62
+        },
+        {
+          "nombre": "empresa",
+          "linea": 68
+        },
+        {
+          "nombre": "dro",
+          "linea": 85
+        },
+        {
+          "nombre": "traza",
+          "linea": 95
+        },
+        {
+          "nombre": "documentos",
+          "linea": 108
+        },
+        {
+          "nombre": "comando",
+          "linea": 124
+        }
+      ]
+    },
+    "marca_despacho": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/marca_despacho.py",
+      "sha256": "940887385a37720c792bf65d7838997d2d4491c1bd770a059165b1befe85951d",
+      "entradas": [
+        {
+          "nombre": "ficha",
+          "linea": 51
+        },
+        {
+          "nombre": "marca",
+          "linea": 104
+        },
+        {
+          "nombre": "logo",
+          "linea": 121
+        },
+        {
+          "nombre": "api",
+          "linea": 129
+        },
+        {
+          "nombre": "main",
+          "linea": 140
+        }
+      ]
+    },
+    "materiales_contextuales": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/materiales_contextuales.py",
+      "sha256": "bb6ed8e0c8d143b9f96f5c453e1ff65cfa369820654d7797c47ffb49f6b71f44",
+      "entradas": [
+        {
+          "nombre": "proponer",
+          "linea": 30
+        },
+        {
+          "nombre": "conjunto",
+          "linea": 111
+        },
+        {
+          "nombre": "simular_acabados_nuevos",
+          "linea": 123
+        },
+        {
+          "nombre": "aplicar_piezas_nuevas",
+          "linea": 237
+        },
+        {
+          "nombre": "fichas_arquitectura",
+          "linea": 279
+        },
+        {
+          "nombre": "variantes_fachada",
+          "linea": 298
+        },
+        {
+          "nombre": "comparar_combinaciones",
+          "linea": 380
+        },
+        {
+          "nombre": "estudiar_proyecto",
+          "linea": 391
+        }
+      ]
+    },
+    "mep": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/mep.py",
+      "sha256": "12a06b7d21bb66f6d85f7f5d8a8b513c75807ac3ff74c69c9dd5a6c6ff983953",
+      "entradas": [
+        {
+          "nombre": "validate_structures",
+          "linea": 24
+        },
+        {
+          "nombre": "validate_networks",
+          "linea": 48
+        },
+        {
+          "nombre": "network_topology",
+          "linea": 132
+        },
+        {
+          "nombre": "revisar_perfil_albanal",
+          "linea": 169
+        },
+        {
+          "nombre": "perfil_albanal_del_bundle",
+          "linea": 210
+        },
+        {
+          "nombre": "revisar_bajada_pluvial",
+          "linea": 217
+        },
+        {
+          "nombre": "audit_mep",
+          "linea": 273
+        },
+        {
+          "nombre": "preparar_reconexion",
+          "linea": 332
+        }
+      ]
+    },
+    "mep_publishing": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/mep_publishing.py",
+      "sha256": "76994e3c96a39991c188d1ab5d25c5bcad5366220b40da72d02c9bff423b155b",
+      "entradas": [
+        {
+          "nombre": "publish_isometric",
+          "linea": 15
+        }
+      ]
+    },
+    "normativa_uruapan": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/normativa_uruapan.py",
+      "sha256": "9eb86306c371661e23b48dad0242e513f71fe36e4b3fcd43ec22574d37b428cc",
+      "entradas": [
+        {
+          "nombre": "catalogo",
+          "linea": 34
+        },
+        {
+          "nombre": "renglon_tabla",
+          "linea": 42
+        },
+        {
+          "nombre": "canceles_por_local",
+          "linea": 148
+        },
+        {
+          "nombre": "locales_integrados",
+          "linea": 168
+        },
+        {
+          "nombre": "domos_por_local",
+          "linea": 378
+        },
+        {
+          "nombre": "revisar",
+          "linea": 491
+        }
+      ]
+    },
+    "nucleo_espacial": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/nucleo_espacial.py",
+      "sha256": "e4067e899aca6fa93f2e23d13ce84bbf34cbe74481e53c32ff3c60744a4ce217",
+      "entradas": [
+        {
+          "nombre": "catalogo",
+          "linea": 142
+        },
+        {
+          "nombre": "clase",
+          "linea": 153
+        },
+        {
+          "nombre": "tipo_base",
+          "linea": 181
+        },
+        {
+          "nombre": "zona_sintaxis",
+          "linea": 189
+        },
+        {
+          "nombre": "datos_clase",
+          "linea": 194
+        },
+        {
+          "nombre": "es_interior",
+          "linea": 199
+        },
+        {
+          "nombre": "da_luz",
+          "linea": 203
+        },
+        {
+          "nombre": "lado_de_vano",
+          "linea": 258
+        },
+        {
+          "nombre": "fijar",
+          "linea": 300
+        },
+        {
+          "nombre": "por_pasada",
+          "linea": 330
+        },
+        {
+          "nombre": "modelo",
+          "linea": 381
+        },
+        {
+          "nombre": "comparativas_integracion",
+          "linea": 912
+        },
+        {
+          "nombre": "recorridos_exteriores",
+          "linea": 947
+        },
+        {
+          "nombre": "patrones_conectividad",
+          "linea": 1014
+        },
+        {
+          "nombre": "lados",
+          "linea": 1112
+        },
+        {
+          "nombre": "prof_portico_luz",
+          "linea": 1137
+        },
+        {
+          "nombre": "luz_unica",
+          "linea": 1181
+        },
+        {
+          "nombre": "vanos_de_luz",
+          "linea": 1195
+        },
+        {
+          "nombre": "luz_local",
+          "linea": 1203
+        },
+        {
+          "nombre": "ficha",
+          "linea": 1207
+        },
+        {
+          "nombre": "ambito_de",
+          "linea": 1219
+        },
+        {
+          "nombre": "recintos_por_muros",
+          "linea": 1226
+        },
+        {
+          "nombre": "isovista",
+          "linea": 1318
+        },
+        {
+          "nombre": "vistas_clave",
+          "linea": 1368
+        },
+        {
+          "nombre": "cumple_diagrama",
+          "linea": 2541
+        },
+        {
+          "nombre": "cumple_volumetria",
+          "linea": 2584
+        },
+        {
+          "nombre": "cumple_zonificacion",
+          "linea": 2609
+        },
+        {
+          "nombre": "diagramas_rapido",
+          "linea": 2630
+        },
+        {
+          "nombre": "diagramas_cercanos",
+          "linea": 2635
+        },
+        {
+          "nombre": "relacion",
+          "linea": 2676
+        },
+        {
+          "nombre": "en_medio_de",
+          "linea": 2699
+        },
+        {
+          "nombre": "volumen_casa",
+          "linea": 2732
+        },
+        {
+          "nombre": "muros_alineados",
+          "linea": 2771
+        },
+        {
+          "nombre": "recorrido_perceptivo",
+          "linea": 2805
+        },
+        {
+          "nombre": "entrada_principal",
+          "linea": 2849
+        },
+        {
+          "nombre": "eje_bienvenida",
+          "linea": 2875
+        },
+        {
+          "nombre": "mapa_transito",
+          "linea": 2914
+        },
+        {
+          "nombre": "clima_por_orientacion",
+          "linea": 3042
+        },
+        {
+          "nombre": "tabla_espacios",
+          "linea": 3096
+        },
+        {
+          "nombre": "percepcion",
+          "linea": 3120
+        }
+      ]
+    },
+    "obra_planeado_real": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/obra_planeado_real.py",
+      "sha256": "700da15b6e48ae927c63147470260de0cd9facb32a9c1650ac014b4f68d87692",
+      "entradas": [
+        {
+          "nombre": "CapturaInvalida",
+          "linea": 77
+        },
+        {
+          "nombre": "activo",
+          "linea": 81
+        },
+        {
+          "nombre": "columnas",
+          "linea": 126
+        },
+        {
+          "nombre": "leer_capturas",
+          "linea": 157
+        },
+        {
+          "nombre": "ultimo_avance",
+          "linea": 214
+        },
+        {
+          "nombre": "comparar",
+          "linea": 270
+        },
+        {
+          "nombre": "para_b5",
+          "linea": 312
+        },
+        {
+          "nombre": "impacto_cambio",
+          "linea": 332
+        },
+        {
+          "nombre": "del_expediente",
+          "linea": 377
+        }
+      ]
+    },
+    "percepcion_espacial": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/percepcion_espacial.py",
+      "sha256": "7b677b6713675177fcaa4021444dcd77f63d05084969fb463291c768c5871252",
+      "entradas": [
+        {
+          "nombre": "catalogo",
+          "linea": 58
+        },
+        {
+          "nombre": "huella_nivel",
+          "linea": 70
+        },
+        {
+          "nombre": "descriptores_isovista",
+          "linea": 83
+        },
+        {
+          "nombre": "vga",
+          "linea": 115
+        },
+        {
+          "nombre": "escala",
+          "linea": 200
+        },
+        {
+          "nombre": "entre_niveles",
+          "linea": 225
+        },
+        {
+          "nombre": "percibir",
+          "linea": 313
+        },
+        {
+          "nombre": "ficha",
+          "linea": 419
+        },
+        {
+          "nombre": "sentidos",
+          "linea": 441
+        },
+        {
+          "nombre": "preconfiguraciones",
+          "linea": 445
+        },
+        {
+          "nombre": "claves",
+          "linea": 449
+        },
+        {
+          "nombre": "automaticos",
+          "linea": 649
+        },
+        {
+          "nombre": "huella_casa",
+          "linea": 682
+        },
+        {
+          "nombre": "volcar_tronco",
+          "linea": 763
+        },
+        {
+          "nombre": "cerrar_tronco",
+          "linea": 792
+        },
+        {
+          "nombre": "limpiar_tronco",
+          "linea": 835
+        },
+        {
+          "nombre": "zona",
+          "linea": 895
+        },
+        {
+          "nombre": "ficha_completa",
+          "linea": 1457
+        },
+        {
+          "nombre": "leer_celdas",
+          "linea": 1499
+        },
+        {
+          "nombre": "a_autoridad",
+          "linea": 2282
+        },
+        {
+          "nombre": "leer",
+          "linea": 2344
+        },
+        {
+          "nombre": "confirmar",
+          "linea": 2353
+        },
+        {
+          "nombre": "resumen_nucleo",
+          "linea": 2361
+        },
+        {
+          "nombre": "delta",
+          "linea": 2369
+        },
+        {
+          "nombre": "precalentar",
+          "linea": 2377
+        }
+      ]
+    },
+    "percepcion_olfato": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/percepcion_olfato.py",
+      "sha256": "59e6a63318e8ffc67e221d76506ddc551a5a11d0fc6d6cc578042206c298020d",
+      "entradas": [
+        {
+          "nombre": "activo",
+          "linea": 36
+        },
+        {
+          "nombre": "evaluar",
+          "linea": 66
+        },
+        {
+          "nombre": "leer",
+          "linea": 89
+        },
+        {
+          "nombre": "senales",
+          "linea": 116
+        }
+      ]
+    },
+    "percepcion_ruido": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/percepcion_ruido.py",
+      "sha256": "02c9c1639c8baaf644402b51a5d3b2a21b003689886075d7bfad5a139b7779ce",
+      "entradas": [
+        {
+          "nombre": "activo",
+          "linea": 37
+        },
+        {
+          "nombre": "leer",
+          "linea": 103
+        },
+        {
+          "nombre": "senales",
+          "linea": 209
+        }
+      ]
+    },
+    "percepcion_vivida": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/percepcion_vivida.py",
+      "sha256": "fdfc895540593f9ec59d32a14d24eee0648472869d731c0ff372cb934bc02080",
+      "entradas": [
+        {
+          "nombre": "activo",
+          "linea": 152
+        },
+        {
+          "nombre": "u",
+          "linea": 170
+        },
+        {
+          "nombre": "escenas",
+          "linea": 175
+        },
+        {
+          "nombre": "ojo",
+          "linea": 194
+        },
+        {
+          "nombre": "mirar_360",
+          "linea": 329
+        },
+        {
+          "nombre": "sensacion",
+          "linea": 376
+        },
+        {
+          "nombre": "termica",
+          "linea": 432
+        },
+        {
+          "nombre": "puntos_muertos",
+          "linea": 516
+        },
+        {
+          "nombre": "ocupacion",
+          "linea": 560
+        },
+        {
+          "nombre": "ruta",
+          "linea": 588
+        },
+        {
+          "nombre": "escenas_de_uso",
+          "linea": 930
+        },
+        {
+          "nombre": "leer",
+          "linea": 1103
+        },
+        {
+          "nombre": "aprendizaje",
+          "linea": 1175
+        },
+        {
+          "nombre": "perfiles",
+          "linea": 1188
+        },
+        {
+          "nombre": "conjunto",
+          "linea": 1200
+        },
+        {
+          "nombre": "entorno",
+          "linea": 1222
+        },
+        {
+          "nombre": "senales",
+          "linea": 1246
+        },
+        {
+          "nombre": "lectura_para_motores",
+          "linea": 1297
+        },
+        {
+          "nombre": "texto",
+          "linea": 1341
+        }
+      ]
+    },
+    "plan_view": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/plan_view.py",
+      "sha256": "867b5506a2561b7d909a3d76634eaa5469b9111d7e38ec411cdcb19db2b5aa41",
+      "entradas": [
+        {
+          "nombre": "stored_plan",
+          "linea": 35
+        },
+        {
+          "nombre": "level_table",
+          "linea": 74
+        },
+        {
+          "nombre": "resolve_level",
+          "linea": 80
+        },
+        {
+          "nombre": "level_below",
+          "linea": 95
+        },
+        {
+          "nombre": "on_level",
+          "linea": 103
+        },
+        {
+          "nombre": "carve",
+          "linea": 117
+        },
+        {
+          "nombre": "group_loops",
+          "linea": 142
+        },
+        {
+          "nombre": "wall_regions",
+          "linea": 157
+        },
+        {
+          "nombre": "exterior_areas",
+          "linea": 179
+        },
+        {
+          "nombre": "drawn_box",
+          "linea": 191
+        },
+        {
+          "nombre": "Occupancy",
+          "linea": 200
+        },
+        {
+          "nombre": "text_box",
+          "linea": 213
+        },
+        {
+          "nombre": "label_spot",
+          "linea": 221
+        },
+        {
+          "nombre": "opening_code",
+          "linea": 244
+        },
+        {
+          "nombre": "losas_unidas_activo",
+          "linea": 251
+        },
+        {
+          "nombre": "bordes_sin_union",
+          "linea": 258
+        },
+        {
+          "nombre": "tramos_visibles",
+          "linea": 287
+        },
+        {
+          "nombre": "rotulos_cubierta",
+          "linea": 345
+        },
+        {
+          "nombre": "plan_items",
+          "linea": 366
+        }
+      ]
+    },
+    "presentacion_cliente": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/presentacion_cliente.py",
+      "sha256": "757dc99a87691b0848088ffb00997d854caf3871f4414ebf0f1dacf9a1d664cf",
+      "entradas": [
+        {
+          "nombre": "cfg",
+          "linea": 53
+        },
+        {
+          "nombre": "ficha",
+          "linea": 106
+        },
+        {
+          "nombre": "normas_urbanas",
+          "linea": 142
+        },
+        {
+          "nombre": "desglose",
+          "linea": 169
+        },
+        {
+          "nombre": "muestra",
+          "linea": 211
+        },
+        {
+          "nombre": "materiales",
+          "linea": 226
+        },
+        {
+          "nombre": "protagonistas",
+          "linea": 264
+        },
+        {
+          "nombre": "interiorismo",
+          "linea": 281
+        },
+        {
+          "nombre": "imagenes_aprobadas",
+          "linea": 313
+        },
+        {
+          "nombre": "proveedor",
+          "linea": 354
+        },
+        {
+          "nombre": "dpi_efectivo",
+          "linea": 399
+        },
+        {
+          "nombre": "Lamina",
+          "linea": 412
+        },
+        {
+          "nombre": "ancho_texto",
+          "linea": 448
+        },
+        {
+          "nombre": "partir",
+          "linea": 452
+        },
+        {
+          "nombre": "parrafo",
+          "linea": 470
+        },
+        {
+          "nombre": "limpiar_vista",
+          "linea": 513
+        },
+        {
+          "nombre": "guion",
+          "linea": 1089
+        },
+        {
+          "nombre": "juzgar",
+          "linea": 1131
+        },
+        {
+          "nombre": "corregir",
+          "linea": 1167
+        },
+        {
+          "nombre": "marco_svg",
+          "linea": 1226
+        },
+        {
+          "nombre": "a_svg",
+          "linea": 1247
+        },
+        {
+          "nombre": "a_pdf",
+          "linea": 1297
+        },
+        {
+          "nombre": "pedir_imagenes",
+          "linea": 1327
+        },
+        {
+          "nombre": "pedidos",
+          "linea": 1364
+        },
+        {
+          "nombre": "faltan_obligatorias",
+          "linea": 1405
+        },
+        {
+          "nombre": "componer",
+          "linea": 1416
+        },
+        {
+          "nombre": "carpeta_salida",
+          "linea": 1475
+        },
+        {
+          "nombre": "armar",
+          "linea": 1482
+        },
+        {
+          "nombre": "estado",
+          "linea": 1555
+        },
+        {
+          "nombre": "vista_guion",
+          "linea": 1564
+        },
+        {
+          "nombre": "a_carpeta_cliente",
+          "linea": 1580
+        },
+        {
+          "nombre": "parsers",
+          "linea": 1611
+        },
+        {
+          "nombre": "comando",
+          "linea": 1626
+        }
+      ]
+    },
+    "privacidad_datos": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/privacidad_datos.py",
+      "sha256": "a02a8a0eacf5261273569234bc0d0410712f469ae81d06518908a70fe55b3c0d",
+      "entradas": [
+        {
+          "nombre": "activo",
+          "linea": 73
+        },
+        {
+          "nombre": "encontrar",
+          "linea": 84
+        },
+        {
+          "nombre": "enmascarar",
+          "linea": 98
+        },
+        {
+          "nombre": "seudonimizar",
+          "linea": 106
+        },
+        {
+          "nombre": "restaurar",
+          "linea": 141
+        },
+        {
+          "nombre": "inventario",
+          "linea": 155
+        },
+        {
+          "nombre": "titular",
+          "linea": 184
+        },
+        {
+          "nombre": "reglas",
+          "linea": 210
+        },
+        {
+          "nombre": "libro",
+          "linea": 231
+        },
+        {
+          "nombre": "filas",
+          "linea": 235
+        },
+        {
+          "nombre": "huella",
+          "linea": 264
+        },
+        {
+          "nombre": "registrar_aviso",
+          "linea": 268
+        },
+        {
+          "nombre": "consentir",
+          "linea": 280
+        },
+        {
+          "nombre": "acuerdo",
+          "linea": 298
+        },
+        {
+          "nombre": "nivel",
+          "linea": 306
+        },
+        {
+          "nombre": "vulneracion",
+          "linea": 318
+        },
+        {
+          "nombre": "permitido",
+          "linea": 356
+        },
+        {
+          "nombre": "destino_permitido",
+          "linea": 366
+        },
+        {
+          "nombre": "estado",
+          "linea": 401
+        },
+        {
+          "nombre": "salida_externa",
+          "linea": 424
+        },
+        {
+          "nombre": "regreso",
+          "linea": 430
+        },
+        {
+          "nombre": "aviso_borrador",
+          "linea": 435
+        },
+        {
+          "nombre": "main",
+          "linea": 484
+        }
+      ]
+    },
+    "productos_comerciales": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/productos_comerciales.py",
+      "sha256": "0372f8133ca42f742b51ae96c3764767a43249c2dfad8cab6c3f7ef86410aa83",
+      "entradas": [
+        {
+          "nombre": "productos",
+          "linea": 19
+        },
+        {
+          "nombre": "de_clave",
+          "linea": 29
+        },
+        {
+          "nombre": "nombre",
+          "linea": 33
+        },
+        {
+          "nombre": "colocacion",
+          "linea": 38
+        },
+        {
+          "nombre": "imagen",
+          "linea": 46
+        },
+        {
+          "nombre": "revisar",
+          "linea": 52
+        },
+        {
+          "nombre": "FichaError",
+          "linea": 107
+        },
+        {
+          "nombre": "compra",
+          "linea": 111
+        },
+        {
+          "nombre": "sku_interna",
+          "linea": 124
+        },
+        {
+          "nombre": "catalogo_fichas",
+          "linea": 264
+        },
+        {
+          "nombre": "ficha",
+          "linea": 315
+        },
+        {
+          "nombre": "con_sku_tienda",
+          "linea": 323
+        },
+        {
+          "nombre": "buscar",
+          "linea": 327
+        },
+        {
+          "nombre": "nombre_tienda",
+          "linea": 354
+        },
+        {
+          "nombre": "texto_color",
+          "linea": 358
+        },
+        {
+          "nombre": "nombre_modelo",
+          "linea": 368
+        },
+        {
+          "nombre": "identificacion_formal",
+          "linea": 381
+        },
+        {
+          "nombre": "identificacion",
+          "linea": 406
+        },
+        {
+          "nombre": "color_de",
+          "linea": 438
+        },
+        {
+          "nombre": "srgb",
+          "linea": 454
+        },
+        {
+          "nombre": "datos_eleccion",
+          "linea": 468
+        },
+        {
+          "nombre": "elegido",
+          "linea": 482
+        },
+        {
+          "nombre": "proponer",
+          "linea": 551
+        },
+        {
+          "nombre": "uso_de_clave",
+          "linea": 593
+        },
+        {
+          "nombre": "bote_behr",
+          "linea": 597
+        },
+        {
+          "nombre": "receta_con_producto",
+          "linea": 622
+        },
+        {
+          "nombre": "receta_para_material",
+          "linea": 649
+        },
+        {
+          "nombre": "cantidad_compra",
+          "linea": 674
+        },
+        {
+          "nombre": "lista_compra",
+          "linea": 726
+        },
+        {
+          "nombre": "lista_compra_csv",
+          "linea": 744
+        },
+        {
+          "nombre": "anotar_presupuesto",
+          "linea": 757
+        },
+        {
+          "nombre": "anotar_luminarias",
+          "linea": 770
+        },
+        {
+          "nombre": "para_luminaria",
+          "linea": 784
+        },
+        {
+          "nombre": "descripcion_con_producto",
+          "linea": 800
+        },
+        {
+          "nombre": "importar_skus",
+          "linea": 810
+        },
+        {
+          "nombre": "verificar_compra",
+          "linea": 901
+        },
+        {
+          "nombre": "resumen_compra",
+          "linea": 949
+        },
+        {
+          "nombre": "modelo_en_tienda",
+          "linea": 1001
+        },
+        {
+          "nombre": "nombre_natural",
+          "linea": 1022
+        },
+        {
+          "nombre": "nombre_tecnico",
+          "linea": 1086
+        },
+        {
+          "nombre": "texto_proveedor",
+          "linea": 1111
+        },
+        {
+          "nombre": "main",
+          "linea": 1131
+        }
+      ]
+    },
+    "programa_obra": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/programa_obra.py",
+      "sha256": "e2fc35aa2990c51e5c0d86b43815eafcd91a01988194c8040f40fe67dcb76839",
+      "entradas": [
+        {
+          "nombre": "festivos",
+          "linea": 67
+        },
+        {
+          "nombre": "es_habil",
+          "linea": 76
+        },
+        {
+          "nombre": "calendario",
+          "linea": 81
+        },
+        {
+          "nombre": "rendimientos",
+          "linea": 93
+        },
+        {
+          "nombre": "corregir_rendimiento",
+          "linea": 108
+        },
+        {
+          "nombre": "origen_rendimiento",
+          "linea": 140
+        },
+        {
+          "nombre": "revisar_catalogo",
+          "linea": 146
+        },
+        {
+          "nombre": "actividades",
+          "linea": 266
+        },
+        {
+          "nombre": "ruta_critica",
+          "linea": 322
+        },
+        {
+          "nombre": "programar",
+          "linea": 374
+        },
+        {
+          "nombre": "resumen_rendimientos",
+          "linea": 439
+        },
+        {
+          "nombre": "rendimientos_reales",
+          "linea": 458
+        },
+        {
+          "nombre": "niveles_obra",
+          "linea": 504
+        },
+        {
+          "nombre": "semanas",
+          "linea": 524
+        },
+        {
+          "nombre": "avance_programado",
+          "linea": 542
+        },
+        {
+          "nombre": "contra_real",
+          "linea": 569
+        },
+        {
+          "nombre": "a_csv",
+          "linea": 601
+        },
+        {
+          "nombre": "carpeta",
+          "linea": 614
+        },
+        {
+          "nombre": "generar",
+          "linea": 620
+        },
+        {
+          "nombre": "vigente",
+          "linea": 668
+        },
+        {
+          "nombre": "ventana_andamio",
+          "linea": 684
+        },
+        {
+          "nombre": "andamio_obra",
+          "linea": 703
+        },
+        {
+          "nombre": "contra_mspdi",
+          "linea": 717
+        },
+        {
+          "nombre": "comparar",
+          "linea": 746
+        },
+        {
+          "nombre": "comparar_csv",
+          "linea": 816
+        }
+      ]
+    },
+    "project": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/project.py",
+      "sha256": "c5dd689bc10e5a57f94d29884e4ffd14e33f60235bf73b993af8e7120c1f5ac7",
+      "entradas": [
+        {
+          "nombre": "ProjectError",
+          "linea": 23
+        },
+        {
+          "nombre": "digest",
+          "linea": 39
+        },
+        {
+          "nombre": "filehash",
+          "linea": 40
+        },
+        {
+          "nombre": "now",
+          "linea": 51
+        },
+        {
+          "nombre": "read",
+          "linea": 52
+        },
+        {
+          "nombre": "atomic",
+          "linea": 53
+        },
+        {
+          "nombre": "agregar_jsonl",
+          "linea": 82
+        },
+        {
+          "nombre": "leer_jsonl",
+          "linea": 88
+        },
+        {
+          "nombre": "locked",
+          "linea": 187
+        },
+        {
+          "nombre": "Project",
+          "linea": 212
+        }
+      ]
+    },
+    "publishing": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/publishing.py",
+      "sha256": "488e28fa5e69b2b97366ccccdca72678ab117dfaaa17f87eaafae7a9b23bcb49",
+      "entradas": [
+        {
+          "nombre": "plan_primitives",
+          "linea": 28
+        },
+        {
+          "nombre": "section_mark_primitives",
+          "linea": 220
+        },
+        {
+          "nombre": "with_section_pages",
+          "linea": 234
+        },
+        {
+          "nombre": "with_elevation_pages",
+          "linea": 241
+        },
+        {
+          "nombre": "view_primitives",
+          "linea": 248
+        },
+        {
+          "nombre": "bounds",
+          "linea": 310
+        },
+        {
+          "nombre": "dimension_specs",
+          "linea": 318
+        },
+        {
+          "nombre": "uses_convention",
+          "linea": 339
+        },
+        {
+          "nombre": "convention_dimensions",
+          "linea": 348
+        },
+        {
+          "nombre": "plan_dimensions",
+          "linea": 366
+        },
+        {
+          "nombre": "cad_write",
+          "linea": 372
+        },
+        {
+          "nombre": "verificar_publicacion",
+          "linea": 458
+        },
+        {
+          "nombre": "publicacion_vigente",
+          "linea": 476
+        },
+        {
+          "nombre": "registrar_publicacion",
+          "linea": 503
+        },
+        {
+          "nombre": "publicar_expediente",
+          "linea": 549
+        },
+        {
+          "nombre": "publish",
+          "linea": 584
+        },
+        {
+          "nombre": "compose_sheets",
+          "linea": 794
+        },
+        {
+          "nombre": "publish_level",
+          "linea": 936
+        },
+        {
+          "nombre": "publish_detail",
+          "linea": 943
+        },
+        {
+          "nombre": "convert_dwg",
+          "linea": 947
+        }
+      ]
+    },
+    "render_jobs": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/render_jobs.py",
+      "sha256": "0ad8c299772e61846f44fd0992c042d310a4714b30d48ade9728920fbe2c00f5",
+      "entradas": [
+        {
+          "nombre": "visual_scripts",
+          "linea": 63
+        },
+        {
+          "nombre": "task_directory",
+          "linea": 77
+        },
+        {
+          "nombre": "identidad_proceso",
+          "linea": 86
+        },
+        {
+          "nombre": "verificar_proceso",
+          "linea": 120
+        },
+        {
+          "nombre": "render_status",
+          "linea": 150
+        },
+        {
+          "nombre": "resolver_tarea",
+          "linea": 192
+        },
+        {
+          "nombre": "carpeta_resultado",
+          "linea": 219
+        },
+        {
+          "nombre": "nivel_siguiente",
+          "linea": 235
+        },
+        {
+          "nombre": "resultado_integro",
+          "linea": 381
+        },
+        {
+          "nombre": "start_render",
+          "linea": 417
+        }
+      ]
+    },
+    "scene": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/scene.py",
+      "sha256": "7523b9fd8d28a2b927335672677ea34c3d4f8d39052af0c817019558777d61e4",
+      "entradas": [
+        {
+          "nombre": "project_asset_root",
+          "linea": 10
+        },
+        {
+          "nombre": "validate_material",
+          "linea": 17
+        },
+        {
+          "nombre": "validate_appearance",
+          "linea": 41
+        },
+        {
+          "nombre": "validate_sky",
+          "linea": 95
+        },
+        {
+          "nombre": "validate_ground",
+          "linea": 113
+        },
+        {
+          "nombre": "ground_part",
+          "linea": 121
+        },
+        {
+          "nombre": "render_context",
+          "linea": 138
+        },
+        {
+          "nombre": "reflection_job",
+          "linea": 146
+        },
+        {
+          "nombre": "huella_muros",
+          "linea": 157
+        },
+        {
+          "nombre": "muros_unidos",
+          "linea": 165
+        },
+        {
+          "nombre": "estructura_calculada",
+          "linea": 177
+        },
+        {
+          "nombre": "colecciones_cc",
+          "linea": 236
+        },
+        {
+          "nombre": "marcas_render",
+          "linea": 308
+        },
+        {
+          "nombre": "compile_scene",
+          "linea": 364
+        },
+        {
+          "nombre": "plafones_adoptados",
+          "linea": 541
+        },
+        {
+          "nombre": "partes_fachada_volumetrica",
+          "linea": 565
+        },
+        {
+          "nombre": "prepare_material_study",
+          "linea": 616
+        },
+        {
+          "nombre": "material_study_jobs",
+          "linea": 625
+        },
+        {
+          "nombre": "compile_material_studies",
+          "linea": 632
+        }
+      ]
+    },
+    "sections": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/sections.py",
+      "sha256": "d2e7f65b06bce3554d48897e66f878dcc52474679288d1f2041b24d430bd9b9e",
+      "entradas": [
+        {
+          "nombre": "build_section_model",
+          "linea": 35
+        },
+        {
+          "nombre": "render_section",
+          "linea": 507
+        },
+        {
+          "nombre": "section_view",
+          "linea": 616
+        }
+      ]
+    },
+    "simulacion_4d": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/simulacion_4d.py",
+      "sha256": "b08edd18cfbecbf3b7cbbff96cf7277d08ee3e0cd3b1cccc81ecc6b044fbc8d8",
+      "entradas": [
+        {
+          "nombre": "por_elemento",
+          "linea": 40
+        },
+        {
+          "nombre": "en_fecha",
+          "linea": 92
+        },
+        {
+          "nombre": "real",
+          "linea": 108
+        },
+        {
+          "nombre": "api",
+          "linea": 161
+        },
+        {
+          "nombre": "marcar",
+          "linea": 180
+        },
+        {
+          "nombre": "desmarcar",
+          "linea": 201
+        },
+        {
+          "nombre": "marcas_obra",
+          "linea": 213
+        },
+        {
+          "nombre": "avance_actividades",
+          "linea": 258
+        }
+      ]
+    },
+    "structural_elements": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/structural_elements.py",
+      "sha256": "538a8412032f0c2c1529ace0d30a41c599bf52177515b163f2a4b4ad52b66126",
+      "entradas": [
+        {
+          "nombre": "intervalo_losa",
+          "linea": 21
+        },
+        {
+          "nombre": "band_polygon",
+          "linea": 40
+        },
+        {
+          "nombre": "element_polygon",
+          "linea": 49
+        },
+        {
+          "nombre": "ramp_slope",
+          "linea": 58
+        },
+        {
+          "nombre": "ramp_plane",
+          "linea": 63
+        },
+        {
+          "nombre": "validate_element",
+          "linea": 70
+        },
+        {
+          "nombre": "solid_parts",
+          "linea": 105
+        },
+        {
+          "nombre": "plan_items",
+          "linea": 218
+        }
+      ]
+    },
+    "visor_campo": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/visor_campo.py",
+      "sha256": "a9aced640fed7d98d8caa82b02357db24f86cc2d2eaeebd0acdc6c1cb663f07b",
+      "entradas": [
+        {
+          "nombre": "iniciar",
+          "linea": 37
+        },
+        {
+          "nombre": "huella_obra",
+          "linea": 43
+        },
+        {
+          "nombre": "preparar",
+          "linea": 50
+        },
+        {
+          "nombre": "pagina",
+          "linea": 128
+        },
+        {
+          "nombre": "archivo",
+          "linea": 154
+        },
+        {
+          "nombre": "rol",
+          "linea": 200
+        },
+        {
+          "nombre": "indexar_foto",
+          "linea": 210
+        },
+        {
+          "nombre": "post",
+          "linea": 232
+        },
+        {
+          "nombre": "desde_el_visor",
+          "linea": 272
+        },
+        {
+          "nombre": "planos",
+          "linea": 288
+        },
+        {
+          "nombre": "confirmar",
+          "linea": 322
+        },
+        {
+          "nombre": "info",
+          "linea": 356
+        },
+        {
+          "nombre": "tarjeta",
+          "linea": 369
+        }
+      ]
+    },
+    "visor_movil": {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/visor_movil.py",
+      "sha256": "d7c35aca8213a509bb45c59099b7a5adc8d636233ca81162b67577cac2f5fd1a",
+      "entradas": [
+        {
+          "nombre": "carpeta",
+          "linea": 69
+        },
+        {
+          "nombre": "entorno",
+          "linea": 75
+        },
+        {
+          "nombre": "sitio",
+          "linea": 89
+        },
+        {
+          "nombre": "preparar",
+          "linea": 99
+        },
+        {
+          "nombre": "limpiar",
+          "linea": 183
+        },
+        {
+          "nombre": "ips_locales",
+          "linea": 206
+        },
+        {
+          "nombre": "certificado",
+          "linea": 236
+        },
+        {
+          "nombre": "pagina",
+          "linea": 276
+        },
+        {
+          "nombre": "Servidor",
+          "linea": 283
+        },
+        {
+          "nombre": "tipo_equipo",
+          "linea": 553
+        },
+        {
+          "nombre": "abrir",
+          "linea": 568
+        },
+        {
+          "nombre": "srv_bundle",
+          "linea": 583
+        },
+        {
+          "nombre": "estado",
+          "linea": 588
+        },
+        {
+          "nombre": "cerrar",
+          "linea": 593
+        },
+        {
+          "nombre": "comando",
+          "linea": 600
+        },
+        {
+          "nombre": "atender_get",
+          "linea": 624
+        },
+        {
+          "nombre": "accion",
+          "linea": 667
+        },
+        {
+          "nombre": "a_carpeta_cliente",
+          "linea": 680
+        }
+      ]
+    }
+  },
+  "porcentajes": "No existe aquí medición de qué porcentaje del conocimiento total ocupa cada plano. La herramienta de revisión calcula sólo proporción de requisitos documentales respaldados declarada por el revisor, excluyendo no aplica con razón. No es validación técnica ni aprobación.",
+  "limite": "Inspección estática y taxonomía explicativa. No se ejecutó proyecto, ingeniería, prueba física, batería, exportación, agente o simulación."
+}

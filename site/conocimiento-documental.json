@@ -1,0 +1,2234 @@
+{
+  "edicion": "R10",
+  "observado_utc": "2026-11-22T19:01:36.461328+00:00",
+  "metodo": "Lectura estática, metadatos documentales, hashes y consultas SQLite de solo lectura; sin ejecutar motores ni exponer expedientes.",
+  "secciones": [
+    {
+      "id": "biblioteca-unica",
+      "titulo": "Biblioteca integral y bases de datos: una autoridad por tipo de información",
+      "parrafos": [
+        "Sí existe una biblioteca maestra común. Su diseño es federado: un índice consulta fuentes especializadas con procedencia sin copiar sus libros completos en cada decisión.",
+        "Biblioteca única no significa un solo archivo de base de datos. El expediente comprometido, el índice documental, el catálogo de precios, los recursos 3D y los registros de competencia tienen autoridades y formatos diferentes. Unificarlos lógicamente evita duplicar autoridades; mezclarlos físicamente en una sola tabla no es requisito.",
+        "La lectura SQLite confirmó 2000 bloques en 29 clases. El manifiesto conserva el estado «reconstruido_R16_pendiente_validacion_conjunta». El total observado y la declaración de estado se muestran por separado; ninguno demuestra aceptación integral.",
+        "Las rutas históricas de catálogo pueden pasar por rutas_cc.local. En este cotejo se localizaron los seis corpus documentales en C: mediante la correspondencia histórica inspeccionada; no se activó ni se cambió el resolvedor."
+      ],
+      "columnas": [
+        "Información",
+        "Dueño o puerta común",
+        "Qué conserva"
+      ],
+      "filas": [
+        [
+          "Proyecto",
+          "Project / state.json / snapshot comprometido",
+          "Geometría, revisión y libros del proyecto; los espejos no son otra autoridad"
+        ],
+        [
+          "Biblioteca integral",
+          "biblioteca_maestra / maestra.sqlite",
+          "Bloques y referencias federadas; índice derivado"
+        ],
+        [
+          "PDF y documentación",
+          "biblioteca_maestra.documentos / índices documentales",
+          "Pasajes por página, fuente, huella y edición; el original sigue separado"
+        ],
+        [
+          "Cerebro de diseño",
+          "cerebro_biblioteca",
+          "Consulta, selecciona y reparte; no guarda otra copia de la biblioteca"
+        ],
+        [
+          "Conocimiento adquirido",
+          "biblioteca_viva",
+          "Procedencia, huella, estado, historial y consultas"
+        ],
+        [
+          "Precios y APU",
+          "base_precios_cc",
+          "Conceptos, insumos, observaciones y fuentes de precio"
+        ],
+        [
+          "Materiales y modelos",
+          "biblioteca_pbr / recursos_biblioteca",
+          "Fichas y recursos con su disponibilidad y condiciones"
+        ],
+        [
+          "Competencia",
+          "automodelo / libros de organismo",
+          "Resultados observados y grados firmados, separados de preferencias"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "mapa-conocimiento",
+      "titulo": "Mapa del conocimiento: desde la fuente hasta una decisión comprobable",
+      "parrafos": [
+        "El recorrido siguiente describe llamadas localizadas en código. No es una reproducción ejecutada ni demuestra que todos los agentes consulten todos los documentos en cada turno.",
+        "Fuente y página → índice documental / bloque → biblioteca maestra → cerebro bibliotecario o conocimiento de oficios → propuesta / comprobación → Juez y jefe responsable → Director → decisión autorizada → revisión y evaluación.",
+        "La traza cc.uso_conocimiento/1 distingue sin fuentes, consultado, considerado en propuesta y evaluado. Las marcas aplicado y aprobado no se deducen de una coincidencia bibliográfica."
+      ],
+      "columnas": [
+        "Receptor",
+        "Conocimiento y relación localizados",
+        "Evidencia / límite"
+      ],
+      "filas": [
+        [
+          "Cerebro de diseño",
+          "cerebro.py llama cerebro_biblioteca.consultar y para_modelo; traza la propuesta",
+          "Biblioteca citada en la propuesta no acredita adopción geométrica"
+        ],
+        [
+          "Arquitecto",
+          "REPARTO asigna organización, diagramas, matrices y prototipos a arquitecto",
+          "Asignación declarada; confirmar consumo en el encargo"
+        ],
+        [
+          "Interiores",
+          "Acomodos, espacios funcionales, muebles e interiorismo se reparten a interiores",
+          "Contrastar con recinto, vanos, despejes y programa"
+        ],
+        [
+          "Fachadas",
+          "Patrones, estilos, materiales, paletas y elementos",
+          "Los precedentes no sustituyen la solución de proyecto"
+        ],
+        [
+          "Visualización",
+          "Materiales PBR y vínculos",
+          "Apariencia visual no certifica una ficha constructiva"
+        ],
+        [
+          "Normativa",
+          "Criterios y normas documentales; lector de jurisdicción separado",
+          "Un pasaje extranjero o histórico no se convierte en norma local"
+        ],
+        [
+          "Ingeniería y oficios",
+          "conocimiento_oficios.comprobar identifica regla, jefe, cita y observación",
+          "No confundir una observación de oficio con un cálculo estructural"
+        ],
+        [
+          "Jefes de agentes",
+          "Contexto.conocimiento_para reutiliza comprobar y traza por jefe",
+          "Errores se declaran como consulta_no_disponible"
+        ],
+        [
+          "Juez",
+          "Filtro oficios llama comprobar y trazar_comprobaciones",
+          "Distingue observaciones y datos faltantes; no es firma profesional"
+        ],
+        [
+          "Director",
+          "_derivar_conocimiento conduce pendientes del filtro oficios al responsable",
+          "Leer y derivar un pendiente no significa corregirlo automáticamente"
+        ]
+      ],
+      "lista": [
+        "Antes de afirmar que un libro cambió un plano se necesita fuente/página, receptor, revisión, decisión, cambio aplicado y comprobación del resultado.",
+        "La comprobación encontrada comparte la lectura dentro del contexto; no equivale a compartir indefinidamente un resultado cuando cambia el proyecto.",
+        "No se ha demostrado aquí que cada fuente PDF esté conectada a cada agente. El mapa diferencia la puerta documental, el reparto por clases y el filtro ejecutable de oficios."
+      ]
+    },
+    {
+      "id": "pdf-conocimiento",
+      "titulo": "PDF de conocimiento: corpus, páginas y metadatos consultables",
+      "parrafos": [
+        "Se inspeccionaron los manifiestos de seis corpus documentales. La tabla enumera registros de fuente, no necesariamente obras bibliográficas únicas: puede haber ediciones o referencias repetidas entre corpus.",
+        "documentos consulta texto indexado por página mediante SQLite FTS, verifica huellas del índice, manifiesto y PDF recuperado, y devuelve extractos breves con página y procedencia. El estado de salida es pasaje_recuperado_no_regla_automatica.",
+        "Los metadatos de temas de la tabla son los del catálogo, no una nueva asignación automática de un libro a un agente. Una fuente sin temas declarados conserva el vacío.",
+        "No se publican los PDFs ni su texto completo. Se revisaron manifiestos y huellas de índices; no se verificaron en esta entrega todos los PDFs originales ni se ejecutó la búsqueda documental."
+      ],
+      "columnas": [
+        "Corpus",
+        "Fuentes declaradas",
+        "Páginas declaradas",
+        "Índice localizado",
+        "Huella manifiesto coincide",
+        "Huella índice coincide"
+      ],
+      "filas": [
+        [
+          "guias_diseno_R01",
+          6,
+          650,
+          true,
+          true,
+          true
+        ],
+        [
+          "guias_diseno_R02",
+          34,
+          8150,
+          true,
+          true,
+          true
+        ],
+        [
+          "fuentes_internet",
+          6,
+          388,
+          true,
+          true,
+          true
+        ],
+        [
+          "fuentes_oficiales",
+          6,
+          2551,
+          true,
+          true,
+          true
+        ],
+        [
+          "suplemento_R01",
+          5,
+          703,
+          true,
+          true,
+          true
+        ],
+        [
+          "ampliacion_R02",
+          3,
+          475,
+          true,
+          true,
+          true
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "catalogo-documental",
+      "titulo": "Catálogo de conocimiento documental por fuente y tema",
+      "parrafos": [
+        "Metadatos declarados por las fuentes de los corpus. Páginas declaradas no significa páginas leídas críticamente, aprendidas ni adoptadas como regla.",
+        "La jurisdicción, edición, licencia y vigencia deben contrastarse antes de usar una referencia. Los estados originales se conservan y no se convierten en una calificación nueva."
+      ],
+      "columnas": [
+        "Corpus",
+        "ID",
+        "Título",
+        "Páginas declaradas",
+        "Temas / grupo de consulta",
+        "Estado declarado",
+        "Jurisdicción"
+      ],
+      "filas": [
+        [
+          "guias_diseno_R01",
+          "NDSS",
+          "Technical housing standards: nationally described space standard",
+          5,
+          "",
+          "descargado_indexado",
+          "Inglaterra"
+        ],
+        [
+          "guias_diseno_R01",
+          "NDG",
+          "National Design Guide",
+          66,
+          "",
+          "descargado_indexado",
+          "Inglaterra"
+        ],
+        [
+          "guias_diseno_R01",
+          "NMDC",
+          "National Model Design Code: Part 2 Guidance Notes",
+          98,
+          "",
+          "descargado_indexado",
+          "Inglaterra"
+        ],
+        [
+          "guias_diseno_R01",
+          "UNH",
+          "Sustainable Building Design for Tropical Climates",
+          427,
+          "",
+          "descargado_indexado",
+          "Africa oriental; transferencia climatica condicionada"
+        ],
+        [
+          "guias_diseno_R01",
+          "CONAVI",
+          "Aprendiendo en familia: Guia de Autoconstruccion de Vivienda",
+          20,
+          "",
+          "descargado_pendiente_ocr",
+          "Mexico"
+        ],
+        [
+          "guias_diseno_R01",
+          "ACCESS",
+          "Design guide for wheelchair accessible housing",
+          34,
+          "",
+          "descargado_indexado",
+          "Reino Unido; guia historica"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-20413",
+          "La vivienda integral triqui: inclusión en los procesos de producción social del hábitat.",
+          132,
+          "Viviendas autoconstruidas; Ciudad de México; Triquis; Participación social; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-20412",
+          "Aplicaciones prácticas de la antropometría para el diseño",
+          142,
+          "Ergonomía; Antropometría - Medición; Diseño; Factores humanos; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19148",
+          "Viento: principios para la arquitectura",
+          0,
+          "",
+          "pendiente",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19147",
+          "Arquitectura interior como punto de partida",
+          336,
+          "Arquitectura de interiores; diseño; decoración y ornamentación arquitectónicas; Detalles arquitectura; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19113",
+          "Carlos González Lobo. Arquitectura apropiada y social",
+          145,
+          "Diseño técnica; Forma estética; Aptitud creadora; Aspectos sociales; Diseño; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19093",
+          "Diseñar y la figura: Un proceso cognitivo",
+          280,
+          "Diseño; Técnica; Forma (Estética); Aptitud creadora; Aspectos sociales; Arte y diseño; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19091",
+          "Matemáticas aplicadas a la arquitectura. Algunos problemas",
+          227,
+          "Arquitectura; Teoría de la arquitectura; Matemáticas; Matemáticas aplicadas; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19090",
+          "Glosario de arquitectura de paisaje",
+          262,
+          "Arquitectura de paisaje; Arte; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19089",
+          "Arquitectura efímera: reflexiones sobre la mutabilidad del espacio construido",
+          394,
+          "Arquitectura; Mundo; Arte; Museografía; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19087",
+          "Arquitectura experimental: del cinismo al quinismo",
+          471,
+          "Arquitectura; Filosofía; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19084",
+          "Architectura mechanica: la profesión y el oficio",
+          166,
+          "Práctica arquitectónica; Trabajos anteriores a 1800; Práctica arquitectónica; Historia; Siglo XVIII; Fuentes. I; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19085",
+          "Arquitectura de raíces, naturaleza e identidad",
+          288,
+          "Arquitectura; Naturaleza; Hábitat; Casa orgánica; Nido de Quetzalcóatl; Diseño; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19083",
+          "Tránsitos y fragmentos: textos críticos de Alberto Pérez-Gómez",
+          489,
+          "Arquitectura; Espacio; Hermenéutica; Fenomenología; Milticulturalismo; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19080",
+          "Reflexiones en torno a la actividad proyectual y la producción humana en la forma de lo arquitectónico. Vol. 7",
+          312,
+          "Práctica proyectual; Lógica proyectual; Producción social; Tectónica; Condición programática; Diseño arquitectónico; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19075",
+          "Proyecto arquitectónico de máxima eficiencia energética",
+          158,
+          "Arquitectura; Eficiencia energética; Clima; Diseño térmico; Procesos; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19074",
+          "Paisaje, ordenamiento y sustentabilidad: diálogos multidisciplinares con la Arquitectura de Paisaje",
+          169,
+          "Arquitectura del paisaje; Urbanismo; Aspectos ambientales; Desarrollo urbano sustentable; Protección del ambiente; Sustentabilidad; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19072",
+          "Módulo de plantación: técnica de reforestación con base ecológica",
+          73,
+          "Paisaje; Plantaación; Reforestación; Ecología; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19073",
+          "Naturaleza en el habitar: tradiciones constructivas de barro y piedra",
+          171,
+          "Arquitectura; Construcción; Materiales; Barro y piedra; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19070",
+          "Materiales para la edificación: material complementario para las asignaturas de Sistemas Ambientales I y II",
+          153,
+          "Materiales de construcción; Propiedades térmicas; Propiedades ópticas; Aspectos ambientales; Arquitectura; Estudio y enseñanza; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19067",
+          "La otra vivienda colectiva moderna en México: los edificios de apartamentos de Boris Albin (1950-1980)",
+          409,
+          "Arquitectura; Historia; Diseño; Vivienda colectiva; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19065",
+          "Innovación social y diseño",
+          425,
+          "Enseñanza; Diseño; Proceso de diseño; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19063",
+          "II. Infraestructura verde en ciudades mexicanas",
+          44,
+          "Paisaje; Áreas verdes; Ciudades mexicanas; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19062",
+          "Ideas y obra del arquitecto Reinaldo Pérez Rayón",
+          308,
+          "Arquitectura; Obras; Diseño; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19058",
+          "Evolución de los sistemas constructivos y su repercusión en la arquitectura: las edificaciones de altura en la Ciudad de México en la primera mitad del S.XX",
+          257,
+          "Arquitectura; Ciudad de México; Historia; Construcción; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19057",
+          "Espacios verdes públicos: estudios culturales, sociales y ambientales",
+          417,
+          "Espacios verdes; Espacios públicos; Sustentabilidad; Cultura; Sociedad; Ambiente; Paisaje urbano; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19054",
+          "El pasado es prólogo: conservación del patrimonio arquitectónico de México",
+          232,
+          "Arquitectura; Historia; México; Monumentos; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19053",
+          "El paisaje y su estructura",
+          0,
+          "",
+          "pendiente",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19051",
+          "El diseño arquitectónico: un acertijo epistemológico",
+          162,
+          "Producción arquitectónica; Diseño; Teoría; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19047",
+          "Detalles constructivos de elementos a cielo abierto",
+          327,
+          "Construcción; Cielo abierto; Plantaciones; Relieves; Plazas; Pérgolas; Cuerpos de agua; Jardínes; Escaleras; Muros; Moviliario; Mantenimiento; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19045",
+          "Del papel a la obra: cimentaciones. Procedimientos constructivos y su representación gráfica",
+          0,
+          "",
+          "pendiente",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19044",
+          "Degradación y durabilidad de materiales y componentes constructivos",
+          209,
+          "Arquitectura; Procesos; Degradación; Materiales; Construcción; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19040",
+          "Arquitectura: una forma de energía",
+          129,
+          "Arquitectura; Sustentabilidad; Estructuras; Recursos disponibles; Bioclimática; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19039",
+          "Max L. Cetto. Arquitectura Moderna en México",
+          433,
+          "Arquitectura moderna; Proyectos; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "guias_diseno_R02",
+          "UNAM-19038",
+          "21 jóvenes arquitectos mexicanos: relevo generacional",
+          430,
+          "Propuesta arquitectónica; Diseño; Aspectos ambientales; Arquitectos mexicanos; México; Arquitectura contemporánea; Libro",
+          "descargado_indexado",
+          "No declarada"
+        ],
+        [
+          "fuentes_internet",
+          "MX-HAB",
+          "Recomendaciones de habitabilidad por espacios en la vivienda",
+          35,
+          "habitabilidad",
+          "descargado_indexado",
+          "México; orientación documental, no norma local automáticamente aplicable"
+        ],
+        [
+          "fuentes_internet",
+          "MX-BIO",
+          "Estrategias de diseño arquitectónico con enfoque bioclimático",
+          109,
+          "bioclimatica",
+          "descargado_indexado",
+          "México; orientación documental, no norma local automáticamente aplicable"
+        ],
+        [
+          "fuentes_internet",
+          "MX-ADA",
+          "Estrategias de adaptación progresivas para accesibilidad en la vivienda",
+          41,
+          "accesibilidad",
+          "descargado_indexado",
+          "México; orientación documental, no norma local automáticamente aplicable"
+        ],
+        [
+          "fuentes_internet",
+          "MX-CON",
+          "Recomendaciones para materiales de construcción",
+          49,
+          "materiales",
+          "descargado_indexado",
+          "México; orientación documental, no norma local automáticamente aplicable"
+        ],
+        [
+          "fuentes_internet",
+          "MX-PAR",
+          "Experiencias participativas en intervenciones de vivienda",
+          46,
+          "usuario",
+          "descargado_indexado",
+          "México; orientación documental, no norma local automáticamente aplicable"
+        ],
+        [
+          "fuentes_internet",
+          "MX-ENE",
+          "Guía de uso eficiente de la energía en la vivienda",
+          108,
+          "energia",
+          "descargado_indexado",
+          "México; orientación documental, no norma local automáticamente aplicable"
+        ],
+        [
+          "fuentes_oficiales",
+          "MX-OBRA",
+          "Recomendaciones de obra nueva",
+          137,
+          "",
+          "Fuente adicional al índice documental",
+          "Mexico"
+        ],
+        [
+          "fuentes_oficiales",
+          "MX-MAD",
+          "Especificaciones generales de vivienda social con componentes de madera",
+          51,
+          "",
+          "Fuente adicional al índice documental",
+          "Mexico"
+        ],
+        [
+          "fuentes_oficiales",
+          "MX-MANT",
+          "Recomendaciones de mantenimiento",
+          33,
+          "",
+          "Fuente adicional al índice documental",
+          "Mexico"
+        ],
+        [
+          "fuentes_oficiales",
+          "CDMX-NTC23",
+          "NTC 2023: criterios, cimentaciones, sismo, viento y sistemas estructurales",
+          1972,
+          "",
+          "Documento ya existente: enlazado al buscador común, sin nueva regla",
+          "Ciudad de Mexico"
+        ],
+        [
+          "fuentes_oficiales",
+          "CDMX-PA",
+          "Norma tecnica complementaria para proyecto arquitectonico",
+          246,
+          "",
+          "Documento ya existente: enlazado al buscador común, sin nueva regla",
+          "Ciudad de Mexico"
+        ],
+        [
+          "fuentes_oficiales",
+          "CDMX-RC",
+          "Reglamento de construcciones para el Distrito Federal",
+          112,
+          "",
+          "Fuente adicional al índice documental",
+          "Ciudad de Mexico"
+        ],
+        [
+          "suplemento_R01",
+          "MX-CONAVI-CEV2017",
+          "Código de Edificación de Vivienda, tercera edición",
+          630,
+          "arquitectura; estructura; instalaciones; normativa; vivienda",
+          "descargado_indizado_privado_no_adoptado",
+          "México; código modelo, comprobar adopción y norma local"
+        ],
+        [
+          "suplemento_R01",
+          "MX-CONAVI-INST",
+          "Recomendaciones para instalaciones en la vivienda",
+          26,
+          "instalaciones; hidraulica; sanitaria; electrica; gas; oficios",
+          "descargado_indizado_privado_no_adoptado",
+          "México; recomendaciones técnicas, no sustituyen reglamento local"
+        ],
+        [
+          "suplemento_R01",
+          "US-DOE-PASIVO",
+          "Guide to Passive Solar Home Design",
+          2,
+          "arquitectura; bioclimatica; fachadas; orientacion; energia",
+          "descargado_indizado_privado_no_adoptado",
+          "Estados Unidos; adaptar clima, orientación y desempeño al sitio"
+        ],
+        [
+          "suplemento_R01",
+          "US-NPS-HABS-PLANOS",
+          "Historic American Buildings Survey: Guidelines for Measured Drawings",
+          22,
+          "planos; levantamiento; patrimonio; documentacion; existente",
+          "descargado_indizado_privado_no_adoptado",
+          "Estados Unidos; metodología documental, no reglamento de construcción"
+        ],
+        [
+          "suplemento_R01",
+          "US-NPS-HABS-HISTORIA",
+          "Historic American Buildings Survey: Guidelines for Historical Reports",
+          23,
+          "historia; patrimonio; memoria; fuentes; existente",
+          "descargado_indizado_privado_no_adoptado",
+          "Estados Unidos; historia y documentación del patrimonio"
+        ],
+        [
+          "ampliacion_R02",
+          "EPA-HUMEDAD-ES",
+          "Guía para el Control de la Humedad en el Diseño, Construcción y Mantenimiento de Edificaciones",
+          156,
+          "",
+          "descargado_indizado_privado_no_adoptado",
+          "Estados Unidos; referencia técnica extranjera, no norma mexicana adoptada"
+        ],
+        [
+          "ampliacion_R02",
+          "USAB-RUTAS",
+          "Accessible Routes - Technical Guide",
+          17,
+          "",
+          "descargado_indizado_privado_no_adoptado",
+          "Estados Unidos; referencia técnica extranjera, no norma mexicana adoptada"
+        ],
+        [
+          "ampliacion_R02",
+          "NIST-COSTE2025",
+          "Life Cycle Costing Manual for the Federal Energy Management Program",
+          302,
+          "",
+          "descargado_indizado_privado_no_adoptado",
+          "Estados Unidos; referencia técnica extranjera, no norma mexicana adoptada"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "composicion-biblioteca",
+      "titulo": "Composición del índice maestro por clase de conocimiento",
+      "parrafos": [
+        "Distribución observada en la tabla bloques de maestra.sqlite. El denominador es 2000 filas del índice: estos porcentajes no representan todo el conocimiento, todos los PDFs, precisión, tamaño en disco ni madurez.",
+        "Las referencias federadas del manifiesto son inventario declarado; no se suman plantas, espacios, modelos y bloques como si fueran unidades equivalentes."
+      ],
+      "columnas": [
+        "Clase",
+        "Bloques observados",
+        "Porcentaje de las filas del índice"
+      ],
+      "filas": [
+        [
+          "fachada",
+          604,
+          30.2
+        ],
+        [
+          "biblioteca_comprada",
+          447,
+          22.35
+        ],
+        [
+          "prototipo_espacio",
+          157,
+          7.85
+        ],
+        [
+          "acomodo",
+          99,
+          4.95
+        ],
+        [
+          "material_pbr",
+          70,
+          3.5
+        ],
+        [
+          "mueble_3d",
+          59,
+          2.95
+        ],
+        [
+          "material",
+          57,
+          2.85
+        ],
+        [
+          "organizacion",
+          52,
+          2.6
+        ],
+        [
+          "criterio_nativo",
+          49,
+          2.45
+        ],
+        [
+          "vinculo_material",
+          49,
+          2.45
+        ],
+        [
+          "interiorismo",
+          47,
+          2.35
+        ],
+        [
+          "libro",
+          46,
+          2.3
+        ],
+        [
+          "pieza",
+          44,
+          2.2
+        ],
+        [
+          "matriz",
+          35,
+          1.75
+        ],
+        [
+          "bibliografia",
+          30,
+          1.5
+        ],
+        [
+          "grupo_biblioteca",
+          29,
+          1.45
+        ],
+        [
+          "paleta",
+          19,
+          0.95
+        ],
+        [
+          "preconfiguracion",
+          16,
+          0.8
+        ],
+        [
+          "criterio_documental",
+          15,
+          0.75
+        ],
+        [
+          "complemento",
+          14,
+          0.7
+        ],
+        [
+          "criterio_internet",
+          14,
+          0.7
+        ],
+        [
+          "espacio_funcional",
+          11,
+          0.55
+        ],
+        [
+          "estilo",
+          10,
+          0.5
+        ],
+        [
+          "esquema_documental",
+          8,
+          0.4
+        ],
+        [
+          "color",
+          6,
+          0.3
+        ],
+        [
+          "patron_fachada",
+          4,
+          0.2
+        ],
+        [
+          "diagrama",
+          3,
+          0.15
+        ],
+        [
+          "marco_existente",
+          3,
+          0.15
+        ],
+        [
+          "norma_documental",
+          3,
+          0.15
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "formacion-arquitecto",
+      "titulo": "Formación del arquitecto virtual: sugerencia, evaluación y grado vigente",
+      "parrafos": [
+        "automodelo.py define cinco grados por habilidad: Aprendiz, Proyectista, Arquitecto, Especialista y Director. No apareció Junior como nombre de grado en esa implementación.",
+        "El sistema registra resultados, tiempo cuando se aporta y confianza cuando existe. El grado es por habilidad; no una credencial profesional ni una demostración de que todo el programa sabe diseñar una obra.",
+        "El código sugiere Aprendiz/Proyectista/Arquitecto a partir de observaciones. Especialista y Director no se sugieren automáticamente. El grado vigente se registra con firmar_grado, quien y por_que; exigir esos campos en una función no demuestra por sí solo autenticación de la persona.",
+        "organismo.py tiene una llamada a automodelo.anotar para compromisos de órdenes con veredicto de auditoría común. Ese veredicto no mide por sí solo calidad compositiva, valor comercial, corrección de toda la ingeniería o aprobación de cliente.",
+        "En el libro local observado se contaron 1190 observaciones, 21 habilidades y 1083 filas con confianza numérica. Puede haber pruebas u observaciones de alcances distintos; no se depuró su representatividad. El archivo de firmas grados.jsonl no estaba presente en esa carpeta. No se publica un ascenso efectivo sin una firma verificable."
+      ],
+      "columnas": [
+        "Paso / grado sugerido",
+        "Condición del código",
+        "Límite"
+      ],
+      "filas": [
+        [
+          "Aprendiz",
+          "Por defecto; no reúne las condiciones de ascenso",
+          "Tener libros no cambia automáticamente el grado"
+        ],
+        [
+          "Proyectista",
+          "Al menos 20 casos y al menos 90 % de aciertos en los últimos 20",
+          "La definición de éxito depende de la fuente del resultado"
+        ],
+        [
+          "Arquitecto",
+          "Condición anterior y Brier no nulo ≤ 0.10",
+          "Calibración calculada sobre observaciones con confianza; no certificación"
+        ],
+        [
+          "Descenso sugerido",
+          "Una falla grave en los últimos 10 baja un nivel cuando corresponde",
+          "No equivale a borrar historial o retirar una firma automáticamente"
+        ],
+        [
+          "Especialista / Director",
+          "No se sugieren solos",
+          "Requieren decisión registrada"
+        ],
+        [
+          "Grado vigente",
+          "Última firma por habilidad; sin firma, Aprendiz",
+          "Distinto del grado sugerido y de una autorización para actuar"
+        ]
+      ],
+      "lista": [
+        "No es entrenamiento automático de los pesos de ChatGPT o Claude.",
+        "Las preferencias del arquitecto, el conocimiento general, los datos del proyecto y la competencia medida tienen propósitos distintos.",
+        "Pendiente: cotejar la calidad de las observaciones, sus autores y su efecto real sobre propuestas sucesivas antes de anunciar aprendizaje demostrado de diseño."
+      ]
+    },
+    {
+      "id": "fuentes-conocimiento",
+      "titulo": "Referencias verificables de biblioteca, agentes y formación",
+      "parrafos": [
+        "Localizadores de la lectura estática: sus huellas fijan el corte revisado. Se preserva el límite entre una llamada presente en código, una ejecución registrada y una aceptación del resultado."
+      ],
+      "columnas": [
+        "Fuente relativa",
+        "SHA-256",
+        "Entradas y líneas"
+      ],
+      "filas": [
+        [
+          "cc-arquitectura-planos/scripts/cc_core/biblioteca_maestra.py",
+          "3d2ec74543a768e33eb364330763382e24b8abb42a08fd97bad6241760b13ecf",
+          "error_consulta:18; leer_con_reintento:34; trazar_uso:49; trazar_comprobaciones:71; _norm:90; _hash:94; huella:100; _root:104; _manifest:106; _open:108; _fresh:115; _limit:119; _query:123; resumen:130; consultar:143; obtener:220; verificar:253; documentos:259; ruta:295; _adquiridos:310"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/cerebro_biblioteca.py",
+          "b18fab460183dea6d405aae832d8e5155f15e90e818fdff745c43e02fd31e368",
+          "_SinIndice:52; _bm:63; _huella:71; _indice:75; _viva:82; _firma_dependencias:90; _observar_oficios:145; consultar:161; _consultar:213; _norm:280; _singular:285; _palabras_originales:292; _palabras:298; _bm25:304; _jefe:323; _puntos:333; _buscar:340; trazar_propuesta:380; para_modelo:395; ids_citables:417; sincronia:422"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/biblioteca_viva.py",
+          "6db7df11bb37326c72d7891bbe4df12826cac24a0e221c2031d2aed051b2740a",
+          "normalizar:39; raiz:43; base:50; existe:61; configuracion:64; configurar:71; _autorizacion_valida:91; politica_red:96; suspender_red:110; suspender:119; encolar:126; estado_trabajo:145; tomar:152; terminar:176; guardar_conocimiento:188; consultar:211; obtener:229; resumen:237; sello_conocimiento:249"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/cerebro.py",
+          "4979ae0398e20f886950a76cc193c22737e53578ae79b0fd715e3fc012d7ea75",
+          "_base_del_despacho:102; _obra_del_despacho:111; _seguro:121; _huella:128; _respuestas:132; perfil_gusto:144; contexto_proyecto:166; _modelo_local:192; _como_elemento_libre:202; _ordenes_validas:219; _saber_cc:246; _interno:252; proponer:284; auditar:463; responder:477; investigar:507; estado:517; agregar_parser:550; comando:662; _prioridad_baja:804; _estilo:814"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/conocimiento_oficios.py",
+          "e81047b99f2677e3b95bf199fd919d6b34a4cdce617d76351585d2e028b9a196",
+          "_norm:45; _raices:50; _tiene:55; _json:59; _CorpusCambiando:63; _raiz_corpus:67; _rutas_corpus:71; _sello_corpus:95; _capturar_corpus:100; _cargar_generacion:127; firma_corpus:149; _cargar:160; datos:171; _orden:176; hechos:180; _hechos:185; hecho:200; _hecho:204; _hechos_por_id:208; fuente:216; cita:220; _cita:225; _cita_con_fuente:231; oficios:237; fichas:241; ficha:245; para_elemento:249; recepcion:256; reglas:264; _reglas:268; _crit:273; _elementos:282; _niveles:286; _lindero:295; _items:301; _huella_item:305; _distancia_lindero:314; _varilla_mm:329; _area_aprox:335; _medir:353; _evalua:437; comprobar:443; _comprobar:449; resumen_comprobacion:475; _municipio:481; para_jefe:492; _para_jefe:499; para_maestra:521; depreciar:540; _texto_cita:571; _extraccion:575; _extraccion_con_fuente:582; verificar:591; resumen:637; main:647"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/base.py",
+          "eb1ff5d5759eafb4be888ed8ae34756f3a94c8c3df77421f572f6ebc3fcef1f9",
+          "etapas:63; etapa_de_paso:77; etapa_cc:87; nombre_etapa:98; etapa_de_clave:102; clave:118; ahora:124; hallazgo:129; propuesta:135; pregunta:152; objecion:160; _es_instalado:164; Contexto:170; Agente:313; honesto:373; ficha_cerebro:396; de_diagnostico:408"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/juez.py",
+          "1b868a25736d0b337f4fc57cb6d120e810a4f4ebdae134538901b734d51c7f92",
+          "_f:43; _auditoria:48; _normativa:61; _matriz:86; _sintaxis:103; _superficie:116; _evacuacion:124; _luz:133; _compuertas:146; _colisiones:154; _matriz_interferencias:171; _libres:188; _plafones:203; _exposiciones:214; _oficios:233; juzgar:259; _sentenciar:269; tumbos:284; generador_de:292; publicar:298; hallazgos:317; etapas_juez:333; sentidos_de:339; de_etapa:350; _de_etapa:360; de_sentencia:367"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/director.py",
+          "713b529303ffe0d86346e0b9a86d6b0433dd07a5306ee4ffd0c6236f8a5dfbf0",
+          "disciplinas:118; disciplina_de:130; organigrama:144; _asesor_local:168; _decision:177; _omitidas_por_accion:181; omitidos:195; evidencia_de_pasos:207; _id_proyecto:227; _fase_i:232; id_vigente:236; _pesos_vigentes:245; _sombra_m1:253; _texto_sombra:262; _bloqueadas:272; _juez_en_sombra:280; _leer_juez:306; _percepcion_observada:311; _etapa_diagnostico:360; _libre:370; _rechazo_de_otra_version:375; _anticipa:386; _anticipar:392; _urgentes:420; ganchos:434; _con_ganchos:461; _derivar_conocimiento:486; _deliberar:498; _correr:684; _ordenar:689; _compacto_sentencia:708; turno:715; _turno:732; _tiempos_jefes:867; _avisar_turno:887; hallazgos_visibles:904; guardar_informe:916; estado:930; decidir:937; _ordenes_paso:963; autorizar_pasos:975; _ideas_del_modelo:1007; texto:1016"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/automodelo.py",
+          "cfc6d655eab1c671031a043f2eb6bd326f26bac69a90a63dc19448efc6e89fd3",
+          "AutomodeloError:34; carpeta:38; _agregar:47; _leer:53; anotar:72; historial:88; predecir:93; calibracion:102; grado_sugerido:112; grado_vigente:126; firmar_grado:131; competencias:143"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/organismo.py",
+          "b72a6847cccb86185c28bb188a4ee040341a703fd17b4046aab290f9b3ed78c2",
+          "_contexto:59; reflejo_auditoria:71; reflejo_historial:87; pulso:102; competencia:116; ciclo_bim:139; propagacion:162; _bitacora_por_omision:180; arrancar:190; apagar:210; estado:221; main:234"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/rutas_cc.py",
+          "0c9caed9b8b5bb83bcdf7b2c10b12bb3aabc516bcbd62ff2496df8c222859c34",
+          "catalogo:50; _reglas:55; base:59; raices_drive:75; respaldo:81; _unir:86; pythonw:93; es_drive:102; _raiz_de:106; traducir:116; local:130; _como:150; lecturas:154; _rutas_en:160; revisar_catalogos:172; revisar_bases:201; _regla:243; faltantes:250; estado:283; _fijar_variable_usuario:310; mudar_memoria:321; espejar:347; _copiar_nuevo:394; _en_drive:422; mudar_drive:433; espejar_intercambio:451; trabajo_fuera_de_c:474; _memoria_carpeta:490; agregar_parser:499; comando:511"
+        ]
+      ],
+      "lista": []
+    }
+  ],
+  "observado": {
+    "observaciones": 1190,
+    "habilidades": 21,
+    "con_confianza": 1083,
+    "lineas_invalidas": 0,
+    "archivo_firmas_presente": false
+  },
+  "indice": {
+    "bloques": 2000,
+    "clases": 29,
+    "corpus": 6,
+    "fuentes_declaradas": 60
+  },
+  "fuentes": [
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/biblioteca_maestra.py",
+      "sha256": "3d2ec74543a768e33eb364330763382e24b8abb42a08fd97bad6241760b13ecf",
+      "entradas": [
+        [
+          "error_consulta",
+          18
+        ],
+        [
+          "leer_con_reintento",
+          34
+        ],
+        [
+          "trazar_uso",
+          49
+        ],
+        [
+          "trazar_comprobaciones",
+          71
+        ],
+        [
+          "_norm",
+          90
+        ],
+        [
+          "_hash",
+          94
+        ],
+        [
+          "huella",
+          100
+        ],
+        [
+          "_root",
+          104
+        ],
+        [
+          "_manifest",
+          106
+        ],
+        [
+          "_open",
+          108
+        ],
+        [
+          "_fresh",
+          115
+        ],
+        [
+          "_limit",
+          119
+        ],
+        [
+          "_query",
+          123
+        ],
+        [
+          "resumen",
+          130
+        ],
+        [
+          "consultar",
+          143
+        ],
+        [
+          "obtener",
+          220
+        ],
+        [
+          "verificar",
+          253
+        ],
+        [
+          "documentos",
+          259
+        ],
+        [
+          "ruta",
+          295
+        ],
+        [
+          "_adquiridos",
+          310
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/cerebro_biblioteca.py",
+      "sha256": "b18fab460183dea6d405aae832d8e5155f15e90e818fdff745c43e02fd31e368",
+      "entradas": [
+        [
+          "_SinIndice",
+          52
+        ],
+        [
+          "_bm",
+          63
+        ],
+        [
+          "_huella",
+          71
+        ],
+        [
+          "_indice",
+          75
+        ],
+        [
+          "_viva",
+          82
+        ],
+        [
+          "_firma_dependencias",
+          90
+        ],
+        [
+          "_observar_oficios",
+          145
+        ],
+        [
+          "consultar",
+          161
+        ],
+        [
+          "_consultar",
+          213
+        ],
+        [
+          "_norm",
+          280
+        ],
+        [
+          "_singular",
+          285
+        ],
+        [
+          "_palabras_originales",
+          292
+        ],
+        [
+          "_palabras",
+          298
+        ],
+        [
+          "_bm25",
+          304
+        ],
+        [
+          "_jefe",
+          323
+        ],
+        [
+          "_puntos",
+          333
+        ],
+        [
+          "_buscar",
+          340
+        ],
+        [
+          "trazar_propuesta",
+          380
+        ],
+        [
+          "para_modelo",
+          395
+        ],
+        [
+          "ids_citables",
+          417
+        ],
+        [
+          "sincronia",
+          422
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/biblioteca_viva.py",
+      "sha256": "6db7df11bb37326c72d7891bbe4df12826cac24a0e221c2031d2aed051b2740a",
+      "entradas": [
+        [
+          "normalizar",
+          39
+        ],
+        [
+          "raiz",
+          43
+        ],
+        [
+          "base",
+          50
+        ],
+        [
+          "existe",
+          61
+        ],
+        [
+          "configuracion",
+          64
+        ],
+        [
+          "configurar",
+          71
+        ],
+        [
+          "_autorizacion_valida",
+          91
+        ],
+        [
+          "politica_red",
+          96
+        ],
+        [
+          "suspender_red",
+          110
+        ],
+        [
+          "suspender",
+          119
+        ],
+        [
+          "encolar",
+          126
+        ],
+        [
+          "estado_trabajo",
+          145
+        ],
+        [
+          "tomar",
+          152
+        ],
+        [
+          "terminar",
+          176
+        ],
+        [
+          "guardar_conocimiento",
+          188
+        ],
+        [
+          "consultar",
+          211
+        ],
+        [
+          "obtener",
+          229
+        ],
+        [
+          "resumen",
+          237
+        ],
+        [
+          "sello_conocimiento",
+          249
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/cerebro.py",
+      "sha256": "4979ae0398e20f886950a76cc193c22737e53578ae79b0fd715e3fc012d7ea75",
+      "entradas": [
+        [
+          "_base_del_despacho",
+          102
+        ],
+        [
+          "_obra_del_despacho",
+          111
+        ],
+        [
+          "_seguro",
+          121
+        ],
+        [
+          "_huella",
+          128
+        ],
+        [
+          "_respuestas",
+          132
+        ],
+        [
+          "perfil_gusto",
+          144
+        ],
+        [
+          "contexto_proyecto",
+          166
+        ],
+        [
+          "_modelo_local",
+          192
+        ],
+        [
+          "_como_elemento_libre",
+          202
+        ],
+        [
+          "_ordenes_validas",
+          219
+        ],
+        [
+          "_saber_cc",
+          246
+        ],
+        [
+          "_interno",
+          252
+        ],
+        [
+          "proponer",
+          284
+        ],
+        [
+          "auditar",
+          463
+        ],
+        [
+          "responder",
+          477
+        ],
+        [
+          "investigar",
+          507
+        ],
+        [
+          "estado",
+          517
+        ],
+        [
+          "agregar_parser",
+          550
+        ],
+        [
+          "comando",
+          662
+        ],
+        [
+          "_prioridad_baja",
+          804
+        ],
+        [
+          "_estilo",
+          814
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/conocimiento_oficios.py",
+      "sha256": "e81047b99f2677e3b95bf199fd919d6b34a4cdce617d76351585d2e028b9a196",
+      "entradas": [
+        [
+          "_norm",
+          45
+        ],
+        [
+          "_raices",
+          50
+        ],
+        [
+          "_tiene",
+          55
+        ],
+        [
+          "_json",
+          59
+        ],
+        [
+          "_CorpusCambiando",
+          63
+        ],
+        [
+          "_raiz_corpus",
+          67
+        ],
+        [
+          "_rutas_corpus",
+          71
+        ],
+        [
+          "_sello_corpus",
+          95
+        ],
+        [
+          "_capturar_corpus",
+          100
+        ],
+        [
+          "_cargar_generacion",
+          127
+        ],
+        [
+          "firma_corpus",
+          149
+        ],
+        [
+          "_cargar",
+          160
+        ],
+        [
+          "datos",
+          171
+        ],
+        [
+          "_orden",
+          176
+        ],
+        [
+          "hechos",
+          180
+        ],
+        [
+          "_hechos",
+          185
+        ],
+        [
+          "hecho",
+          200
+        ],
+        [
+          "_hecho",
+          204
+        ],
+        [
+          "_hechos_por_id",
+          208
+        ],
+        [
+          "fuente",
+          216
+        ],
+        [
+          "cita",
+          220
+        ],
+        [
+          "_cita",
+          225
+        ],
+        [
+          "_cita_con_fuente",
+          231
+        ],
+        [
+          "oficios",
+          237
+        ],
+        [
+          "fichas",
+          241
+        ],
+        [
+          "ficha",
+          245
+        ],
+        [
+          "para_elemento",
+          249
+        ],
+        [
+          "recepcion",
+          256
+        ],
+        [
+          "reglas",
+          264
+        ],
+        [
+          "_reglas",
+          268
+        ],
+        [
+          "_crit",
+          273
+        ],
+        [
+          "_elementos",
+          282
+        ],
+        [
+          "_niveles",
+          286
+        ],
+        [
+          "_lindero",
+          295
+        ],
+        [
+          "_items",
+          301
+        ],
+        [
+          "_huella_item",
+          305
+        ],
+        [
+          "_distancia_lindero",
+          314
+        ],
+        [
+          "_varilla_mm",
+          329
+        ],
+        [
+          "_area_aprox",
+          335
+        ],
+        [
+          "_medir",
+          353
+        ],
+        [
+          "_evalua",
+          437
+        ],
+        [
+          "comprobar",
+          443
+        ],
+        [
+          "_comprobar",
+          449
+        ],
+        [
+          "resumen_comprobacion",
+          475
+        ],
+        [
+          "_municipio",
+          481
+        ],
+        [
+          "para_jefe",
+          492
+        ],
+        [
+          "_para_jefe",
+          499
+        ],
+        [
+          "para_maestra",
+          521
+        ],
+        [
+          "depreciar",
+          540
+        ],
+        [
+          "_texto_cita",
+          571
+        ],
+        [
+          "_extraccion",
+          575
+        ],
+        [
+          "_extraccion_con_fuente",
+          582
+        ],
+        [
+          "verificar",
+          591
+        ],
+        [
+          "resumen",
+          637
+        ],
+        [
+          "main",
+          647
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/base.py",
+      "sha256": "eb1ff5d5759eafb4be888ed8ae34756f3a94c8c3df77421f572f6ebc3fcef1f9",
+      "entradas": [
+        [
+          "etapas",
+          63
+        ],
+        [
+          "etapa_de_paso",
+          77
+        ],
+        [
+          "etapa_cc",
+          87
+        ],
+        [
+          "nombre_etapa",
+          98
+        ],
+        [
+          "etapa_de_clave",
+          102
+        ],
+        [
+          "clave",
+          118
+        ],
+        [
+          "ahora",
+          124
+        ],
+        [
+          "hallazgo",
+          129
+        ],
+        [
+          "propuesta",
+          135
+        ],
+        [
+          "pregunta",
+          152
+        ],
+        [
+          "objecion",
+          160
+        ],
+        [
+          "_es_instalado",
+          164
+        ],
+        [
+          "Contexto",
+          170
+        ],
+        [
+          "Agente",
+          313
+        ],
+        [
+          "honesto",
+          373
+        ],
+        [
+          "ficha_cerebro",
+          396
+        ],
+        [
+          "de_diagnostico",
+          408
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/juez.py",
+      "sha256": "1b868a25736d0b337f4fc57cb6d120e810a4f4ebdae134538901b734d51c7f92",
+      "entradas": [
+        [
+          "_f",
+          43
+        ],
+        [
+          "_auditoria",
+          48
+        ],
+        [
+          "_normativa",
+          61
+        ],
+        [
+          "_matriz",
+          86
+        ],
+        [
+          "_sintaxis",
+          103
+        ],
+        [
+          "_superficie",
+          116
+        ],
+        [
+          "_evacuacion",
+          124
+        ],
+        [
+          "_luz",
+          133
+        ],
+        [
+          "_compuertas",
+          146
+        ],
+        [
+          "_colisiones",
+          154
+        ],
+        [
+          "_matriz_interferencias",
+          171
+        ],
+        [
+          "_libres",
+          188
+        ],
+        [
+          "_plafones",
+          203
+        ],
+        [
+          "_exposiciones",
+          214
+        ],
+        [
+          "_oficios",
+          233
+        ],
+        [
+          "juzgar",
+          259
+        ],
+        [
+          "_sentenciar",
+          269
+        ],
+        [
+          "tumbos",
+          284
+        ],
+        [
+          "generador_de",
+          292
+        ],
+        [
+          "publicar",
+          298
+        ],
+        [
+          "hallazgos",
+          317
+        ],
+        [
+          "etapas_juez",
+          333
+        ],
+        [
+          "sentidos_de",
+          339
+        ],
+        [
+          "de_etapa",
+          350
+        ],
+        [
+          "_de_etapa",
+          360
+        ],
+        [
+          "de_sentencia",
+          367
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/agentes/director.py",
+      "sha256": "713b529303ffe0d86346e0b9a86d6b0433dd07a5306ee4ffd0c6236f8a5dfbf0",
+      "entradas": [
+        [
+          "disciplinas",
+          118
+        ],
+        [
+          "disciplina_de",
+          130
+        ],
+        [
+          "organigrama",
+          144
+        ],
+        [
+          "_asesor_local",
+          168
+        ],
+        [
+          "_decision",
+          177
+        ],
+        [
+          "_omitidas_por_accion",
+          181
+        ],
+        [
+          "omitidos",
+          195
+        ],
+        [
+          "evidencia_de_pasos",
+          207
+        ],
+        [
+          "_id_proyecto",
+          227
+        ],
+        [
+          "_fase_i",
+          232
+        ],
+        [
+          "id_vigente",
+          236
+        ],
+        [
+          "_pesos_vigentes",
+          245
+        ],
+        [
+          "_sombra_m1",
+          253
+        ],
+        [
+          "_texto_sombra",
+          262
+        ],
+        [
+          "_bloqueadas",
+          272
+        ],
+        [
+          "_juez_en_sombra",
+          280
+        ],
+        [
+          "_leer_juez",
+          306
+        ],
+        [
+          "_percepcion_observada",
+          311
+        ],
+        [
+          "_etapa_diagnostico",
+          360
+        ],
+        [
+          "_libre",
+          370
+        ],
+        [
+          "_rechazo_de_otra_version",
+          375
+        ],
+        [
+          "_anticipa",
+          386
+        ],
+        [
+          "_anticipar",
+          392
+        ],
+        [
+          "_urgentes",
+          420
+        ],
+        [
+          "ganchos",
+          434
+        ],
+        [
+          "_con_ganchos",
+          461
+        ],
+        [
+          "_derivar_conocimiento",
+          486
+        ],
+        [
+          "_deliberar",
+          498
+        ],
+        [
+          "_correr",
+          684
+        ],
+        [
+          "_ordenar",
+          689
+        ],
+        [
+          "_compacto_sentencia",
+          708
+        ],
+        [
+          "turno",
+          715
+        ],
+        [
+          "_turno",
+          732
+        ],
+        [
+          "_tiempos_jefes",
+          867
+        ],
+        [
+          "_avisar_turno",
+          887
+        ],
+        [
+          "hallazgos_visibles",
+          904
+        ],
+        [
+          "guardar_informe",
+          916
+        ],
+        [
+          "estado",
+          930
+        ],
+        [
+          "decidir",
+          937
+        ],
+        [
+          "_ordenes_paso",
+          963
+        ],
+        [
+          "autorizar_pasos",
+          975
+        ],
+        [
+          "_ideas_del_modelo",
+          1007
+        ],
+        [
+          "texto",
+          1016
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/automodelo.py",
+      "sha256": "cfc6d655eab1c671031a043f2eb6bd326f26bac69a90a63dc19448efc6e89fd3",
+      "entradas": [
+        [
+          "AutomodeloError",
+          34
+        ],
+        [
+          "carpeta",
+          38
+        ],
+        [
+          "_agregar",
+          47
+        ],
+        [
+          "_leer",
+          53
+        ],
+        [
+          "anotar",
+          72
+        ],
+        [
+          "historial",
+          88
+        ],
+        [
+          "predecir",
+          93
+        ],
+        [
+          "calibracion",
+          102
+        ],
+        [
+          "grado_sugerido",
+          112
+        ],
+        [
+          "grado_vigente",
+          126
+        ],
+        [
+          "firmar_grado",
+          131
+        ],
+        [
+          "competencias",
+          143
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/organismo.py",
+      "sha256": "b72a6847cccb86185c28bb188a4ee040341a703fd17b4046aab290f9b3ed78c2",
+      "entradas": [
+        [
+          "_contexto",
+          59
+        ],
+        [
+          "reflejo_auditoria",
+          71
+        ],
+        [
+          "reflejo_historial",
+          87
+        ],
+        [
+          "pulso",
+          102
+        ],
+        [
+          "competencia",
+          116
+        ],
+        [
+          "ciclo_bim",
+          139
+        ],
+        [
+          "propagacion",
+          162
+        ],
+        [
+          "_bitacora_por_omision",
+          180
+        ],
+        [
+          "arrancar",
+          190
+        ],
+        [
+          "apagar",
+          210
+        ],
+        [
+          "estado",
+          221
+        ],
+        [
+          "main",
+          234
+        ]
+      ]
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/rutas_cc.py",
+      "sha256": "0c9caed9b8b5bb83bcdf7b2c10b12bb3aabc516bcbd62ff2496df8c222859c34",
+      "entradas": [
+        [
+          "catalogo",
+          50
+        ],
+        [
+          "_reglas",
+          55
+        ],
+        [
+          "base",
+          59
+        ],
+        [
+          "raices_drive",
+          75
+        ],
+        [
+          "respaldo",
+          81
+        ],
+        [
+          "_unir",
+          86
+        ],
+        [
+          "pythonw",
+          93
+        ],
+        [
+          "es_drive",
+          102
+        ],
+        [
+          "_raiz_de",
+          106
+        ],
+        [
+          "traducir",
+          116
+        ],
+        [
+          "local",
+          130
+        ],
+        [
+          "_como",
+          150
+        ],
+        [
+          "lecturas",
+          154
+        ],
+        [
+          "_rutas_en",
+          160
+        ],
+        [
+          "revisar_catalogos",
+          172
+        ],
+        [
+          "revisar_bases",
+          201
+        ],
+        [
+          "_regla",
+          243
+        ],
+        [
+          "faltantes",
+          250
+        ],
+        [
+          "estado",
+          283
+        ],
+        [
+          "_fijar_variable_usuario",
+          310
+        ],
+        [
+          "mudar_memoria",
+          321
+        ],
+        [
+          "espejar",
+          347
+        ],
+        [
+          "_copiar_nuevo",
+          394
+        ],
+        [
+          "_en_drive",
+          422
+        ],
+        [
+          "mudar_drive",
+          433
+        ],
+        [
+          "espejar_intercambio",
+          451
+        ],
+        [
+          "trabajo_fuera_de_c",
+          474
+        ],
+        [
+          "_memoria_carpeta",
+          490
+        ],
+        [
+          "agregar_parser",
+          499
+        ],
+        [
+          "comando",
+          511
+        ]
+      ]
+    }
+  ]
+}

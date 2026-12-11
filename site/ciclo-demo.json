@@ -1,0 +1,406 @@
+{
+  "esquema": "cc.ciclo-demo/1",
+  "revisado": "2026-11-22T10:47:14",
+  "alcance": "Síntesis documental y revisión estática acotada de fuentes. No se ejecutó demo, simulación, cálculo, exportación ni prueba de obra.",
+  "propuesta_valor": "Un asistente de despacho que relaciona encargo, diseño, ingenierías, documentación, costos, visualización y seguimiento de obra en torno al expediente del proyecto.",
+  "autonomia": "El ciclo objetivo incluye automatización e iniciativa. Su autonomía efectiva debe demostrarse por etapa, datos, llamadas reales, resultados y decisiones humanas; no es autonomía total acreditada.",
+  "etapas": [
+    {
+      "id": "encargo",
+      "nombre": "Encargo",
+      "objetivo_declarado": "Lo que el Arq. o el cliente pide, por voz (Jarvis), por texto o desde un archivo: se entiende, se precisa, se ancla a su fuente y se reparte en pasos.",
+      "entradas_catalogo": [
+        "el encargo: qué, para quién y dónde"
+      ],
+      "salida_explicada": "Programa de necesidades con fuentes, restricciones y pendientes.",
+      "intervencion_y_limite": "El usuario precisa necesidades; el arquitecto confirma su interpretación.",
+      "que_mostrar_en_demo": "Mostrar el encargo y sus datos confirmados; no atribuir comprensión perfecta de cualquier petición.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "conversacion",
+        "atencion_cc",
+        "encargo_cc",
+        "anclaje_cc",
+        "desarrollo_peticion",
+        "lectura_multimodal",
+        "paso_proyecto"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "sitio",
+      "nombre": "Sitio y normativa",
+      "objetivo_declarado": "Lindero, calle, banqueta, desnivel, plataformas, ubicación para el sol y el reglamento del municipio que aplica.",
+      "entradas_catalogo": [
+        "el lindero medido",
+        "el desnivel banqueta–firme (★ 0.15 m si no lo da)"
+      ],
+      "salida_explicada": "Base de sitio, medidas, orientación y requisitos aplicables.",
+      "intervencion_y_limite": "Lindero y cotas requieren medición o documentación; fotografía es referencia contextual.",
+      "que_mostrar_en_demo": "Mostrar foto junto con lindero acotado y escala. Una foto sin calibración no determina por sí sola todas las dimensiones.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "tipologia_terreno",
+        "secuencia_proyecto_obra",
+        "normativa",
+        "check_engine"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "partido",
+      "nombre": "Programa y partido",
+      "objetivo_declarado": "Niveles, alturas, programa y el partido volumétrico; lo aprendido del Arq. entra antes de generar.",
+      "entradas_catalogo": [
+        "el programa (o la casa tipo que se le parece)"
+      ],
+      "salida_explicada": "Programa arquitectónico, relaciones de espacios y propuesta de concepto.",
+      "intervencion_y_limite": "El arquitecto define o confirma uso, superficies y prioridades.",
+      "que_mostrar_en_demo": "Explicar el porqué de la propuesta y los datos faltantes.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "creatividad",
+        "diagramas_espacio",
+        "casas_tipo",
+        "afinidad_cc",
+        "matrices_decision"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "distribucion",
+      "nombre": "Distribución",
+      "objetivo_declarado": "Trama portante, núcleos húmedos, plantas por nivel, amueblado, acomodo y jardín; la percepción confirma cada opción.",
+      "entradas_catalogo": [],
+      "salida_explicada": "Alternativas de planta, espacios, circulación, vanos y mobiliario.",
+      "intervencion_y_limite": "El arquitecto compara y elige; el motor de búsqueda depende de la vía y configuración.",
+      "que_mostrar_en_demo": "Mostrar alternativas y sus comprobaciones. No atribuir toda la cadena a CP-SAT sin una traza que lo confirme.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "embudo_diseno",
+        "generador_capas",
+        "prototipos",
+        "nucleo_espacial",
+        "percepcion_espacial",
+        "habitabilidad_planta",
+        "furnish_rooms",
+        "asignar_muebles"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "forma",
+      "nombre": "Forma y envolvente",
+      "objetivo_declarado": "Proporción, geometría creativa (giros, ochaves, bahías), fachadas volumétricas, volados, cortes y alturas.",
+      "entradas_catalogo": [],
+      "salida_explicada": "Volumetría, envolvente, fachadas, cortes y alturas.",
+      "intervencion_y_limite": "Conservar arquitectura elegida, límites de sitio y decisiones del arquitecto.",
+      "que_mostrar_en_demo": "Enseñar modelo y relación entre planta, corte y fachada.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "forma_proporcion",
+        "geometria_creativa",
+        "motor_fachadas",
+        "fachada_volumetrica",
+        "embudo_interiores",
+        "tectonica"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "liberacion",
+      "nombre": "Liberación del arquitectónico",
+      "objetivo_declarado": "Opciones con su porqué; el Arq. elige y dice «continúa». Hasta entonces no se calcula ingeniería (candado M1).",
+      "entradas_catalogo": [
+        "su «continúa» sobre el arquitectónico"
+      ],
+      "salida_explicada": "Alternativa elegida, revisión y pendientes explícitos.",
+      "intervencion_y_limite": "La decisión de continuar es del arquitecto; una compuerta aprobada de código no firma la casa.",
+      "que_mostrar_en_demo": "Capturar la elección real y la revisión; no simular aprobación automática.",
+      "compuerta_catalogo": "candado M1 (order_fase)",
+      "motores_catalogo": [
+        "order_fase",
+        "agentes.juez",
+        "auditoria_comun"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "ingenieria",
+      "nombre": "Ingeniería",
+      "objetivo_declarado": "Sistema constructivo, estructura, cimentación e instalaciones, derivados del mismo modelo y sin cambiar el diseño.",
+      "entradas_catalogo": [
+        "el sistema constructivo si no hay ★ para el género"
+      ],
+      "salida_explicada": "Resultados y documentación de estructura e instalaciones según datos y motores configurados.",
+      "intervencion_y_limite": "Cargas, materiales, condiciones de suministro y resultados deben revisarse por especialistas.",
+      "que_mostrar_en_demo": "Mostrar resultados y observaciones. No prometer corrección estructural automática ilimitada ni cumplimiento universal.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "estructura",
+        "estructura_calculo",
+        "losas_escalonadas",
+        "instalaciones",
+        "instalaciones_electrica"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "documentos",
+      "nombre": "Planos y documentos",
+      "objetivo_declarado": "Láminas acotadas, cortes ejecutivos, carátula, licencia, DWG y memorias.",
+      "entradas_catalogo": [
+        "los datos de la carátula que solo él tiene"
+      ],
+      "salida_explicada": "Juego configurado de plantas, cortes, fachadas, detalles y documentos, con formato del despacho.",
+      "intervencion_y_limite": "Cantidad y contenido dependen de niveles, vistas, disciplinas y configuración de hojas; revisión de escala, cajetín y firma aplicable.",
+      "que_mostrar_en_demo": "Contar las láminas realmente exportadas. PDF/DXF nativos; DWG requiere conversión y comprobación de salida; IFC exige verificar la exportación y su receptor.",
+      "compuerta_catalogo": "firma del DRO (nunca automática)",
+      "motores_catalogo": [
+        "licencia",
+        "acotacion_cc",
+        "cajetin_cc",
+        "plan_layout",
+        "elevations"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "imagen",
+      "nombre": "Imagen e interiorismo",
+      "objetivo_declarado": "Acabados, interiorismo, escena 3D y render final.",
+      "entradas_catalogo": [
+        "su «renders sí» para el render final"
+      ],
+      "salida_explicada": "Escena 3D, cámaras, materiales, renders y posproducción del trabajo.",
+      "intervencion_y_limite": "Revisar geometría visible, escena/cámara, calidad y autorización de imagen final.",
+      "que_mostrar_en_demo": "Mostrar render real y escena de origen. No prometer render final en 60 s sin medir escena, resolución y hardware.",
+      "compuerta_catalogo": "«renders sí» (aprobaciones)",
+      "motores_catalogo": [
+        "acabados",
+        "render_flujo",
+        "belleza_escena",
+        "cerebro_estilo"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "costo",
+      "nombre": "Costo y tiempo",
+      "objetivo_declarado": "Cantidades, precios unitarios, presupuesto y programa de obra ligados al modelo.",
+      "entradas_catalogo": [
+        "la base de precios y los márgenes (solo él los tiene)"
+      ],
+      "salida_explicada": "Cuantificación, estimación o presupuesto detallado y programa de obra, según la etapa.",
+      "intervencion_y_limite": "Confirmar base de precios, fecha, unidades, conceptos faltantes y márgenes.",
+      "que_mostrar_en_demo": "Distinguir costo paramétrico temprano por m² de presupuesto APU. No prometer precio definitivo por una imagen.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "cuantificacion",
+        "apu",
+        "base_precios_cc",
+        "programa_obra",
+        "simulacion_4d"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "obra",
+      "nombre": "Obra",
+      "objetivo_declarado": "Las 13 fases de obra (OC-01 a OC-13), avance, estimaciones y seguridad.",
+      "entradas_catalogo": [
+        "el avance de obra"
+      ],
+      "salida_explicada": "Capturas con foto, avances, mediciones, notas, comparación planeado/real y registros administrativos.",
+      "intervencion_y_limite": "Mediciones y notas para generadores/bitácora pasan por bandeja y confirmación del residente; controles según tipo de captura.",
+      "que_mostrar_en_demo": "Mostrar captura real, foto vinculada, revisión del residente e impacto en el registro correspondiente. No afirmar que una foto certifica cantidades o autoriza pagos.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "administracion_obra",
+        "agentes.gemelo_obra",
+        "seguridad_8d",
+        "secuencia_proyecto_obra"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    },
+    {
+      "id": "operacion",
+      "nombre": "Entrega y operación",
+      "objetivo_declarado": "Carpeta del cliente, manual del propietario, mantenimiento y huella de carbono.",
+      "entradas_catalogo": [],
+      "salida_explicada": "Carpeta de entrega, documentación de uso y plan de mantenimiento según lo registrado.",
+      "intervencion_y_limite": "El arquitecto revisa integridad y pendientes; manuales y garantías del fabricante prevalecen donde corresponda.",
+      "que_mostrar_en_demo": "Mostrar los archivos realmente producidos. El plan de mantenimiento JSON/XLSX y COBie-lite no equivalen a COBie completo.",
+      "compuerta_catalogo": "Sin compuerta propia declarada aquí; aplican validaciones de la operación y entrega.",
+      "motores_catalogo": [
+        "carpeta_cliente",
+        "operacion_7d",
+        "mantenimiento_7d",
+        "sostenibilidad_6d",
+        "ciclo_vida_6d"
+      ],
+      "evidencia": "Etapa declarada en secuencia canónica; esta publicación no ejecutó un caso integral ni acredita autonomía completa."
+    }
+  ],
+  "salidas": [
+    [
+      "Arquitectura",
+      "Plantas por nivel, cortes, fachadas y detalles configurados",
+      "Cantidad variable; verificar las vistas y láminas emitidas."
+    ],
+    [
+      "Ingenierías",
+      "Estructura/cimentación e instalaciones según configuración",
+      "El código MEP revisado reconoce agua fría, agua caliente, sanitaria y pluvial; electricidad usa otro dominio. No demuestra cobertura completa de todos los sistemas."
+    ],
+    [
+      "Planos e intercambio",
+      "PDF, DXF, DWG por conversión e IFC según ruta",
+      "Publicación toma sheets.pages o las vistas configuradas; vistas, láminas y archivos son cantidades distintas."
+    ],
+    [
+      "Visualización",
+      "Escena .blend, imágenes y posproducción",
+      "Cantidad según cámaras, trabajos y resoluciones; no hay número ni duración universal."
+    ],
+    [
+      "Costos",
+      "Estimación paramétrica, cuantificación, APU y programa",
+      "La etapa y la cobertura de precios determinan la precisión disponible."
+    ],
+    [
+      "Obra",
+      "Avances, evidencias fotográficas, mediciones y notas",
+      "La fotografía no es certificación dimensional ni autorización de pago."
+    ],
+    [
+      "Operación",
+      "Carpeta de cliente y plan de mantenimiento",
+      "En mantenimiento_7d: JSON/XLSX; COBie-lite sólo Component y Job, no COBie completo."
+    ]
+  ],
+  "fuentes": [
+    {
+      "archivo": "cc-arquitectura-planos/assets/proposito_cc.json",
+      "sha256": "2f1bd236113098eff6ddcbdff8c62a43b25b50ed3e475a5eb7e3cfdca13201c3"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/assets/secuencia_cc.json",
+      "sha256": "b23d98884b9bdf7c7a7903af54da2f9d953afb10950c9c82b2912f3ab7a34327"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/assets/alcances_cc.json",
+      "sha256": "873a8eb82960a78fe957089dd617fae50331c285207266d0b7bc008f000e7ca6"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/levantamiento.py",
+      "sha256": "fbf0c63dda12bc82db2d4cff8011a9f80083dd1a665cd04375e8d97583dc04d1"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/captura_obra.py",
+      "sha256": "910a831fcd79c744d2b827f08194742a3e09bfcfa3fa5abfcda3633a55ce7974"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/visor_campo.py",
+      "sha256": "a9aced640fed7d98d8caa82b02357db24f86cc2d2eaeebd0acdc6c1cb663f07b"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/director_gancho_captura_obra.py",
+      "sha256": "5449b6efde2920aa292907fa92e2131d9a934656621504e7af07f60e68fda6d2"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/obra_planeado_real.py",
+      "sha256": "700da15b6e48ae927c63147470260de0cd9facb32a9c1650ac014b4f68d87692"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/mantenimiento_7d.py",
+      "sha256": "b8faaaae15c8baefab74b95e8a7300b246d063ade696ddc83f6cc97e9dfac456"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/publishing.py",
+      "sha256": "488e28fa5e69b2b97366ccccdca72678ab117dfaaa17f87eaafae7a9b23bcb49"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/mep.py",
+      "sha256": "12a06b7d21bb66f6d85f7f5d8a8b513c75807ac3ff74c69c9dd5a6c6ff983953"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/mep_publishing.py",
+      "sha256": "76994e3c96a39991c188d1ab5d25c5bcad5366220b40da72d02c9bff423b155b"
+    },
+    {
+      "archivo": "cc-arquitectura-planos/scripts/cc_core/ifc_export.py",
+      "sha256": "c0bb19bdb8507e9cd1dde31dc1b8d11f215bb14b0fda564f4d7444d035ecbae4"
+    }
+  ],
+  "afirmaciones": [
+    [
+      "Se puede comunicar como alcance documentado",
+      "CC reúne herramientas para proponer, coordinar y documentar un proyecto con revisión del despacho."
+    ],
+    [
+      "Requiere grabación y prueba del caso",
+      "Del encargo a planos, presupuesto y renders sobre una misma revisión; captura de obra hasta confirmación y registro."
+    ],
+    [
+      "No acreditado por esta documentación",
+      "Casa completa segura, aprobada y presupuestada a partir de una sola fotografía, sin medidas ni intervención humana."
+    ],
+    [
+      "No cuantificado de forma universal",
+      "Número fijo de planos, instalaciones, tiempo total, precisión económica o porcentaje de aprendizaje efectivo."
+    ]
+  ],
+  "faltantes_demo": [
+    "Un expediente de demostración autorizado y anonimizado, con terreno medido, encargo y alcance.",
+    "Captura real de pantallas y archivos con una revisión común; usar datos de ejemplo identificados si no hay autorización para datos reales.",
+    "Inventario final de láminas, vistas y archivos exportados, con formatos y compuertas.",
+    "Tiempos medidos por etapa y hardware; distinguir tiempo de cómputo, espera y revisión humana.",
+    "Prueba del recorrido de campo y confirmación del residente; no equiparar interfaz pública explicativa con el visor operativo de obra.",
+    "Aceptación del arquitecto de la solución y revisión profesional que corresponda.",
+    "Si hay animación, montaje o simulación visual, rotularlo; no presentarlo como operación real capturada."
+  ],
+  "guion": [
+    [
+      10,
+      "Encargo y sitio",
+      "Presentar el terreno medido, la fotografía como contexto y las necesidades."
+    ],
+    [
+      10,
+      "Programa y alternativas",
+      "Mostrar el programa y comparar distribuciones propuestas."
+    ],
+    [
+      15,
+      "Elección y coordinación",
+      "El arquitecto elige; mostrar revisión, pendientes y coordinación de disciplinas."
+    ],
+    [
+      15,
+      "Documentos y costos",
+      "Abrir láminas exportadas y distinguir estimación temprana de presupuesto detallado."
+    ],
+    [
+      10,
+      "Modelo y renders",
+      "Mostrar escena, cámara y el resultado visual del mismo caso."
+    ],
+    [
+      10,
+      "Obra",
+      "Mostrar captura de avance con evidencia y confirmación cuando corresponda."
+    ],
+    [
+      10,
+      "Entrega y mantenimiento",
+      "Mostrar carpeta y plan de mantenimiento aplicable."
+    ],
+    [
+      10,
+      "Cierre",
+      "Presentar el alcance del prototipo, sus pendientes y el papel del arquitecto."
+    ]
+  ],
+  "guion_nota": "Guion propuesto de 90 s, no video generado ni prueba de ejecución. Grabar sólo funciones efectivamente ejecutadas; presentar el resto como recorrido documental o desarrollo pendiente."
+}

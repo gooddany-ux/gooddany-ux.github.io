@@ -1,0 +1,421 @@
+{
+  "edicion": "CC-WEB-20261207-R26",
+  "generado_utc": "2026-12-07T23:49:20.660654+00:00",
+  "contenido_sha256": "f30e70395a347ab352f688563ccee8e297bcaaf02d52634c2d49d491276d8589",
+  "cortes": [
+    [
+      "Actualización pública",
+      "CC-WEB-20261207-R26 · 7 dic 2026. Archivo histórico CC-WEB-20261124-R14."
+    ],
+    [
+      "Edición documental",
+      "CC-WEB-20261124-R14"
+    ],
+    [
+      "Documento generado (Uruapan)",
+      "24 nov 2026, 15:44"
+    ],
+    [
+      "Manifiesto del inventario",
+      "R277 · 24 nov 2026, 07:53"
+    ],
+    [
+      "Inventario renovado del manifiesto",
+      "24 nov 2026, 15:36 · sólo ese inventario; no es el corte de todo el documento"
+    ],
+    [
+      "Peso de la raíz: medición renovada",
+      "24 nov 2026, 15:37 · 43,610,504,366 bytes / 43.610504 GB"
+    ],
+    [
+      "Comprobación de fuente y recibo",
+      "24 nov 2026, 15:36 · fuente y recibo, sin visor nuevo"
+    ],
+    [
+      "Huella común del contenido técnico",
+      "dbd89e915205ef24ceb002ef51a87a0af608cb5dfaf0973b167778a41cdfc736"
+    ]
+  ],
+  "secciones": [
+    {
+      "id": "mapa",
+      "titulo": "Mapa del sistema: piezas y conexiones",
+      "sha256": "b9942ed4d09d10050a3224cb8a03ac7094d3a2f968238a2ab966af6767b81908"
+    },
+    {
+      "id": "recorrido",
+      "titulo": "Recorrido de una casa: todas las etapas",
+      "sha256": "f7865a4c8713cb5a90a1bc7eb6219d8d64538a16314c7a65d87f15026fa19e82"
+    },
+    {
+      "id": "tiempos",
+      "titulo": "Tiempos medidos y decisiones de ingeniería",
+      "sha256": "6aec71008278380060c32432590282261cf55a901b3846943b7c957bbbd8fb62"
+    },
+    {
+      "id": "aprendizaje",
+      "titulo": "Ciclo de aprendizaje y reglas",
+      "sha256": "0f2f800f9701f884e776ce99455250e7d2d682b34ed4cdb18954b232d780762d"
+    },
+    {
+      "id": "mejoras",
+      "titulo": "Mejoras preparadas y evidencia pendiente",
+      "sha256": "957287d021acfe5b84d442c1f66720967214ea41f598dbf2ac70a8405cb66c3b"
+    },
+    {
+      "id": "alcances",
+      "titulo": "Alcances e inventario registrado R277",
+      "sha256": "fc520f85b741192f8b1814b87fdff847c3f6882546ecdd372de2af3fb5ba331c"
+    },
+    {
+      "id": "peso-real",
+      "titulo": "Peso real de la instalación por carpetas",
+      "sha256": "cb2b4e5182f674dbfa35735d47d5fb82919a384037b203c3112a7d2f4408d3a0"
+    },
+    {
+      "id": "ciclo-demo",
+      "titulo": "Qué ofrece CC: ciclo completo y preparación de una demo",
+      "sha256": "70d62bab74c71d7c682483d3695976be20fe0fc8e0f44f75afa8a870365c4495"
+    },
+    {
+      "id": "capacidades-detalladas",
+      "titulo": "Capacidades detalladas: referencias, diseño, visualización, obra y negocio",
+      "sha256": "f8ad102444564bbd40853ba2b7336edadcb71367964a417ed4e3d4e609c7c747"
+    },
+    {
+      "id": "estilos-materiales",
+      "titulo": "Estilos, paletas y materiales: catálogo y adaptación",
+      "sha256": "fb97df1561953c5e57767fca83194351fbff3509fe9625ebc45be85a371e999c"
+    },
+    {
+      "id": "bim-detallado",
+      "titulo": "BIM 1D–10D: funciones, límites y evidencia",
+      "sha256": "90675112f384cfc7c2fc6561ef935f69a54db217d4b8d8e4657f207be721dc54"
+    },
+    {
+      "id": "autonomia-saas",
+      "titulo": "Autonomía, aprendizaje, candados, comercialización y SaaS",
+      "sha256": "c8ad3687a3d9134cfac8399404e9d034e6bf7920efd0be9d88e1222a8051b3a1"
+    },
+    {
+      "id": "evidencia-capacidades",
+      "titulo": "Fuentes y entradas públicas de la revisión ampliada",
+      "sha256": "17635c8b737f156055382dba165477b7cb93f449daca85ff74650305854ccc69"
+    },
+    {
+      "id": "organizacion-areas",
+      "titulo": "De lo general a lo particular: 13 áreas de consulta",
+      "sha256": "e2fc48b6486b2556f25595b996c8bf8d2f1f87aca6f9ab90b90ef91cb60af3be"
+    },
+    {
+      "id": "ingenierias-planos",
+      "titulo": "Ingenierías y matriz de planos técnicos",
+      "sha256": "fa58c41c36e178d540cc5427dc0ac2e79b4af2326b7c65ef1da148a78911eb4b"
+    },
+    {
+      "id": "agentes-guia",
+      "titulo": "Agentes virtuales, guías y decisiones",
+      "sha256": "3af5090c7e530157e5eddefbd60384bca5150dac20e4bb166b9a267284226d93"
+    },
+    {
+      "id": "fuentes-ingenierias",
+      "titulo": "Fuentes de ingeniería, percepción y representación",
+      "sha256": "d25639b10d5d26f7e88a06d395e51b617d92aad08d7a04f1664e5bc8cec199fe"
+    },
+    {
+      "id": "proposito-generos",
+      "titulo": "Para qué nació CC Arquitectura y qué proyectos contempla",
+      "sha256": "d96e4b1c3d3aa7196da845cf1ab3fec76c770f5aafc81595d14efb3fd1996687"
+    },
+    {
+      "id": "remodelacion-intervencion",
+      "titulo": "Obra nueva, ampliación, remodelación y retirada de elementos",
+      "sha256": "d80b38b94eef6ca59291d81e6e00bd2a00969b7feab538c1ed9ef59f3d317f90"
+    },
+    {
+      "id": "superficies-coeficientes",
+      "titulo": "Superficies, construcción y lectura de CAS, COS y CUS",
+      "sha256": "a6bb326e85c74310dc54cd32be2beb38cb96f99ac43116e4bb349c7ced78f03f"
+    },
+    {
+      "id": "obra-roles-cliente",
+      "titulo": "Coordinación de obra, roles, recorridos y visor del cliente",
+      "sha256": "1f6bbcf8d5c45a2bf9b8463412a8e05369e09a176459b4ba667139acbdecc54d"
+    },
+    {
+      "id": "precios-bibliotecas-leyes",
+      "titulo": "Base única de precios, bibliotecas y uso de normativa",
+      "sha256": "da39f5ec7eaef10bcf0a547292506fd2de12428ea2869fab711992ede1100513"
+    },
+    {
+      "id": "interoperabilidad-detalle",
+      "titulo": "Interoperabilidad: formatos, ida, regreso y comprobación",
+      "sha256": "2b68ef6ce5c329ed703a0c77f197fdb9b8740988e24d5a363a63f69916ee2f90"
+    },
+    {
+      "id": "historia-evidencia-uso",
+      "titulo": "Origen documentado, corridas registradas y horas de trabajo",
+      "sha256": "fafd1209b9c9590b90f5bc4febf8f3bf251262847d81123b6876c28f86ebe9a9"
+    },
+    {
+      "id": "biblioteca-unica",
+      "titulo": "Biblioteca integral y bases de datos: una autoridad por tipo de información",
+      "sha256": "06ed3815e3beb51cad4ad6c159fe8e947aed4a1ed4167eb4207050cc67538367"
+    },
+    {
+      "id": "mapa-conocimiento",
+      "titulo": "Mapa del conocimiento: desde la fuente hasta una decisión comprobable",
+      "sha256": "630efd9dd5c0d39d9977453e8facebcbd998ca9bddd304bd7c010c62d93eac8f"
+    },
+    {
+      "id": "pdf-conocimiento",
+      "titulo": "PDF de conocimiento: corpus, páginas y metadatos consultables",
+      "sha256": "1df487ce2cf8f7afc26f21ffa5d82748c629874c0c9e766fc82e8b10e13d824b"
+    },
+    {
+      "id": "catalogo-documental",
+      "titulo": "Catálogo de conocimiento documental por fuente y tema",
+      "sha256": "97465a3b58da85ff969612b514a00deb1f0f65a3dcc9fe0a1dca83b1c9b47429"
+    },
+    {
+      "id": "composicion-biblioteca",
+      "titulo": "Composición del índice maestro por clase de conocimiento",
+      "sha256": "f575bb834f380ac83e950524238a5dce835d3d9a8dd29f2eaa84cbe2bfc285ec"
+    },
+    {
+      "id": "formacion-arquitecto",
+      "titulo": "Formación del arquitecto virtual: sugerencia, evaluación y grado vigente",
+      "sha256": "cdddce6ab8d7f2f8a22d800a8671de61ca07a09edd7e45f9d0d213de6a0610d9"
+    },
+    {
+      "id": "fuentes-conocimiento",
+      "titulo": "Referencias verificables de biblioteca, agentes y formación",
+      "sha256": "6687816f19f512776aef08d91b2bff54d6265c4c255c11834beedb36405f39ed"
+    },
+    {
+      "id": "sentidos-catalogo",
+      "titulo": "Los sentidos de CC: catálogo actual, despacho y alcance",
+      "sha256": "90a258e995881615193568aacba6933fccb84db3afb15f5167814f4d66c9e660"
+    },
+    {
+      "id": "personas-posturas",
+      "titulo": "La casa desde cada persona, postura y actividad",
+      "sha256": "7fcfcc5a4cb628607261fa84bb16e971f71275d78eea4bf9642896bfb94c521f"
+    },
+    {
+      "id": "laberinto-recorridos",
+      "titulo": "Laberinto, llegada y recorridos de la vida diaria",
+      "sha256": "0d6c596ea69920b9c0e7f65a98552b53cf66ed4fc0bd76d46e4ed60a51eb77cb"
+    },
+    {
+      "id": "constructibilidad-interna",
+      "titulo": "Constructibilidad: relación entre diseño, soporte y ejecución",
+      "sha256": "0c3cd48fe860f1900c5f469f855f7c365695a237bc6555b0b920f4cd00c34f32"
+    },
+    {
+      "id": "conexiones-auditadas",
+      "titulo": "Conexiones inspeccionadas: rutas estáticas y candidatos a revisar",
+      "sha256": "b8f1335bfcd82d7c98fe2d1ca9aa263163e5ba02b30085f49660d945573f9fe2"
+    },
+    {
+      "id": "registro-central",
+      "titulo": "Registro central comprobable: qué existe y cómo evitar omisiones",
+      "sha256": "7bb03dacf8340477a5eae837c79de87b6e3be0f60f461a2f31a3ee7fb46df8d3"
+    },
+    {
+      "id": "fuentes-percepcion",
+      "titulo": "Fuentes, despachos y pruebas disponibles de percepción",
+      "sha256": "ab4386cae48e09086757fb5371920fee944db3072f00ecc2f3c7072879e5a8c8"
+    },
+    {
+      "id": "fisica-alcance",
+      "titulo": "Qué significa física en CC: modelos, propiedades y límites",
+      "sha256": "4d7796f0f6833a49e88776bc3a576c96ac235c8cd196cccda65e12521e74f367"
+    },
+    {
+      "id": "materiales-catalogados",
+      "titulo": "Materiales registrados: familias, usos, medidas y ficha física",
+      "sha256": "0109ed206c0a57dbe91a7a4cda4e5953b1efa5cd51ae453bbdb2d822e1662811"
+    },
+    {
+      "id": "tiendas-marcas",
+      "titulo": "Tiendas, distribuidores y marcas: qué está realmente registrado",
+      "sha256": "f15ffcdeb11dc86f6931aa0863471007b85a382f2f19ee8740332d8480ac727e"
+    },
+    {
+      "id": "sku-trazabilidad",
+      "titulo": "SKU y productos: identidad interna, fabricante y comercio",
+      "sha256": "9cfd5ba2b866de75314d5403e212790fe22ec2ef79afabec046331916005fd6c"
+    },
+    {
+      "id": "entorno-local",
+      "titulo": "Funcionamiento local y herramientas externas: dónde corre cada parte",
+      "sha256": "503467f10428a4800e65dee19c12ebe8de6c825e1de2b55b89e28b9b02e49bce"
+    },
+    {
+      "id": "opencv-alcance",
+      "titulo": "OpenCV: uso localizado y disponibilidad del intérprete",
+      "sha256": "e8c888494246aa9e5cdb44b464a5a853499ced22b3c692f660eb51e94a5d22cf"
+    },
+    {
+      "id": "fuentes-materiales-local",
+      "titulo": "Fuentes de física, productos y ejecución local",
+      "sha256": "fc7be4b50937e58facbf11bea50ce793dcb77d3fc79ffece241fbb9e5e8b452f"
+    },
+    {
+      "id": "opensees-orquestacion",
+      "titulo": "OpenSees y orquestación de programas: entradas, regreso y autoridad",
+      "sha256": "36815e713c2732a6bb4d57e416c754dfd168277f7c40b02b2a05fac7212b78b1"
+    },
+    {
+      "id": "nucleo-lenguajes",
+      "titulo": "Núcleo y lenguajes: quién decide, dibuja, guarda y muestra",
+      "sha256": "0e4a145d3283eb6da4e29ba0152683462c68b1b4f6d4acb144069c3eaf82e199"
+    },
+    {
+      "id": "motor-3d-render",
+      "titulo": "Motor 3D y render: de la geometría al entregable visual",
+      "sha256": "8bec2bb841e8895a363f11bc032fa662ec2af01391fa89bed9dc5e66f6821c3c"
+    },
+    {
+      "id": "gemini-comunicador-postpro",
+      "titulo": "Gemini, comunicador y postproducción: tres conexiones distintas",
+      "sha256": "b7350aa3dda82df4161aeb503e49ad60f93a7e0461e6aff49e3801345b21432b"
+    },
+    {
+      "id": "dibujo-plantas-alzados",
+      "titulo": "Cómo dibuja plantas, cortes, alzados y fachadas",
+      "sha256": "4fc3e4c436dc0a43330f433b041313bc163f0f98951c7f831440671da4530a97"
+    },
+    {
+      "id": "actualidad-r277",
+      "titulo": "Estado actual: R277 candidata y cambios respecto a R13",
+      "sha256": "a4999b6561e15602f06d69506cb8664e2d57f75b6b8f663514db2b12bfee21c3"
+    },
+    {
+      "id": "jefes-y-disciplinas",
+      "titulo": "Organigrama real: 15 jefes, 7 disciplinas y 13 áreas editoriales",
+      "sha256": "4818c2331a482c138fa591105d396e285db27eccf2d73ed9eb6b06ac57a8c243"
+    },
+    {
+      "id": "atlas-visual",
+      "titulo": "Atlas visual: del encargo a las decisiones y los entregables",
+      "sha256": "b502b1946f38b57a19c3a299c6c2d2d687db87a83f4a4696fa25231e935bfdb3"
+    },
+    {
+      "id": "pilotos-y-ayuda",
+      "titulo": "Pilotos, interfaz y ayudas: funciones diferentes",
+      "sha256": "c569b3da997b723611756dca8ebcd81e081e79491e2ceef671f8ce5390eef517"
+    },
+    {
+      "id": "programa-y-dimensiones",
+      "titulo": "Cómo se componen los espacios y sus dimensiones",
+      "sha256": "89e5cfd3be639350b16049d65883fbbbe0958028cd0c2b110eec91fd02e21432"
+    },
+    {
+      "id": "luz-proyecto-y-render",
+      "titulo": "Luz del proyecto, luminarias y Blender: tres comprobaciones",
+      "sha256": "2d38c3dc76552022476af5fbfe3a4d185269d1c2f012014a8489af6cdf00c473"
+    },
+    {
+      "id": "brief-publicidad",
+      "titulo": "Guía para IA: qué mostrar en una demo o publicidad",
+      "sha256": "9808c4dd62354f7fccff9da115980be0f6e53978c348134bb0dfdcc32db18d2f"
+    },
+    {
+      "id": "fuentes-atlas",
+      "titulo": "Fuentes y límites del corte R14",
+      "sha256": "e50b88e60932d2aa076e15ec51b7100eea5150544c2ed805f3252243cb5a95b8"
+    },
+    {
+      "id": "guia-tematica",
+      "titulo": "Guía temática: del uso del espacio al registro técnico",
+      "sha256": "de0649a07577a7910ce1c9d48de54b3af27ff465360318528915c6d7b282dd31"
+    },
+    {
+      "id": "muebles-relaciones",
+      "titulo": "Muebles: orientación, parejas, acompañantes, espacio e instalaciones",
+      "sha256": "8ba2fabc664a55d07963836836ab5cc3ad84853e12bfeae21d06dbc2335bc978"
+    },
+    {
+      "id": "acomodo-ciclo",
+      "titulo": "Cómo se coloca y se comprueba un conjunto de muebles",
+      "sha256": "bd185ab0b85e3f3f98dd200d56b8709017ae4637da8a3b989f18d9adc7bd1ef0"
+    },
+    {
+      "id": "plumas-trazos",
+      "titulo": "Paleta de plumas y tipos de línea por elemento de dibujo",
+      "sha256": "f2f45f21bd199c6d12d2df2b9a71b54a676e3462067070c1e8ca37a7369dbe1d"
+    },
+    {
+      "id": "cotas-ejes-automaticos",
+      "titulo": "Cotas, ejes y automatismos de la representación técnica",
+      "sha256": "7c5c4db3cee960a020a5e5fdfec3b5db299488c667ccb28d6ac7e47c8667230a"
+    },
+    {
+      "id": "jarvis-comprension",
+      "titulo": "Jarvis: qué interpreta y cómo llega a una orden",
+      "sha256": "0bba621d8f63624861c88be79a9175da220105874ec1dbd5dfa8a1c8b9a3139a"
+    },
+    {
+      "id": "fabricacion-talleres",
+      "titulo": "De la pieza al taller, la compra y el concepto de obra",
+      "sha256": "98677ecee257f51c245f915f5414f091be8f92b5efb4417b7bdc2cad94513e54"
+    },
+    {
+      "id": "entorno-sol-interiorismo",
+      "titulo": "Predio, entorno, sol, fachada, interiorismo y decoración",
+      "sha256": "5ffb2fd2ebb135ec3a93cda3bc5371cf32840f134c4af6e5d0109c100ec72fc7"
+    },
+    {
+      "id": "fuentes-relaciones",
+      "titulo": "Fuentes de relaciones, plumas y automatismos",
+      "sha256": "3f1eeb4c45186aa9fe7158b3923596627173d080a884318bc189dd99f65ac920"
+    },
+    {
+      "id": "apoyo-vertical",
+      "titulo": "Apoyo y vínculo vertical: piso, muro, plafón y piezas superpuestas",
+      "sha256": "affb7ba1ca2014285de7fbcc726e122144597729a16d7a855e6e360226b444fa"
+    },
+    {
+      "id": "equipos-domos",
+      "titulo": "Equipos técnicos, domos y vacíos: responsables y coordinación",
+      "sha256": "f72347b0eb03b429580b3d64bbcaf3c01fb130642b85ff9ac4c74daf65ef2011"
+    },
+    {
+      "id": "paisaje-fachadas-contexto",
+      "titulo": "Jardinería, caminamientos, calle y caras de la fachada",
+      "sha256": "c8d96e90bcd2715380e72aa29231d272cd78880fd9e649c97a3a1c25c6fc029f"
+    },
+    {
+      "id": "luz-rayos-energia",
+      "titulo": "Luz, rayos, sombras, temperatura y demanda energética",
+      "sha256": "85d7d87a55d014b4ac46e706132c6ddff12db3e368979e33f30278aea80689a6"
+    },
+    {
+      "id": "seguridad-capacidades",
+      "titulo": "Seguridad, bienestar y límites de interpretación",
+      "sha256": "21548d3627b22e42702851185077ffb6d7684a487fd490bcfe31f070ac090d3c"
+    },
+    {
+      "id": "censo-modulos",
+      "titulo": "Censo derivado de módulos: qué existe y qué falta explicar",
+      "sha256": "699c581b8f4a7474712ceb8d8ceb938d5201bab16a2d7907b7ec0a205618fa5f"
+    },
+    {
+      "id": "fuentes-ampliacion",
+      "titulo": "Fuentes de la ampliación: origen, modalidades y uso",
+      "sha256": "f8bf7d6bbd99b5fbc8028be930acd55e978c05993469b96b783a7f5005c59d7b"
+    },
+    {
+      "id": "estado-instalacion",
+      "titulo": "Estado de integración: fuente, pruebas e instalación",
+      "sha256": "90f5c43934325cbe0cbac00ff8215c50d6c819bcc4a7f2c933536cb91b665804"
+    }
+  ],
+  "coleccion_r26": {
+    "url": "/lectura/coleccion-r26.html",
+    "indice": "/coleccion-r26.json",
+    "tomos": 13
+  }
+}

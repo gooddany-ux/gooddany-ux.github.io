@@ -1,0 +1,597 @@
+{
+  "edicion": "R09",
+  "observado_utc": "2026-11-22T18:16:22.835067+00:00",
+  "metodo": "Lectura estática, metadatos Git y consultas SQLite de solo lectura; no ejecución de motores ni revisión integral de expedientes.",
+  "secciones": [
+    {
+      "id": "proposito-generos",
+      "titulo": "Para qué nació CC Arquitectura y qué proyectos contempla",
+      "parrafos": [
+        "CC es el despacho de arquitectura y construcción de Constructora Caballero hecho programa. Recibe un encargo (qué, para quién y dónde) y lo lleva, con el criterio del Arq. Daniel Sánchez Caballero, del sitio y la norma hasta la obra entregada y mantenida. En cada paso deja algo que una persona con cédula puede revisar, corregir y firmar: CC propone, calcula y documenta; nunca firma por nadie. Aprende solo de lo que el despacho diseña y corrige, y toma la iniciativa de adelantarse a lo que cada usuario suele hacer, cada vez con más afinidad.",
+        "Que cualquier despacho de arquitectura o constructora chica de México pueda llevar una casa del encargo a la obra con el mismo oficio y el mismo cuidado que hoy tiene Constructora Caballero: más rápido, con menos errores y con la firma siempre de una persona. Empieza en Uruapan y Michoacán y crece municipio por municipio.",
+        "El propósito declara convertir el oficio de Constructora Caballero en un proceso asistido y trazable, desde el encargo hasta la obra entregada y mantenida. Su origen institucional documentado está en el despacho del Arq. Daniel Sánchez Caballero, Uruapan, Michoacán; esto no fija por sí solo la fecha del primer código.",
+        "El catálogo AP-R01 es SEMILLA: nombra zonas, locales y relaciones. No demuestra que todos los géneros tengan diseño autónomo completo, todos los cálculos o una entrega final ensayada. Sus metros cuadrados deben venir del encargo y de los proyectos, no de una cifra inventada."
+      ],
+      "columnas": [
+        "Género del catálogo",
+        "Identificador",
+        "Locales definidos",
+        "Alcance acreditado aquí"
+      ],
+      "filas": [
+        [
+          "Casa habitación (1 a 3 niveles)",
+          "casa_habitacion",
+          19,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Edificio de departamentos",
+          "departamentos",
+          11,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Nave industrial, fábrica o bodega",
+          "nave_industrial",
+          31,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Bodega agroindustrial (empaque, compra-venta de fruta)",
+          "bodega_agroindustrial",
+          10,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Plaza comercial o strip center",
+          "plaza_comercial",
+          11,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Local comercial (óptica, boutique, cafetería)",
+          "local_comercial",
+          8,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Oficinas corporativas",
+          "oficinas_corporativas",
+          30,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ],
+        [
+          "Restaurante o bar",
+          "restaurante",
+          19,
+          "Catálogo y estructura de programa; ejecución integral por género pendiente de cotejar"
+        ]
+      ],
+      "lista": [
+        "Un género es el uso del proyecto; obra nueva, ampliación y remodelación son modalidades de intervención. Una casa puede ser obra nueva o remodelación.",
+        "La visión para otros despachos no demuestra que exista un SaaS comercial multiempresa validado.",
+        "Las decisiones y firmas estructurales, normativas y de aceptación siguen teniendo responsables humanos."
+      ]
+    },
+    {
+      "id": "remodelacion-intervencion",
+      "titulo": "Obra nueva, ampliación, remodelación y retirada de elementos",
+      "parrafos": [
+        "El código contiene intervención sobre elementos existentes, remodelación parcial y división de locales irregulares. Se documenta el mecanismo inspeccionado; no se declara aquí una obra real terminada ni un proyecto autorizado para demolición.",
+        "intervencion.py registra elementos por identidad, su estado y la evidencia que protege o autoriza modificarlos. remodelacion_parcial.py prepara una zona de intervención y busca alternativas conservando el resto; sus restricciones geométricas deben comprobarse en el caso concreto."
+      ],
+      "columnas": [
+        "Paso",
+        "Datos y decisión",
+        "Resultado / límite"
+      ],
+      "filas": [
+        [
+          "1. Reconocer lo existente",
+          "Levantamiento, geometría, nivel, vanos y fuente",
+          "Modelo base con incertidumbres; una foto no sustituye cotas"
+        ],
+        [
+          "2. Delimitar la intervención",
+          "Locales o polígono de trabajo y programa solicitado",
+          "Separar zona modificable y resto protegido"
+        ],
+        [
+          "3. Clasificar por elemento",
+          "conservar; retirar_autorizado; modificar_autorizado; nuevo; pendiente",
+          "Un elemento existente no se declara nuevo para eludir su protección"
+        ],
+        [
+          "4. Autorizar retiradas y cambios",
+          "Texto literal, responsable y fuente",
+          "La autorización debe existir; no se infiere de una alternativa generada"
+        ],
+        [
+          "5. Proponer y coordinar",
+          "Muros, vanos, muebles, puntos húmedos, circulación y soporte",
+          "Una alternativa no garantiza viabilidad estructural ni normativa"
+        ],
+        [
+          "6. Aplicar y comprobar",
+          "Órdenes y transacción del expediente; revisar cantidades y planos",
+          "Mantener revisión, trazabilidad, deshacer y pendientes"
+        ],
+        [
+          "7. Presupuestar y entregar",
+          "Distinguir conservar, retirar, modificar y construir",
+          "Verificar que cantidades, conceptos de retiro y planos correspondan a la misma revisión"
+        ]
+      ],
+      "lista": [
+        "Obra nueva: incorporar elementos al terreno y programa del encargo.",
+        "Ampliación: añadir sin perder las condiciones de lo existente ni su coordinación técnica.",
+        "Remodelación: intervenir una parte conservando la base que no se autorizó cambiar.",
+        "Retirada o demolición: requiere identificación y autorización; este vocabulario no acredita por sí solo un estudio completo de estabilidad, secuencia de demolición y seguridad."
+      ]
+    },
+    {
+      "id": "superficies-coeficientes",
+      "titulo": "Superficies, construcción y lectura de CAS, COS y CUS",
+      "parrafos": [
+        "Existen rutas de medición, datos de licencia y un desglose visual de áreas. Deben distinguirse superficie del predio, desplante, construcción por nivel, área libre y superficie permeable; no son magnitudes intercambiables.",
+        "expediente_licencia.superficie_construida recibe un cuadro de áreas por nivel y clase: cerrado, abierto o descubierto. En esa función cerrados y abiertos cubiertos suman construcción; lo descubierto no suma. Pérgolas, volados, sótanos y cuartos en azotea pueden quedar por confirmar según el perfil. Esto describe el código, no establece una regla legal universal.",
+        "desglose_areas_visual reutiliza los valores de licencia y las funciones permeable_predio/cas_predio del lector normativo para presentar los indicadores junto con límite, fuente y estado. No se debe asumir que toda área libre es permeable ni que una regla de Uruapan aplica a otro municipio."
+      ],
+      "columnas": [
+        "Indicador o superficie",
+        "Relación que hay que comprobar",
+        "Información necesaria"
+      ],
+      "filas": [
+        [
+          "Construcción",
+          "Suma de áreas computables por nivel, con su clasificación",
+          "Cuadro de áreas, geometría y perfil aplicable"
+        ],
+        [
+          "COS",
+          "Ocupación/desplante respecto del predio",
+          "Desplante, superficie del terreno y límite de la jurisdicción"
+        ],
+        [
+          "CUS",
+          "Construcción computable respecto del predio",
+          "Áreas por nivel, superficie del terreno y límite aplicable"
+        ],
+        [
+          "CAS",
+          "Absorción/permeabilidad conforme al cálculo y regla aplicable",
+          "Superficie permeable declarada o medida, predio y fuente normativa"
+        ],
+        [
+          "Preexistente, construir y demoler",
+          "Cantidades separadas, no un único total mezclado",
+          "Inventario de intervención y datos explícitos de licencia"
+        ]
+      ],
+      "lista": [
+        "El cociente geométrico y el veredicto normativo son resultados distintos.",
+        "Una clasificación, fuente o dimensión ausente se conserva como pendiente; no significa cero ni cumplimiento.",
+        "Queda pendiente demostrar en un caso completo la coincidencia entre geometría, cuadro de áreas, interfaz, cajetín y presupuesto."
+      ]
+    },
+    {
+      "id": "obra-roles-cliente",
+      "titulo": "Coordinación de obra, roles, recorridos y visor del cliente",
+      "parrafos": [
+        "coordinador_oficios reúne alcance de oficios, secuencia de ejecución, recepción entre trabajos y referencias de responsabilidades. Su encabezado declara lectura: no agrega cantidades ni precios y no emite un cumplimiento general.",
+        "El coordinador técnico y el coordinador de oficios cumplen tareas distintas: el primero trata coordinación del modelo y propuestas técnicas; el segundo ordena participación y entregas de los oficios.",
+        "percepcion_vivida consulta el mapa de tránsito del núcleo espacial y combina recorridos entre puertas con escenas de uso. Documentar esta conexión no demuestra que todo recorrido desde la calle al jardín esté ya comprobado para cualquier casa."
+      ],
+      "columnas": [
+        "Actor o componente",
+        "Intervención",
+        "Límite / relación"
+      ],
+      "filas": [
+        [
+          "Arquitecto",
+          "Define el encargo, criterios y decisiones de proyecto",
+          "Revisa alternativas y autorizaciones; las firmas competen al responsable"
+        ],
+        [
+          "Cliente",
+          "Consulta entregables y opciones habilitadas",
+          "Una solicitud del cliente no equivale a aplicar el cambio"
+        ],
+        [
+          "Jarvis y agentes",
+          "Interpretan, consultan y proponen dentro de sus contratos",
+          "Su actividad efectiva depende del flujo y configuración"
+        ],
+        [
+          "Coordinación técnica",
+          "Relaciona geometría y propuestas de instalaciones/estructura",
+          "Leer una propuesta almacenada no significa ejecutarla"
+        ],
+        [
+          "Coordinación de oficios / residente",
+          "Secuencia, recepción y datos de campo",
+          "La captura y la confirmación de avance son actos diferentes"
+        ],
+        [
+          "Visor del cliente",
+          "En visor_movil, la ruta cliente muestra casa y opciones aprobadas",
+          "La petición de aprobar se anota para el arquitecto; no modifica sola el expediente"
+        ],
+        [
+          "Carpeta cliente",
+          "Sitio HTML, presentación y modelos; renders ya existentes",
+          "No lanza un render ni incluye automáticamente toda la memoria técnica"
+        ]
+      ],
+      "lista": [
+        "Recorrido que debe documentarse por caso: calle → banqueta → acceso peatonal/vehicular → umbral → distribución → local → mueble → exterior/patio. Revisar conectividad, obstáculos, niveles, giros y privacidad en cada tramo.",
+        "El visor móvil local y esta web pública explicativa son productos de consulta distintos. Publicar el explorador no abre expedientes ni el visor de oficina a internet."
+      ]
+    },
+    {
+      "id": "precios-bibliotecas-leyes",
+      "titulo": "Base única de precios, bibliotecas y uso de normativa",
+      "parrafos": [
+        "Sí existe una base única de precios del despacho. Se confirmó el archivo SQLite de trabajo mediante una consulta de solo lectura y una transacción de lectura consistente; no se recompiló ni se modificó.",
+        "La existencia de la base no significa que cada concepto esté valorado ni que cada precio sea una cotización actual. Deben conservarse unidad, fecha, fuente, región, alcance y procedencia del precio.",
+        "base_precios_cc describe una prioridad: APU con insumos; promedio de observaciones con tratamiento de cargos e inflación; APU de referencia deducido; y sin precio cuando falta respaldo. No se evaluó aquí cada operación ni se publican precios de clientes.",
+        "Las bibliotecas no son una sola lista indiferenciada: existen recursos y modelos, materialidad/PBR, conocimiento con procedencia y fuentes normativas. biblioteca_viva conserva huellas y origen; no sustituye el reglamento ni acredita por sí sola aprendizaje validado."
+      ],
+      "columnas": [
+        "Tabla de la base consultada",
+        "Filas observadas",
+        "Interpretación"
+      ],
+      "filas": [
+        [
+          "conceptos",
+          5426,
+          "Conceptos registrados; no todos necesariamente con precio"
+        ],
+        [
+          "insumos",
+          173,
+          "Insumos registrados"
+        ],
+        [
+          "precios_insumo",
+          188,
+          "Registros de precio; no cantidad de insumos distintos"
+        ],
+        [
+          "apu",
+          716,
+          "Renglones de APU; no cantidad de presupuestos"
+        ],
+        [
+          "observaciones",
+          6676,
+          "Observaciones registradas; no número de clientes"
+        ]
+      ],
+      "lista": [
+        "Embudo normativo: filtrar por jurisdicción, género y condiciones declaradas; consultar fuente y artículo; distinguir aplica, no aplica y por confirmar.",
+        "La resolución de valores se plantea de municipio a estado y federación conforme a sus fuentes; no heredar por comodidad las cifras de otro municipio.",
+        "La consulta de fuentes legales y su vigencia es diferente de la comprobación geométrica y de una aprobación de autoridad.",
+        "La biblioteca de leyes existe; aún hay que comprobar cobertura, vigencia y alcance de la norma necesaria en cada proyecto. Esta página describe el mecanismo y no emite asesoría ni dictamen legal."
+      ]
+    },
+    {
+      "id": "interoperabilidad-detalle",
+      "titulo": "Interoperabilidad: formatos, ida, regreso y comprobación",
+      "parrafos": [
+        "El catálogo de interoperabilidad distingue trabajo independiente, orquestación e intercambio de archivos. También distingue vías por archivo, CLI, API local, complemento, MCP y API en nube.",
+        "La matriz siguiente transcribe contratos y estados declarados en el catálogo inspeccionado. No significa que todos los programas estén instalados ni que la ida y vuelta se haya probado en sus versiones actuales.",
+        "El regreso debe reconciliar identidad, unidades, geometría y cambios antes de aplicar órdenes. Que un archivo se abra no demuestra conservación de todos los elementos o propiedades."
+      ],
+      "columnas": [
+        "Formato",
+        "Salida declarada",
+        "Regreso declarado",
+        "Condición"
+      ],
+      "filas": [
+        [
+          "IFC",
+          "ifc_export.py:exportar",
+          "puente_programas.py:regreso_ifc",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "DXF",
+          "puente_programas.py:dxf_intercambio",
+          "puente_programas.py:regreso_dxf",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "DWG",
+          "dwg_autocad.py:dxf_a_dwg",
+          "puente_programas.py:regreso_dxf",
+          "AutoCAD u ODA File Converter en la PC"
+        ],
+        [
+          "S2K",
+          "sap2000.py:escribir",
+          "puente_programas.py:regreso_sap2000",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "MSPDI",
+          "interoperabilidad.py:programa_mspdi",
+          "interoperabilidad.py:avance_mspdi",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "BC3",
+          "puente_programas.py:bc3_presupuesto",
+          "puente_programas.py:regreso_bc3",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "BCF",
+          "bcf_cc.py:exportar",
+          "bcf_cc.py:leer",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "KML",
+          "puente_programas.py:kml_sitio",
+          "puente_programas.py:regreso_kml",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "CCN",
+          "puente_nativo.py:paquete",
+          "puente_nativo.py:regreso",
+          "RVT-R01: paquete nativo cc.nativo/1 (JSON en metros) para el complemento CC.Revit"
+        ],
+        [
+          "XLSX",
+          "cuantificacion.py:a_xlsx",
+          "presupuesto.py:importar",
+          "regresa la lista de precios, no el modelo"
+        ],
+        [
+          "CSV",
+          "programa_obra.py:a_csv",
+          "presupuesto.py:importar",
+          "regresa la lista de precios, no el modelo"
+        ],
+        [
+          "GLB",
+          "modelo_glb.py:glb",
+          "None",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "GLTF",
+          "modelo_glb.py:glb",
+          "None",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "DAE",
+          "intercambio_3d.py:a_dae",
+          "None",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "OBJ",
+          "intercambio_3d.py:a_obj",
+          "None",
+          "entran muebles OBJ/glTF (asset_import), no la casa"
+        ],
+        [
+          "USDZ",
+          "usdz.py:usdz",
+          "None",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "LANDXML",
+          "topografia_landxml.py:escribir",
+          "topografia_landxml.py:leer",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "COBIE",
+          "operacion_7d.py:cobie",
+          "None",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "IDS",
+          "ids_cc.py:escribir",
+          "ids_cc.py:verificar",
+          "Comprobar con caso real y programa receptor"
+        ],
+        [
+          "3DM",
+          "puente_rhino.py:escribir_3dm",
+          "puente_rhino.py:regreso",
+          "['py:rhino3dm']"
+        ]
+      ],
+      "lista": [
+        "Conectores de catálogo: archicad; ida: IFC4 (puente_archicad.enviar); vuelta: IFC (puente_archicad.regreso); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"pendiente_pc\"}",
+        "Conectores de catálogo: revit; ida: paquete nativo .ccn (puente_nativo.paquete) + IFC4 vinculado (ifc_export.generar); vuelta: .ccn del complemento (puente_nativo.regreso) o IFC (puente_programas.regreso_ifc); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"no_instalado\"}",
+        "Conectores de catálogo: autocad; ida: DXF de intercambio (puente_programas.dxf_intercambio) y DXF/DWG de láminas; vuelta: DXF o DWG de intercambio (puente_programas.regreso_dxf); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"pendiente_pc\"}",
+        "Conectores de catálogo: sap2000; ida: .s2k (estructura_analisis.exportar); vuelta: .s2k / .$2k (puente_programas.regreso_sap2000): espesores de muro y losa como órdenes propuestas; comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"no_instalado\"}",
+        "Conectores de catálogo: etabs; ida: IFC4; vuelta: None; comprobación declarada: {\"por_archivo\": \"no\", \"contra_programa\": \"no_instalado\"}",
+        "Conectores de catálogo: otros_bim; ida: IFC4; vuelta: IFC (puente_programas.regreso_ifc); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"no_instalado\"}",
+        "Conectores de catálogo: ms_project; ida: MS Project XML (interoperabilidad.programa_mspdi); vuelta: avance real (interoperabilidad.avance_mspdi); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"no_instalado\"}",
+        "Conectores de catálogo: opus; ida: Excel de cantidades y presupuesto; vuelta: CSV / Excel / SQLite de precios (presupuesto.importar) y los reportes de Opus o Neodata en Excel tal como salen (puente_opus, ECO-R01); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"no_instalado\"}",
+        "Conectores de catálogo: blender; ida: GLB y escena de render; vuelta: None; comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"si\"}",
+        "Conectores de catálogo: sketchup; ida: paquete nativo .ccn para la extensión CC (puente_nativo.salida_sketchup, ECO-R01) + IFC / DWG / COLLADA; vuelta: .ccn de la extensión CC (puente_nativo.regreso) y OBJ / glTF de muebles; comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"pendiente_pc\"}",
+        "Conectores de catálogo: rhino; ida: .3dm con un bloque por pieza y su CC_Id en capas por nivel (puente_rhino.salida_rhino, RHN-R01); vuelta: .3dm de regreso: lo movido, girado o escalado de cada bloque (puente_rhino.regreso → puente_nativo.regreso); comprobación declarada: {\"por_archivo\": \"si\", \"contra_programa\": \"no_instalado\"}"
+      ]
+    },
+    {
+      "id": "historia-evidencia-uso",
+      "titulo": "Origen documentado, corridas registradas y horas de trabajo",
+      "parrafos": [
+        "La raíz del historial Git accesible es una base ya instalada: VERSION 3.2, R75 + R30-P19. Por ello no permite fechar el nacimiento absoluto de CC, el primer código o la revisión R1. El repositorio indica que no es shallow, pero eso no demuestra que contenga una historia anterior que nunca se importó.",
+        "El origen institucional sí está documentado: el despacho de Constructora Caballero y el criterio del Arq. Daniel Sánchez Caballero. La fecha exacta de concepción y la primera revisión anterior a la base Git quedan pendientes de una fuente histórica.",
+        "Sí existen registros de uso: state.json identifica la revisión comprometida y su snapshot; .historial.jsonl registra operaciones y .solicitudes.jsonl identidades de solicitud. changes.jsonl puede ser espejo: no sumar ambos como corridas diferentes.",
+        "Las carpetas de expedientes pueden incluir pruebas, copias y respaldos. Los conteos siguientes son presencia de archivos, no cantidad de obras terminadas ni corridas independientes. No se publican nombres, contenido ni datos de clientes.",
+        "No se encontró en esta revisión un total consolidado y verificable de horas humanas dedicadas al desarrollo. Las marcas de commits no miden horas trabajadas; el intervalo entre eventos tampoco es tiempo de CPU. No se calcula una cifra ficticia.",
+        "Los informes históricos de tiempos del explorador conservan su alcance y no deben sumarse como duración total del proyecto o del desarrollo."
+      ],
+      "columnas": [
+        "Evidencia",
+        "Dato observado",
+        "Qué demuestra"
+      ],
+      "filas": [
+        [
+          "Raíz Git 4814d5d54172",
+          "2026-10-10T09:10:16-06:00; VERSION 3.2 instalada: R75 + R30-P19 (base del repositorio)",
+          "Primer commit alcanzable en esta historia, no fecha de concepción"
+        ],
+        [
+          "Commits alcanzables en HEAD",
+          2121,
+          "Cantidad de commits de esta historia; no horas"
+        ],
+        [
+          "carpetas_expedientes",
+          19,
+          "Presencia en carpetas inspeccionadas; puede haber duplicados o respaldos"
+        ],
+        [
+          "con_estado",
+          12,
+          "Presencia en carpetas inspeccionadas; puede haber duplicados o respaldos"
+        ],
+        [
+          "con_historial",
+          10,
+          "Presencia en carpetas inspeccionadas; puede haber duplicados o respaldos"
+        ],
+        [
+          "con_solicitudes",
+          10,
+          "Presencia en carpetas inspeccionadas; puede haber duplicados o respaldos"
+        ],
+        [
+          "Ejemplo sintético anonimizado",
+          "Caso sintético de compuerta 6 × 16 m",
+          "Caso de uso registrado, no entrega integral acreditada"
+        ],
+        [
+          "Revisión del ejemplo",
+          "R000031",
+          "Revisión comprometida observada"
+        ],
+        [
+          "Operaciones del historial del ejemplo",
+          30,
+          "Renglones leídos del historial, no duración"
+        ],
+        [
+          "Primer evento del ejemplo",
+          "2026-11-10T00:22:22.045709-06:00",
+          "Primer evento disponible; no fecha de concepción del software"
+        ],
+        [
+          "Último evento del ejemplo",
+          "2026-11-10T02:37:01.247087-06:00",
+          "Último evento disponible en este libro"
+        ]
+      ],
+      "lista": [
+        "No se atribuye cada corrida a Claude o ChatGPT sin un registro de autor/proveedor que lo demuestre.",
+        "Para una futura estadística fiable deben conservarse identificador de corrida, revisión, etapa, inicio/fin, duración medida, resultado y artefactos; ese requisito no se presenta como instrumentación nueva ya instalada."
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "ruta": "cc-arquitectura-planos/assets/proposito_cc.json",
+      "sha256": "2f1bd236113098eff6ddcbdff8c62a43b25b50ed3e475a5eb7e3cfdca13201c3"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/assets/patrones_genero/generos_cc.json",
+      "sha256": "1910eec4f43a4d6d28d2c6b72147c93eccfc6fa4f53a65a1d8ef3ca0254899d8"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/assets/interoperabilidad_cc.json",
+      "sha256": "03954f78f376ea4eb571e586bed99fc3770c12810e14d0975310baadb7c838c1"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/intervencion.py",
+      "sha256": "38e3de08a9c78e2654c227da787b682028d6a901c4d8b1ecc6b5e2a51c1d2975"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/remodelacion_parcial.py",
+      "sha256": "635c7f0af6e753db9781387ab046b52e7c76a4379c2fe71a23ef3c3c91f3b309"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/remodelacion_irregular.py",
+      "sha256": "7372f77f0abde9956872794e27a4cac45c10ef87ebdbea66acbee7e01f323ce7"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/coordinador_oficios.py",
+      "sha256": "7a64b419b0fabbdae93356a90d52f6a54909778f9cdb986411b809a946cac46d"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/percepcion_vivida.py",
+      "sha256": "fdfc895540593f9ec59d32a14d24eee0648472869d731c0ff372cb934bc02080"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/visor_movil.py",
+      "sha256": "d7c35aca8213a509bb45c59099b7a5adc8d636233ca81162b67577cac2f5fd1a"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/carpeta_cliente.py",
+      "sha256": "191d6eabbe926f30e9d8b5bf062504678c980a9532bbd9a5d782ac86cca6b4c1"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/base_precios_cc.py",
+      "sha256": "a3b830544ac6f6374d05985ec20b25c0e52374ee61bf47802de5c73629eedbfe"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/biblioteca_viva.py",
+      "sha256": "6db7df11bb37326c72d7891bbe4df12826cac24a0e221c2031d2aed051b2740a"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/expediente_licencia.py",
+      "sha256": "1176dc8cca636b827224edea105ee14c4b7ef87ce0cf3896fe3f88ca0008eda5"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/desglose_areas_visual.py",
+      "sha256": "d372db32db547f5851c9ae9b1120ede3c987600116528b34566159a98d6b335a"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/project.py",
+      "sha256": "c5dd689bc10e5a57f94d29884e4ffd14e33f60235bf73b993af8e7120c1f5ac7"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/normativa/embudo.py",
+      "sha256": "e8da4141373b37cfcd9d26cc1cc2114175b5ddd733520cb3d4a18d14e4503f5a"
+    },
+    {
+      "ruta": "cc-arquitectura-planos/scripts/cc_core/interoperabilidad.py",
+      "sha256": "454a5884474d7a59abef344915094d32b88ed64f4e3bc09463807db5564f505d"
+    }
+  ],
+  "base_precios": {
+    "bytes": 9011200,
+    "filas": {
+      "conceptos": 5426,
+      "insumos": 173,
+      "precios_insumo": 188,
+      "apu": 716,
+      "observaciones": 6676
+    }
+  },
+  "uso_agregado": {
+    "carpetas_expedientes": 19,
+    "con_estado": 12,
+    "con_historial": 10,
+    "con_solicitudes": 10
+  }
+}

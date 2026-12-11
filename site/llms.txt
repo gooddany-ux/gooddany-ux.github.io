@@ -1,0 +1,84 @@
+# CC Arquitectura — documentación para lectura automática
+
+- Corte actual y guía de los 13 tomos: https://gooddany-ux.github.io/lectura/coleccion-r26.html
+- Índice estructurado: https://gooddany-ux.github.io/coleccion-r26.json
+
+Lectura documental de la edición publicada: no es auditoría actual de todo el código. Los estados conservan su evidencia y fecha; no se atribuyen funciones nuevas por aparecer en un inventario. Los porcentajes de almacenamiento no indican precisión ni madurez. No incluye código fuente completo ni expedientes de clientes.
+
+- Lectura HTML completa: https://gooddany-ux.github.io/resumen.html
+- Texto completo: https://gooddany-ux.github.io/resumen.md
+- Mapa del sistema: piezas y conexiones: https://gooddany-ux.github.io/lectura/mapa.html
+- Recorrido de una casa: todas las etapas: https://gooddany-ux.github.io/lectura/recorrido.html
+- Tiempos medidos y decisiones de ingeniería: https://gooddany-ux.github.io/lectura/tiempos.html
+- Ciclo de aprendizaje y reglas: https://gooddany-ux.github.io/lectura/aprendizaje.html
+- Mejoras preparadas y evidencia pendiente: https://gooddany-ux.github.io/lectura/mejoras.html
+- Alcances e inventario registrado R277: https://gooddany-ux.github.io/lectura/alcances.html
+- Peso real de la instalación por carpetas: https://gooddany-ux.github.io/lectura/peso-real.html
+- Qué ofrece CC: ciclo completo y preparación de una demo: https://gooddany-ux.github.io/lectura/ciclo-demo.html
+- Capacidades detalladas: referencias, diseño, visualización, obra y negocio: https://gooddany-ux.github.io/lectura/capacidades-detalladas.html
+- Estilos, paletas y materiales: catálogo y adaptación: https://gooddany-ux.github.io/lectura/estilos-materiales.html
+- BIM 1D–10D: funciones, límites y evidencia: https://gooddany-ux.github.io/lectura/bim-detallado.html
+- Autonomía, aprendizaje, candados, comercialización y SaaS: https://gooddany-ux.github.io/lectura/autonomia-saas.html
+- Fuentes y entradas públicas de la revisión ampliada: https://gooddany-ux.github.io/lectura/evidencia-capacidades.html
+- De lo general a lo particular: 13 áreas de consulta: https://gooddany-ux.github.io/lectura/organizacion-areas.html
+- Ingenierías y matriz de planos técnicos: https://gooddany-ux.github.io/lectura/ingenierias-planos.html
+- Agentes virtuales, guías y decisiones: https://gooddany-ux.github.io/lectura/agentes-guia.html
+- Fuentes de ingeniería, percepción y representación: https://gooddany-ux.github.io/lectura/fuentes-ingenierias.html
+- Para qué nació CC Arquitectura y qué proyectos contempla: https://gooddany-ux.github.io/lectura/proposito-generos.html
+- Obra nueva, ampliación, remodelación y retirada de elementos: https://gooddany-ux.github.io/lectura/remodelacion-intervencion.html
+- Superficies, construcción y lectura de CAS, COS y CUS: https://gooddany-ux.github.io/lectura/superficies-coeficientes.html
+- Coordinación de obra, roles, recorridos y visor del cliente: https://gooddany-ux.github.io/lectura/obra-roles-cliente.html
+- Base única de precios, bibliotecas y uso de normativa: https://gooddany-ux.github.io/lectura/precios-bibliotecas-leyes.html
+- Interoperabilidad: formatos, ida, regreso y comprobación: https://gooddany-ux.github.io/lectura/interoperabilidad-detalle.html
+- Origen documentado, corridas registradas y horas de trabajo: https://gooddany-ux.github.io/lectura/historia-evidencia-uso.html
+- Biblioteca integral y bases de datos: una autoridad por tipo de información: https://gooddany-ux.github.io/lectura/biblioteca-unica.html
+- Mapa del conocimiento: desde la fuente hasta una decisión comprobable: https://gooddany-ux.github.io/lectura/mapa-conocimiento.html
+- PDF de conocimiento: corpus, páginas y metadatos consultables: https://gooddany-ux.github.io/lectura/pdf-conocimiento.html
+- Catálogo de conocimiento documental por fuente y tema: https://gooddany-ux.github.io/lectura/catalogo-documental.html
+- Composición del índice maestro por clase de conocimiento: https://gooddany-ux.github.io/lectura/composicion-biblioteca.html
+- Formación del arquitecto virtual: sugerencia, evaluación y grado vigente: https://gooddany-ux.github.io/lectura/formacion-arquitecto.html
+- Referencias verificables de biblioteca, agentes y formación: https://gooddany-ux.github.io/lectura/fuentes-conocimiento.html
+- Los sentidos de CC: catálogo actual, despacho y alcance: https://gooddany-ux.github.io/lectura/sentidos-catalogo.html
+- La casa desde cada persona, postura y actividad: https://gooddany-ux.github.io/lectura/personas-posturas.html
+- Laberinto, llegada y recorridos de la vida diaria: https://gooddany-ux.github.io/lectura/laberinto-recorridos.html
+- Constructibilidad: relación entre diseño, soporte y ejecución: https://gooddany-ux.github.io/lectura/constructibilidad-interna.html
+- Conexiones inspeccionadas: rutas estáticas y candidatos a revisar: https://gooddany-ux.github.io/lectura/conexiones-auditadas.html
+- Registro central comprobable: qué existe y cómo evitar omisiones: https://gooddany-ux.github.io/lectura/registro-central.html
+- Fuentes, despachos y pruebas disponibles de percepción: https://gooddany-ux.github.io/lectura/fuentes-percepcion.html
+- Qué significa física en CC: modelos, propiedades y límites: https://gooddany-ux.github.io/lectura/fisica-alcance.html
+- Materiales registrados: familias, usos, medidas y ficha física: https://gooddany-ux.github.io/lectura/materiales-catalogados.html
+- Tiendas, distribuidores y marcas: qué está realmente registrado: https://gooddany-ux.github.io/lectura/tiendas-marcas.html
+- SKU y productos: identidad interna, fabricante y comercio: https://gooddany-ux.github.io/lectura/sku-trazabilidad.html
+- Funcionamiento local y herramientas externas: dónde corre cada parte: https://gooddany-ux.github.io/lectura/entorno-local.html
+- OpenCV: uso localizado y disponibilidad del intérprete: https://gooddany-ux.github.io/lectura/opencv-alcance.html
+- Fuentes de física, productos y ejecución local: https://gooddany-ux.github.io/lectura/fuentes-materiales-local.html
+- OpenSees y orquestación de programas: entradas, regreso y autoridad: https://gooddany-ux.github.io/lectura/opensees-orquestacion.html
+- Núcleo y lenguajes: quién decide, dibuja, guarda y muestra: https://gooddany-ux.github.io/lectura/nucleo-lenguajes.html
+- Motor 3D y render: de la geometría al entregable visual: https://gooddany-ux.github.io/lectura/motor-3d-render.html
+- Gemini, comunicador y postproducción: tres conexiones distintas: https://gooddany-ux.github.io/lectura/gemini-comunicador-postpro.html
+- Cómo dibuja plantas, cortes, alzados y fachadas: https://gooddany-ux.github.io/lectura/dibujo-plantas-alzados.html
+- Estado actual: R277 candidata y cambios respecto a R13: https://gooddany-ux.github.io/lectura/actualidad-r277.html
+- Organigrama real: 15 jefes, 7 disciplinas y 13 áreas editoriales: https://gooddany-ux.github.io/lectura/jefes-y-disciplinas.html
+- Atlas visual: del encargo a las decisiones y los entregables: https://gooddany-ux.github.io/lectura/atlas-visual.html
+- Pilotos, interfaz y ayudas: funciones diferentes: https://gooddany-ux.github.io/lectura/pilotos-y-ayuda.html
+- Cómo se componen los espacios y sus dimensiones: https://gooddany-ux.github.io/lectura/programa-y-dimensiones.html
+- Luz del proyecto, luminarias y Blender: tres comprobaciones: https://gooddany-ux.github.io/lectura/luz-proyecto-y-render.html
+- Guía para IA: qué mostrar en una demo o publicidad: https://gooddany-ux.github.io/lectura/brief-publicidad.html
+- Fuentes y límites del corte R14: https://gooddany-ux.github.io/lectura/fuentes-atlas.html
+- Guía temática: del uso del espacio al registro técnico: https://gooddany-ux.github.io/lectura/guia-tematica.html
+- Muebles: orientación, parejas, acompañantes, espacio e instalaciones: https://gooddany-ux.github.io/lectura/muebles-relaciones.html
+- Cómo se coloca y se comprueba un conjunto de muebles: https://gooddany-ux.github.io/lectura/acomodo-ciclo.html
+- Paleta de plumas y tipos de línea por elemento de dibujo: https://gooddany-ux.github.io/lectura/plumas-trazos.html
+- Cotas, ejes y automatismos de la representación técnica: https://gooddany-ux.github.io/lectura/cotas-ejes-automaticos.html
+- Jarvis: qué interpreta y cómo llega a una orden: https://gooddany-ux.github.io/lectura/jarvis-comprension.html
+- De la pieza al taller, la compra y el concepto de obra: https://gooddany-ux.github.io/lectura/fabricacion-talleres.html
+- Predio, entorno, sol, fachada, interiorismo y decoración: https://gooddany-ux.github.io/lectura/entorno-sol-interiorismo.html
+- Fuentes de relaciones, plumas y automatismos: https://gooddany-ux.github.io/lectura/fuentes-relaciones.html
+- Apoyo y vínculo vertical: piso, muro, plafón y piezas superpuestas: https://gooddany-ux.github.io/lectura/apoyo-vertical.html
+- Equipos técnicos, domos y vacíos: responsables y coordinación: https://gooddany-ux.github.io/lectura/equipos-domos.html
+- Jardinería, caminamientos, calle y caras de la fachada: https://gooddany-ux.github.io/lectura/paisaje-fachadas-contexto.html
+- Luz, rayos, sombras, temperatura y demanda energética: https://gooddany-ux.github.io/lectura/luz-rayos-energia.html
+- Seguridad, bienestar y límites de interpretación: https://gooddany-ux.github.io/lectura/seguridad-capacidades.html
+- Censo derivado de módulos: qué existe y qué falta explicar: https://gooddany-ux.github.io/lectura/censo-modulos.html
+- Fuentes de la ampliación: origen, modalidades y uso: https://gooddany-ux.github.io/lectura/fuentes-ampliacion.html
+- Estado de integración: fuente, pruebas e instalación: https://gooddany-ux.github.io/lectura/estado-instalacion.html

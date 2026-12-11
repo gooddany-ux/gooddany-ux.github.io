@@ -1,0 +1,499 @@
+{
+  "observado_utc": "2026-11-24T21:36:54.405095+00:00",
+  "metodo": "Cotejo estático del 24 nov 2026, manifiesto, organigrama y recibo canónico; sin ejecución de producto.",
+  "head": "39ffa35872a257f1235b33aa6ebe572c95465c2e",
+  "secciones": [
+    {
+      "id": "actualidad-r277",
+      "titulo": "Estado actual: R277 candidata y cambios respecto a R13",
+      "parrafos": [
+        "El manifiesto local cambió de R275 a R277. La edición del sitio es documental: no instala ni libera el programa. HEAD observado: 39ffa35872a257f1235b33aa6ebe572c95465c2e. Manifiesto escrito: 2026-11-24T07:53:16; base declarada: d640a1227c29bf0f4fd934da0dcc66544d3df039.",
+        "La batería canónica terminó el 2026-11-24T07:18:40 con 28384 pruebas y 3 archivos fallidos; salida 1. Terminó antes de los commits de R277 de las 07:53 y no acredita sus cambios posteriores.",
+        "El manifiesto registra batería sin_evidencia y validación completa pendiente desde cambios del núcleo común posteriores a R275. El resultado externo del ejecutor y ese registro se muestran por separado.",
+        "El commit d640a1227 declara instalación de SV-R41b, ORG-R03 y contratos/registro de claves. Es evidencia de incorporación en fuente, no demostración funcional de todo el piloto. No se repitió el recorrido integral de una casa.",
+        "La corrida FSV_R05/arbol tiene identidad distinta. Sus errores de fixtures, recursos o fidelidad se investigan aparte. No se trasladan automáticamente al producto canónico.",
+        "Las mediciones históricas de 29.162 s, 28.863 s y 271 consultas no se han repetido en esta fuente. No se publican como latencia actual ni ahorro conseguido.",
+        "Actualización de coordinación posterior al corte inicial: el 24 nov a las 15:32 locales comenzó otra batería canónica. El coordinador comunicó un parcial de 1,079/2,274 trabajos y 11,162 pruebas, con SV-R42 fallido. Es progreso parcial comunicado, no resultado final ni validación de R277. El archivo de fallos parciales se cotejó directamente: estado PARCIAL_NO_FINAL. SHA-256 8554e4561addab6776a191ed1b535c5119a418e6c1fa8e0c98e26d49df9efab0."
+      ],
+      "columnas": [
+        "Archivo fallido en el recibo canónico",
+        "Hallazgo registrado"
+      ],
+      "filas": [
+        [
+          "test_banda_arq_sv_r42.py",
+          "AttributeError: module 'cc_core.genoma_abierto' has no attribute 'TOPE_BANDA_M2'; AttributeError: '_Empaque' object has no attribute '_repartir'; AttributeError: module 'cc_core.genoma_abierto' has no attribute 'tope_banda_m2'; AssertionError: 5.57 not less than or equal to 3.633 : m2_medio_bano: la mediana con la marca pasa de su p90; AssertionError: False is not true"
+        ],
+        [
+          "test_revisor_interfaz_visor_parte2_uix_r34.py",
+          "La comparación visual registra cifras empeoradas; las ubicaciones privadas del diagnóstico se omiten de esta publicación."
+        ],
+        [
+          "test_revisor_interfaz_visor_uix_r08.py",
+          "La comparación visual registra cifras empeoradas; las ubicaciones privadas del diagnóstico se omiten de esta publicación."
+        ]
+      ],
+      "lista": [
+        "Inventario renovado: 1494 módulos registrados y 2850 recursos registrados; son entradas del manifiesto, no porcentaje de funcionamiento.",
+        "Las secciones anteriores conservan sus fechas de inspección. Este corte no convierte todos los contenidos históricos en auditoría actual."
+      ]
+    },
+    {
+      "id": "jefes-y-disciplinas",
+      "titulo": "Organigrama real: 15 jefes, 7 disciplinas y 13 áreas editoriales",
+      "parrafos": [
+        "El registro AGENTES de director.py contiene 15 instancias. El encabezado de __init__.py todavía habla de 13: esa diferencia documental no representa dos equipos activos. Las 13 áreas de este explorador son una clasificación editorial, no el número de jefes.",
+        "El organigrama compacto del manifiesto distribuye el trabajo en siete disciplinas; normativa y memoria figuran como staff. El Juez filtra restricciones y no se cuenta dentro de esas 15 instancias.",
+        "Los conocimientos siguientes son responsabilidades y motores referidos por los módulos, no títulos profesionales ni prueba de aprendizaje adquirido. La biblioteca y las preferencias requieren recuperación efectiva y evidencia por decisión."
+      ],
+      "columnas": [
+        "Jefe registrado",
+        "Rol definido",
+        "Etapas declaradas",
+        "Alcance descrito en su fuente"
+      ],
+      "filas": [
+        [
+          "Sitio",
+          "Sitio y terreno: lindero medido, frente a calle, desnivel banqueta–firme, niveles y coordenadas del predio",
+          "(1,)",
+          "AG-R02 · Agente de Sitio (etapa 1, «Terreno y programa»): lindero, frente a calle, desnivel, niveles y ubicación.\n\nSale del Arquitecto de AG-R01, que cargaba once pasos: el sitio se revisa primero y casi siempre lo define el Arq.\n(lindero medido, desnivel banqueta–firme, coordenadas), así que sus preguntas van antes que cualquier propuesta de diseño.\nMotores: `autonomia.diagnostico` (terreno, desnivel, niveles, ubicación) y `sitio.lindero` (polígono y lado a calle).\nAsoleamiento, lluvia y NOM-020 son comandos suyos (`terreno`, `solar`, `lluvia`) o de Normativa (`nom020`); aquí solo se\nleen sus datos de entrada, nunca se inventan."
+        ],
+        [
+          "Arquitecto",
+          "Arquitecto proyectista: programa, partido, zonas y distribución por niveles, variantes y suites",
+          "(1, 2)",
+          "AG-R01/AG-R02 · Agente Arquitecto: programa, distribución por niveles, decisiones de partido y volados.\n\nAG-R02: el sitio (terreno, desnivel, niveles, ubicación), las fachadas, los cortes y la carátula pasaron a sus propios\njefes (`sitio`, `fachadas`, `planos`, `entrega`), y la edición de muros, vanos, locales y circulación vertical al jefe del\n`modelo`; el Arquitecto queda con el partido: programa, zonas, variantes, decisiones y suites.\n\nMotores (no se duplican): `autonomia.diagnostico` (qué falta del flujo y la conducta de la matriz R-MAT01),\n`matriz_capas.evaluar` (relaciones RC-xx entre capas), `configuracion.analizar` (zonas, profundidad y sintaxis espacial),\n`autonomia.analizar_distribucion_por_nivel` (si cada nivel está listo). Propone; ejecuta solo lo que la matriz deja\n«corregir_solo» y cuando el Director lo manda en modo aplicar.\n\nSugerencias proactivas (idea del paquete de mejoras v4, rehecha con órdenes nativas de R171): recámara de 14 m² o más sin\nbaño propio → suite con la orden nativa `crear_suite_recamara` (R158), siempre como propuesta con medidas por confirmar."
+        ],
+        [
+          "Modelo",
+          "Modelo arquitectónico: muros, vanos, locales, escaleras, rampas, barandales y volados coherentes en el expediente",
+          "(2,)",
+          "AG-R02 · Agente del Modelo arquitectónico (etapa 2, «Distribución»): muros, vanos, locales, escaleras, rampas y volados\ncoherentes en el expediente.\n\nSale del Arquitecto de AG-R01/AG-R02, que quedaba con 45 funciones: el Arquitecto decide el partido (programa, zonas,\nvariantes, suites) y el Modelo responde por cómo queda construido lo dibujado (las órdenes de edición de muros, vanos y\nlocales, la circulación vertical y los volados sobre la banqueta). Motores: `autonomia.diagnostico` (arquitectura:\nlocales sin muros; volados), `superficie_transitable.restricciones_incumplidas` (recorridos que cruzan muros, pasos que\nestrechan) y las áreas vanos, escaleras y circulación de `control_calidad.evaluar`."
+        ],
+        [
+          "Interiores",
+          "Diseñador de interiores: amueblado, circulación junto a muebles, luz de cada local y paquete de interiorismo",
+          "(2, 6)",
+          "AG-R01/AG-R02 · Agente de Interiores (etapas 2 y 6): amueblado, acomodo, iluminación natural de los locales y paquete de interiorismo.\n\nMotores: `autonomia.diagnostico` (pasos amueblado y acomodo), `auditoria_comun.auditar` (holgura de uso de muebles,\nbarrido de puertas, mobiliario pedido), `interiorismo_local.paquetes / faltantes` (siete partes por local),\n`agentes.luz_natural` (FLD y poniente) y lo aprendido del estilo del Arq. (`aprendizaje_estilo.perfil`, solo lectura)."
+        ],
+        [
+          "Paisajismo",
+          "Paisajista: programa del jardín, arbolado existente, sol y agua; propone y el Arq. adopta",
+          "(2,)",
+          "AG-R02 · Agente de Paisajismo (etapa 2): jardín, arbolado existente, riego y adopción del diseño de jardín.\n\nEn AG-R01 nadie respondía por el jardín: el paso «jardin» del diagnóstico y las órdenes de paisajismo no tenían dueño.\nMotores: `diseno_jardin.validar` (programa, áreas y pendientes del diseño) y `paisajismo.revisar` (configuración del predio,\nárboles y sol). Proponer el jardín corre `autonomia.correr --paso jardin` (revisión con recibo y deshacer) y solo cuando el\nArq. lo acepta: adoptar un diseño de jardín es decisión suya (`adoptar_jardin`)."
+        ],
+        [
+          "Normativa",
+          "Experto en normativa: Reglamento de Construcción de Uruapan 2024, NTC y COS/CUS; evacuación (art. 377/382)",
+          "(2, 3)",
+          "AG-R01/AG-R02 · Agente de Normativa (transversal; etapas 2 y 3): consume la normativa que ya existe; no la duplica.\n\n- Valores y jurisdicción: la normativa única del hilo «Normativa mexicana centralizada» (`cc_core.normativa`: `consulta`,\n  `jurisdiccion`, `contexto`; se instala antes que este paquete). Una jurisdicción sin tabla da «no_soportada» y aquí se\n  respeta: no se juzga con valores de otro municipio.\n- Revisión local por local: `normativa_uruapan.revisar` (dimensiones, iluminación, ventilación, puertas, patios,\n  sanitarios, COS/CUS/CAS), que ya lee su jurisdicción del lector único.\n- Lo propio: la evacuación (art. 377 y 382, `evacuacion`), que nadie medía, y cuestionar propuestas que toquen un local\n  con incumplimiento."
+        ],
+        [
+          "Fachadas",
+          "Fachadas y materiales: volumetría, envolvente, vanos en fachada, celosías, pérgolas, acabados exteriores y paleta",
+          "(3,)",
+          "AG-R02 · Agente de Fachadas y materiales (etapa 3, «Planos»): envolvente, volumetría, celosías, pérgolas y paleta.\n\nSale del Arquitecto de AG-R01. Motores: `autonomia.diagnostico` (paso fachadas, con su conducta R-MAT01) y\n`fachada_volumetrica.auditar` (criterios FV-Axx: envolvente dentro del lindero, vanos, cambios de material en arista,\nbarandales, luminarias exteriores, oriente y poniente). Un FV que no cumple es propuesta normal de la etapa 3; uno sin dato\nqueda como observación. Diseñar alternativas (`disenar-fachada`) lo pide el Arq.: aquí se propone, no se elige."
+        ],
+        [
+          "Planos",
+          "Planos y representación: plantas, cortes, vistas, cotas técnicas, láminas CC y exportación DWG/DXF",
+          "(3,)",
+          "AG-R02 · Agente de Planos y representación (etapa 3, «Planos»): cortes, vistas, láminas, cotas y exportación DWG.\n\nSale del Arquitecto de AG-R01. Motores: `autonomia.diagnostico` (cortes y cortes_y_fachadas, con su conducta R-MAT01) y\nel área «continuidad planta · corte · fachada · 3D» de `control_calidad.evaluar`, que es la que dice si lo dibujado\ncoincide entre vistas. Las láminas CC salen con `laminas-cc`; la carátula y la licencia son del agente de Entrega.\nPE-R01 (Arq. 20-oct-2026): también responde por los juegos de albañilería (AL), carpintería (CP), aluminio y vidrio (AV) y\nherrería (HE) de `planos_especialidades` y `planos_albanileria`; avisa cuando un cristal que pide vidrio de seguridad\n(NOM-146-SCFI-2016) no lo trae especificado."
+        ],
+        [
+          "Estructura",
+          "Estructurista: sistema constructivo, cimentación, columnas, trabes, losas, cargas y memoria de cálculo",
+          "(4,)",
+          "AG-R02 · Agente de Estructura (etapa 4): sistema constructivo, cimentación, columnas, trabes, losas y memoria de cálculo.\n\nSale del agente de Obra de AG-R01, que llevaba estructura, instalaciones, cantidades, presupuesto y obra a la vez. Motores:\n`autonomia.diagnostico` (sistema_constructivo, estructura), `check_engine.compuertas` (estructura y técnico: lo que detiene\nla entrega) y los criterios del despacho por confirmar de estructura, cimentación y sismo (`criterios.pendientes`). La\nestructura la valida el Corresponsable; aquí solo se dice qué falta y qué se puede proponer."
+        ],
+        [
+          "Instalaciones",
+          "Ingeniero de instalaciones: hidráulica, sanitaria, pluvial, eléctrica, gas, aire acondicionado e isométricos",
+          "(5,)",
+          "AG-R02 · Agente de Instalaciones (etapa 5): hidráulica, sanitaria, pluvial, eléctrica, gas y aire acondicionado.\n\nSale del agente de Obra de AG-R01. Motores: `autonomia.diagnostico` (instalaciones), `check_engine.compuertas`\n(instalaciones), lo que `cuantificacion.faltantes` dice que falta de instalaciones para cuantificar y los criterios del\ndespacho por confirmar de instalaciones, agua de lluvia y energía. Reglas del Arq. del 13-oct (gas por la ruta más corta,\nenmanguerado con el mínimo de cruces) las aplican los motores de instalaciones; aquí no se duplican.\n\nCM-R01 (mejora 4 del Arq., 20-oct-2026): lee `colisiones_mep` (instalaciones contra estructura). Los choques de la propia\ntubería y el drenaje que no cabe en el entrepiso son propuestas urgentes de Instalaciones; las camisas y los pasos que\npide revisar la estructura salen en fase EST, para el jefe de Estructura, que es quien decide si se pueden."
+        ],
+        [
+          "Visualizacion",
+          "Modelo 3D y render: escena, materiales, cámaras, luz, render, postproducción y fotomontaje",
+          "(6,)",
+          "AG-R01/AG-R02 · Agente de Visualización (etapa 6, «Render y 3D»): escena, materiales, cámaras, render y postproducción.\n\nMotores: `autonomia.diagnostico` (pasos escena y render_final) y la skill de render existente (render_flujo, scene_setup,\ncc-modelado-visualizacion, cc-render-experto). Nunca se aplica solo: preparar la escena abre Blender en la pantalla del Arq.\ny el render final necesita la arquitectura aprobada; la mejora con IA externa exige «renders sí» y tope de gasto."
+        ],
+        [
+          "Presupuesto",
+          "Cantidades y presupuesto: generadores, base de precios del despacho, costo de cambios, programa de obra, avance y estimaciones",
+          "(7,)",
+          "AG-R02 · Agente de Cantidades y presupuesto (etapa 7): cantidades, precios del despacho, costo de cambios y avance de obra.\n\nSale del agente de Obra de AG-R01. Motores: `cuantificacion.faltantes` (qué impide cuantificar), `presupuesto.leer_precios`\n(nunca inventa precios: sin la base del Arq. pregunta por ella y entrega solo cantidades) y `gemelo_obra` (esqueleto del\navance de obra). Lo que falta de estructura o instalaciones para cuantificar se le deriva a su jefe, no se repite aquí."
+        ],
+        [
+          "Presentacion",
+          "Presentación para cliente: serie PR (portada, concepto, alcances, áreas, plantas, axonometrías, fachadas, interiorismo, imágenes aprobadas, resumen económico y cierre), juez de lámina, pedidos de imagen y modo presentación",
+          "(7,)",
+          "PR-R01 · Agente de Presentación para cliente (etapa 7, especialista de «Presupuesto y entrega» junto a presupuesto).\n\nPedido del Arq. (20-oct-2026 20:09Z): una presentación para el cliente «hecha por un diseñador y corregida por la IA», que se\narme sola. Jefe propio y no una función más de Entrega: el 19-oct el Arq. pidió dividir funciones; Entrega revisa con\ncriterio de cumplimiento y esta lo hace con criterio de claridad para convencer, y además controla los pedidos de imagen,\nque pueden gastar créditos. Motor: `presentacion_cliente` (guion, láminas, juez de lámina, corrección hasta 3 vueltas y\nmanifiesto). Nunca arma sola la presentación dentro de un turno: la propone; armarla no cambia el expediente, pero es una\nsalida para el cliente y la decide el Arq. Nunca lanza renders ni gasta créditos: los pedidos de imagen quedan para el hilo\nde imagen, que respeta «renders sí» y el tope del Arq."
+        ],
+        [
+          "Entrega",
+          "Entrega y calidad: control de calidad por área, carátula, licencia, IFC y carpeta del cliente",
+          "(7,)",
+          "AG-R02 · Agente de Entrega (etapa 7, «Presupuesto y entrega»): control de calidad, carátula, licencia, IFC y carpeta del\ncliente.\n\nEn AG-R01 la carátula la cargaba el Arquitecto y nadie leía el control de calidad. Motores: `autonomia.diagnostico`\n(carátula: datos que solo el Arq. da) y `control_calidad.evaluar` (13 áreas con aptitud, cobertura funcional y aprobación\nhumana por separado). Cada área incumplida o pendiente se le deriva a su jefe (`derivacion.AREA_RESPONSABLE`); el informe\nlo dice y el Director lo pone en «revisar». La aprobación es del Arq.: «sin incumplidos» no es «aprobado»."
+        ],
+        [
+          "Memoria",
+          "Memoria y revisión: criterios por confirmar, decisiones aprendidas, revisiones, respaldos, versión y conexiones",
+          "(7,)",
+          "AG-R02 · Agente de Memoria y revisión (transversal): criterios del despacho por confirmar, decisiones aprendidas,\nrevisiones, respaldos, versión y conexiones.\n\nEn AG-R01 este encargado era el Juez más el Director; ahora tiene jefe propio y es barato (solo lee). Motores:\n`criterios.pendientes` (criterios ★ que el Arq. aún no confirma; cada uno se le deriva a su jefe por el prefijo,\n`derivacion.dueno_criterio`), `agentes.aprendizaje` (decisiones y pesos) y los errores de los motores del turno, que\ndice en voz alta para que nadie lea «desconocido» como «cumple»."
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "atlas-visual",
+      "titulo": "Atlas visual: del encargo a las decisiones y los entregables",
+      "parrafos": [
+        "Mapa conceptual navegable construido desde el organigrama del manifiesto y las entradas nativas inspeccionadas. No es un grafo exhaustivo de llamadas ni una animación de una ejecución en vivo.",
+        "Encargo del arquitecto o cliente → interpretación y contexto → Director/Juez → disciplina y motores → propuesta u orden autorizada → Project.transact → revisión vigente → planos, presupuesto, escena y entrega.",
+        "Retorno: una elección humana comprometida puede aportar preferencias; una corrección técnica automática no se convierte por sí sola en gusto del arquitecto. La huella y la revisión impiden presentar productos antiguos como actuales."
+      ],
+      "columnas": [
+        "Etapa",
+        "Disciplina",
+        "Titular",
+        "Especialistas",
+        "Apoyos"
+      ],
+      "filas": [
+        [
+          1,
+          "Terreno y programa",
+          "sitio",
+          "Ninguno",
+          "arquitecto"
+        ],
+        [
+          2,
+          "Distribución",
+          "arquitecto",
+          "modelo, interiores, paisajismo",
+          "normativa"
+        ],
+        [
+          3,
+          "Planos",
+          "planos",
+          "fachadas",
+          "normativa"
+        ],
+        [
+          4,
+          "Estructura",
+          "estructura",
+          "Ninguno",
+          "Ninguno"
+        ],
+        [
+          5,
+          "Instalaciones",
+          "instalaciones",
+          "Ninguno",
+          "Ninguno"
+        ],
+        [
+          6,
+          "Render y 3D",
+          "visualizacion",
+          "Ninguno",
+          "interiores"
+        ],
+        [
+          7,
+          "Presupuesto y entrega",
+          "entrega",
+          "presupuesto, presentacion",
+          "memoria"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "pilotos-y-ayuda",
+      "titulo": "Pilotos, interfaz y ayudas: funciones diferentes",
+      "parrafos": [
+        "No existe un único interruptor que certifique autonomía total. piloto_cc conserva configuración común; piloto_conversacion reacciona a consecuencias nuevas de una edición; piloto_local coordina operación técnica acotada; el objetivo residencial autónomo tiene su propio recorrido y límites.",
+        "piloto_conversacion describe corrección por transacción si no contradice la decisión recién tomada; si afecta esa decisión, propone. También registra rechazo para no repetir esa corrección automáticamente en el proyecto. No se comprobó la configuración efectiva del proceso del visor.",
+        "guia_uso obtiene botones y etiquetas de acciones; incluye alias en español, sugerencias, explicaciones de error, cómo-hago y glosario. Que exista la ayuda no demuestra que cada función tenga un botón accesible.",
+        "La configuración compacta y las herramientas avanzadas no equivalen a motores distintos. La disponibilidad real debe cotejarse en el visor fresco. Las pruebas visuales canónicas registran dos regresiones: por eso esta edición no afirma que ambas interfaces estén verificadas."
+      ],
+      "columnas": [
+        "Componente",
+        "Qué coordina",
+        "Límite"
+      ],
+      "filas": [
+        [
+          "piloto_cc.py",
+          "Configuración común de módulos cooperativos",
+          "No ejecuta por sí solo todo el proyecto"
+        ],
+        [
+          "piloto_conversacion.py",
+          "Efectos nuevos de una edición y propuestas/correcciones locales",
+          "Respeta decisión y rechazo; configuración efectiva pendiente"
+        ],
+        [
+          "piloto_local.py",
+          "Plan, revisión y huellas técnicas/MEP",
+          "Datos y cálculos pendientes no se convierten en aprobación"
+        ],
+        [
+          "Objetivo borrador_coordinado",
+          "Vivienda dentro de dominios nativos y etapas reanudables",
+          "No certifica cualquier género ni firma profesional"
+        ],
+        [
+          "guia_uso.py",
+          "Acciones, ayuda, alias, errores y glosario",
+          "Catálogo de ayuda; no evidencia de un uso completo actual"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "programa-y-dimensiones",
+      "titulo": "Cómo se componen los espacios y sus dimensiones",
+      "parrafos": [
+        "La guía vigente sitúa programa, relaciones, usuarios, terreno y normativa antes de la forma. La petición explícita conserva prioridad; no se inventan cotas del terreno desde una imagen sin escala.",
+        "biblioteca_acomodos lee acomodos_por_area_cc.json, espacios_comparativos_1000.json y preconfiguraciones_mobiliario_cc.json mediante base_central. Sus preconfiguraciones son hipótesis de relación; no sustituyen medidas o normativa.",
+        "La generación compara programa, sitio, zonas, circulación, mobiliario, restricciones y simulación nativa. Un mínimo del catálogo, una referencia estadística y una exigencia normativa tienen autoridad diferente y deben conservar su fuente.",
+        "No hay una única superficie máxima universal para todos los locales. Los límites dependen del programa y el dominio del generador. El fallo SV-R42 muestra que el reparto por bandas requiere corrección: faltan entradas esperadas y un medio baño sobrepasa el umbral del ensayo. No se presenta como problema ya resuelto."
+      ],
+      "columnas": [],
+      "filas": [],
+      "lista": [
+        "No reducir el programa para forzar una alternativa aceptable.",
+        "Preservar elementos protegidos y registrar datos críticos faltantes.",
+        "No confundir puntuación de la búsqueda, factibilidad geométrica y aprobación del arquitecto."
+      ]
+    },
+    {
+      "id": "luz-proyecto-y-render",
+      "titulo": "Luz del proyecto, luminarias y Blender: tres comprobaciones",
+      "parrafos": [
+        "Iluminación natural, diseño eléctrico de luminarias y apariencia del render son cálculos relacionados con salidas distintas. Una imagen luminosa no acredita lux normativos ni demanda térmica anual.",
+        "iluminacion_y_carpinteria conecta capas de techo/muro/piso con decoracion, instalaciones_propuesta e instalaciones_electrica. Sus referencias L-16 a L-18 se incorporan antes de circuitos, controles, cuadro de luminarias y cuantificación.",
+        "El mismo módulo declara luces LINEAR/SPOT validadas por recipe_rules.check_light. La biblioteca IES y materiales se remiten al flujo de render; su existencia documental no acredita que cada luminaria tenga fotometría medida.",
+        "La referencia local 03_iluminacion.md distingue SUN, AREA, SPOT, POINT, emisivos, cielo, potencia y temperatura. Esa referencia es una guía instalada, no una nueva calibración ejecutada aquí. La configuración efectiva necesita scene_job, worker, archivo .blend y resultado de ese trabajo.",
+        "Para demostrar precisión: fijar cámara, exposición, geometría y materiales; conservar receta, unidades, escena y render; comparar antes/después con las mismas condiciones. No se tocó la escena abierta de Blender."
+      ],
+      "columnas": [
+        "Cadena",
+        "Salida",
+        "Comprobación necesaria"
+      ],
+      "filas": [
+        [
+          "Luz natural / percepción",
+          "Ventanas, obstrucciones, cielo y avisos",
+          "Fuente, método, fecha y límites del análisis"
+        ],
+        [
+          "Luminarias y electricidad",
+          "Tipo, control, circuito y cantidades",
+          "Datos eléctricos y coordinación del proyecto"
+        ],
+        [
+          "Blender / receta / postproducción",
+          "Escena, imagen y versión editorial",
+          "Trabajo real, cámara, huellas y ausencia de cambios geométricos indebidos"
+        ]
+      ],
+      "lista": []
+    },
+    {
+      "id": "brief-publicidad",
+      "titulo": "Guía para IA: qué mostrar en una demo o publicidad",
+      "parrafos": [
+        "Propuesta de comunicación: CC Arquitectura reúne diseño asistido, coordinación técnica, representación, costos y preparación de entregables en un expediente trazable del despacho. Presentarlo como prototipo en consolidación, con alcance demostrado por caso.",
+        "Este brief sirve para escribir el guion; no es un testimonio comercial ni demuestra una casa completa aprobada. Las imágenes de ejemplo o simulaciones deben identificarse como tales.",
+        "La demo debe indicar versión, tipo de proyecto, datos de entrada, intervención humana, tiempo medido sin excluir preparaciones y archivos realmente obtenidos. Contar las láminas del caso en vez de prometer una cantidad fija."
+      ],
+      "columnas": [
+        "Escena propuesta",
+        "Qué mostrar",
+        "Afirmación permitida con evidencia",
+        "Evitar"
+      ],
+      "filas": [
+        [
+          "Encargo y terreno",
+          "Datos reales, programa y referencias",
+          "Interpreta entradas y prepara decisiones dentro del dominio",
+          "Una foto mide automáticamente todo el terreno"
+        ],
+        [
+          "Alternativas",
+          "Opciones distintas con criterios y restricciones",
+          "Asiste al arquitecto en la comparación",
+          "Diseña cualquier edificio y cumple todo solo"
+        ],
+        [
+          "Coordinación",
+          "Avisos y correcciones de la revisión vigente",
+          "Relaciona áreas mediante motores nativos",
+          "Un check verde equivale a firma estructural"
+        ],
+        [
+          "Planos y costos",
+          "PDF/formatos oficiales, conceptos y precios fechados",
+          "Genera los productos efectivamente abiertos",
+          "DWG/PDF/IFC garantizados sin verificar cada archivo"
+        ],
+        [
+          "3D y render",
+          "Escena y render del mismo caso con postproducción trazada",
+          "Visualiza el modelo con receta registrada",
+          "Imagen realista prueba cálculo lumínico o estructura"
+        ],
+        [
+          "Aprendizaje",
+          "Elección humana y consulta posterior comparada",
+          "Registra preferencias cuando la ruta está demostrada",
+          "Se entrena solo o mejora siempre"
+        ],
+        [
+          "Entrega",
+          "Archivos reales, pendientes y aprobación correspondiente",
+          "Explica qué recibió el cliente y qué debe revisar",
+          "Listo para construir sin revisión profesional"
+        ]
+      ],
+      "lista": [
+        "Guion orientativo: problema del cliente → encargo → opciones → coordinación → planos/costos → visualización → entrega con pendientes.",
+        "La publicidad no debe reutilizar tiempos históricos como promesas de velocidad actual.",
+        "No se publican expedientes identificables, planos de clientes ni rutas privadas."
+      ]
+    },
+    {
+      "id": "fuentes-atlas",
+      "titulo": "Fuentes y límites del corte R14",
+      "parrafos": [
+        "Lectura de archivos, AST y recibos; no se importaron motores CC ni se ejecutaron baterías. Las huellas permiten repetir el cotejo del corte. No se verificó una sesión nueva del visor, render real ni el contenido completo del PDF 18.2.",
+        "La página es una publicación estática con fecha. No sincroniza automáticamente cada instalación de Claude. Una actualización exige cotejar fuente, recibos y consumidores de nuevo."
+      ],
+      "columnas": [
+        "Referencia relativa",
+        "SHA-256"
+      ],
+      "filas": [
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/sitio.py",
+          "6621ba45c2cb24f4194eab59d8f1002043e825e6263d547d52423636a061789f"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/arquitecto.py",
+          "d38d5204f59a2525f695ae5f0aae4230fbf5d3754abc68349b294eaed4a223aa"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/modelo.py",
+          "00a2eab0b2b728c8696ee57527fe890d85cba80604a4a47a9cddcf810221f8d1"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/interiores.py",
+          "bc95e6b760a3b4f8f897845b98ba021efd06dff418eb406553353696c98c3c76"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/paisajismo.py",
+          "91dd35893a8792afa1c52beedd4b67bc59908f838ca1c2cb1344d554abbd9276"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/normativa.py",
+          "4a2aa600dab6714a5e0d88bf1af9751da5b67f22a1e9ce9107859b12c2f17315"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/fachadas.py",
+          "1ebb768c50808c01b0a707ea2da42c63a5b2a75ea2df57f1ba40c803974c3722"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/planos.py",
+          "71e0c86825436148311a66225e7e1585babc5c9beecd934f1907ec755be71d99"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/estructura.py",
+          "3230bc8650d0f34323ee487724a47e67fc5d8cf29f9f13daa9911ac34ae52d5d"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/instalaciones.py",
+          "1858be71212589e23a2336fb74d22f1ffcf251cb76fbcd2b2ab40f59230b1db1"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/visualizacion.py",
+          "88c85c13584717fb939e63fa2b7b1dae42ee8aa32188d6ccff0877d7bdfc7e88"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/presupuesto.py",
+          "d3e5ea15964a78ec43a109ac67e9d34bc87816e9d66d7eacb868660bab9f2012"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/presentacion.py",
+          "672f908762e6ec5af528cd9a4f21c43fe1c527864d027c9ce0d9129cdc035ad7"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/entrega.py",
+          "effef435b7d749cf0c3ff428dd2fbe5be47d8f65e0ec5bf261a8be14cce8b30e"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/memoria.py",
+          "6c2ed101a66fe73fcf892edf2b56db8b31b3e946de6f59a3ed83478dd012df02"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/agentes/director.py",
+          "69ae3d0601a106d9f66427c7bf94ca809b5c517bee092a1824a0992d22b550fc"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/piloto_cc.py",
+          "b7c243d77f2bb65e392886fb6dabae087a5362d0758a72154976f6a99a70c818"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/piloto_local.py",
+          "f43d53c78ad65ee6a0a5dac8cbdd019017bef9825f51acf6ed5869afdf86572b"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/piloto_conversacion.py",
+          "68db341f67670c36d2a8c942398aaa9b07c832e029b2bb6d2e3f3327088aa3ed"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/guia_uso.py",
+          "310d155670c31327e030f8532a6cc29599cb08ba1549b188ba655f979e6424ce"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/biblioteca_acomodos.py",
+          "ac958b4c36e05d71429e8fdd3eea5193fdcbbf69de5bd39bea9951c0540577d9"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/iluminacion_y_carpinteria.py",
+          "0a4c0347368a2b30880eea358803346a8ef1ae869cf4264576aa9f743e48dc7b"
+        ],
+        [
+          "cc-arquitectura-planos/scripts/cc_core/genoma_abierto.py",
+          "cd513e59eecb811c76973c900e05430ae3883918f72175ab589d0c9500a1c5d0"
+        ],
+        [
+          "producto.json",
+          "ac82334e48448fad214406dabc70cc6308fb921f0c243d41ed79fe19d813f180"
+        ],
+        [
+          "AGENTS.md",
+          "8c80583bca5f33a2ae64810eae168ebb829478f83ca0dc9743f6dfae5781b41f"
+        ],
+        [
+          "cc-render-experto/references/03_iluminacion.md",
+          "76a900df93101d2c124e34dada3866386b188803e3c0c58dfb619b482568f9c6"
+        ],
+        [
+          "Recibo canónico de pruebas (ruta personal omitida)",
+          "d8fbe6a05a145cbd1c697467e1154cbdbe9924a8fb55d5281a6ff643a6871181"
+        ]
+      ],
+      "lista": []
+    }
+  ]
+}
