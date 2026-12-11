@@ -131,6 +131,11 @@
     "caso_comprobado": {
       "href": "/lectura/coleccion-r26.html#caso-mision-recuperada",
       "alcance": "Prototipo de prueba: cambio de rótulo, revisión verificada y reapertura de la misma misión sin duplicar."
+    },
+    "comprobaciones": {
+      "href": "/lectura/coleccion-r26.html#comprobaciones-de-la-mision",
+      "fecha_editorial": "2026-12-11",
+      "alcance": "Comprobación verdadera y falsa conservadas en dos misiones de un prototipo."
     }
   },
   "predio_y_plano": {
