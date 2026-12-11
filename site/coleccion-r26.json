@@ -94,5 +94,29 @@
       "Cobertura declarada de HTML y CSS del monitor",
       "Validación con render real en curso"
     ]
+  },
+  "alcance_indice_publico": {
+    "fecha_revision_editorial": "2026-12-10",
+    "total_tomos": 13,
+    "paginas_dedicadas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13
+    ],
+    "secciones_en_indice": [
+      8
+    ],
+    "fichas_de_referencia": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "publica_pdf_completos": false
   }
 }
