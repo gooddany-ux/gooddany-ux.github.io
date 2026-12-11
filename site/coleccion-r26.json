@@ -136,6 +136,11 @@
   "predio_y_plano": {
     "href": "/lectura/coleccion-r26.html#del-predio-al-plano",
     "fecha_editorial": "2026-12-11",
-    "alcance": "Procedencia por coeficiente y lectura del estado gráfico en licencia y SVG."
+    "alcance": "Procedencia por coeficiente y lectura del estado gráfico en licencia y SVG.",
+    "calculo_estructural": {
+      "href": "/lectura/coleccion-r26.html#calculo-cuando-hace-falta",
+      "fecha_editorial": "2026-12-11",
+      "alcance": "Consulta de peraltes sólo cuando hay demanda estructural; alcance de EST1."
+    }
   }
 }
