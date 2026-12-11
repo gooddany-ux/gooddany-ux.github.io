@@ -132,5 +132,10 @@
       "href": "/lectura/coleccion-r26.html#caso-mision-recuperada",
       "alcance": "Prototipo de prueba: cambio de rótulo, revisión verificada y reapertura de la misma misión sin duplicar."
     }
+  },
+  "predio_y_plano": {
+    "href": "/lectura/coleccion-r26.html#del-predio-al-plano",
+    "fecha_editorial": "2026-12-11",
+    "alcance": "Procedencia por coeficiente y lectura del estado gráfico en licencia y SVG."
   }
 }
