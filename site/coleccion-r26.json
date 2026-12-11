@@ -142,6 +142,12 @@
       "corte_instalado": "R288-LOCAL-CC-AUT4-20261211",
       "fecha_editorial": "2026-12-11",
       "alcance": "Reserva persistente, tres consultas de prueba y recuperación con el cupo agotado."
+    },
+    "guion_de_intencion": {
+      "href": "/lectura/coleccion-r26.html#guion-de-intencion",
+      "corte_instalado": "R288-LOCAL-CC-AUT5-20261211",
+      "fecha_editorial": "2026-12-11",
+      "alcance": "Guion persistente, antecedentes filtrados, estudio planificado y consulta recuperada."
     }
   },
   "predio_y_plano": {
