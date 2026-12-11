@@ -127,6 +127,10 @@
   "autonomia_por_objetivo": {
     "href": "/lectura/coleccion-r26.html#autonomia-por-objetivo",
     "fecha_editorial": "2026-12-11",
-    "alcance": "Continuidad de trabajos y evaluación de resultados; 11D como IA transversal parcial."
+    "alcance": "Continuidad y replanteo por objetivo; misión acotada recuperada desde otro proceso; 11D parcial.",
+    "caso_comprobado": {
+      "href": "/lectura/coleccion-r26.html#caso-mision-recuperada",
+      "alcance": "Prototipo de prueba: cambio de rótulo, revisión verificada y reapertura de la misma misión sin duplicar."
+    }
   }
 }
