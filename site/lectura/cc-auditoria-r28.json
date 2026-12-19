@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.3",
-  "edicion": "CC-WEB-20261219-ATLAS-VISUAL-CASOS-R28",
+  "schema_version": "1.4",
+  "edicion": "CC-WEB-20261219-VISTA-3D-R28",
   "fecha_editorial": "2026-12-19",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -32,7 +32,12 @@
         {
           "id": "encargo-sitio",
           "nombre": "Encargo y sitio",
-          "url": "/areas/encargo-sitio.html"
+          "url": "/areas/encargo-sitio.html",
+          "capacidades": [
+            "Identifica predio y orientación",
+            "Ordena el encargo y condicionantes",
+            "Marca datos del sitio sin confirmar"
+          ]
         }
       ],
       "pregunta": "¿El predio, la revisión y las condiciones provienen de la fuente correcta?"
@@ -53,17 +58,32 @@
         {
           "id": "diseno-percepcion",
           "nombre": "Diseño y percepción",
-          "url": "/areas/diseno-percepcion.html"
+          "url": "/areas/diseno-percepcion.html",
+          "capacidades": [
+            "Propone variantes de distribución",
+            "Compara relaciones y recorridos",
+            "Registra medidas y motivos de selección"
+          ]
         },
         {
           "id": "interiores-muebles",
           "nombre": "Interiores y muebles",
-          "url": "/areas/interiores-muebles.html"
+          "url": "/areas/interiores-muebles.html",
+          "capacidades": [
+            "Arma conjuntos de mobiliario por uso",
+            "Distingue huella y espacio de uso",
+            "Comprueba pasos con piezas en uso"
+          ]
         },
         {
           "id": "materialidad-fisica",
           "nombre": "Materialidad y física",
-          "url": "/areas/materialidad-fisica.html"
+          "url": "/areas/materialidad-fisica.html",
+          "capacidades": [
+            "Organiza referencias de materiales",
+            "Coordina apariencia y soporte técnico",
+            "Distingue intención visual de comprobación física"
+          ]
         }
       ],
       "pregunta": "¿La variante resuelve un recorrido real y mantiene el programa y el jardín?"
@@ -85,17 +105,32 @@
         {
           "id": "estructuras",
           "nombre": "Estructuras",
-          "url": "/areas/estructuras.html"
+          "url": "/areas/estructuras.html",
+          "capacidades": [
+            "Reconoce elementos y apoyos",
+            "Coordina geometría y niveles",
+            "Separa predimensionamiento y revisión profesional"
+          ]
         },
         {
           "id": "instalaciones",
           "nombre": "Instalaciones",
-          "url": "/areas/instalaciones.html"
+          "url": "/areas/instalaciones.html",
+          "capacidades": [
+            "Coordina espacios, equipos y especialidades",
+            "Registra comprobaciones de servicio",
+            "Distingue alcance técnico y pendientes"
+          ]
         },
         {
           "id": "planos",
           "nombre": "Planos",
-          "url": "/areas/planos.html"
+          "url": "/areas/planos.html",
+          "capacidades": [
+            "Representa niveles, vanos y elementos",
+            "Deriva plantas, cortes y fachadas",
+            "Vincula cada salida a una revisión"
+          ]
         }
       ],
       "pregunta": "¿Planta, corte y modelo muestran el mismo hueco, escalera y nivel?"
@@ -117,17 +152,32 @@
         {
           "id": "visualizacion",
           "nombre": "Visualización",
-          "url": "/areas/visualizacion.html"
+          "url": "/areas/visualizacion.html",
+          "capacidades": [
+            "Prepara vistas y materiales desde el modelo",
+            "Organiza render y representación de la idea",
+            "Conserva correspondencia con la geometría"
+          ]
         },
         {
           "id": "costos-programa",
           "nombre": "Costos y programa",
-          "url": "/areas/costos-programa.html"
+          "url": "/areas/costos-programa.html",
+          "capacidades": [
+            "Relaciona cantidades con precios y procedencia",
+            "Produce decisiones y estimaciones según alcance",
+            "Separa referencia preliminar y presupuesto"
+          ]
         },
         {
           "id": "obra-operacion",
           "nombre": "Obra y operación",
-          "url": "/areas/obra-operacion.html"
+          "url": "/areas/obra-operacion.html",
+          "capacidades": [
+            "Organiza ejecución y entrega por alcance",
+            "Registra pendientes e hitos",
+            "Conserva archivo y trazabilidad"
+          ]
         }
       ],
       "pregunta": "¿El manifiesto señala qué revisión originó cada archivo y qué sigue pendiente?"
@@ -155,17 +205,32 @@
         {
           "id": "agentes-aprendizaje",
           "nombre": "Agentes y aprendizaje",
-          "url": "/areas/agentes-aprendizaje.html"
+          "url": "/areas/agentes-aprendizaje.html",
+          "capacidades": [
+            "Orquesta tareas y mantiene continuidad",
+            "Recupera referencias dentro del alcance",
+            "Separa memoria de mejora medida"
+          ]
         },
         {
           "id": "datos-bim",
           "nombre": "Datos y BIM",
-          "url": "/areas/datos-bim.html"
+          "url": "/areas/datos-bim.html",
+          "capacidades": [
+            "Mantiene identidad y revisión del expediente",
+            "Relaciona fuentes, geometría y entregables",
+            "Documenta exportación e intercambio sin presumir ida y vuelta"
+          ]
         },
         {
           "id": "gobierno-comercial",
           "nombre": "Gobierno y comercial",
-          "url": "/areas/gobierno-comercial.html"
+          "url": "/areas/gobierno-comercial.html",
+          "capacidades": [
+            "Delimita roles y responsabilidad",
+            "Separa capacidad demostrada de promesa",
+            "Documenta alcance del piloto y revisión profesional"
+          ]
         }
       ],
       "pregunta": "¿La función solo está descrita, está activa en esta versión o produjo el resultado solicitado?"
@@ -1695,5 +1760,132 @@
       "url": "/lectura/coleccion-r26.html#cc-ejemplo-fachada",
       "tipo": "ilustracion_didactica_no_prueba_de_producto"
     }
-  ]
+  ],
+  "estructura_visual": {
+    "tipo": "modelo_isometrico_interactivo_documental",
+    "fecha": "2026-12-19",
+    "nota": "Cinco capas explicativas, 13 áreas públicas y funciones representativas. No inventario completo de código ni dependencias de ejecución.",
+    "capas": [
+      {
+        "id": "transversal",
+        "indice": "00",
+        "nombre": "Base de datos y control",
+        "breve": "Identidad, revisión, fuentes y gobierno",
+        "entrada": "Fuentes, permisos y registros del proyecto",
+        "salida": "Expediente identificable y evidencia para todas las capas",
+        "relacion": "Acompaña al encargo, diseño, ingeniería y entrega; no es una etapa que se agote al inicio.",
+        "conecta": [
+          "encargo",
+          "creacion",
+          "tecnica",
+          "entrega"
+        ],
+        "funciones": [
+          "aprendizaje",
+          "comercial",
+          "ficha"
+        ],
+        "color": [
+          "#b7cec8",
+          "#608779",
+          "#3c645a"
+        ]
+      },
+      {
+        "id": "encargo",
+        "indice": "01",
+        "nombre": "Encargo y sitio",
+        "breve": "Requisitos, contexto y predio",
+        "entrada": "Solicitud, predio, usos y restricciones",
+        "salida": "Ficha de trabajo con requisitos confirmados y datos pendientes",
+        "relacion": "Envía a diseño una ficha rastreable; datos y gobierno conservan la fuente.",
+        "conecta": [
+          "transversal",
+          "creacion"
+        ],
+        "funciones": [
+          "ficha",
+          "planta"
+        ],
+        "color": [
+          "#e6c887",
+          "#a77e3d",
+          "#825a2e"
+        ]
+      },
+      {
+        "id": "creacion",
+        "indice": "02",
+        "nombre": "Diseño y evaluación",
+        "breve": "Variantes, uso y elección",
+        "entrada": "Ficha, referencias, programa y criterios",
+        "salida": "Alternativas medidas y razones para elegir o replantear",
+        "relacion": "Envía una opción a ingeniería y dibujo. Si hay conflicto, recibe la revisión para replantear sin borrar requisitos.",
+        "conecta": [
+          "encargo",
+          "tecnica",
+          "transversal"
+        ],
+        "funciones": [
+          "planta",
+          "escalera",
+          "comedor",
+          "fachada",
+          "aprendizaje"
+        ],
+        "color": [
+          "#acd3b2",
+          "#629c76",
+          "#3c7755"
+        ]
+      },
+      {
+        "id": "tecnica",
+        "indice": "03",
+        "nombre": "Ingeniería y dibujo",
+        "breve": "Geometría, coordinación y vistas",
+        "entrada": "Opción adoptada y geometría identificada",
+        "salida": "Modelo, plantas, cortes y fachadas coordinables",
+        "relacion": "Envía versiones de modelo y vistas a visualización y entrega. Informa conflictos a diseño; revisión profesional separada.",
+        "conecta": [
+          "creacion",
+          "entrega",
+          "transversal"
+        ],
+        "funciones": [
+          "escalera",
+          "fachada",
+          "entrega"
+        ],
+        "color": [
+          "#aac6de",
+          "#648ca8",
+          "#486f8d"
+        ]
+      },
+      {
+        "id": "entrega",
+        "indice": "04",
+        "nombre": "Visualización y operación",
+        "breve": "Render, costos y entrega",
+        "entrada": "Modelo, vistas, cantidades y fuentes de costo",
+        "salida": "Salidas acordadas y manifiesto con revisiones y pendientes",
+        "relacion": "Consume ingeniería y dibujo; devuelve hallazgos y decisiones al expediente.",
+        "conecta": [
+          "tecnica",
+          "transversal"
+        ],
+        "funciones": [
+          "entrega",
+          "comercial",
+          "fachada"
+        ],
+        "color": [
+          "#d6c8e5",
+          "#a18bb1",
+          "#795f8b"
+        ]
+      }
+    ]
+  }
 }
