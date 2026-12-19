@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0",
-  "edicion": "CC-WEB-20261219-MAPA-R28",
+  "schema_version": "1.1",
+  "edicion": "CC-WEB-20261219-ATLAS-INTEGRADO-R28",
   "fecha_editorial": "2026-12-19",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -178,7 +178,17 @@
       "alcance": "Organigrama, responsabilidades y arquitectura integral.",
       "paginas_de_entrada": "2–3, 25–33, 71",
       "acceso": "lectura_publica",
-      "url": "/lectura/mapa.html"
+      "url": "/lectura/mapa.html",
+      "pregunta": "¿Quién decide y quién comprueba?",
+      "sintesis": "Distingue a quien formula el encargo, a quien coordina la ejecución y a quien revisa la salida. Que un área proponga un cambio no acredita que esté instalado.",
+      "control": "Separar propietario de la decisión, responsable del módulo y verificador.",
+      "conecta": [
+        2,
+        5,
+        6
+      ],
+      "localizador_sintesis": "2–3, 32–33",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 2,
@@ -186,7 +196,16 @@
       "alcance": "Núcleo, lenguajes, coordenadas, visor e intercambio.",
       "paginas_de_entrada": "2–5, 192–194",
       "acceso": "lectura_publica",
-      "url": "/lectura/nucleo-lenguajes.html"
+      "url": "/lectura/nucleo-lenguajes.html",
+      "pregunta": "¿Qué sucede después de una orden?",
+      "sintesis": "Interfaz, voz o conector reciben una orden; el servicio la relaciona con la revisión del expediente y con el adaptador correspondiente. El código en disco y la versión de una sesión abierta no siempre coinciden.",
+      "control": "Reabrir el expediente y confirmar versión antes de comparar resultados.",
+      "conecta": [
+        4,
+        5
+      ],
+      "localizador_sintesis": "2–5, 192–194",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 3,
@@ -194,7 +213,17 @@
       "alcance": "Director, variantes, juicio y trabajo nocturno.",
       "paginas_de_entrada": "2–5, 160–166, 178, 185–187",
       "acceso": "lectura_publica",
-      "url": "/lectura/aprendizaje.html"
+      "url": "/lectura/aprendizaje.html",
+      "pregunta": "¿Por qué gana una planta?",
+      "sintesis": "El diseño genera alternativas; el juicio las compara con el mismo programa y predio. Recorridos, ocupación y usos deben medirse antes de sostener que una variante es mejor.",
+      "control": "Distinguir propuesta, descarte, adopción y representación. La afinidad de una referencia no mide calidad.",
+      "conecta": [
+        7,
+        8,
+        6
+      ],
+      "localizador_sintesis": "160–166, 178",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 4,
@@ -202,7 +231,17 @@
       "alcance": "Recorrido del encargo, sitio, diagnóstico y entrega.",
       "paginas_de_entrada": "2–5, 209–215, 227–229",
       "acceso": "lectura_publica",
-      "url": "/lectura/recorrido.html"
+      "url": "/lectura/recorrido.html",
+      "pregunta": "¿Cómo retomo un trabajo, y qué se entregó?",
+      "sintesis": "La continuidad se vincula a la corrida y al expediente. El manifiesto explica de qué revisión salió cada archivo; cerrar una corrida no implica que todas las salidas estén aprobadas.",
+      "control": "Reabrir un plano, modelo o vista y cotejar su revisión con la esperada.",
+      "conecta": [
+        2,
+        5,
+        6
+      ],
+      "localizador_sintesis": "209–215, 227–229",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 5,
@@ -210,7 +249,16 @@
       "alcance": "Áreas, componentes, órdenes, formatos y control por impacto.",
       "paginas_de_entrada": "2–5, 666–676, 691–693",
       "acceso": "lectura_publica",
-      "url": "/lectura/guia-tematica.html"
+      "url": "/lectura/guia-tematica.html",
+      "pregunta": "¿Dónde está una función y qué cubrió la prueba?",
+      "sintesis": "El censo organiza entradas por área primaria y temas secundarios; una etiqueta temática no prueba que una función se llame. La revisión por impacto tiene un alcance delimitado.",
+      "control": "Localizar propietario, consumidor y evidencia del camino que sí se ejecutó.",
+      "conecta": [
+        2,
+        6
+      ],
+      "localizador_sintesis": "675–676, 691–693",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 6,
@@ -218,7 +266,18 @@
       "alcance": "Método, alcance de pruebas y evaluación con usuarios externos.",
       "paginas_de_entrada": "2–5, 175–177",
       "acceso": "lectura_publica",
-      "url": "/lectura/estado-instalacion.html"
+      "url": "/lectura/estado-instalacion.html",
+      "pregunta": "¿Qué está demostrado?",
+      "sintesis": "Una prueba puede acreditar guardar y recuperar un plan sin ejecutarlo. Reabrir salidas de un borrador acredita accesibilidad de esos archivos, no que ya se resolvieran la escalera, el sitio y la fachada.",
+      "control": "Registrar versión, entrada, resultado, evidencia y lo que quedó por evaluar.",
+      "conecta": [
+        3,
+        4,
+        5,
+        12
+      ],
+      "localizador_sintesis": "176–177",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 7,
@@ -226,7 +285,17 @@
       "alcance": "Fuentes, lectores, glosarios y referencias de diseño.",
       "paginas_de_entrada": "2–5, 58–64",
       "acceso": "lectura_publica",
-      "url": "/lectura/precios-bibliotecas-leyes.html"
+      "url": "/lectura/precios-bibliotecas-leyes.html",
+      "pregunta": "¿De dónde viene una referencia?",
+      "sintesis": "Disponible, convertido, elegido y usado son estados diferentes. Guarda procedencia y permisos por separado; un valor de afinidad no convierte la referencia en criterio probado.",
+      "control": "Verificar que el motor leyó la referencia pertinente y qué cambió tras usarla.",
+      "conecta": [
+        3,
+        6,
+        8
+      ],
+      "localizador_sintesis": "61–64",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 8,
@@ -234,7 +303,18 @@
       "alcance": "Fichas con medidas, fórmulas, fuentes y localizadores.",
       "paginas_de_entrada": "2–5, 130–132",
       "acceso": "seccion_publica",
-      "url": "/lectura/coleccion-r26.html#variables"
+      "url": "/lectura/coleccion-r26.html#variables",
+      "pregunta": "¿Cómo se obtiene una calificación?",
+      "sintesis": "Una variable necesita dato de entrada, unidad, fórmula o umbral y resultado. Si falta un dato, se registra como pendiente; pertenecer al catálogo no significa que se haya medido en ese proyecto.",
+      "control": "Comparar solo criterios medidos con igual definición y explicar cobertura.",
+      "conecta": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "localizador_sintesis": "2–5, 130–132",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     },
     {
       "id": 9,
@@ -242,7 +322,17 @@
       "alcance": "Comparación por tarea y demanda residencial.",
       "paginas_de_entrada": "1–3, 85–86",
       "acceso": "ficha_sin_pdf_publico",
-      "url": null
+      "url": null,
+      "pregunta": "¿Con qué alternativa comercial se compara CC?",
+      "sintesis": "Una comparación útil usa el mismo encargo, alcance, entregable y fecha. Diseño, revisión normativa y documentación son tareas diferentes.",
+      "control": "Comparar calidad y tiempo por tarea; no inferir demanda de una demostración.",
+      "conecta": [
+        6,
+        10,
+        13
+      ],
+      "localizador_sintesis": "85–86",
+      "tipo_fuente": "indice_maestro_sintesis_editorial_sin_pdf_publico"
     },
     {
       "id": 10,
@@ -250,7 +340,17 @@
       "alcance": "Piloto, escenarios económicos y condiciones para escalar.",
       "paginas_de_entrada": "1–3, 120–121",
       "acceso": "ficha_sin_pdf_publico",
-      "url": null
+      "url": null,
+      "pregunta": "¿Se puede cobrar y sostener?",
+      "sintesis": "Separar costo del expediente, participación humana, cómputo y soporte del costo de sostener el producto. Un piloto y una contratación repetida aportan más evidencia que un escenario financiero.",
+      "control": "No publicar costos privados; validar condiciones y repetición con un piloto acotado.",
+      "conecta": [
+        5,
+        9,
+        13
+      ],
+      "localizador_sintesis": "120–121",
+      "tipo_fuente": "indice_maestro_sintesis_editorial_sin_pdf_publico"
     },
     {
       "id": 11,
@@ -258,7 +358,17 @@
       "alcance": "Capas normativas y material reservado para consulta profesional.",
       "paginas_de_entrada": "1–3, 203",
       "acceso": "ficha_sin_pdf_publico",
-      "url": null
+      "url": null,
+      "pregunta": "¿Qué regla aplica a este predio?",
+      "sintesis": "Las referencias municipales son orientativas. El dictamen específico aporta autoridad a los campos que sí cubre; una tabla de zona no acredita un permiso.",
+      "control": "Cotejar jurisdicción, uso, pieza documental y pendientes, sin publicar el expediente legal.",
+      "conecta": [
+        4,
+        6,
+        12
+      ],
+      "localizador_sintesis": "203",
+      "tipo_fuente": "indice_maestro_sintesis_editorial_sin_pdf_publico"
     },
     {
       "id": 12,
@@ -266,7 +376,17 @@
       "alcance": "Validación con profesionales y alcance territorial.",
       "paginas_de_entrada": "1–3, 23–24",
       "acceso": "ficha_sin_pdf_publico",
-      "url": null
+      "url": null,
+      "pregunta": "¿Qué le toca al profesional?",
+      "sintesis": "Una demostración técnica y la revisión para firma son actos distintos. Un caso debe indicar alcance, revisión, datos faltantes y quién revisa antes de usar la entrega profesionalmente.",
+      "control": "Mostrar el comprobante de revisión; no tratar la demo como licencia o firma.",
+      "conecta": [
+        6,
+        11,
+        13
+      ],
+      "localizador_sintesis": "23–24",
+      "tipo_fuente": "indice_maestro_sintesis_editorial_sin_pdf_publico"
     },
     {
       "id": 13,
@@ -274,7 +394,17 @@
       "alcance": "Propuesta, demostración y primer piloto.",
       "paginas_de_entrada": "1–3, 35–36",
       "acceso": "lectura_publica",
-      "url": "/lectura/brief-publicidad.html"
+      "url": "/lectura/brief-publicidad.html",
+      "pregunta": "¿Qué se puede prometer?",
+      "sintesis": "Relacionar el problema del cliente con una demo del mismo alcance y con el piloto. Demo realizada, piloto pagado y repetición son estados distintos.",
+      "control": "Mostrar artefactos comprobados y declarar funciones fuera del alcance.",
+      "conecta": [
+        9,
+        10,
+        12
+      ],
+      "localizador_sintesis": "35–36",
+      "tipo_fuente": "lectura_publica_e_indice_maestro"
     }
   ],
   "relaciones": [
@@ -495,5 +625,432 @@
         ]
       }
     ]
-  }
+  },
+  "rutas_integradas": [
+    {
+      "id": "encargo",
+      "titulo": "Del encargo a la ficha",
+      "etiqueta": "Preparar un proyecto",
+      "pregunta": "¿Qué necesita saber CC antes de decidir?",
+      "ejemplo": "Una remodelación llega con fotos, pero sin levantamiento: CC separa las decisiones que puede explorar de las medidas que todavía faltan.",
+      "pasos": [
+        [
+          1,
+          "Define quién solicita y qué autoridad tiene el dato."
+        ],
+        [
+          4,
+          "Aterriza programa, sitio y alcance; marca los faltantes."
+        ],
+        [
+          2,
+          "Vincula la orden con la revisión correcta del expediente."
+        ],
+        [
+          11,
+          "Distingue referencia normativa de condición confirmada del predio."
+        ]
+      ],
+      "prueba": "Ficha reabierta con las mismas condiciones y pendientes. Una suposición no debe aparecer como requisito del cliente."
+    },
+    {
+      "id": "planta",
+      "titulo": "Por qué gana una planta",
+      "etiqueta": "Diseñar y comparar",
+      "pregunta": "¿Qué mide CC antes de elegir una distribución?",
+      "ejemplo": "Una mesa puede caber y aun así bloquear la salida al jardín. El jardín no puede recuperarse a costa de borrar una recámara.",
+      "pasos": [
+        [
+          7,
+          "Recupera referencias de actividad y dimensiones con procedencia."
+        ],
+        [
+          3,
+          "Propón variantes comparables y revisa qué cambia en el espacio."
+        ],
+        [
+          8,
+          "Mide ocupación, uso realmente accesible y recorrido; declara qué falta."
+        ],
+        [
+          5,
+          "Sigue la función que consume la medición, no solo la que la registra."
+        ],
+        [
+          6,
+          "Compara evidencias sin confundir detección, propuesta y adopción."
+        ]
+      ],
+      "prueba": "Misma ficha, semilla y presupuesto; evidencia de planta y corte para la escalera y recorrido con el mobiliario en uso. Caso 8 × 18 m aún pendiente.",
+      "referencias": [
+        [
+          "Cómo mide CC los recorridos",
+          "/lectura/laberinto-recorridos.html"
+        ],
+        [
+          "Paso entre muebles",
+          "#paso-entre-muebles"
+        ],
+        [
+          "Variables en el diseño",
+          "#variables-en-el-diseno"
+        ]
+      ]
+    },
+    {
+      "id": "entrega",
+      "titulo": "Del modelo al paquete",
+      "etiqueta": "Coordinar y entregar",
+      "pregunta": "¿Cómo sé que lo que veo es la misma revisión?",
+      "ejemplo": "Si cambió el hueco de la escalera, revisa planta, corte y modelo. Un render más reciente no vuelve vigente un plano incompatible.",
+      "pasos": [
+        [
+          2,
+          "Ubica expediente, revisión y adaptadores técnicos."
+        ],
+        [
+          4,
+          "Reabre el proyecto con los resultados que realmente se produjeron."
+        ],
+        [
+          5,
+          "Separa consumidores previstos de llamadas y formatos comprobados."
+        ],
+        [
+          6,
+          "Ubica prueba, recibo y límites de la salida."
+        ],
+        [
+          12,
+          "Define qué puede demostrar y revisar el profesional."
+        ]
+      ],
+      "prueba": "Manifiesto por archivo, versión y revisión de origen. Demuestra reabrir y editar antes de afirmar ida y vuelta.",
+      "referencias": [
+        [
+          "Continuidad de la entrega",
+          "#continuidad-entrega"
+        ],
+        [
+          "Datos e interoperabilidad",
+          "/areas/datos-bim.html"
+        ]
+      ]
+    },
+    {
+      "id": "codigo",
+      "titulo": "¿El cambio ya funciona?",
+      "etiqueta": "Auditar código y pruebas",
+      "pregunta": "¿Qué hay entre un paquete entregado y un resultado real?",
+      "ejemplo": "Un cambio de comedor puede quedar instalado sin que se haya demostrado que un usuario camine al jardín con las sillas en uso.",
+      "pasos": [
+        [
+          1,
+          "Responsabilidad y alcance acordados."
+        ],
+        [
+          2,
+          "Contrato de entrada y consumidor que lo invoca."
+        ],
+        [
+          5,
+          "Admisión, prueba de impacto y registro de versión."
+        ],
+        [
+          6,
+          "Comprobar activación y resultado reproducible, no solo presencia."
+        ],
+        [
+          4,
+          "Reabrir la salida y asociarla a la revisión usada."
+        ]
+      ],
+      "prueba": "Registro y prueba deben ser de la misma versión y del camino del usuario. Instalado ≠ activo ≠ observado."
+    },
+    {
+      "id": "aprendizaje",
+      "titulo": "¿Aprendió o solo recordó?",
+      "etiqueta": "Biblioteca e IA",
+      "pregunta": "¿La memoria cambió realmente una decisión para bien?",
+      "ejemplo": "Una referencia de distribución puede aparecer primero sin hacer que la variante elegida sea mejor.",
+      "pasos": [
+        [
+          7,
+          "Identificar referencia, procedencia e intervención."
+        ],
+        [
+          3,
+          "Correr alternativas comparables con y sin apoyo."
+        ],
+        [
+          8,
+          "Medir cambios de uso, distancias y cobertura con el mismo criterio."
+        ],
+        [
+          6,
+          "Guardar decisiones, tiempos y errores; no extrapolar de un caso."
+        ]
+      ],
+      "prueba": "Separa recuperación de información, sugerencia, cambio de selección y mejora medida."
+    },
+    {
+      "id": "normativa",
+      "titulo": "Del predio a la revisión profesional",
+      "etiqueta": "Normativa y DRO",
+      "pregunta": "¿Qué dato aplica a este proyecto y quién lo valida?",
+      "ejemplo": "Un dato municipal sugerido sirve para explorar; no acredita jurisdicción, uso del suelo ni una licencia.",
+      "pasos": [
+        [
+          4,
+          "Identifica predio, zona, fuente y fecha."
+        ],
+        [
+          7,
+          "Ubica biblioteca de referencia y distingue contexto de dato confirmado."
+        ],
+        [
+          11,
+          "Separa normativa de referencia, aplicabilidad y trámite del caso."
+        ],
+        [
+          6,
+          "Conserva comprobaciones y datos pendientes."
+        ],
+        [
+          12,
+          "Deja visible lo que debe revisar o suscribir el profesional."
+        ]
+      ],
+      "prueba": "Documento del predio y revisión profesional identificables. Ni el índice ni un PDF generado sustituyen la revisión.",
+      "referencias": [
+        [
+          "Del predio al plano",
+          "#del-predio-al-plano"
+        ]
+      ]
+    },
+    {
+      "id": "producto",
+      "titulo": "De lo comprobado a la oferta",
+      "etiqueta": "Producto y mercado",
+      "pregunta": "¿Qué puede ofrecerse sin prometer más de lo demostrado?",
+      "ejemplo": "Una demo puede mostrar una distribución y sus comprobaciones. No debe venderla como proyecto ejecutivo integral si eso no está verificado.",
+      "pasos": [
+        [
+          9,
+          "Compara soluciones por tarea y tipo de cliente."
+        ],
+        [
+          6,
+          "Exige una muestra reproducible y su límite."
+        ],
+        [
+          10,
+          "Acota el piloto y las condiciones para ampliarlo."
+        ],
+        [
+          13,
+          "Convierte solo la capacidad demostrada en mensaje comercial."
+        ]
+      ],
+      "prueba": "Una tarea, un entregable revisable y condiciones claras del piloto; sin afirmaciones de autonomía absoluta."
+    }
+  ],
+  "relaciones_tomos": [
+    {
+      "de": 1,
+      "a": 2,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 1,
+      "a": 5,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 1,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 2,
+      "a": 4,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 2,
+      "a": 5,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 3,
+      "a": 7,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 3,
+      "a": 8,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 3,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 4,
+      "a": 2,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 4,
+      "a": 5,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 4,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 5,
+      "a": 2,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 5,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 6,
+      "a": 3,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 6,
+      "a": 4,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 6,
+      "a": 5,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 6,
+      "a": 12,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 7,
+      "a": 3,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 7,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 7,
+      "a": 8,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 8,
+      "a": 3,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 8,
+      "a": 5,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 8,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 8,
+      "a": 7,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 9,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 9,
+      "a": 10,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 9,
+      "a": 13,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 10,
+      "a": 5,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 10,
+      "a": 9,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 10,
+      "a": 13,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 11,
+      "a": 4,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 11,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 11,
+      "a": 12,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 12,
+      "a": 6,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 12,
+      "a": 11,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 12,
+      "a": 13,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 13,
+      "a": 9,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 13,
+      "a": 10,
+      "tipo": "lectura_complementaria_no_llamada"
+    },
+    {
+      "de": 13,
+      "a": 12,
+      "tipo": "lectura_complementaria_no_llamada"
+    }
+  ]
 }
