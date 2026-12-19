@@ -1,6 +1,6 @@
 # CC Arquitectura · Lectura para una IA y auditoría humana
 
-Edición pública: CC-WEB-20261219-ATLAS-VISUAL-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
+Edición pública: CC-WEB-20261219-ATLAS-VISUAL-CASOS-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
 ## Cómo interpretar este corte
 
@@ -33,6 +33,42 @@ Los isométricos explican entradas y relaciones; no son archivos generados por C
 - **Coordinar planos y entrega (Documentado · cierre por expediente):** Ingeniería y dibujo: Modelo y revisión de origen → Ingeniería y dibujo: Representación y coordinación → Visualización y operación: Paquete con manifiesto y pendientes. Verificación: Un archivo puede existir sin estar listo para firma. La reapertura, la coordinación de salidas y la revisión profesional se acreditan por separado. Tomos 2, 4, 5, 6, 12.
 - **Usar referencias y aprender (Aporte a diseño por medir):** Datos, agentes y gobierno: Biblioteca · fuente · memoria → Diseño y evaluación: Comparación con y sin la referencia → Datos, agentes y gobierno: Medición y decisión trazables. Verificación: Registra si la referencia solo apareció, si alteró la elección y si hubo mejora reproducible. No atribuyas al aprendizaje una diferencia de semilla, ficha o presupuesto. Tomos 3, 6, 7, 8.
 - **Preparar una demo fiel (Protocolo de demostración):** Visualización y operación: Entregable comprobado y sus límites → Datos, agentes y gobierno: Comparación del alcance y piloto → Visualización y operación: Muestra y seguimiento comercial. Verificación: Usa el mismo alcance de principio a fin. Un caso visible no equivale a un servicio validado para toda obra. Tomos 6, 9, 10, 12, 13.
+
+## Casos dibujados para entender las decisiones
+
+[Cuaderno de pruebas dibujadas](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplos). Son ejemplos didácticos; no afirmar que CC adoptó, dibujó o instaló una corrección a partir de una lámina.
+
+### Una escalera que sí desembarca
+- Entrada: La escalera llega a planta alta, pero la salida útil hacia el distribuidor puede quedar bloqueada.
+- Conflicto: El tramo existe; el giro del descanso choca con el muro.
+- Alternativa: Se abre un paso alineado con el descanso y se conserva el núcleo en este ejemplo.
+- Verificación: Traza una ruta desde el último peldaño hasta el pasillo; coteja hueco, descanso y niveles en planta y corte. No basta dibujar la flecha.
+- Estado: Ejemplo dibujado; la reparación automática no está demostrada.
+- [Ilustración](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplo-escalera) · Tomos 3, 4, 5, 6.
+
+### Una mesa que cabe sin cerrar el paso
+- Entrada: La mesa y sus seis sillas pueden entrar en el recinto y bloquear el camino al jardín cuando se usan.
+- Conflicto: El pasillo teórico atraviesa el espacio que ocupa una silla en uso.
+- Alternativa: La mesa se desplaza sin eliminar plazas: el recorrido pasa por fuera de sus franjas de uso.
+- Verificación: Compara el mismo mobiliario y la misma puerta; mide el punto más estrecho con las sillas en posición de uso.
+- Estado: Ejemplo dibujado; contar plazas sí está instalado, el recorrido integrado sigue por comprobar.
+- [Ilustración](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplo-comedor) · Tomos 3, 4, 7, 8.
+
+### Un patio abierto también se comprueba en corte
+- Entrada: El encargo exige patio a cielo abierto. Una etiqueta en planta baja no demuestra que el cielo quede libre.
+- Conflicto: La losa de planta alta atraviesa la proyección del patio.
+- Alternativa: El hueco continúa hasta arriba. El área superior útil se limita a la losa que queda.
+- Verificación: Proyecta el contorno del patio en cada nivel y abre un corte por su centro. Una cubierta o un recinto dentro de esa proyección cambia el resultado.
+- Estado: Ejemplo editorial inspirado en un fallo observado en copia; no es una corrección instalada.
+- [Ilustración](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplo-patio) · Tomos 3, 4, 5, 6, 8.
+
+### Una fachada que se lee desde la planta
+- Entrada: El cliente necesita privacidad en la recámara y una conexión abierta entre el área social y el jardín.
+- Conflicto: La misma transparencia se repite sin atender el uso de cada recinto.
+- Alternativa: El área social abre hacia el jardín; la recámara conserva luz con un vano más controlado.
+- Verificación: Cruza los vanos desde planta a alzado y, si hay modelo, a la misma revisión del 3D. Compara luces y visuales sin cambiar la geometría para el render.
+- Estado: Ejemplo dibujado; la ruta de fachada existe como opción, su activación no se confirmó en el cotejo.
+- [Ilustración](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplo-fachada) · Tomos 3, 4, 5, 6.
 
 ## Qué contiene y cómo funciona
 
