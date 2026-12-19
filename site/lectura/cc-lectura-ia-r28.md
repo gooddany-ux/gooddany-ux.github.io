@@ -1,6 +1,6 @@
 # CC Arquitectura · Lectura para una IA y auditoría humana
 
-Edición pública: CC-WEB-20261219-ATLAS-VISUAL-CASOS-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
+Edición pública: CC-WEB-20261219-VISTA-3D-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
 ## Cómo interpretar este corte
 
@@ -69,6 +69,48 @@ Los isométricos explican entradas y relaciones; no son archivos generados por C
 - Verificación: Cruza los vanos desde planta a alzado y, si hay modelo, a la misma revisión del 3D. Compara luces y visuales sin cambiar la geometría para el render.
 - Estado: Ejemplo dibujado; la ruta de fachada existe como opción, su activación no se confirmó en el cotejo.
 - [Ilustración](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplo-fachada) · Tomos 3, 4, 5, 6.
+
+## Capas del sistema y áreas
+
+[Vista 3D interactiva](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-sistema-3d). Las cinco capas son una organización explicativa, no la secuencia exacta de ejecución. La base de datos y control interviene a lo largo de una corrida. Se muestran las 13 áreas con capacidades representativas, no el inventario íntegro de funciones del código.
+
+### 00 · Base de datos y control
+- Recibe: Fuentes, permisos y registros del proyecto.
+- Entrega: Expediente identificable y evidencia para todas las capas.
+- Conexión: Acompaña al encargo, diseño, ingeniería y entrega; no es una etapa que se agote al inicio.
+- [Agentes y aprendizaje](https://gooddany-ux.github.io/areas/agentes-aprendizaje.html): Orquesta tareas y mantiene continuidad; Recupera referencias dentro del alcance; Separa memoria de mejora medida.
+- [Datos y BIM](https://gooddany-ux.github.io/areas/datos-bim.html): Mantiene identidad y revisión del expediente; Relaciona fuentes, geometría y entregables; Documenta exportación e intercambio sin presumir ida y vuelta.
+- [Gobierno y comercial](https://gooddany-ux.github.io/areas/gobierno-comercial.html): Delimita roles y responsabilidad; Separa capacidad demostrada de promesa; Documenta alcance del piloto y revisión profesional.
+
+### 01 · Encargo y sitio
+- Recibe: Solicitud, predio, usos y restricciones.
+- Entrega: Ficha de trabajo con requisitos confirmados y datos pendientes.
+- Conexión: Envía a diseño una ficha rastreable; datos y gobierno conservan la fuente.
+- [Encargo y sitio](https://gooddany-ux.github.io/areas/encargo-sitio.html): Identifica predio y orientación; Ordena el encargo y condicionantes; Marca datos del sitio sin confirmar.
+
+### 02 · Diseño y evaluación
+- Recibe: Ficha, referencias, programa y criterios.
+- Entrega: Alternativas medidas y razones para elegir o replantear.
+- Conexión: Envía una opción a ingeniería y dibujo. Si hay conflicto, recibe la revisión para replantear sin borrar requisitos.
+- [Diseño y percepción](https://gooddany-ux.github.io/areas/diseno-percepcion.html): Propone variantes de distribución; Compara relaciones y recorridos; Registra medidas y motivos de selección.
+- [Interiores y muebles](https://gooddany-ux.github.io/areas/interiores-muebles.html): Arma conjuntos de mobiliario por uso; Distingue huella y espacio de uso; Comprueba pasos con piezas en uso.
+- [Materialidad y física](https://gooddany-ux.github.io/areas/materialidad-fisica.html): Organiza referencias de materiales; Coordina apariencia y soporte técnico; Distingue intención visual de comprobación física.
+
+### 03 · Ingeniería y dibujo
+- Recibe: Opción adoptada y geometría identificada.
+- Entrega: Modelo, plantas, cortes y fachadas coordinables.
+- Conexión: Envía versiones de modelo y vistas a visualización y entrega. Informa conflictos a diseño; revisión profesional separada.
+- [Estructuras](https://gooddany-ux.github.io/areas/estructuras.html): Reconoce elementos y apoyos; Coordina geometría y niveles; Separa predimensionamiento y revisión profesional.
+- [Instalaciones](https://gooddany-ux.github.io/areas/instalaciones.html): Coordina espacios, equipos y especialidades; Registra comprobaciones de servicio; Distingue alcance técnico y pendientes.
+- [Planos](https://gooddany-ux.github.io/areas/planos.html): Representa niveles, vanos y elementos; Deriva plantas, cortes y fachadas; Vincula cada salida a una revisión.
+
+### 04 · Visualización y operación
+- Recibe: Modelo, vistas, cantidades y fuentes de costo.
+- Entrega: Salidas acordadas y manifiesto con revisiones y pendientes.
+- Conexión: Consume ingeniería y dibujo; devuelve hallazgos y decisiones al expediente.
+- [Visualización](https://gooddany-ux.github.io/areas/visualizacion.html): Prepara vistas y materiales desde el modelo; Organiza render y representación de la idea; Conserva correspondencia con la geometría.
+- [Costos y programa](https://gooddany-ux.github.io/areas/costos-programa.html): Relaciona cantidades con precios y procedencia; Produce decisiones y estimaciones según alcance; Separa referencia preliminar y presupuesto.
+- [Obra y operación](https://gooddany-ux.github.io/areas/obra-operacion.html): Organiza ejecución y entrega por alcance; Registra pendientes e hitos; Conserva archivo y trazabilidad.
 
 ## Qué contiene y cómo funciona
 
