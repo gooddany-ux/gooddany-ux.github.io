@@ -1,12 +1,38 @@
 # CC Arquitectura · Lectura para una IA y auditoría humana
 
-Edición pública: CC-WEB-20261219-ATLAS-INTEGRADO-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
+Edición pública: CC-WEB-20261219-ATLAS-VISUAL-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
 ## Cómo interpretar este corte
 
 - **R26:** la base web conserva su corte del 7 de diciembre de 2026. [Índice técnico base](https://gooddany-ux.github.io/coleccion-r26.json).
 - **R28:** índice maestro v3; Tomo 01 de una edición local del 16 de diciembre, Tomos 02–13 de los archivos recibidos. [Índice público y límites de acceso](https://gooddany-ux.github.io/lectura/coleccion-r26.html#tomos). Los anexos no se cuentan como tomos.
 - **Código vivo:** observación puntual 2026-12-19, 12:57 Uruapan. Revisión local de solo lectura del producto activo, coincidencia de huellas en tres componentes consultados, recibos y estado de paquetes. Síntesis pública; no expone código ni registros privados. Muestra de diseño, evaluación y mobiliario; no es una auditoría exhaustiva ni telemetría.
+
+## Mapa visual y motores documentados
+
+[Portada conceptual](https://gooddany-ux.github.io/lectura/cc-portada-isometrica-r28.svg) · [Mapa de motores](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-motores).
+
+Los isométricos explican entradas y relaciones; no son archivos generados por CC, grafo de llamadas real ni evidencia de una ejecución.
+
+- **Recepción e interpretación:** Transforma la solicitud en una ficha revisable. La IA puede sugerir cómo interpretarla, pero no convierte una sugerencia en un requisito. **Entrada y salida:** Encargo y predio → ficha y faltantes (tomos 1, 2, 4).
+- **Generación nativa de alternativas:** Combina programa, sitio y relaciones para proponer partidos, núcleos verticales y acomodo. Proponer no es elegir. **Entrada y salida:** Ficha válida → variantes (tomos 3, 5, 7).
+- **Medición y decisión:** Mide rutas, giros, puertas, mobiliario y uso. Compara alternativas de igual alcance, documenta el descarte y, si corresponde, vuelve a proponer. **Entrada y salida:** Variantes → resultado comparado y elección (tomos 3, 6, 8).
+- **Modelo, dibujo e ingeniería:** Comparte la geometría de referencia entre vistas. Coordinación técnica y revisión profesional tienen su propio alcance. **Entrada y salida:** Opción elegida → representación y verificaciones (tomos 2, 4, 5, 11, 12).
+- **Visualización, costos y entrega:** Consume una revisión identificable y produce salidas según encargo. Conserva datos pendientes; la publicación no los vuelve aprobados. **Entrada y salida:** Modelo y fuentes → entregables y manifiesto (tomos 4, 5, 6, 10).
+- **Memoria, visión e historia:** La biblioteca puede sugerir precedentes; la visión ayuda en revisión. Documentar un aprendizaje no prueba que influya en una decisión actual. **Entrada y salida:** Referencias y resultados ↔ revisión o experimentación (tomos 3, 6, 7, 8).
+
+## Conexiones por función
+
+[Mapa interactivo de funciones](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-conexiones). Muestra relaciones funcionales; no certifica que todos los componentes se activen juntos ni describe un grafo de llamadas exhaustivo.
+
+- **Interpretar un encargo (Documentado):** Encargo y sitio: Usuario · terreno · programa → Datos, agentes y gobierno: Interpretación y expediente → Diseño y evaluación: Ficha validada para diseñar. Verificación: La interpretación propone datos; distingue los requisitos confirmados, las decisiones delegadas y lo que hay que aclarar. Tomos 1, 2, 4.
+- **Comparar y elegir planta (Ruta documentada · prueba integral pendiente):** Encargo y sitio: Ficha · sitio · programa → Diseño y evaluación: Generador + evaluador de alternativas → Ingeniería y dibujo: Opción elegida para modelo y dibujo. Verificación: Antes de elegir, mide relaciones y recorridos en condiciones comparables; conservar el programa es requisito, no un puntaje. Tomos 3, 5, 6, 7, 8.
+- **Detectar y replantear escalera (Diagnóstico en copia · reparación no demostrada):** Diseño y evaluación: Niveles · hueco · descanso → Diseño y evaluación: Medición de cruces y replanteo → Ingeniería y dibujo: Contraste en ambas plantas y corte. Verificación: Detectar un desembarco bloqueado no acredita generar, adoptar o dibujar una reparación. El corte también debe preservar los niveles y vacíos. Tomos 3, 4, 5, 6.
+- **Comprobar comedor y jardín (Conteo instalado · paso por confirmar):** Diseño y evaluación: Mobiliario · puertas · jardín → Diseño y evaluación: Conteo de plazas + medición del paso → Ingeniería y dibujo: Planta amueblada y medida revisable. Verificación: Separa cabida y uso: prueba el recorrido con las sillas en posición de uso. No sumar dos veces franjas compartidas. Tomos 3, 4, 7, 8.
+- **Derivar fachada desde la planta (Ruta opcional · activación no verificada):** Diseño y evaluación: Orientación · accesos · planta → Diseño y evaluación: Composición de frente y privacidad → Visualización y operación: Alzado y visualización de la revisión. Verificación: Un alzado coherente dibuja vanos y volúmenes de esa revisión. Un render atractivo no prueba que la planta resultante sea mejor. Tomos 3, 4, 5, 6.
+- **Coordinar planos y entrega (Documentado · cierre por expediente):** Ingeniería y dibujo: Modelo y revisión de origen → Ingeniería y dibujo: Representación y coordinación → Visualización y operación: Paquete con manifiesto y pendientes. Verificación: Un archivo puede existir sin estar listo para firma. La reapertura, la coordinación de salidas y la revisión profesional se acreditan por separado. Tomos 2, 4, 5, 6, 12.
+- **Usar referencias y aprender (Aporte a diseño por medir):** Datos, agentes y gobierno: Biblioteca · fuente · memoria → Diseño y evaluación: Comparación con y sin la referencia → Datos, agentes y gobierno: Medición y decisión trazables. Verificación: Registra si la referencia solo apareció, si alteró la elección y si hubo mejora reproducible. No atribuyas al aprendizaje una diferencia de semilla, ficha o presupuesto. Tomos 3, 6, 7, 8.
+- **Preparar una demo fiel (Protocolo de demostración):** Visualización y operación: Entregable comprobado y sus límites → Datos, agentes y gobierno: Comparación del alcance y piloto → Visualización y operación: Muestra y seguimiento comercial. Verificación: Usa el mismo alcance de principio a fin. Un caso visible no equivale a un servicio validado para toda obra. Tomos 6, 9, 10, 12, 13.
 
 ## Qué contiene y cómo funciona
 

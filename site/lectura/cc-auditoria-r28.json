@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.1",
-  "edicion": "CC-WEB-20261219-ATLAS-INTEGRADO-R28",
+  "schema_version": "1.2",
+  "edicion": "CC-WEB-20261219-ATLAS-VISUAL-R28",
   "fecha_editorial": "2026-12-19",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -1051,6 +1051,570 @@
       "de": 13,
       "a": 12,
       "tipo": "lectura_complementaria_no_llamada"
+    }
+  ],
+  "mapas_visuales": [
+    {
+      "id": "encargo",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Predio y solicitud",
+          "detalle": "Medidas, uso y restricciones"
+        },
+        {
+          "nombre": "Ficha del proyecto",
+          "detalle": "Confirmado, delegado y pendiente"
+        },
+        {
+          "nombre": "Programa inicial",
+          "detalle": "Espacios, niveles y condiciones"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "planta",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Variantes de planta",
+          "detalle": "Programa y muebles comparables"
+        },
+        {
+          "nombre": "Medición de uso",
+          "detalle": "Paso, sillas, puertas y escalera"
+        },
+        {
+          "nombre": "Decisión de diseño",
+          "detalle": "Elegir o replantear con evidencia"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "entrega",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Modelo de origen",
+          "detalle": "Una revisión identificada"
+        },
+        {
+          "nombre": "Planos y vistas",
+          "detalle": "Planta, corte, fachada y 3D"
+        },
+        {
+          "nombre": "Paquete revisable",
+          "detalle": "Archivos, revisión y pendientes"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "codigo",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Contrato de datos",
+          "detalle": "Entrada, función y consumidor"
+        },
+        {
+          "nombre": "Motor y pruebas",
+          "detalle": "Código, configuración y caso"
+        },
+        {
+          "nombre": "Recibo y resultado",
+          "detalle": "Instalación no equivale a uso"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "aprendizaje",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Biblioteca y memoria",
+          "detalle": "Procedencia y uso de la referencia"
+        },
+        {
+          "nombre": "Comparación A/B",
+          "detalle": "Mismo caso, con y sin apoyo"
+        },
+        {
+          "nombre": "Resultado medido",
+          "detalle": "Cambios, errores y tiempos"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "normativa",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Predio identificado",
+          "detalle": "Ubicación y fuente por dato"
+        },
+        {
+          "nombre": "Regla de referencia",
+          "detalle": "Aplicabilidad por verificar"
+        },
+        {
+          "nombre": "Revisión profesional",
+          "detalle": "Alcance y evidencia por separado"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "producto",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Tareas comparables",
+          "detalle": "Mismo encargo y alcance"
+        },
+        {
+          "nombre": "Demo y piloto",
+          "detalle": "Entregables que se abren"
+        },
+        {
+          "nombre": "Alcance comercial",
+          "detalle": "Precio, esfuerzo y repetición"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "motores",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Entrada y ficha",
+          "detalle": "Usuario, sitio, programa y alcance"
+        },
+        {
+          "nombre": "Motores de dominio",
+          "detalle": "Variantes, medidas, modelo y salidas"
+        },
+        {
+          "nombre": "Evaluación y registro",
+          "detalle": "Comparar, decidir y conservar evidencias"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "estado",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Código instalado",
+          "detalle": "Coincidencia con el sello"
+        },
+        {
+          "nombre": "Ruta activa o en pruebas",
+          "detalle": "Estado por caso, no por inventario"
+        },
+        {
+          "nombre": "Resultado comprobado",
+          "detalle": "Qué cambió y qué queda pendiente"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "auditoria",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Encargo congelado",
+          "detalle": "Mismo lote, requisitos y semilla"
+        },
+        {
+          "nombre": "Comparación medible",
+          "detalle": "Muebles, rutas y niveles"
+        },
+        {
+          "nombre": "Evidencia revisable",
+          "detalle": "Planos, resultados y razones"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "tomos",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "13 tomos",
+          "detalle": "Fuente documental"
+        },
+        {
+          "nombre": "39 relaciones editoriales",
+          "detalle": "Conexiones de lectura, no llamadas"
+        },
+        {
+          "nombre": "7 rutas temáticas",
+          "detalle": "Preguntas, pasos y evidencias"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    },
+    {
+      "id": "ia",
+      "tipo": "diagrama_isometrico_editorial",
+      "salida": [
+        {
+          "nombre": "Fuentes fechadas",
+          "detalle": "Guía histórica y corte vigente"
+        },
+        {
+          "nombre": "Markdown y JSON",
+          "detalle": "Entidades, relaciones y alcance"
+        },
+        {
+          "nombre": "Respuesta verificable",
+          "detalle": "Cita, estado, medida y límite"
+        }
+      ],
+      "aclara": "Esquema explicativo; no es salida directa del programa ni evidencia por sí solo."
+    }
+  ],
+  "motores": [
+    {
+      "nombre": "Recepción e interpretación",
+      "funcion": "Transforma la solicitud en una ficha revisable. La IA puede sugerir cómo interpretarla, pero no convierte una sugerencia en un requisito.",
+      "transicion": "Encargo y predio → ficha y faltantes",
+      "tomos": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "nombre": "Generación nativa de alternativas",
+      "funcion": "Combina programa, sitio y relaciones para proponer partidos, núcleos verticales y acomodo. Proponer no es elegir.",
+      "transicion": "Ficha válida → variantes",
+      "tomos": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "nombre": "Medición y decisión",
+      "funcion": "Mide rutas, giros, puertas, mobiliario y uso. Compara alternativas de igual alcance, documenta el descarte y, si corresponde, vuelve a proponer.",
+      "transicion": "Variantes → resultado comparado y elección",
+      "tomos": [
+        3,
+        6,
+        8
+      ]
+    },
+    {
+      "nombre": "Modelo, dibujo e ingeniería",
+      "funcion": "Comparte la geometría de referencia entre vistas. Coordinación técnica y revisión profesional tienen su propio alcance.",
+      "transicion": "Opción elegida → representación y verificaciones",
+      "tomos": [
+        2,
+        4,
+        5,
+        11,
+        12
+      ]
+    },
+    {
+      "nombre": "Visualización, costos y entrega",
+      "funcion": "Consume una revisión identificable y produce salidas según encargo. Conserva datos pendientes; la publicación no los vuelve aprobados.",
+      "transicion": "Modelo y fuentes → entregables y manifiesto",
+      "tomos": [
+        4,
+        5,
+        6,
+        10
+      ]
+    },
+    {
+      "nombre": "Memoria, visión e historia",
+      "funcion": "La biblioteca puede sugerir precedentes; la visión ayuda en revisión. Documentar un aprendizaje no prueba que influya en una decisión actual.",
+      "transicion": "Referencias y resultados ↔ revisión o experimentación",
+      "tomos": [
+        3,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "funciones": [
+    {
+      "id": "ficha",
+      "nombre": "Interpretar un encargo",
+      "estado": "Documentado",
+      "conexion": [
+        {
+          "area": "encargo",
+          "nombre": "Usuario · terreno · programa",
+          "simbolo": "plot",
+          "rol": "aporta"
+        },
+        {
+          "area": "transversal",
+          "nombre": "Interpretación y expediente",
+          "simbolo": "form",
+          "rol": "procesa"
+        },
+        {
+          "area": "creacion",
+          "nombre": "Ficha validada para diseñar",
+          "simbolo": "grid",
+          "rol": "consume"
+        }
+      ],
+      "limite": "La interpretación propone datos; distingue los requisitos confirmados, las decisiones delegadas y lo que hay que aclarar.",
+      "tomos": [
+        1,
+        2,
+        4
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "planta",
+      "nombre": "Comparar y elegir planta",
+      "estado": "Ruta documentada · prueba integral pendiente",
+      "conexion": [
+        {
+          "area": "encargo",
+          "nombre": "Ficha · sitio · programa",
+          "simbolo": "form",
+          "rol": "aporta"
+        },
+        {
+          "area": "creacion",
+          "nombre": "Generador + evaluador de alternativas",
+          "simbolo": "chip",
+          "rol": "procesa"
+        },
+        {
+          "area": "tecnica",
+          "nombre": "Opción elegida para modelo y dibujo",
+          "simbolo": "layout",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Antes de elegir, mide relaciones y recorridos en condiciones comparables; conservar el programa es requisito, no un puntaje.",
+      "tomos": [
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "escalera",
+      "nombre": "Detectar y replantear escalera",
+      "estado": "Diagnóstico en copia · reparación no demostrada",
+      "conexion": [
+        {
+          "area": "creacion",
+          "nombre": "Niveles · hueco · descanso",
+          "simbolo": "building",
+          "rol": "aporta"
+        },
+        {
+          "area": "creacion",
+          "nombre": "Medición de cruces y replanteo",
+          "simbolo": "measure",
+          "rol": "procesa"
+        },
+        {
+          "area": "tecnica",
+          "nombre": "Contraste en ambas plantas y corte",
+          "simbolo": "layers",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Detectar un desembarco bloqueado no acredita generar, adoptar o dibujar una reparación. El corte también debe preservar los niveles y vacíos.",
+      "tomos": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "comedor",
+      "nombre": "Comprobar comedor y jardín",
+      "estado": "Conteo instalado · paso por confirmar",
+      "conexion": [
+        {
+          "area": "creacion",
+          "nombre": "Mobiliario · puertas · jardín",
+          "simbolo": "layout",
+          "rol": "aporta"
+        },
+        {
+          "area": "creacion",
+          "nombre": "Conteo de plazas + medición del paso",
+          "simbolo": "measure",
+          "rol": "procesa"
+        },
+        {
+          "area": "tecnica",
+          "nombre": "Planta amueblada y medida revisable",
+          "simbolo": "layers",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Separa cabida y uso: prueba el recorrido con las sillas en posición de uso. No sumar dos veces franjas compartidas.",
+      "tomos": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "fachada",
+      "nombre": "Derivar fachada desde la planta",
+      "estado": "Ruta opcional · activación no verificada",
+      "conexion": [
+        {
+          "area": "creacion",
+          "nombre": "Orientación · accesos · planta",
+          "simbolo": "layout",
+          "rol": "aporta"
+        },
+        {
+          "area": "creacion",
+          "nombre": "Composición de frente y privacidad",
+          "simbolo": "building",
+          "rol": "procesa"
+        },
+        {
+          "area": "entrega",
+          "nombre": "Alzado y visualización de la revisión",
+          "simbolo": "layers",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Un alzado coherente dibuja vanos y volúmenes de esa revisión. Un render atractivo no prueba que la planta resultante sea mejor.",
+      "tomos": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "entrega",
+      "nombre": "Coordinar planos y entrega",
+      "estado": "Documentado · cierre por expediente",
+      "conexion": [
+        {
+          "area": "tecnica",
+          "nombre": "Modelo y revisión de origen",
+          "simbolo": "building",
+          "rol": "aporta"
+        },
+        {
+          "area": "tecnica",
+          "nombre": "Representación y coordinación",
+          "simbolo": "layers",
+          "rol": "procesa"
+        },
+        {
+          "area": "entrega",
+          "nombre": "Paquete con manifiesto y pendientes",
+          "simbolo": "package",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Un archivo puede existir sin estar listo para firma. La reapertura, la coordinación de salidas y la revisión profesional se acreditan por separado.",
+      "tomos": [
+        2,
+        4,
+        5,
+        6,
+        12
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "aprendizaje",
+      "nombre": "Usar referencias y aprender",
+      "estado": "Aporte a diseño por medir",
+      "conexion": [
+        {
+          "area": "transversal",
+          "nombre": "Biblioteca · fuente · memoria",
+          "simbolo": "stack",
+          "rol": "aporta"
+        },
+        {
+          "area": "creacion",
+          "nombre": "Comparación con y sin la referencia",
+          "simbolo": "branch",
+          "rol": "procesa"
+        },
+        {
+          "area": "transversal",
+          "nombre": "Medición y decisión trazables",
+          "simbolo": "chart",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Registra si la referencia solo apareció, si alteró la elección y si hubo mejora reproducible. No atribuyas al aprendizaje una diferencia de semilla, ficha o presupuesto.",
+      "tomos": [
+        3,
+        6,
+        7,
+        8
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    },
+    {
+      "id": "comercial",
+      "nombre": "Preparar una demo fiel",
+      "estado": "Protocolo de demostración",
+      "conexion": [
+        {
+          "area": "entrega",
+          "nombre": "Entregable comprobado y sus límites",
+          "simbolo": "package",
+          "rol": "aporta"
+        },
+        {
+          "area": "transversal",
+          "nombre": "Comparación del alcance y piloto",
+          "simbolo": "branch",
+          "rol": "procesa"
+        },
+        {
+          "area": "entrega",
+          "nombre": "Muestra y seguimiento comercial",
+          "simbolo": "chart",
+          "rol": "consume"
+        }
+      ],
+      "limite": "Usa el mismo alcance de principio a fin. Un caso visible no equivale a un servicio validado para toda obra.",
+      "tomos": [
+        6,
+        9,
+        10,
+        12,
+        13
+      ],
+      "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
     }
   ]
 }
