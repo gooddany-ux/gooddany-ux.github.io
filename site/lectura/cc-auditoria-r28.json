@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.2",
-  "edicion": "CC-WEB-20261219-ATLAS-VISUAL-R28",
+  "schema_version": "1.3",
+  "edicion": "CC-WEB-20261219-ATLAS-VISUAL-CASOS-R28",
   "fecha_editorial": "2026-12-19",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -1615,6 +1615,85 @@
         13
       ],
       "tipo": "relacion_funcional_del_mapa_no_grafo_de_llamadas"
+    }
+  ],
+  "casos_ilustrados": [
+    {
+      "id": "escalera",
+      "titulo": "Una escalera que sí desembarca",
+      "entrada": "La escalera llega a planta alta, pero la salida útil hacia el distribuidor puede quedar bloqueada.",
+      "conflicto": "El tramo existe; el giro del descanso choca con el muro.",
+      "alternativa": "Se abre un paso alineado con el descanso y se conserva el núcleo en este ejemplo.",
+      "verificacion": "Traza una ruta desde el último peldaño hasta el pasillo; coteja hueco, descanso y niveles en planta y corte. No basta dibujar la flecha.",
+      "conserva": "No pierdas recámaras, jardín ni altura libre. Si mover el núcleo cambia una cota real, vuelve a revisar.",
+      "estado": "Ejemplo dibujado; la reparación automática no está demostrada.",
+      "funcion": "escalera",
+      "tomos": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "url": "/lectura/coleccion-r26.html#cc-ejemplo-escalera",
+      "tipo": "ilustracion_didactica_no_prueba_de_producto"
+    },
+    {
+      "id": "comedor",
+      "titulo": "Una mesa que cabe sin cerrar el paso",
+      "entrada": "La mesa y sus seis sillas pueden entrar en el recinto y bloquear el camino al jardín cuando se usan.",
+      "conflicto": "El pasillo teórico atraviesa el espacio que ocupa una silla en uso.",
+      "alternativa": "La mesa se desplaza sin eliminar plazas: el recorrido pasa por fuera de sus franjas de uso.",
+      "verificacion": "Compara el mismo mobiliario y la misma puerta; mide el punto más estrecho con las sillas en posición de uso.",
+      "conserva": "Cuenta plazas, uso y circulación por separado; no cuentes la misma superficie dos veces.",
+      "estado": "Ejemplo dibujado; contar plazas sí está instalado, el recorrido integrado sigue por comprobar.",
+      "funcion": "comedor",
+      "tomos": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "url": "/lectura/coleccion-r26.html#cc-ejemplo-comedor",
+      "tipo": "ilustracion_didactica_no_prueba_de_producto"
+    },
+    {
+      "id": "patio",
+      "titulo": "Un patio abierto también se comprueba en corte",
+      "entrada": "El encargo exige patio a cielo abierto. Una etiqueta en planta baja no demuestra que el cielo quede libre.",
+      "conflicto": "La losa de planta alta atraviesa la proyección del patio.",
+      "alternativa": "El hueco continúa hasta arriba. El área superior útil se limita a la losa que queda.",
+      "verificacion": "Proyecta el contorno del patio en cada nivel y abre un corte por su centro. Una cubierta o un recinto dentro de esa proyección cambia el resultado.",
+      "conserva": "No reclasifiques el patio como techado para que pase. La variante debe conservar la superficie abierta exigida o declarar el conflicto.",
+      "estado": "Ejemplo editorial inspirado en un fallo observado en copia; no es una corrección instalada.",
+      "funcion": "escalera",
+      "tomos": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "url": "/lectura/coleccion-r26.html#cc-ejemplo-patio",
+      "tipo": "ilustracion_didactica_no_prueba_de_producto"
+    },
+    {
+      "id": "fachada",
+      "titulo": "Una fachada que se lee desde la planta",
+      "entrada": "El cliente necesita privacidad en la recámara y una conexión abierta entre el área social y el jardín.",
+      "conflicto": "La misma transparencia se repite sin atender el uso de cada recinto.",
+      "alternativa": "El área social abre hacia el jardín; la recámara conserva luz con un vano más controlado.",
+      "verificacion": "Cruza los vanos desde planta a alzado y, si hay modelo, a la misma revisión del 3D. Compara luces y visuales sin cambiar la geometría para el render.",
+      "conserva": "No confundas una decisión de privacidad con tapar todos los vanos ni un render atractivo con un plano que cumple.",
+      "estado": "Ejemplo dibujado; la ruta de fachada existe como opción, su activación no se confirmó en el cotejo.",
+      "funcion": "fachada",
+      "tomos": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "url": "/lectura/coleccion-r26.html#cc-ejemplo-fachada",
+      "tipo": "ilustracion_didactica_no_prueba_de_producto"
     }
   ]
 }
