@@ -155,6 +155,16 @@ El [organigrama histórico](https://gooddany-ux.github.io/lectura/jefes-y-discip
 - **Diagnóstico de desembarco · en_copia_no_instalado:** En una probeta, se identificó un descanso sin salida a los pasillos. La corrección en copia cambia la clasificación para orientar el replanteo. Límite: Identificar la causa no demuestra que el motor haya adoptado y dibujado una reparación. Tomos 3, 5, 6.
 - **Validación integrada de vivienda · pendiente:** Se definió una comparación 8 × 18 m desde el encargo hasta las salidas de una misma revisión. Límite: No hay evidencia en este cotejo de mejora integral ni de aprobación profesional. Tomos 4, 5, 6, 8.
 
+<a id="arquitectura-de-software-y-cortes"></a>
+## Arquitectura de software y cortes
+
+**Cotejo editorial adicional 2026-12-19, edición nocturna.** No sustituye el corte histórico de código vivo indicado arriba. [Mapa en el Atlas](https://gooddany-ux.github.io/lectura/coleccion-r26.html#arquitectura-software).
+
+- **Capacidades:** 13 áreas explican qué hace el producto. **Componentes:** 12 familias de software explican responsabilidades y contratos. **Ejecución:** entradas locales y trabajadores especializados no equivalen a servicios independientes.
+- **Diseño:** ficha → propuesta → medición → selección → adopción autorizada → expediente de una sola revisión → salidas cotejadas. Contar componentes no acredita que todos estén conectados ni activos.
+- **Evidencia:** se contrastaron entradas, transacciones del expediente y trabajos de visualización. Se confirmó instalada una corrección del lector de encargos (334 pruebas de admisión, cero fallas); falta confirmación operativa desde la interfaz. No se acreditó el resultado integral de la vivienda 8 × 18 ni la autonomía de todo el ciclo.
+- **Mantenimiento:** publicar sólo el cambio verificable, su alcance y su límite, sin código ni datos privados. Registrar por separado el corte del Atlas, la instalación del producto y la revisión del caso. El enfoque sigue siendo un producto modular local, con procesos aislados cuando está justificado.
+
 ## Estados que no deben confundirse
 
 - **Documentado:** La fuente describe una función o una relación; no demuestra ejecución.

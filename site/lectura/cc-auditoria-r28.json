@@ -14,7 +14,8 @@
     "datos": "/lectura/cc-auditoria-r28.json",
     "historico": "/coleccion-r26.json",
     "evaluacion": "/lectura/estado-instalacion.html",
-    "org": "/lectura/jefes-y-disciplinas.html"
+    "org": "/lectura/jefes-y-disciplinas.html",
+    "arquitectura_software": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#arquitectura-software"
   },
   "grupos": [
     {
@@ -1885,6 +1886,44 @@
           "#a18bb1",
           "#795f8b"
         ]
+      }
+    ]
+  },
+  "arquitectura_software": {
+    "fecha_cotejo": "2026-12-19",
+    "estado_documental": "observacion_puntual_no_telemetria",
+    "pagina": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#arquitectura-software",
+    "areas_publicas": 13,
+    "familias_tecnicas": 12,
+    "estilo": "monolito_modular_local_con_procesos_auxiliares",
+    "flujo": [
+      "encargo",
+      "propuesta",
+      "medicion",
+      "seleccion",
+      "adopcion",
+      "expediente_revision",
+      "salidas"
+    ],
+    "evidencia": [
+      {
+        "id": "fronteras",
+        "estado": "verificado_en_codigo",
+        "alcance": "entradas, transacciones del expediente y trabajos de visualizacion",
+        "limite": "no prueba despliegue como servicios independientes ni todas las rutas activas"
+      },
+      {
+        "id": "lector",
+        "estado": "instalado",
+        "pruebas_admision": 334,
+        "fallas_admision": 0,
+        "limite": "pendiente comprobacion operativa desde la interfaz"
+      },
+      {
+        "id": "vivienda_adopcion",
+        "estado": "pendiente",
+        "alcance": "reparacion autonomamente elegida, dibujada y verificada",
+        "limite": "no hay mejora integral de vivienda 8 x 18 acreditada"
       }
     ]
   }
