@@ -1927,6 +1927,165 @@
       }
     ]
   },
+  "mapa_funcional_producto": {
+    "titulo": "Cómo se organiza CC Arquitectura",
+    "naturaleza": "Mapa funcional del producto. No certifica que cada capacidad esté instalada o validada.",
+    "ancla": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-mapa-macroetapas",
+    "fecha": "2026-12-20",
+    "etapas": [
+      {
+        "id": "a",
+        "etiqueta": "01 · Diseñar",
+        "titulo": "Arquitectura y anteproyecto",
+        "texto": "Del terreno y el encargo a una propuesta que se puede revisar y editar.",
+        "areas": [
+          [
+            "Encargo y sitio",
+            "encargo-sitio"
+          ],
+          [
+            "Diseño y percepción",
+            "diseno-percepcion"
+          ],
+          [
+            "Interiores y muebles",
+            "interiores-muebles"
+          ],
+          [
+            "Materialidad y física",
+            "materialidad-fisica"
+          ],
+          [
+            "Planos",
+            "planos"
+          ],
+          [
+            "Visualización",
+            "visualizacion"
+          ]
+        ],
+        "salida": "Anteproyecto adoptado: planta, corte, fachada y modelo de la misma revisión."
+      },
+      {
+        "id": "b",
+        "etiqueta": "02 · Coordinar",
+        "titulo": "Ingeniería y proyecto ejecutivo",
+        "texto": "De la propuesta adoptada a un proyecto coordinado por especialidades.",
+        "areas": [
+          [
+            "Estructuras",
+            "estructuras"
+          ],
+          [
+            "Instalaciones",
+            "instalaciones"
+          ],
+          [
+            "Materialidad y física",
+            "materialidad-fisica"
+          ],
+          [
+            "Planos",
+            "planos"
+          ],
+          [
+            "Costos y programa",
+            "costos-programa"
+          ]
+        ],
+        "salida": "Paquete ejecutivo con revisiones, cantidades y aprobaciones identificadas."
+      },
+      {
+        "id": "c",
+        "etiqueta": "03 · Construir",
+        "titulo": "Construcción, entrega y operación",
+        "texto": "Del paquete autorizado al seguimiento de lo que realmente se construye.",
+        "areas": [
+          [
+            "Obra y operación",
+            "obra-operacion"
+          ],
+          [
+            "Costos y programa",
+            "costos-programa"
+          ]
+        ],
+        "salida": "Expediente de cambios, obra ejecutada, entrega, garantías y mantenimiento."
+      }
+    ],
+    "capas": [
+      {
+        "id": "datos",
+        "titulo": "Datos, BIM e intercambio",
+        "pregunta": "¿Qué cambió y en qué revisión?",
+        "area": "datos-bim",
+        "cruces": [
+          [
+            "Una ficha y un modelo",
+            "Recibe terreno, requisitos y diseño adoptado. Relaciona espacios, vanos, planos y vistas con la revisión que los produjo."
+          ],
+          [
+            "Coordinación y reapertura",
+            "Recibe el anteproyecto adoptado. Relaciona el modelo con láminas, responsables y cantidades. Reabrir el archivo en la aplicación destino es una prueba separada."
+          ],
+          [
+            "Lo previsto y lo ejecutado",
+            "Recibe el paquete autorizado. Vincula mediciones, evidencias y cambios con la revisión que llegó a obra; lo proyectado y lo ejecutado no son el mismo estado."
+          ]
+        ]
+      },
+      {
+        "id": "agentes",
+        "titulo": "Agentes, orquestación y aprendizaje",
+        "pregunta": "¿Qué debe comprobarse después?",
+        "area": "agentes-aprendizaje",
+        "cruces": [
+          [
+            "Del requisito a la alternativa",
+            "La IA ayuda a entender el encargo; el motor genera y mide. El coordinador registra la causa de un descarte sin convertir una sugerencia en obligación."
+          ],
+          [
+            "Revisión por especialidad",
+            "Pasa cada conflicto a quien lo puede revisar, muestra el resultado y distingue lo pendiente de lo comprobado. No sustituye el juicio profesional."
+          ],
+          [
+            "Seguimiento de cambios",
+            "Ordena evidencia y señala desviaciones. Los aprendizajes solo cambian el proceso después de probarse y aprobarse; una recomendación no es una orden de obra."
+          ]
+        ]
+      },
+      {
+        "id": "gobierno",
+        "titulo": "Gobierno, evidencia y comercial",
+        "pregunta": "¿Quién aprueba y qué podemos afirmar?",
+        "area": "gobierno-comercial",
+        "cruces": [
+          [
+            "Decisiones del encargo",
+            "Distingue lo que pidió el cliente, lo que propuso el sistema y qué revisión adoptó el arquitecto."
+          ],
+          [
+            "Emisión técnica",
+            "Registra quién revisa y aprueba; una prueba aislada, un modelo exportado y una emisión autorizada son cosas distintas."
+          ],
+          [
+            "Autorización y entrega",
+            "Distingue propuesta, cambio aprobado y ejecutado. La oferta comercial se limita a lo comprobado y a lo que se haya autorizado publicar."
+          ]
+        ]
+      }
+    ],
+    "ejemplo": {
+      "titulo": "Ejemplo: mover la escalera sin perder el jardín",
+      "pasos": [
+        "Arquitectura replantea la llegada y verifica acceso, muebles y jardín.",
+        "Ingeniería revisa el hueco de losa, las instalaciones y las cantidades afectadas.",
+        "Obra recibe solamente la revisión autorizada."
+      ],
+      "nota": "Datos enlaza las revisiones; Agentes señala las comprobaciones; Gobierno registra la aprobación."
+    },
+    "estado": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno"
+  },
   "plan_unico_diseno": {
     "titulo": "Plan Único de Diseño",
     "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno",

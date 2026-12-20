@@ -1,0 +1,31 @@
+/* Macroetapas de CC: estilos acotados al mapa. */
+#cc-mapa-macroetapas{--mv-ink:#173832;--mv-muted:#38564f;--mv-line:#c9dad0;--mv-paper:#f4f8f4;scroll-margin-top:7.5rem;margin:1.75rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid var(--mv-line);border-radius:22px;background:var(--mv-paper);color:var(--mv-ink)}
+#cc-mapa-macroetapas *{box-sizing:border-box}
+#cc-mapa-macroetapas h2,#cc-mapa-macroetapas h3,#cc-mapa-macroetapas h4,#cc-mapa-macroetapas p{margin:0}
+#cc-mapa-macroetapas h2{font-size:clamp(1.65rem,4vw,2.6rem);line-height:1.08;margin:.3rem 0 .65rem}
+#cc-mapa-macroetapas h3{font-size:1.12rem;line-height:1.25}
+#cc-mapa-macroetapas a{color:#184a41;text-decoration:underline;text-underline-offset:.18em}
+#cc-mapa-macroetapas a:focus-visible,#cc-mapa-macroetapas summary:focus-visible{outline:3px solid #166eb2;outline-offset:3px;border-radius:4px}
+#cc-mapa-macroetapas .mv-eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mv-muted)}
+#cc-mapa-macroetapas .mv-intro{max-width:68ch;color:var(--mv-muted)}
+#cc-mapa-macroetapas .mv-stage-grid,#cc-mapa-macroetapas .mv-cross-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+#cc-mapa-macroetapas .mv-stage-grid{margin:1.1rem 0 1rem}
+#cc-mapa-macroetapas .mv-stage{padding:1rem;border-radius:14px;border-top:4px solid #2f8270;background:#fff;border-bottom:1px solid var(--mv-line);min-width:0}
+#cc-mapa-macroetapas .mv-stage:nth-child(2){border-top-color:#4b6899}
+#cc-mapa-macroetapas .mv-stage:nth-child(3){border-top-color:#a46636}
+#cc-mapa-macroetapas .mv-stage h3{margin:.35rem 0 .45rem}
+#cc-mapa-macroetapas .mv-stage p+p{margin-top:.6rem}
+#cc-mapa-macroetapas .mv-stage ul{display:flex;align-items:flex-start;flex-wrap:wrap;gap:.3rem .65rem;margin:.65rem 0 0;padding:0;list-style:none;font-size:.87rem}
+#cc-mapa-macroetapas .mv-layers{display:grid;gap:.7rem;margin-top:.6rem}
+#cc-mapa-macroetapas .mv-band{border:1px solid var(--mv-line);border-left:5px solid #477d68;border-radius:12px;padding:.75rem;background:#e6f1eb}
+#cc-mapa-macroetapas .mv-band:nth-child(2){background:#e8edf7;border-left-color:#5671a6}
+#cc-mapa-macroetapas .mv-band:nth-child(3){background:#f5ede4;border-left-color:#9b632c}
+#cc-mapa-macroetapas .mv-band-head{display:flex;gap:.4rem .9rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin-bottom:.6rem}
+#cc-mapa-macroetapas .mv-cross{min-width:0;background:#fff;border:1px solid var(--mv-line);border-radius:9px;padding:.55rem .65rem;color:var(--mv-ink)}
+#cc-mapa-macroetapas .mv-cross summary{min-height:44px;cursor:pointer;font-weight:700;line-height:1.25}
+#cc-mapa-macroetapas .mv-cross small{display:block;color:var(--mv-muted);margin:.15rem 0 .2rem;font-weight:600}
+#cc-mapa-macroetapas .mv-cross p{padding:.35rem 0 .1rem;color:var(--mv-muted);line-height:1.5}
+#cc-mapa-macroetapas .mv-case{margin-top:1rem;padding:1rem;border-radius:12px;background:#fff;border:1px solid var(--mv-line)}
+#cc-mapa-macroetapas .mv-case ol{margin:.6rem 0;padding-inline-start:1.4rem}
+#cc-mapa-macroetapas .mv-links{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:.95rem}
+@media(max-width:820px){#cc-mapa-macroetapas .mv-stage-grid,#cc-mapa-macroetapas .mv-cross-grid{grid-template-columns:minmax(0,1fr)}}

@@ -2,6 +2,35 @@
 
 Edición base CC-WEB-20261219-VISTA-3D-R28 del 19 de diciembre. Estado operativo y conexiones revisados el 20 de diciembre de 2026. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
+## Mapa funcional del producto
+[Abrir mapa de etapas y capas](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-mapa-macroetapas)
+
+Mapa funcional del producto. No certifica que cada capacidad esté instalada o validada.
+
+- **Arquitectura y anteproyecto**: Anteproyecto adoptado: planta, corte, fachada y modelo de la misma revisión.
+- **Ingeniería y proyecto ejecutivo**: Paquete ejecutivo con revisiones, cantidades y aprobaciones identificadas.
+- **Construcción, entrega y operación**: Expediente de cambios, obra ejecutada, entrega, garantías y mantenimiento.
+
+### Datos, BIM e intercambio
+¿Qué cambió y en qué revisión?
+- **01 · Diseñar**: Recibe terreno, requisitos y diseño adoptado. Relaciona espacios, vanos, planos y vistas con la revisión que los produjo.
+- **02 · Coordinar**: Recibe el anteproyecto adoptado. Relaciona el modelo con láminas, responsables y cantidades. Reabrir el archivo en la aplicación destino es una prueba separada.
+- **03 · Construir**: Recibe el paquete autorizado. Vincula mediciones, evidencias y cambios con la revisión que llegó a obra; lo proyectado y lo ejecutado no son el mismo estado.
+
+### Agentes, orquestación y aprendizaje
+¿Qué debe comprobarse después?
+- **01 · Diseñar**: La IA ayuda a entender el encargo; el motor genera y mide. El coordinador registra la causa de un descarte sin convertir una sugerencia en obligación.
+- **02 · Coordinar**: Pasa cada conflicto a quien lo puede revisar, muestra el resultado y distingue lo pendiente de lo comprobado. No sustituye el juicio profesional.
+- **03 · Construir**: Ordena evidencia y señala desviaciones. Los aprendizajes solo cambian el proceso después de probarse y aprobarse; una recomendación no es una orden de obra.
+
+### Gobierno, evidencia y comercial
+¿Quién aprueba y qué podemos afirmar?
+- **01 · Diseñar**: Distingue lo que pidió el cliente, lo que propuso el sistema y qué revisión adoptó el arquitecto.
+- **02 · Coordinar**: Registra quién revisa y aprueba; una prueba aislada, un modelo exportado y una emisión autorizada son cosas distintas.
+- **03 · Construir**: Distingue propuesta, cambio aprobado y ejecutado. La oferta comercial se limita a lo comprobado y a lo que se haya autorizado publicar.
+
+No usar este mapa para inferir instalación. Consultar el [tablero del Plan Único](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno) y la evidencia por función. El JSON lo expone en `mapa_funcional_producto`.
+
 ## [Plan Único de Diseño · tablero de los siete hitos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno)
 
 **6 de 7** · Último corte comunicado. La validación en el flujo real se acredita por separado. **Casa 8×18 · Por comprobar.** CC generó alternativas para una casa de dos niveles. Ninguna quedó guardada como proyecto elegido.
