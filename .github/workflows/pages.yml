@@ -32,12 +32,12 @@ jobs:
         run: |
           set -eu
           mkdir -p _pages/lectura
-          for f in index.html atlas-publico.css atlas-vivienda.js vivienda-isometrica.webp patio-planta-r03.svg patio-corte-r03.svg patio-axo-r03.svg cc-arquitectura-publico.md llms.txt; do
+          for f in index.html atlas-publico.css atlas-vivienda.js atlas-mapa.js vivienda-isometrica.webp patio-planta-r03.svg patio-corte-r03.svg patio-axo-r03.svg cc-arquitectura-publico.md llms.txt; do
             test -f "public-atlas/$f" && test ! -L "public-atlas/$f"
             cp "public-atlas/$f" "_pages/$f"
           done
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 10
+          test "$(find _pages -type f | wc -l)" -eq 11
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _pages
