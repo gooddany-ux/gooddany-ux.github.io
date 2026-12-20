@@ -1,5 +1,10 @@
 # CC Arquitectura — documentación para lectura automática
 
+- Estado por función y evidencia del 20 de diciembre de 2026: https://gooddany-ux.github.io/lectura/atlas-visual.html#estado-operativo
+- Registro de hallazgos, efectos y comprobaciones pendientes: https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#hallazgos
+- Conexiones y comparación de avisos con noviembre: https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#conexiones
+- Datos para consultar por ID en actualizacion_2026_12_20.atlas_operativo: https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json
+
 - Corte actual y guía de los 13 tomos: https://gooddany-ux.github.io/lectura/coleccion-r26.html
 - Índice estructurado: https://gooddany-ux.github.io/coleccion-r26.json
 

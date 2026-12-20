@@ -1,6 +1,33 @@
 # CC Arquitectura · Lectura para una IA y auditoría humana
 
-Edición pública: CC-WEB-20261219-VISTA-3D-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
+Edición base CC-WEB-20261219-VISTA-3D-R28 del 19 de diciembre. Estado operativo y conexiones revisados el 20 de diciembre de 2026. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
+
+## Funciones y hallazgos del 20 de diciembre de 2026
+
+- [Estado por área](https://gooddany-ux.github.io/lectura/atlas-visual.html#estado-operativo) con 43 fichas. Cada una separa activación, alcance de la evidencia y comprobación pendiente.
+- [Registro de hallazgos](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#hallazgos) con 16 observaciones. Las aclaraciones y retiradas intencionales se distinguen de los resultados incompletos.
+- [Quién usa cada componente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#conexiones) con 40 conexiones examinadas. De los 36 avisos históricos, 3 tienen ruta, 33 permanecen en el rastreo y hay 2 nuevos. Se revisan aparte 2 enlaces de constructibilidad.
+
+Para una consulta concreta, usa `actualizacion_2026_12_20.atlas_operativo` en el [registro JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json). Cruza `hallazgos[].ficha` con `funciones[].id` y `conexiones[].hallazgo` con `hallazgos[].id`. Las URL se resuelven desde https://gooddany-ux.github.io. Conserva el estado, la fecha y los límites de la evidencia. Un componente sin ruta directa puede ser una utilidad, un proceso separado o una opción elegida por nombre. La web describe una revisión fechada.
+
+| Registro | Observación | Estado |
+| --- | --- | --- |
+| [H01](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h01) | El estudio terminó sin planta adoptada | Resultado incompleto |
+| [H02](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h02) | Hay alternativas sin la recámara solicitada abajo | Resultado incompleto |
+| [H03](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03) | ¿Influye la privacidad de la entrada en la elección de planta? | Sin llamada localizada |
+| [H04](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h04) | El estudio de fachada derivado de la planta está apagado por defecto | Apagada por defecto |
+| [H05](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h05) | El descanso de la escalera puede quedar sin salida | Solo en copia |
+| [H06](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h06) | Mover los muebles puede dejar la puerta igual de estrecha | Verificación pendiente |
+| [H07](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h07) | El control de destinatarios necesita datos de la entrega | Verificación pendiente |
+| [H08](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h08) | Una solución propuesta aún necesita comprobación física | Verificación pendiente |
+| [H09](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h09) | El seguimiento depende de lo que se guardó en cada etapa | Verificación pendiente |
+| [H10](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h10) | Un PDF terminado puede tener el DWG pendiente | Verificación pendiente |
+| [H11](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h11) | Una referencia antigua de uso del suelo se retiró a propósito | Retirada intencional |
+| [H12](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h12) | El porcentaje vacío puede ser correcto | Aclarado |
+| [H13](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h13) | El generador de PDF se elige al publicar | Aclarado |
+| [H14](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h14) | El cálculo estructural puede abrir otro proceso | Aclarado |
+| [H15](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h15) | La revisión constructiva se encuentra por su función | Aclarado |
+| [H16](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h16) | Falta volver a acreditar el uso de patrones de planta | Verificación pendiente |
 
 ## Actualización del 20 de diciembre de 2026
 
