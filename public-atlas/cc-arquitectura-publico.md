@@ -36,6 +36,9 @@ Construir un arquitecto digital capaz de explorar alternativas, explicar sus dec
 ## Ejemplo ilustrativo, no evidencia de ejecución
 Ejemplo ficticio de una vivienda de 8 × 18 m. Si se mueve la escalera, el visitante puede ver qué debe seguir funcionando en la nueva propuesta: acceso, recámaras, jardín y correspondencia entre planta, corte y modelo. Es una explicación del comportamiento esperado, no una corrida exitosa del prototipo.
 
+## Explorador visual
+La vivienda ilustrativa se puede consultar por planta baja, planta alta y azotea. Incluye acceso, sala, comedor, cocina, escalera, patio central y recámara. Una segunda lámina muestra el patio en planta, corte y axonometría. Son ilustraciones conceptuales, no resultados de una corrida.
+
 ## Alcance real
 Hay comprobaciones parciales documentadas. Este Atlas no demuestra todavía que CC genere, corrija y entregue por sí solo una vivienda completa de principio a fin. Tampoco acredita un cálculo estructural, un permiso, una compatibilidad universal ni la sustitución del responsable profesional.
 
