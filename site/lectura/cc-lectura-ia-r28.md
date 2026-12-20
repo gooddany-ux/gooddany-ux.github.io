@@ -573,3 +573,7 @@ Este material no da acceso al programa ni publica código, expedientes, credenci
 ## Lámina didáctica P-01: patio a cielo abierto
 
 [Portada y lámina](/lectura/coleccion-r26.html#atlas-lamina-patio) con [planta](/lectura/coleccion-r26.html#atlas-patio-planta), [corte](/lectura/coleccion-r26.html#atlas-patio-corte) y [axonometría](/lectura/coleccion-r26.html#atlas-patio-axo). El mismo identificador P-01 vincula el objeto didáctico. La [ficha de patio](/lectura/coleccion-r26.html#cc-esp-patio) describe el espacio; el [cotejo de huecos y vanos](/lectura/coleccion-r26.html#cc-impacto-patio) registra evidencia y límites por separado. La lámina no es un resultado del motor ni una comprobación de proyecto.
+
+### Lámina de macroetapas y capas
+
+La [lámina 3 × 3](/lectura/coleccion-r26.html#mac-seccion) organiza en columnas Diseñar, Coordinar y Construir. En filas, Datos/BIM, Agentes/aprendizaje y Gobierno/evidencia. Los nueve cruces enlazan a sus explicaciones; no constituyen nueve etapas ni nueve constataciones de instalación. La secuencia editorial es: mapa → etapa (entrada, salida y áreas) → responsabilidad transversal → comprobación y fuentes. Los estados del Plan Único quedan en su tablero separado.

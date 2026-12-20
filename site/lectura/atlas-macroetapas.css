@@ -58,3 +58,62 @@
 .cc-atlas-extras .cc-hero-links{margin-top:.3rem}
 @media(max-width:700px){#cc-mapa-macroetapas{scroll-margin-top:9rem}#cc-mapa-macroetapas .mv-filter-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}#cc-mapa-macroetapas .mv-case ol{grid-template-columns:1fr}#cc-mapa-macroetapas .mv-stage ul a{min-height:44px}}
 @media(max-width:370px){.cc-atlas-quick{grid-template-columns:minmax(0,1fr)}}
+
+/* Lámina de ordenamiento arquitectónico. La matriz enlaza las fichas canónicas. */
+.at-site .mac-home{margin:clamp(1.2rem,3vw,2.6rem) 0 .4rem;padding:clamp(1.08rem,3.6vw,3rem);background:#192b43;color:#fff;border-left:6px solid #a95e3c}
+.mac-home>div{display:grid;gap:.26rem;align-items:baseline}
+.at-site .mac-home h2{font:510 clamp(1.9rem,4vw,3.4rem)/1.05 var(--at-serif);margin:0;color:#fff;letter-spacing:-.038em}
+.at-site .mac-home .at-kicker{color:#f3cdad;margin:0}
+.at-site .mac-home p{color:#e2e7ed;margin:.3rem 0}
+.mac-home ol,.mac-zones{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:1.2rem 0;background:#647486;border:1px solid #647486}
+.at-site .mac-home li a,.at-site #cc-mapa-macroetapas .mac-zones li a{min-height:86px;padding:.6rem .85rem;display:flex;align-items:center;gap:.65rem;background:#233953;color:#fff;text-decoration:none}
+.at-site .mac-home li a:hover,.at-site #cc-mapa-macroetapas .mac-zones li a:hover{background:#314d6c}
+.mac-home li svg,.mac-zones li svg{max-width:35%;height:auto;flex:0 0 auto}
+.mac-home li a>span,.mac-zones li a>span{display:grid;gap:.08rem}
+.mac-home li small,.mac-zones li small,.mac-matrix small{font-weight:750;color:#f3cdad;font-variant-numeric:tabular-nums}
+.mac-home li strong,.mac-zones li strong{font-size:clamp(.98rem,1.75vw,1.34rem);line-height:1.08}
+.mac-home li a>span>span,.mac-zones li a>span>span{font-size:.83rem;line-height:1.19;color:#d9e1ec}
+.at-site .mac-home .mac-home-layers{font-size:.9rem}
+.at-site .mac-home .mac-home-layers a{display:inline-block;color:#f3cdad;text-underline-offset:.2em;text-decoration:underline}
+#cc-mapa-macroetapas .mac-sheet{margin:1.22rem 0;padding:clamp(.8rem,3.2vw,2rem);background:#192b43;color:#fefbf6;border-left:5px solid #a95e3c}
+#cc-mapa-macroetapas .mac-head{display:flex;gap:.7rem 1.4rem;flex-wrap:wrap;align-items:end;justify-content:space-between}
+#cc-mapa-macroetapas .mac-head .mv-eyebrow{color:#f3cdad}
+#cc-mapa-macroetapas .mac-head h3{font:540 clamp(1.6rem,3.8vw,2.7rem)/1.08 var(--at-serif);letter-spacing:-.035em;color:white;text-wrap:balance;margin-top:.35rem}
+#cc-mapa-macroetapas .mac-head a{color:#f3cdad}
+#cc-mapa-macroetapas .mac-sheet figcaption{font-size:.88rem;color:#dae4f1;padding-top:.75rem;margin:0}
+#cc-mapa-macroetapas .mac-matrix{table-layout:fixed;border-collapse:collapse;width:100%;background:#203852;color:#fff;font-size:.9rem}
+#cc-mapa-macroetapas .mac-matrix caption{text-align:left;color:#dde5ef;padding:0 0 .5rem}
+#cc-mapa-macroetapas .mac-matrix th,#cc-mapa-macroetapas .mac-matrix td{border:1px solid #647486;text-align:left;overflow-wrap:anywhere}
+#cc-mapa-macroetapas .mac-matrix th{padding:.44rem .6rem}
+#cc-mapa-macroetapas .mac-matrix thead{background:#15273e}
+#cc-mapa-macroetapas .mac-matrix thead th>span{display:inline-block;color:#f3cdad;padding-right:.23rem;font-variant-numeric:tabular-nums}
+#cc-mapa-macroetapas .mac-matrix tbody th{box-shadow:inset 4px 0 var(--lane);padding-left:.65rem}
+#cc-mapa-macroetapas .mac-matrix tbody td{padding:0;box-shadow:inset 0 2px var(--lane)}
+#cc-mapa-macroetapas .mac-matrix a{color:#fefbf6;padding:.43rem .56rem;min-height:44px;display:flex;align-items:center;gap:.16rem;justify-content:space-between;text-decoration:none}
+#cc-mapa-macroetapas .mac-matrix a:hover{background:#446481}
+#cc-mapa-macroetapas .mac-matrix a:focus-visible{outline:2px solid #ffd0a1;outline-offset:-3px}
+#cc-mapa-macroetapas .mac-matrix b{font-weight:450;color:#f3cdad}
+.mac-datos{--lane:#9fcee9}.mac-agentes{--lane:#f3bb77}.mac-gobierno{--lane:#a8ceaf}
+#cc-mapa-macroetapas .mac-order{margin:.65rem 0 1.2rem;border:1px solid #bccbbf;background:#fff;padding:.75rem .95rem}
+#cc-mapa-macroetapas .mac-order summary{color:#192b43;font-weight:750;cursor:pointer}
+#cc-mapa-macroetapas .mac-order dl{margin:.6rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+#cc-mapa-macroetapas .mac-order dl div{border-top:1px solid #d3ddd4;padding-top:.3rem}
+#cc-mapa-macroetapas .mac-order dt{font-weight:730}
+#cc-mapa-macroetapas .mac-order dd{margin:0;font-size:.91rem}
+@media(max-width:720px){
+ .mac-home ol,.mac-zones{margin:.82rem 0}
+ .at-site .mac-home li a,.at-site #cc-mapa-macroetapas .mac-zones li a{min-height:0;flex-direction:column;align-items:start;gap:.28rem;padding:.45rem .28rem}
+ .mac-home li svg,.mac-zones li svg{width:65px;max-width:100%;height:auto}
+ .mac-home li strong,.mac-zones li strong{font-size:.9rem}
+ .mac-home li a>span>span,.mac-zones li a>span>span{font-size:.72rem}
+ #cc-mapa-macroetapas .mac-sheet{padding:.6rem}
+ #cc-mapa-macroetapas .mac-matrix{font-size:.71rem;line-height:1.22}
+ #cc-mapa-macroetapas .mac-matrix thead th>span{display:block}
+ #cc-mapa-macroetapas .mac-matrix th,#cc-mapa-macroetapas .mac-matrix a{padding:.3rem .21rem}
+ #cc-mapa-macroetapas .mac-matrix tbody th{padding-left:.42rem}
+ #cc-mapa-macroetapas .mac-matrix b{display:none}
+ #cc-mapa-macroetapas .mac-order dl{grid-template-columns:1fr}
+}
+
+#cc-mapa-macroetapas .mac-sheet .mac-head p.mv-eyebrow{color:#f3cdad!important}
+.at-site .mac-home li a,.at-site #cc-mapa-macroetapas .mac-zones li a{height:100%}
