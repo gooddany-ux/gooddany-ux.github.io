@@ -1927,6 +1927,139 @@
       }
     ]
   },
+  "navegacion_atlas": {
+    "portada": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#atlas-inicio",
+    "buscador": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-buscar",
+    "tablero": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno",
+    "secciones": [
+      {
+        "id": "proyecto",
+        "titulo": "Proyecto",
+        "apartados": [
+          {
+            "titulo": "Etapas del proyecto",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-mapa-macroetapas"
+          },
+          {
+            "titulo": "Casos interactivos",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-lab"
+          },
+          {
+            "titulo": "Comparar diseños",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplos"
+          },
+          {
+            "titulo": "Del predio al plano",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#del-predio-al-plano"
+          }
+        ]
+      },
+      {
+        "id": "vivienda",
+        "titulo": "Vivienda",
+        "apartados": [
+          {
+            "titulo": "Catálogo de espacios",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-espacios-vivienda"
+          },
+          {
+            "titulo": "Recorridos",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-esp-recorridos"
+          },
+          {
+            "titulo": "Relaciones",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#relaciones-por-espacio"
+          },
+          {
+            "titulo": "Mobiliario",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#paso-entre-muebles"
+          },
+          {
+            "titulo": "Fachada",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#esbozo-y-composicion-de-fachada"
+          }
+        ]
+      },
+      {
+        "id": "sistema",
+        "titulo": "Sistema",
+        "apartados": [
+          {
+            "titulo": "Mapa técnico",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria"
+          },
+          {
+            "titulo": "Capas en 3D",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-sistema-3d"
+          },
+          {
+            "titulo": "Motores",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-motores"
+          },
+          {
+            "titulo": "Conexiones",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-conexiones"
+          },
+          {
+            "titulo": "Organigrama",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-organigrama"
+          },
+          {
+            "titulo": "Grupos de trabajo",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-grupos-trabajo"
+          }
+        ]
+      },
+      {
+        "id": "evidencia",
+        "titulo": "Evidencia",
+        "apartados": [
+          {
+            "titulo": "Plan Único",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno"
+          },
+          {
+            "titulo": "Hallazgos",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-hallazgos"
+          },
+          {
+            "titulo": "Efectos del código",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-codigo"
+          },
+          {
+            "titulo": "Inventario",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-inventario-local"
+          },
+          {
+            "titulo": "Datos y archivos",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-bases-datos"
+          }
+        ]
+      },
+      {
+        "id": "biblioteca",
+        "titulo": "Biblioteca",
+        "apartados": [
+          {
+            "titulo": "Los 13 tomos",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#tomos"
+          },
+          {
+            "titulo": "Guía para IA",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#lectura-para-una-ia"
+          },
+          {
+            "titulo": "Lectura guiada",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-inicio-atlas"
+          },
+          {
+            "titulo": "Archivo",
+            "url": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-archivo"
+          }
+        ]
+      }
+    ]
+  },
   "mapa_funcional_producto": {
     "titulo": "Cómo se organiza CC Arquitectura",
     "naturaleza": "Mapa funcional del producto. No certifica que cada capacidad esté instalada o validada.",

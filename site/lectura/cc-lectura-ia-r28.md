@@ -2,6 +2,16 @@
 
 Edición base CC-WEB-20261219-VISTA-3D-R28 del 19 de diciembre. Estado operativo y conexiones revisados el 20 de diciembre de 2026. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
+## [Portada del Atlas visual](https://gooddany-ux.github.io/lectura/coleccion-r26.html#atlas-inicio)
+
+El [buscador](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-buscar) y el índice llevan a cinco secciones. Los enlaces de cada apartado abren directamente su contenido. El orden de lectura no indica el grado de validación de las funciones.
+
+- **Proyecto** — [Etapas del proyecto](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-mapa-macroetapas) · [Casos interactivos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-lab) · [Comparar diseños](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-ejemplos) · [Del predio al plano](https://gooddany-ux.github.io/lectura/coleccion-r26.html#del-predio-al-plano)
+- **Vivienda** — [Catálogo de espacios](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-espacios-vivienda) · [Recorridos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-esp-recorridos) · [Relaciones](https://gooddany-ux.github.io/lectura/coleccion-r26.html#relaciones-por-espacio) · [Mobiliario](https://gooddany-ux.github.io/lectura/coleccion-r26.html#paso-entre-muebles) · [Fachada](https://gooddany-ux.github.io/lectura/coleccion-r26.html#esbozo-y-composicion-de-fachada)
+- **Sistema** — [Mapa técnico](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Capas en 3D](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-sistema-3d) · [Motores](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-motores) · [Conexiones](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-conexiones) · [Organigrama](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-organigrama) · [Grupos de trabajo](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-grupos-trabajo)
+- **Evidencia** — [Plan Único](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno) · [Hallazgos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-hallazgos) · [Efectos del código](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-codigo) · [Inventario](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-inventario-local) · [Datos y archivos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-bases-datos)
+- **Biblioteca** — [Los 13 tomos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#tomos) · [Guía para IA](https://gooddany-ux.github.io/lectura/coleccion-r26.html#lectura-para-una-ia) · [Lectura guiada](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-inicio-atlas) · [Archivo](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-archivo)
+
 ## Mapa funcional del producto
 [Abrir mapa de etapas y capas](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-mapa-macroetapas)
 
