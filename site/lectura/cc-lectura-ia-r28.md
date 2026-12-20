@@ -2,6 +2,103 @@
 
 Edición base CC-WEB-20261219-VISTA-3D-R28 del 19 de diciembre. Estado operativo y conexiones revisados el 20 de diciembre de 2026. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
+## [Plan Único de Diseño · tablero de los siete hitos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno)
+
+**6 de 7** · Último corte comunicado. La validación en el flujo real se acredita por separado. **Casa 8×18 · Por comprobar.** CC generó alternativas para una casa de dos niveles. Ninguna quedó guardada como proyecto elegido.
+
+Los hitos 1 a 6 siguen el recorrido de comprobación del Plan Único de Diseño, apartado 8.16 del 18 de diciembre. El séptimo corresponde al informe de aceptación del 8×18 del 20 de diciembre. El estado se refiere al alcance indicado en cada fila. Cada etapa exige su propia evidencia. La fecha indica el último cotejo del código y los recibos.
+
+Consulta `plan_unico_diseno.hitos` en el [JSON público](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json). Conserva por separado la evidencia de cada etapa. Una opción preferida solo cuenta como adoptada si figura guardada en una revisión identificable.
+
+- **Desarrollado** — Existe el código que realiza la tarea.
+- **Probado en copia** — Una prueba aislada dejó un resultado, incluso si falló.
+- **Instalado** — El código vigente coincide con el recibo del instalador.
+- **Validado en el flujo real** — El recorrido desde Inicio dejó un resultado comprobado en el proyecto reabierto.
+- **Por comprobar** — Falta evidencia suficiente para darlo por cerrado.
+
+### 1. [Frase → guion y estrategia](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-1)
+
+**Instalado** · Lectura del encargo · Último corte 2026-12-20
+
+- **Evidencia verificable** — La prueba de lectura conserva tres recámaras en total cuando se precisa que una va abajo. La entrada puede guardar la estrategia con el encargo. [Corrección del cliente](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-encargo)
+- **Siguiente comprobación** — Reabrir el mismo encargo y comprobar que el generador recibe la estrategia y mantiene la corrección.
+- **Desarrollado** — Lectura de la frase y registro de la estrategia.
+- **Probado en copia** — Se usó la misma ficha de tres recámaras en ambos ensayos. La lectura por sí sola deja pendiente el reparto.
+- **Instalado** — Entrada y lector de correcciones cotejados con sus recibos.
+- **Validado en el flujo real** — Por comprobar
+
+### 2. [Guion → criterio de diseño](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-2)
+
+**Instalado** · Comprobación de relaciones · Último corte 2026-12-20
+
+- **Evidencia verificable** — El comparador distingue una vista por ventana, una salida directa por puerta y una ruta que cruza otro espacio. [Vista y salida al patio](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-relaciones) · [Recorridos](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-rutas)
+- **Siguiente comprobación** — Cambiar solo «ver el patio» por «salir al patio» y comprobar en la planta reabierta que existe una puerta y un paso libre.
+- **Desarrollado** — Lectura de las relaciones y comprobación de los vanos.
+- **Probado en copia** — Por comprobar
+- **Instalado** — Se cotejaron las reglas de relación y su lectura al comparar propuestas. Falta acreditar que cada regla procede del guion inicial.
+- **Validado en el flujo real** — Por comprobar
+
+### 3. [Criterio → alternativa](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-3)
+
+**Probado en copia** · Generación con una recámara abajo · Último corte 2026-12-20
+
+- **Evidencia verificable** — El filtro instalado detecta si falta la recámara de planta baja. En copia se armaron tres variantes con esa recámara. Una todavía dejó la sala sin ventana. [Recámara en planta baja](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-recamara) · [Límite del generador](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h02)
+- **Siguiente comprobación** — Comprobar que la corrección nace en el generador instalado y persiste al armar la planta sin perder otra condición.
+- **Desarrollado** — El generador en prueba consulta el reparto antes de armar las variantes.
+- **Probado en copia** — Con la misma semilla, pedir una recámara abajo cambió el boceto de tres arriba a una abajo y dos arriba. El ensayo de las tres variantes fue independiente del ciclo completo.
+- **Instalado** — Por comprobar
+- **Validado en el flujo real** — Por comprobar
+
+### 4. [Alternativa → armado, volumen y fachada](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-4)
+
+**Instalado** · Lectura del volumen · Último corte 2026-12-20
+
+- **Evidencia verificable** — En el estudio del 16 de diciembre, la fachada leyó la forma y los desfases del mismo boceto. El estudio opcional del frente está apagado por defecto. [Frente de la casa](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-frente) · [Activación del estudio](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h04)
+- **Siguiente comprobación** — Variar el frente y verificar en la opción elegida qué cambió en la planta, los vanos y el alzado de esa revisión.
+- **Desarrollado** — El armado vincula el boceto con la medición del volumen.
+- **Probado en copia** — Por comprobar
+- **Instalado** — Se verificaron el armado y el lector de fachada. El estudio opcional es una función distinta.
+- **Validado en el flujo real** — Por comprobar
+
+### 5. [Reparto por niveles](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-5)
+
+**Instalado** · Distribución entre plantas · Último corte 2026-12-20
+
+- **Evidencia verificable** — El estudio del 16 de diciembre ensayó dos franjas en terrenos profundos sin imponerlas en los cuadrados o anchos. Hay pruebas del reparto y del hueco de escalera. [Escalera entre niveles](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-enlace) · [Salida del descanso](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h05)
+- **Siguiente comprobación** — Seguir el acceso hasta el arranque, subir y llegar al pasillo superior. Cotejar el mismo hueco en las dos plantas y el corte.
+- **Desarrollado** — El reparto asigna los ambientes por uso y nivel.
+- **Probado en copia** — En el ensayo de 8×18 hubo propuestas con una recámara abajo.
+- **Instalado** — Se cotejó el reparto por nivel y su paso al proyecto. Falta verificar cada recorrido en la planta adoptada.
+- **Validado en el flujo real** — Por comprobar
+
+### 6. [Revisión de modelo → planos, GLB y render](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-6)
+
+**Instalado** · Control de los archivos · Último corte 2026-12-20
+
+- **Evidencia verificable** — En un proyecto anterior se verificaron planos PDF y DXF, modelo GLB y renders. Los planos procedían de una revisión anterior a la del modelo y las imágenes. [Continuidad de la entrega](https://gooddany-ux.github.io/lectura/coleccion-r26.html#continuidad-entrega) · [Láminas](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-laminas) · [Render](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-render)
+- **Siguiente comprobación** — Reabrir el juego completo de una misma revisión adoptada y cotejar niveles, escalera, muros y vanos entre planos, 3D y render.
+- **Desarrollado** — El control compara cada archivo con el registrado y señala los faltantes.
+- **Probado en copia** — Por comprobar
+- **Instalado** — El lector instalado distingue archivos listos y borradores. El juego completo de la misma revisión sigue por comprobar.
+- **Validado en el flujo real** — Por comprobar
+
+### 7. [Demostrar el 8×18](https://gooddany-ux.github.io/lectura/coleccion-r26.html#plan-unico-diseno-hito-7)
+
+**Por comprobar** · Adopción del proyecto · Último corte 2026-12-20
+
+- **Evidencia verificable** — Los dos ensayos en copia generaron alternativas. Una opción omitía la recámara inferior. Otra la incluía, pero dejó sin resolver el comedor y el acceso a la cocina. Las plantas y los cortes son borradores. [Resultado del 8×18](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-cierre) · [Estudio sin adopción](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h01) · [Preferida y adoptada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-eleccion)
+- **Siguiente comprobación** — Identificar la planta elegida, reabrir su revisión desde Inicio y acreditar las comprobaciones en planta y corte.
+- **Desarrollado** — Hay generación, comparación y registro de la decisión.
+- **Probado en copia** — Ambos ensayos terminaron sin adopción, expediente final ni entrega. El ensayo posterior de variantes del hito 3 no repitió el ciclo completo.
+- **Instalado** — Por comprobar
+- **Validado en el flujo real** — Por comprobar
+
+**Ninguna planta adoptada.** Sin revisión adoptada.
+
+- **Planta · Por comprobar** — Verificar las tres recámaras, una abajo y dos arriba, dos baños completos y un medio baño. Probar la entrada peatonal separada del auto y el paso al patio o jardín con seis plazas de comedor en uso.
+- **Corte · Por comprobar** — Cotejar el arranque, el hueco de losa y el desembarco de la misma escalera con las cotas de ambas plantas. Medir la altura libre bajo la losa y revisar los vacíos y la luz de la recámara inferior.
+- Si se descarta una alternativa, registrar el primer conflicto, la corrección intentada y el resultado de volver a medir.
+
 ## Funciones y hallazgos del 20 de diciembre de 2026
 
 - [Estado por área](https://gooddany-ux.github.io/lectura/atlas-visual.html#estado-operativo) con 43 fichas. Cada una separa activación, alcance de la evidencia y comprobación pendiente.
