@@ -103,7 +103,8 @@
     const token=locationID();
     const focus=document.activeElement;
     const focusID=root.dataset.atVisible==='cc-espacios-vivienda'?(focus && /^cce-(q|g|k)$/.test(focus.id)?focus.id:recentSpaceField):null;
-    if(previous===token)history.replaceState({...history.state,atY:window.scrollY,atHash:token,atSpaceFocus:focusID},'');
+    if(previous===token)history.replaceState({...history.state,atY:window.scrollY,atHash:token,atSpaceFocus:focusID,
+      atSpaceValues:root.dataset.atVisible==='cc-espacios-vivienda'?spaces.map(el=>el.value):null},'');
   }
   function route(first=false){
     const id=locationID(), target=by(id);
@@ -126,6 +127,13 @@
       for(const pane of views)pane.classList.toggle('at-off',pane!==view);
       drawNav(page);
       document.title=page?page.label+' · '+title:title;
+    }
+    const saved=history.state;
+    if(which==='cc-espacios-vivienda' && saved?.atHash===id && saved.atSpaceValues?.length===spaces.length){
+      if(spaces.some((el,i)=>el.value!==saved.atSpaceValues[i])){
+        spaces.forEach((el,i)=>{el.value=saved.atSpaceValues[i]});
+        spaces[0].dispatchEvent(new Event('input'));
+      }
     }
     ensureVisible(target);
     previous=id;document.dispatchEvent(new CustomEvent('atlas-after-view',{detail:{id,which}}));
@@ -293,7 +301,14 @@
   });
   const spaces=['cce-q','cce-g','cce-k'].map(by);
   const reset=by('at-space-reset');
-  for(const el of spaces)el.addEventListener('focus',()=>{recentSpaceField=el.id});
+  for(const el of spaces)el.addEventListener('focus',()=>{recentSpaceField=el.id;rememberScroll()});
+  for(const el of spaces){
+    el.addEventListener('input',rememberScroll);
+    el.addEventListener('change',rememberScroll);
+  }
+  window.addEventListener('scrollend',()=>{
+    if(root.dataset.atVisible==='cc-espacios-vivienda' && spaces.includes(document.activeElement))rememberScroll();
+  });
   function filterState(){reset.hidden=!spaces.some(el=>el.value)}
   function resetSpaces(){spaces.forEach(el=>el.value='');spaces[0].dispatchEvent(new Event('input'));filterState()}
   for (const el of spaces)for(const ev of ['input','change'])el.addEventListener(ev,filterState);
@@ -363,5 +378,9 @@
   }
   // Original section readers take care of their own filters and selections.
   root.classList.add('at-ready');
+  if(history.state?.atHash===locationID() && history.state.atSpaceValues){
+    returnY=history.state.atY??0;
+    returnSpaceFocus=history.state.atSpaceFocus;
+  }
   route(true);
 })();
