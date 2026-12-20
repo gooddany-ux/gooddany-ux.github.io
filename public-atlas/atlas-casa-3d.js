@@ -93,5 +93,6 @@
  svg.addEventListener('pointercancel',()=>{pointer=null});
  main.addEventListener('atlas:space',e=>{active=e.detail.active;floor=e.detail.floor;if(!frame.hidden)draw()});
  const current=main.querySelector('.space-controls [aria-pressed=true]'); if(current)active=current.dataset.space;
+ for(const link of document.querySelectorAll('[data-tour-house]'))link.addEventListener('click',()=>{main.querySelector('[data-floor="todos"]')?.click();house.querySelector('.space-controls [data-space="escalera"]')?.click();mode('modelo');});
  mode('lamina');
 })();
