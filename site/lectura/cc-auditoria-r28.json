@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "edicion": "CC-WEB-20261219-VISTA-3D-R28",
   "fecha_editorial": "2026-12-19",
   "estado": "documentacion_publica_no_telemetria",
@@ -1926,5 +1926,260 @@
         "limite": "no hay mejora integral de vivienda 8 x 18 acreditada"
       }
     ]
+  },
+  "actualizacion_2026_12_20": {
+    "alcance": "Extensión del 20 de diciembre. No reemplaza las secciones históricas ni describe telemetría.",
+    "inventario": {
+      "cotejo_fecha": "2026-12-20",
+      "hora_del_manifiesto_local": "10:24:09",
+      "zona": "America/Mexico_City",
+      "fuente": "Manifiesto local del producto (producto.json)",
+      "alcance": "Corte documental, no telemetría",
+      "modulos_registrados": 1682,
+      "modulos_presentes_con_huella_coincidente": 1682,
+      "modulos_ausentes": 0,
+      "modulos_con_huella_distinta": 0,
+      "entradas_de_datos_registradas": 3048,
+      "entradas_inventario_capacidades": 1456,
+      "componentes_arquitectura": 12,
+      "modulos_ejecutados_y_validados_total": null,
+      "fecha_corte_historico": "2026-12-07",
+      "modulos_registrados_historicos": 1639,
+      "fuente_historica": "https://gooddany-ux.github.io/coleccion-r26.json",
+      "muestra_evidencia": "https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-criterio-evidencia",
+      "limite": "Un archivo coincidente no prueba activación, ejecución ni validación. Las entradas de capacidades no se suman a los módulos ni equivalen a funciones comprobadas."
+    },
+    "impacto": {
+      "schema_version": "1.0",
+      "fecha_cotejo": "2026-12-20",
+      "alcance": "Muestra seleccionada; no inventario completo. Se contrastaron los recibos, las funciones y los casos pertinentes. El catálogo previo conserva su fecha.",
+      "regla_ia": "Antes de sugerir una nueva función, revisar si existe, quién consume su salida y qué evidencia falta. Si una capacidad no aparece en el Atlas, no concluir que no existe. No mezclar admisión, prueba en copia y resultado de extremo a extremo.",
+      "anterior": "#cc-codigo-vivo",
+      "inventario": "#cc-inventario-local",
+      "filas": [
+        {
+          "id": "encargo",
+          "titulo": "Interpretar el encargo",
+          "estado": "Instalado · prueba focalizada",
+          "flujo": "Texto del cliente → ficha → programa que recibe diseño.",
+          "evidencia": "El lector conserva la última corrección explícita y cuenta la recámara «de abajo» dentro del total. El cambio se cotejó en el lector y en la entrada de Inicio.",
+          "limite": "No dar por resuelta toda negación, adyacencia o frase ambigua. Confirmar que la ficha emitida conserva cada requisito.",
+          "referencias": [
+            "#cc-fn-ficha",
+            "#cc-ruta-encargo"
+          ],
+          "fecha": "20-dic",
+          "entorno": "producto_local",
+          "tipo_prueba": "prueba_focalizada"
+        },
+        {
+          "id": "recamara",
+          "titulo": "Exigir una recámara abajo",
+          "estado": "Instalado · observado en comparación en copia",
+          "flujo": "Encargo → medida de recámaras por nivel → filtro de selección.",
+          "evidencia": "El selector no acepta como cumplida una planta sin la recámara de PB cuando se pidió. El comparativo en copia muestra la comprobación antes de elegir.",
+          "limite": "El filtro no demuestra que el generador sepa reubicar espacios para resolverla, ni que exista una planta final apta.",
+          "referencias": [
+            "#cc-esp-recamara",
+            "#cc-ruta-planta"
+          ],
+          "fecha": "20-dic",
+          "entorno": "producto_local_y_comparativo_en_copia",
+          "tipo_prueba": "validacion_en_seleccion"
+        },
+        {
+          "id": "prioridades",
+          "titulo": "Preferencias al comparar plantas",
+          "estado": "Instalado · prueba focalizada",
+          "flujo": "Preferencia del cliente → evaluación → orden entre alternativas elegibles.",
+          "evidencia": "Una preferencia por más luz puede cambiar cuál alternativa queda primero cuando ambas cumplen; no anula una restricción obligatoria ni puntúa una medida ausente.",
+          "limite": "No acredita que el motor haya creado una nueva distribución ni que mejore la luz en cualquier terreno.",
+          "referencias": [
+            "#cc-fn-planta",
+            "#cc-auditar"
+          ],
+          "fecha": "20-dic",
+          "entorno": "producto_local",
+          "tipo_prueba": "prueba_focalizada"
+        },
+        {
+          "id": "comedor",
+          "titulo": "Un solo conteo para el comedor",
+          "estado": "Instalado · prueba focalizada",
+          "flujo": "Mobiliario en uso → plazas utilizables → auditoría y selección.",
+          "evidencia": "El conteo compartido evita que el generador y el evaluador den plazas distintas por una mesa arrimada. La prueba rechaza la mesa si el pedido exacto no cabe.",
+          "limite": "Todavía hay que cotejar circulación al jardín con sillas en uso y que la planta dibujada refleje las plazas medidas.",
+          "referencias": [
+            "#cc-esp-comedor",
+            "#cc-fn-comedor"
+          ],
+          "fecha": "19–20 dic",
+          "entorno": "producto_local",
+          "tipo_prueba": "prueba_focalizada"
+        },
+        {
+          "id": "patio",
+          "titulo": "Vanos y hueco del patio de luz",
+          "estado": "Instalado · prueba focalizada",
+          "flujo": "Clasificación del patio → armado del hueco y los vanos → coordinación de planta y corte.",
+          "evidencia": "Las pruebas del armado distinguen un patio abierto de un recinto cubierto y conservan el hueco cuando corresponde. Otra comprobación lee del modelo si se pidió y existe un cancel corredizo.",
+          "limite": "Esto no elimina todos los conflictos entre losa y vacío en las candidatas ni demuestra luz o ventilación verificadas.",
+          "referencias": [
+            "#cc-esp-patio",
+            "#cc-ejemplo-patio"
+          ],
+          "fecha": "20-dic",
+          "entorno": "producto_local",
+          "tipo_prueba": "prueba_focalizada"
+        },
+        {
+          "id": "cierre",
+          "titulo": "Comparación integrada de vivienda 8 × 18 m",
+          "estado": "En copia · resultado observado, sin adopción",
+          "flujo": "Ficha congelada → alternativas armadas → filtros de selección → entrega solo si se adopta.",
+          "evidencia": "Se observaron alternativas y comprobaciones en ambos brazos. Ninguno adoptó una planta ni emitió el paquete final.",
+          "limite": "Las condiciones de ejecución no fueron idénticas y una variante quedó sin armar por memoria. No atribuir diferencias de cantidad a los cambios ni usar el ensayo como aprobación.",
+          "referencias": [
+            "#cc-vivo-vivienda",
+            "#cc-ruta-entrega"
+          ],
+          "fecha": "20-dic",
+          "entorno": "copia_de_pruebas",
+          "tipo_prueba": "no_hubo_adopcion"
+        }
+      ]
+    },
+    "bases": [
+      {
+        "id": "gobierno",
+        "titulo": "Gobierno y versión del producto",
+        "fuente": "Guía maestra y manifiesto del producto.",
+        "desarrollo": "La guía define reglas; el manifiesto registra módulos, recursos y versión. De ambos se generan vistas y documentación técnica.",
+        "consume": "Arranque, instalador y verificación del producto.",
+        "limite": "No prueba que una función se ejecute.",
+        "referencia": "#cc-inventario-local"
+      },
+      {
+        "id": "proyecto",
+        "titulo": "Ficha y expediente de cada proyecto",
+        "fuente": "Encargo, datos confirmados del sitio y revisiones del expediente.",
+        "desarrollo": "La ficha distingue requisitos, decisiones delegadas y pendientes. Una alternativa adoptada pasa a una revisión; planos y derivados deben apuntar a la revisión que los originó.",
+        "consume": "Diseño, medición, coordinación, trazado y entrega.",
+        "limite": "Un borrador o una propuesta no son una revisión aceptada ni autorizada para construir.",
+        "referencia": "#cc-ruta-encargo"
+      },
+      {
+        "id": "biblioteca",
+        "titulo": "Biblioteca maestra y catálogos",
+        "fuente": "Índice de consulta SQLite y fuentes federadas; el manifiesto local declara 2,000 filas y 29 tipos de bloque.",
+        "desarrollo": "Clasifica referencias a patrones, mobiliario y materiales; el lector recupera lo pertinente según la tarea, sin copiar todos los libros a cada consulta.",
+        "consume": "Distribución, mobiliario, fachadas y documentación.",
+        "limite": "La referencia no sustituye la geometría real ni acredita que el diseño usó todas las filas.",
+        "referencia": "#cc-ruta-aprendizaje"
+      },
+      {
+        "id": "memoria",
+        "titulo": "Memoria vigente del despacho",
+        "fuente": "Raíz local configurada como memoria activa, separada de las copias históricas.",
+        "desarrollo": "Guarda decisiones, correcciones y preferencias con procedencia. Los procesos de aprendizaje pueden proponer referencias o cambios, que deben evaluarse antes de tratarlos como mejora.",
+        "consume": "Interpretación de preferencias y recuperación de precedentes.",
+        "limite": "Una memoria guardada no equivale a un cambio de criterio adoptado ni a aprendizaje demostrado.",
+        "referencia": "#cc-fn-aprendizaje"
+      },
+      {
+        "id": "precios",
+        "titulo": "Precios, insumos y análisis de costos",
+        "fuente": "Base de trabajo local separada en SQLite, derivada de fuentes del despacho.",
+        "desarrollo": "Combina conceptos, cantidades, unidades y análisis de precios unitarios; conserva procedencia. Un precio estimado o faltante no debe tratarse como cotización vigente.",
+        "consume": "Cuantificación, presupuestos y revisión del alcance de obra.",
+        "limite": "No publica importes, proveedores ni bases privadas.",
+        "referencia": "#cc-ruta-producto"
+      },
+      {
+        "id": "normas",
+        "titulo": "Normativa y datos del predio",
+        "fuente": "Referencias técnicas y datos del predio con su fuente.",
+        "desarrollo": "Una referencia ayuda a formular un control; debe verificarse su jurisdicción y aplicabilidad al expediente. Si falta dictamen o levantamiento, el dato queda pendiente.",
+        "consume": "Diseño, coordinación, licencia y revisión profesional.",
+        "limite": "No sustituye la validación ni la firma profesional.",
+        "referencia": "#cc-ruta-normativa"
+      }
+    ],
+    "almacenamiento": {
+      "fecha": "2026-12-20",
+      "zona": "America/Mexico_City",
+      "medida": "Bytes lógicos; 1 GB = 1.000 millones de bytes",
+      "cuenta_en_manifiesto": {
+        "codigo_bytes": 43268026,
+        "datos_bytes": 75661388,
+        "total_bytes": 118929414,
+        "modulos": 1682,
+        "datos": 3048
+      },
+      "raiz_local_bytes": 453417496816,
+      "carpeta_repositorio_bytes": 50438199124,
+      "exclusiones": {
+        "enlaces_no_seguidos": 333,
+        "errores_de_lectura": 671
+      },
+      "alcance": "Tamaños de archivos de una carpeta local. No es ocupación física NTFS ni incluye otras rutas, unidades o nube. Archivos duplicados y copias se cuentan por ruta. El subconjunto del manifiesto está dentro de la carpeta del repositorio: no se suman.",
+      "desglose_raiz": [
+        {
+          "grupo": "Carpeta del repositorio",
+          "bytes": 50438199124
+        },
+        {
+          "grupo": "Trabajo, pruebas y desarrollo",
+          "bytes": 122464444438
+        },
+        {
+          "grupo": "Bibliotecas y recursos externos",
+          "bytes": 108165029297
+        },
+        {
+          "grupo": "Carpeta de memoria (incluye historial y recursos)",
+          "bytes": 61367544148
+        },
+        {
+          "grupo": "IA y voz locales",
+          "bytes": 59235887889
+        },
+        {
+          "grupo": "Proyectos fuera del repositorio",
+          "bytes": 20025368937
+        },
+        {
+          "grupo": "Historial de código, registros y caché",
+          "bytes": 16741676221
+        },
+        {
+          "grupo": "Otras carpetas",
+          "bytes": 7681872399
+        },
+        {
+          "grupo": "Respaldos y archivo",
+          "bytes": 7297474363
+        }
+      ]
+    },
+    "atlas_bases": "/lectura/coleccion-r26.html#cc-bases-datos",
+    "resguardo_de_tareas": {
+      "campos": [
+        "resultado_buscado",
+        "version_cotejada",
+        "funcion_existente",
+        "consumidor",
+        "estado_de_evidencia",
+        "duplicado_o_id_existente",
+        "clasificacion"
+      ],
+      "clasificaciones": [
+        "documentar",
+        "conectar",
+        "validar",
+        "desarrollar"
+      ],
+      "regla": "El Atlas orienta. No se justifica un desarrollo nuevo solo porque no esté documentado. Sin cotejo del producto no se concluye que falte."
+    }
   }
 }

@@ -2,6 +2,32 @@
 
 Edición pública: CC-WEB-20261219-VISTA-3D-R28. Fecha editorial 2026-12-19. [Mapa y auditoría](https://gooddany-ux.github.io/lectura/coleccion-r26.html#mapa-auditoria) · [Datos JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json).
 
+## Actualización del 20 de diciembre de 2026
+
+Este corte se suma al material del 19 de diciembre que aparece más abajo. [Bases y almacenamiento](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-bases-datos) · [Efectos en otras áreas](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-codigo).
+
+- **Inventario:** 1,682 módulos presentes con huella coincidente y 1,456 entradas del inventario de capacidades. **Total de módulos realmente ejecutados y validados: desconocido.** El corte histórico R26 conserva 1,639.
+- **Almacenamiento:** 118.9 MB de archivos del manifiesto; 50.4 GB en la carpeta del repositorio; 453.4 GB en la carpeta general local. Son conjuntos contenidos y no se suman; tamaño lógico, no físico.
+- **Antes de recomendar un módulo nuevo:** comprueba si ya existe, si lo consume el flujo y qué se observó. La ausencia en el Atlas no prueba que el producto carezca de la función. No abras otra tarea hasta comparar con el inventario y la cola vigentes. Registra versión, función existente, consumidor, evidencia, posible tarea equivalente y si corresponde documentar, conectar, validar o desarrollar.
+
+### Efectos cotejados
+
+- **[Interpretar el encargo](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-encargo)** (Instalado · prueba focalizada). El lector conserva la última corrección explícita y cuenta la recámara «de abajo» dentro del total. El cambio se cotejó en el lector y en la entrada de Inicio. **Límite:** No dar por resuelta toda negación, adyacencia o frase ambigua. Confirmar que la ficha emitida conserva cada requisito.
+- **[Exigir una recámara abajo](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-recamara)** (Instalado · observado en comparación en copia). El selector no acepta como cumplida una planta sin la recámara de PB cuando se pidió. El comparativo en copia muestra la comprobación antes de elegir. **Límite:** El filtro no demuestra que el generador sepa reubicar espacios para resolverla, ni que exista una planta final apta.
+- **[Preferencias al comparar plantas](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-prioridades)** (Instalado · prueba focalizada). Una preferencia por más luz puede cambiar cuál alternativa queda primero cuando ambas cumplen; no anula una restricción obligatoria ni puntúa una medida ausente. **Límite:** No acredita que el motor haya creado una nueva distribución ni que mejore la luz en cualquier terreno.
+- **[Un solo conteo para el comedor](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-comedor)** (Instalado · prueba focalizada). El conteo compartido evita que el generador y el evaluador den plazas distintas por una mesa arrimada. La prueba rechaza la mesa si el pedido exacto no cabe. **Límite:** Todavía hay que cotejar circulación al jardín con sillas en uso y que la planta dibujada refleje las plazas medidas.
+- **[Vanos y hueco del patio de luz](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-patio)** (Instalado · prueba focalizada). Las pruebas del armado distinguen un patio abierto de un recinto cubierto y conservan el hueco cuando corresponde. Otra comprobación lee del modelo si se pidió y existe un cancel corredizo. **Límite:** Esto no elimina todos los conflictos entre losa y vacío en las candidatas ni demuestra luz o ventilación verificadas.
+- **[Comparación integrada de vivienda 8 × 18 m](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-impacto-cierre)** (En copia · resultado observado, sin adopción). Se observaron alternativas y comprobaciones en ambos brazos. Ninguno adoptó una planta ni emitió el paquete final. **Límite:** Las condiciones de ejecución no fueron idénticas y una variante quedó sin armar por memoria. No atribuir diferencias de cantidad a los cambios ni usar el ensayo como aprobación.
+
+### Bases centrales
+
+- **[Gobierno y versión del producto](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-base-gobierno)**. Guía maestra y manifiesto del producto. Arranque, instalador y verificación del producto.
+- **[Ficha y expediente de cada proyecto](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-base-proyecto)**. Encargo, datos confirmados del sitio y revisiones del expediente. Diseño, medición, coordinación, trazado y entrega.
+- **[Biblioteca maestra y catálogos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-base-biblioteca)**. Índice de consulta SQLite y fuentes federadas; el manifiesto local declara 2,000 filas y 29 tipos de bloque. Distribución, mobiliario, fachadas y documentación.
+- **[Memoria vigente del despacho](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-base-memoria)**. Raíz local configurada como memoria activa, separada de las copias históricas. Interpretación de preferencias y recuperación de precedentes.
+- **[Precios, insumos y análisis de costos](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-base-precios)**. Base de trabajo local separada en SQLite, derivada de fuentes del despacho. Cuantificación, presupuestos y revisión del alcance de obra.
+- **[Normativa y datos del predio](https://gooddany-ux.github.io/lectura/coleccion-r26.html#cc-base-normas)**. Referencias técnicas y datos del predio con su fuente. Diseño, coordinación, licencia y revisión profesional.
+
 ## Cómo interpretar este corte
 
 - **R26:** la base web conserva su corte del 7 de diciembre de 2026. [Índice técnico base](https://gooddany-ux.github.io/coleccion-r26.json).
