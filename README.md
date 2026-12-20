@@ -4,6 +4,14 @@
 
 La portada organiza el contenido por proyecto, vivienda, sistema, evidencia y biblioteca. Las fichas distinguen la descripción de una capacidad, el tipo de comprobación, su fecha y la pregunta que queda abierta.
 
+## Sistema y empresa
+
+**Acceso por tarea** [Sistema](https://gooddany-ux.github.io/sistema.html) · [Procesos](https://gooddany-ux.github.io/funcionamiento.html) · [Elementos](https://gooddany-ux.github.io/elementos.html) · [Auditoría](https://gooddany-ux.github.io/auditoria.html) · [Empresa](https://gooddany-ux.github.io/empresa.html) · [13 tomos](https://gooddany-ux.github.io/coleccion.html)
+
+**Auditoría** [Estado por función](https://gooddany-ux.github.io/auditoria.html#funciones) · [Errores y hallazgos](https://gooddany-ux.github.io/auditoria.html#errores) · [Archivos y peso](https://gooddany-ux.github.io/auditoria.html#volumen) · [Datos del terreno](https://gooddany-ux.github.io/funcionamiento.html#geografia) · [Base de precios](https://gooddany-ux.github.io/funcionamiento.html#base-precios)
+
+El índice estructurado contiene el objeto atlas_integral. Conserva el alcance diferenciado de las pruebas, el registro de 16 hallazgos, los procesos y las guías de lectura. Las 43 funciones auditadas son una muestra. El catálogo de 391 tipos es una referencia distinta.
+
 ## Lectura asistida
 
 - [Guía de contexto y referencias](https://gooddany-ux.github.io/cc-arquitectura-publico.md)

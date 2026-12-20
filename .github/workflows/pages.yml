@@ -58,8 +58,13 @@ jobs:
           atlas-presentacion.js
           atlas-publico.css
           atlas-vivienda.js
+          auditoria.html
           cc-arquitectura-publico.md
           coleccion-r26.json
+          coleccion.html
+          elementos.html
+          empresa.html
+          funcionamiento.html
           index.html
           ingenieria.html
           lectura/acomodo-ciclo.html
@@ -68,6 +73,8 @@ jobs:
           lectura/alcances.html
           lectura/apoyo-vertical.html
           lectura/aprendizaje.html
+          lectura/atlas-guia.css
+          lectura/atlas-guia.js
           lectura/atlas-ingenieria.css
           lectura/atlas-integral.js
           lectura/atlas-macroetapas.css
@@ -76,6 +83,8 @@ jobs:
           lectura/atlas-operativo.js
           lectura/atlas-portada.css
           lectura/atlas-portada.js
+          lectura/atlas-puentes.css
+          lectura/atlas-puentes.js
           lectura/atlas-recursos/capas.svg
           lectura/atlas-recursos/dm-sans-LICENSE.txt
           lectura/atlas-recursos/dm-sans-latin-wght-normal.woff2
@@ -168,11 +177,25 @@ jobs:
           resumen.md
           resumen.txt
           robots.txt
+          sistema.html
           sitemap.xml
+          tomos/01.html
+          tomos/02.html
+          tomos/03.html
+          tomos/04.html
+          tomos/05.html
+          tomos/06.html
+          tomos/07.html
+          tomos/08.html
+          tomos/09.html
+          tomos/10.html
+          tomos/11.html
+          tomos/12.html
+          tomos/13.html
           vivienda-isometrica.webp
           ATLAS
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 132
+          test "$(find _pages -type f | wc -l)" -eq 155
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _pages
