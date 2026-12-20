@@ -1,0 +1,42 @@
+
+/* Cuaderno editorial R03. Extiende la interfaz existente sin cambiar el lector. */
+.at-editorial{--plate-navy:#172940;--plate-muted:#47566b;--plate-paper:#f8f3e9;--plate-accent:#a04425;--plate-line:#c5b8a7}
+.at-site .at-editor-actions{display:flex;flex-wrap:wrap;gap:.58rem 1.1rem;align-items:center;margin:1.5rem 0 1.1rem}
+.at-editorial .at-ink-cta{background:var(--plate-navy);color:white;padding:.68rem 1rem;min-height:44px;display:inline-flex;align-items:center;gap:1.4rem;text-decoration:none;font-weight:700;border-radius:3px}
+.at-editorial .at-ink-cta:hover{background:#2e4560}
+.at-editorial .at-caption-link{display:inline-flex;align-items:center;min-height:44px;color:var(--plate-navy);font-size:.93rem;font-weight:670;text-decoration:underline;text-underline-offset:.21em}
+.at-editorial .at-sheet{padding:clamp(2.5rem,6vw,5rem) 0 1.7rem;margin:0;color:var(--plate-navy);scroll-margin-top:var(--at-header)}
+.at-editorial .at-sheet-heading{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(1rem,7vw,7rem);align-items:end;margin-bottom:1.6rem}
+.at-site .at-sheet-heading h2{font:520 clamp(2.8rem,6.3vw,6.25rem)/.96 var(--at-serif);letter-spacing:-.055em;margin:.48rem 0 0;color:var(--plate-navy);text-wrap:initial}
+.at-editorial .at-sheet-heading>p{font-size:clamp(1.02rem,1.5vw,1.24rem);color:var(--plate-muted);max-width:33ch;margin:0 0 .22rem}
+.at-editorial .at-sheet-body{background:var(--plate-paper);border:1px solid var(--plate-line);position:relative}
+.at-editorial .at-view-picks{display:flex;gap:0;padding:0;border-bottom:1px solid var(--plate-line)}
+.at-editorial .at-view-picks a{display:flex;align-items:center;gap:.46rem;min-height:46px;padding:.5rem clamp(.55rem,2.2vw,1.6rem);color:var(--plate-navy);border-right:1px solid var(--plate-line);font-weight:690;font-size:.93rem;text-decoration:none;line-height:1.2}
+.at-editorial .at-view-picks a small,.at-editorial .at-plate-id{font-variant-numeric:tabular-nums;color:#8a452a;font-weight:760;letter-spacing:.06em}
+.at-editorial .at-view-picks a[aria-current]{background:var(--plate-navy);color:#fff}
+.at-editorial .at-view-picks a[aria-current] small{color:#ffcd9d}
+.at-editorial .at-plate-views figure{display:grid;grid-template-columns:2.4fr minmax(15rem,1fr);margin:0;align-items:center}
+.at-editorial .at-plate-views figure+figure:not([hidden]){border-top:1px solid var(--plate-line)}
+.at-editorial .at-plate-frame{overflow:hidden;min-width:0;background:#eee5d5;border-right:1px solid var(--plate-line)}
+.at-editorial .at-plate-frame img{display:block;width:100%;height:auto}
+.at-editorial .at-plate-views figcaption{display:block;padding:clamp(1.1rem,2.65vw,2.7rem);color:var(--plate-navy);background:none;border:0}
+.at-editorial .at-plate-id{font-size:.78rem;text-transform:uppercase}
+.at-editorial .at-plate-views h3{font:520 clamp(1.55rem,3vw,2.6rem)/1.02 var(--at-serif);margin:.4rem 0 .8rem;letter-spacing:-.045em;color:var(--plate-navy)}
+.at-editorial .at-plate-views p{margin-bottom:.8rem;line-height:1.53}
+.at-editorial .at-plate-views .at-plate-limit{border-left:2px solid var(--plate-accent);padding-left:.8rem;font-size:.89rem;color:var(--plate-muted);margin-bottom:0}
+.at-editorial .at-sheet-foot{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;align-items:center;padding:.7rem 1.2rem;border-top:1px solid var(--plate-line);font-size:.87rem}
+.at-editorial .at-sheet-foot>span{margin-right:auto;color:var(--plate-muted)}
+.at-editorial .at-sheet-foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:.17em;color:var(--plate-navy)}
+@media(max-width:750px){
+ .at-site .at-sheet-heading{grid-template-columns:1fr;gap:.65rem}
+ .at-editorial .at-sheet-heading h2{font-size:clamp(2.65rem,9.8vw,4.2rem)}
+ .at-editorial .at-sheet-break{display:none}
+ .at-editorial .at-sheet-heading>p{max-width:45ch}
+ .at-editorial .at-plate-views figure{grid-template-columns:minmax(0,1fr)}
+ .at-editorial .at-plate-frame{border-right:0;border-bottom:1px solid var(--plate-line)}
+ .at-editorial .at-view-picks a{justify-content:center;flex:1 1 auto;padding:.55rem .38rem;font-size:clamp(.77rem,3.4vw,.87rem)}
+ .at-editorial .at-view-picks a:last-child{border-right:0}
+ .at-editorial .at-editor-actions{margin:1rem 0 .8rem}
+}
+
+@media(max-width:750px){.at-editorial .at-intro:before{inset-inline:calc(-1 * var(--at-gutter))}}

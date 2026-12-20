@@ -64,7 +64,6 @@
   function ensureVisible(target) {
     if(!target)return;
     const c=target.closest('[data-cce-card], [data-cce-family]');
-    if(c && (c.hidden || c.closest('[data-cce-family]')?.hidden))resetSpaces();
     if(target.closest('[data-g30]')?.hidden || target.closest('[data-g30-lane]')?.hidden){by('g30-select').value='';by('g30-select').dispatchEvent(new Event('change'));}
     if(target.closest('.cc-doc')?.hidden){by('cc-filter').value='';by('cc-filter').dispatchEvent(new Event('input'));}
     let node=target;
@@ -88,11 +87,13 @@
     if(!target.matches('a, button, input, select, summary, [tabindex]'))target.tabIndex=-1;
     target.focus({preventScroll:true});
   }
-  let previous, sequence=0, returnY=null;
+  let previous, sequence=0, returnY=null, returnSpaceFocus=null, recentSpaceField=null;
   if ('scrollRestoration' in history)history.scrollRestoration='manual';
   function rememberScroll(){
     const token=locationID();
-    if(previous===token)history.replaceState({...history.state,atY:window.scrollY,atHash:token},'');
+    const focus=document.activeElement;
+    const focusID=root.dataset.atVisible==='cc-espacios-vivienda'?(focus && /^cce-(q|g|k)$/.test(focus.id)?focus.id:recentSpaceField):null;
+    if(previous===token)history.replaceState({...history.state,atY:window.scrollY,atHash:token,atSpaceFocus:focusID},'');
   }
   function route(first=false){
     const id=locationID(), target=by(id);
@@ -105,8 +106,8 @@
     const page=pageFor(target);
     const which=page?.id || 'atlas-inicio', view=viewFor(which);
     const change=root.dataset.atVisible!==which;
-    const restore=returnY;
-    returnY=null;
+    const restore=returnY, focusRestore=returnSpaceFocus;
+    returnY=returnSpaceFocus=null;
     if(change){
       root.dataset.atVisible=which;
       cover.hidden=!!page;
@@ -124,10 +125,12 @@
       if(restore!==null)scrollTo(0,restore);
       else if(isTop)scrollTo(0,0);
       else if(target.getClientRects().length){
-        const y=target.getBoundingClientRect().top+scrollY-top.offsetHeight-20;
+        const marker=target.matches('[data-at-plate-panel]')?target.closest('.at-sheet-body'):target;
+        const y=marker.getBoundingClientRect().top+scrollY-top.offsetHeight-20;
         scrollTo(0,Math.max(0,y));
       }
-      if (id==='cc-buscar')input.focus({preventScroll:true});
+      if(focusRestore && restore!==null)pointAt(by(focusRestore));
+      else if (id==='cc-buscar')input.focus({preventScroll:true});
       else if(!first&&restore===null)pointAt(isTop?(view||cover):target);
     }
     position();
@@ -196,7 +199,7 @@
   },true);
   window.addEventListener('popstate',e=>{
     const state=e.state;
-    if(state && state.atHash===locationID() && Number.isFinite(state.atY))returnY=state.atY;
+    if(state && state.atHash===locationID() && Number.isFinite(state.atY)){returnY=state.atY;returnSpaceFocus=state.atSpaceFocus;}
   });
   window.addEventListener('hashchange',()=>{closeDialog(one('dialog[open]'));closeResults();route()});
   window.addEventListener('pagehide',rememberScroll);
@@ -279,6 +282,7 @@
   });
   const spaces=['cce-q','cce-g','cce-k'].map(by);
   const reset=by('at-space-reset');
+  for(const el of spaces)el.addEventListener('focus',()=>{recentSpaceField=el.id});
   function filterState(){reset.hidden=!spaces.some(el=>el.value)}
   function resetSpaces(){spaces.forEach(el=>el.value='');spaces[0].dispatchEvent(new Event('input'));filterState()}
   for (const el of spaces)for(const ev of ['input','change'])el.addEventListener(ev,filterState);

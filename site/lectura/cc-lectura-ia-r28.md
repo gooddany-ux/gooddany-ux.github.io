@@ -569,3 +569,7 @@ Qué evidencia pedir: Una tarea, un entregable revisable y condiciones claras de
 - **Localizador:** pp. 35–36. [Lectura pública](https://gooddany-ux.github.io/lectura/brief-publicidad.html)
 
 Este material no da acceso al programa ni publica código, expedientes, credenciales o PDFs completos.
+
+## Lámina didáctica P-01: patio a cielo abierto
+
+[Portada y lámina](/lectura/coleccion-r26.html#atlas-lamina-patio) con [planta](/lectura/coleccion-r26.html#atlas-patio-planta), [corte](/lectura/coleccion-r26.html#atlas-patio-corte) y [axonometría](/lectura/coleccion-r26.html#atlas-patio-axo). El mismo identificador P-01 vincula el objeto didáctico. La [ficha de patio](/lectura/coleccion-r26.html#cc-esp-patio) describe el espacio; el [cotejo de huecos y vanos](/lectura/coleccion-r26.html#cc-impacto-patio) registra evidencia y límites por separado. La lámina no es un resultado del motor ni una comprobación de proyecto.
