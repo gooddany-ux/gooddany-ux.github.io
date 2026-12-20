@@ -73,6 +73,7 @@
  for(const el of picks) el.addEventListener('click',()=>select(el.dataset.mapPick));
  for(const el of [spin,split]) el.addEventListener('input',draw);
  root.querySelector('[data-reset]').addEventListener('click',()=>{spin.value=0;split.value=63;select('flujo')});
+ for(const link of document.querySelectorAll('[data-space-map]')) link.addEventListener('click',()=>select(link.dataset.spaceMap));
  select('flujo');
  stage.hidden=false;
  root.querySelector('[data-map-controls]').hidden=false;

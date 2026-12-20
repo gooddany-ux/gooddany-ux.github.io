@@ -7,13 +7,16 @@
   const picks = all(casa, 'button[data-space]');
   const floors = all(casa, 'button[data-floor]');
   let active = 'escalera';
+  let viewingFloor = 'todos';
   const atLevel = (el, floor) => floor === 'todos' || el.dataset.level.split('–').includes(floor);
   const selectRoom = (id) => {
     active = id;
     for (const el of picks) el.setAttribute('aria-pressed', String(el.dataset.space === id));
     for (const el of rooms) el.hidden = el.dataset.panel !== id;
+    casa.dispatchEvent(new CustomEvent('atlas:space',{detail:{active,floor:viewingFloor}}));
   };
   const selectFloor = (floor) => {
+    viewingFloor=floor;
     for (const el of floors) el.setAttribute('aria-pressed', String(el.dataset.floor === floor));
     for (const el of picks) el.hidden = !atLevel(el, floor);
     const found = rooms.find(el => el.dataset.panel === active && atLevel(el, floor)) || rooms.find(el => atLevel(el, floor));
