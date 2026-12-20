@@ -577,3 +577,7 @@ Este material no da acceso al programa ni publica código, expedientes, credenci
 ### Lámina de macroetapas y capas
 
 La [lámina 3 × 3](/lectura/coleccion-r26.html#mac-seccion) organiza en columnas Diseñar, Coordinar y Construir. En filas, Datos/BIM, Agentes/aprendizaje y Gobierno/evidencia. Los nueve cruces enlazan a sus explicaciones; no constituyen nueve etapas ni nueve constataciones de instalación. La secuencia editorial es: mapa → etapa (entrada, salida y áreas) → responsabilidad transversal → comprobación y fuentes. Los estados del Plan Único quedan en su tablero separado.
+
+### Primera lectura para ingeniería de software
+
+[Recorrido inicial](/lectura/coleccion-r26.html#primera-lectura-ingenieria). Empieza por un [caso didáctico](/lectura/coleccion-r26.html#eg-caso), sigue los [traspasos entre macroetapas](/lectura/coleccion-r26.html#eg-proceso), consulta las [responsabilidades funcionales](/lectura/coleccion-r26.html#eg-responsables) y coteja la [evidencia y sus límites](/lectura/coleccion-r26.html#eg-prueba). Es una introducción pública, no describe las llamadas, reglas privadas o instrucciones de arranque del producto.
