@@ -1,8 +1,44 @@
-# CC Arquitectura | Atlas público
+# CC Arquitectura · Atlas visual
 
-> Un prototipo de asistente arquitectónico que conecta el encargo, el diseño, la coordinación técnica y la entrega de obra.
+> Edición documental del 20 de diciembre de 2026. El estado de una capacidad depende de la prueba y del recorrido que la utilizó. El séptimo hito del Plan Único sigue por comprobar.
 
-- [Atlas público](https://gooddany-ux.github.io/)
-- [Resumen público en Markdown para IA](https://gooddany-ux.github.io/cc-arquitectura-publico.md)
+## Referencias públicas
 
-Hay comprobaciones parciales documentadas. Este Atlas no demuestra todavía que CC genere, corrija y entregue por sí solo una vivienda completa de principio a fin. Tampoco acredita un cálculo estructural, un permiso, una compatibilidad universal ni la sustitución del responsable profesional.
+- [Atlas interactivo](https://gooddany-ux.github.io/)
+- [Guía para una IA y auditoría humana](https://gooddany-ux.github.io/cc-arquitectura-publico.md)
+- [Texto continuo de la guía y las 75 lecturas](https://gooddany-ux.github.io/resumen.md)
+- [Índice, lecturas, evidencia y próximas comprobaciones en JSON](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json)
+- [Índice HTML de las 75 lecturas](https://gooddany-ux.github.io/resumen.html)
+- [Tres documentos maestros y Atlas funcional](https://gooddany-ux.github.io/#documentos-maestros)
+- [Los siete hitos y la evidencia del 8 × 18](https://gooddany-ux.github.io/#plan-unico-diseno)
+- [43 funciones](https://gooddany-ux.github.io/lectura/atlas-visual.html#funciones)
+- [16 hallazgos y 40 conexiones](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#hallazgos)
+- [16 familias de planos](https://gooddany-ux.github.io/planos.html)
+- [Mapa de 13 componentes, 18 relaciones y 3 escenarios de cambio](https://gooddany-ux.github.io/ingenieria.html#mapa)
+
+## Consulta temática
+
+- [Proyecto y encargo](https://gooddany-ux.github.io/#explorar-temas) · Del terreno a la entrega · L02, L08, L09, L18, L19, L20, L54, L57
+- [Vivienda y usos](https://gooddany-ux.github.io/#explorar-temas) · Espacios, escala y vida diaria · L32, L33, L34, L55, L60, L61, L68, L70, L72
+- [Fachada y visualización](https://gooddany-ux.github.io/#explorar-temas) · Materiales, luz e imagen · L10, L40, L44, L48, L49, L56, L66
+- [Ingeniería y planos](https://gooddany-ux.github.io/#explorar-temas) · Modelo, cálculos y dibujo · L11, L15, L23, L35, L39, L46, L50, L62, L63, L69, L71
+- [Compras y obra](https://gooddany-ux.github.io/#explorar-temas) · Del presupuesto al mantenimiento · L21, L22, L41, L42, L65
+- [Sistema y responsables](https://gooddany-ux.github.io/#explorar-temas) · Motores, decisiones y coordinación · L01, L04, L12, L14, L16, L30, L37, L43, L47, L52, L64
+- [Fuentes y conocimiento](https://gooddany-ux.github.io/#explorar-temas) · Qué sostiene cada criterio · L13, L17, L25, L26, L27, L28, L29, L31, L38, L45, L58, L59, L67, L74
+- [Pruebas e historia](https://gooddany-ux.github.io/#explorar-temas) · Hallazgos, deuda y versiones · L03, L05, L06, L07, L24, L36, L51, L53, L73, L75
+
+## Mapa de tomos
+
+- [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/#cc-tomo-1) · Lecturas de este tema · L01, L14, L16, L18, L52
+- [T02 · Ingeniería de software e integraciones](https://gooddany-ux.github.io/#cc-tomo-2) · Lecturas de este tema · L23, L37, L43, L47, L64
+- [T03 · Diseño, evaluación y aprendizaje](https://gooddany-ux.github.io/#cc-tomo-3) · Lecturas de este tema · L02, L04, L10, L19, L30, L33, L55, L60, L61, L66, L70
+- [T04 · Uso, interfaz y lectura de planos](https://gooddany-ux.github.io/#cc-tomo-4) · Lecturas de este tema · L09, L15, L34, L48, L49, L50, L54, L59, L62, L63
+- [T05 · Referencia técnica, módulos y pruebas](https://gooddany-ux.github.io/#cc-tomo-5) · Lecturas de este tema · L05, L06, L17, L35, L36, L46, L51, L67, L69, L73
+- [T06 · Evidencia, tesis y validación profesional](https://gooddany-ux.github.io/#cc-tomo-6) · Lecturas de este tema · L03, L08, L13, L24, L38, L53, L58, L75
+- [T07 · Bibliotecas, datos y conocimiento](https://gooddany-ux.github.io/#cc-tomo-7) · Lecturas de este tema · L07, L22, L25, L26, L27, L28, L29, L31, L40, L41, L42, L45, L65, L74
+- [T08 · Catálogo de variables y medidores](https://gooddany-ux.github.io/#cc-tomo-8) · Lecturas de este tema · L11, L32, L39, L44, L56, L68, L71
+- [T09 · Mercado y competencia](https://gooddany-ux.github.io/#cc-tomo-9) · Lecturas afines para comparar tareas · L08, L09, L12, L54, L57
+- [T10 · Modelo comercial, SaaS e inversión](https://gooddany-ux.github.io/#cc-tomo-10) · Lecturas de este tema · L12
+- [T11 · Marco normativo y expediente jurídico](https://gooddany-ux.github.io/#cc-tomo-11) · Lecturas de este tema · L20
+- [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/#cc-tomo-12) · Lecturas de este tema · L21, L72
+- [T13 · Publicidad y ventas](https://gooddany-ux.github.io/#cc-tomo-13) · Lecturas de este tema · L57

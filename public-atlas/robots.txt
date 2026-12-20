@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gooddany-ux.github.io/sitemap.xml

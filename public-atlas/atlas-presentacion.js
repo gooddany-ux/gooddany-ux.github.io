@@ -24,7 +24,7 @@
   deck.scrollTop=0;
   if(focus){const headline=section.querySelector('h2');if(headline){headline.setAttribute('tabindex','-1');headline.focus({preventScroll:true});}}
  };
- started.forEach(b=>{b.hidden=false;b.addEventListener('click',()=>{if(dlg.open)return;opener=b;dlg.showModal();display(0,true);});});
+ started.forEach(b=>{b.hidden=false;b.addEventListener('click',()=>{if(dlg.open)return;opener=b;dlg.showModal();document.body.classList.add("at-locked");display(0,true);});});
  close.addEventListener('click',()=>dlg.close());back.addEventListener('click',()=>display(index-1,true));
  next.addEventListener('click',()=>index===sheets.length-1?dlg.close():display(index+1,true));
  tabs.forEach((b,i)=>b.addEventListener('click',()=>display(i,true)));
@@ -34,17 +34,13 @@
   const i=sheets.findIndex(([id])=>targets[id]===dest);
   if(i>=0){e.preventDefault();display(i,true);return;}
   const target=document.getElementById(dest);
-  if(target&&!dlg.contains(target)){
+  if(!target||!dlg.contains(target)){
    e.preventDefault();
    dlg.addEventListener('close',()=>{
-     location.hash=dest;
-     const title=target.querySelector('h2')||target;
-     title.setAttribute('tabindex','-1');
-     title.focus({preventScroll:true});
-     target.scrollIntoView({block:'start'});
+     if(location.hash!=='#'+dest)location.hash=dest; else window.dispatchEvent(new Event('hashchange')); return;
    },{once:true});
    dlg.close();
   }
  });
- dlg.addEventListener('close',()=>{restore();opener?.focus({preventScroll:true});opener=null;});
+ dlg.addEventListener('close',()=>{restore();document.body.classList.remove("at-locked");opener?.focus({preventScroll:true});opener=null;});
 })();

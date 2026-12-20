@@ -32,12 +32,147 @@ jobs:
         run: |
           set -eu
           mkdir -p _pages/lectura
-          for f in index.html atlas-publico.css atlas-vivienda.js atlas-mapa.js atlas-casa-3d.js atlas-presentacion.js atlas-catalogo.js vivienda-isometrica.webp patio-planta-r03.svg patio-corte-r03.svg patio-axo-r03.svg cc-arquitectura-publico.md llms.txt; do
-            test -f "public-atlas/$f" && test ! -L "public-atlas/$f"
+          while IFS= read -r f; do
+            test -f "public-atlas/$f"
+            test ! -L "public-atlas/$f"
+            test "$(realpath "public-atlas/$f")" = "$(pwd)/public-atlas/$f"
+            mkdir -p "_pages/$(dirname "$f")"
             cp "public-atlas/$f" "_pages/$f"
-          done
+          done <<'ATLAS'
+          areas/agentes-aprendizaje.html
+          areas/costos-programa.html
+          areas/datos-bim.html
+          areas/diseno-percepcion.html
+          areas/encargo-sitio.html
+          areas/estructuras.html
+          areas/gobierno-comercial.html
+          areas/instalaciones.html
+          areas/interiores-muebles.html
+          areas/materialidad-fisica.html
+          areas/obra-operacion.html
+          areas/planos.html
+          areas/visualizacion.html
+          atlas-casa-3d.js
+          atlas-catalogo.js
+          atlas-mapa.js
+          atlas-presentacion.js
+          atlas-publico.css
+          atlas-vivienda.js
+          cc-arquitectura-publico.md
+          coleccion-r26.json
+          index.html
+          ingenieria.html
+          lectura/acomodo-ciclo.html
+          lectura/actualidad-r277.html
+          lectura/agentes-guia.html
+          lectura/alcances.html
+          lectura/apoyo-vertical.html
+          lectura/aprendizaje.html
+          lectura/atlas-ingenieria.css
+          lectura/atlas-integral.js
+          lectura/atlas-macroetapas.css
+          lectura/atlas-macroetapas.js
+          lectura/atlas-operativo.css
+          lectura/atlas-operativo.js
+          lectura/atlas-portada.css
+          lectura/atlas-portada.js
+          lectura/atlas-recursos/capas.svg
+          lectura/atlas-recursos/dm-sans-LICENSE.txt
+          lectura/atlas-recursos/dm-sans-latin-wght-normal.woff2
+          lectura/atlas-recursos/lucide-LICENSE.txt
+          lectura/atlas-recursos/source-serif-4-LICENSE.txt
+          lectura/atlas-recursos/source-serif-4-latin-wght-italic.woff2
+          lectura/atlas-recursos/source-serif-4-latin-wght-normal.woff2
+          lectura/atlas-visual.html
+          lectura/autonomia-saas.html
+          lectura/biblioteca-unica.html
+          lectura/bim-detallado.html
+          lectura/brief-publicidad.html
+          lectura/capacidades-detalladas.html
+          lectura/catalogo-documental.html
+          lectura/cc-auditoria-r28.json
+          lectura/cc-lectura-ia-r28.md
+          lectura/cc-portada-isometrica-r28.svg
+          lectura/censo-modulos.html
+          lectura/ciclo-demo.html
+          lectura/composicion-biblioteca.html
+          lectura/conexiones-auditadas.html
+          lectura/constructibilidad-interna.html
+          lectura/cotas-ejes-automaticos.html
+          lectura/dibujo-plantas-alzados.html
+          lectura/entorno-local.html
+          lectura/entorno-sol-interiorismo.html
+          lectura/equipos-domos.html
+          lectura/estado-instalacion.html
+          lectura/estilos-materiales.html
+          lectura/evidencia-capacidades.html
+          lectura/fabricacion-talleres.html
+          lectura/fisica-alcance.html
+          lectura/formacion-arquitecto.html
+          lectura/fuentes-ampliacion.html
+          lectura/fuentes-atlas.html
+          lectura/fuentes-conocimiento.html
+          lectura/fuentes-ingenierias.html
+          lectura/fuentes-materiales-local.html
+          lectura/fuentes-percepcion.html
+          lectura/fuentes-relaciones.html
+          lectura/gemini-comunicador-postpro.html
+          lectura/guia-tematica.html
+          lectura/historia-evidencia-uso.html
+          lectura/ingenieria.css
+          lectura/ingenieria.js
+          lectura/ingenierias-planos.html
+          lectura/interoperabilidad-detalle.html
+          lectura/jarvis-comprension.html
+          lectura/jefes-y-disciplinas.html
+          lectura/laberinto-recorridos.html
+          lectura/lector.css
+          lectura/lector.js
+          lectura/luz-proyecto-y-render.html
+          lectura/luz-rayos-energia.html
+          lectura/mapa-conocimiento.html
+          lectura/mapa.html
+          lectura/materiales-catalogados.html
+          lectura/mejoras.html
+          lectura/motor-3d-render.html
+          lectura/muebles-relaciones.html
+          lectura/nucleo-lenguajes.html
+          lectura/obra-roles-cliente.html
+          lectura/opencv-alcance.html
+          lectura/opensees-orquestacion.html
+          lectura/organizacion-areas.html
+          lectura/paisaje-fachadas-contexto.html
+          lectura/pdf-conocimiento.html
+          lectura/personas-posturas.html
+          lectura/peso-real.html
+          lectura/pilotos-y-ayuda.html
+          lectura/plumas-trazos.html
+          lectura/precios-bibliotecas-leyes.html
+          lectura/programa-y-dimensiones.html
+          lectura/proposito-generos.html
+          lectura/recorrido.html
+          lectura/registro-central.html
+          lectura/remodelacion-intervencion.html
+          lectura/seguridad-capacidades.html
+          lectura/sentidos-catalogo.html
+          lectura/sku-trazabilidad.html
+          lectura/superficies-coeficientes.html
+          lectura/tiempos.html
+          lectura/tiendas-marcas.html
+          llms.txt
+          patio-axo-r03.svg
+          patio-corte-r03.svg
+          patio-planta-r03.svg
+          planos.html
+          resumen.html
+          resumen.md
+          resumen.txt
+          robots.txt
+          sitemap.xml
+          vivienda-isometrica.webp
+          ATLAS
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 14
+          test "$(find _pages -type f | wc -l)" -eq 132
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _pages
