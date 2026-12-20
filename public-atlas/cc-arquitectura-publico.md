@@ -39,6 +39,9 @@ Ejemplo ficticio de una vivienda de 8 × 18 m. Si se mueve la escalera, el visit
 ## Explorador visual
 La vivienda ilustrativa se puede consultar por planta baja, planta alta y azotea, con una ilustración por niveles y una maqueta 3D esquemática que se puede girar y separar. Cada espacio enlaza con una etapa de referencia del proyecto. Incluye acceso, sala, comedor, cocina, escalera, patio central y recámara. Una segunda lámina muestra el patio en planta, corte y axonometría. Son ilustraciones conceptuales, no resultados de una corrida. El mapa isométrico de conexiones distingue las tres macroetapas y permite consultar flujo principal, Datos y BIM, Asistencia y Gobierno como vistas del mismo proceso.
 
+## Catálogo de vivienda y fachadas
+Además de la maqueta con mobiliario ilustrativo, el Atlas reúne 30 espacios o zonas y cuatro elementos: jardinera, rampa exterior, ducto y tinaco. Se agrupan en descanso y privacidad; convivencia; apoyo habitable; servicio doméstico; distribución interior; resguardo vehicular; exterior social; jardín y vegetación; accesos exteriores; e instalaciones y conducción. Las fachadas comparan tres familias editoriales (Minimalista, Contemporánea y Moderna) y su relación con privacidad, patio, balcón y terraza. La agrupación sirve para explicar el diseño, no para declarar que una función está instalada.
+
 ## Alcance real
 Hay comprobaciones parciales documentadas. Este Atlas no demuestra todavía que CC genere, corrija y entregue por sí solo una vivienda completa de principio a fin. Tampoco acredita un cálculo estructural, un permiso, una compatibilidad universal ni la sustitución del responsable profesional.
 

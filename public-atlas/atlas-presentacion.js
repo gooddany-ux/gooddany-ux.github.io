@@ -32,7 +32,19 @@
   const link=e.target.closest('a[href^="#"]');if(!link)return;
   const dest=link.getAttribute('href').slice(1);
   const i=sheets.findIndex(([id])=>targets[id]===dest);
-  if(i>=0){e.preventDefault();display(i,true);}
+  if(i>=0){e.preventDefault();display(i,true);return;}
+  const target=document.getElementById(dest);
+  if(target&&!dlg.contains(target)){
+   e.preventDefault();
+   dlg.addEventListener('close',()=>{
+     location.hash=dest;
+     const title=target.querySelector('h2')||target;
+     title.setAttribute('tabindex','-1');
+     title.focus({preventScroll:true});
+     target.scrollIntoView({block:'start'});
+   },{once:true});
+   dlg.close();
+  }
  });
  dlg.addEventListener('close',()=>{restore();opener?.focus({preventScroll:true});opener=null;});
 })();

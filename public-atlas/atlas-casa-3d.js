@@ -18,7 +18,15 @@
    ['azotea','AZ',44,14,51,45,'#859d68']
  ];
  const names={acceso:'Acceso',sala:'Sala',comedor:'Comedor',cocina:'Cocina',patio:'Patio',escalera:'Escalera',recamara:'Recámara',azotea:'Azotea'};
- const levels=['PB','PA','AZ'];
+ const furniture={
+  sala:[[-27,-10,26,23,8.3,'#b0a78e'],[-40,-23,38,12,15,'#dfd4b7'],[-40,-23,5,25,16,'#dad0b3'],[-40,-23,38,4,20,'#eae0c7'],[-24,-6,17,12,12,'#a87954']],
+  comedor:[[34,-18,22,16,15,'#d6b37f'],[29,-16,5,9,11,'#565f51'],[57,-15,5,9,11,'#565f51'],[38,-24,7,5,11,'#565f51'],[46,0,7,5,11,'#565f51']],
+  cocina:[[80,24,10,37,16,'#c8a783'],[55,52,35,9,16,'#c8a783'],[65,36,13,8,15,'#f7ead4'],[81,34,7,10,16.3,'#6c8585'],[87,55,4,6,19,'#778983']],
+  recamara:[[-25,-20,28,25,14,'#d2b99a'],[-26,-20,30,4,19,'#a6795b'],[-22,-15,10,7,16,'#f9ebd2'],[-9,-15,10,7,16,'#f9ebd2'],[-34,-18,7,10,14,'#b4855f'],[5,-18,7,10,14,'#b4855f'],[-20,-4,20,8,14.5,'#a2aba4']],
+  patio:[[4,54,10,9,12,'#a67a5e'],[5,55,8,7,16,'#62764f'],[22,53,8,10,12,'#a67a5e'],[23,55,6,6,17,'#7b8b58']],
+  azotea:[[48,17,8,12,13,'#a16648'],[49,19,6,8,18,'#6e8557'],[78,18,10,10,13,'#a16648'],[80,19,6,8,18,'#8d9a61'],[59,35,20,8,12,'#b2855e']]
+ };
+  const levels=['PB','PA','AZ'];
  let active='escalera', floor='todos';
  const main=document.querySelector('#casa-visual');
  function item(tag,ats,label) {
@@ -65,7 +73,8 @@
     if(l!==lv)continue;
     if(id==='escalera'){for(let k=0;k<6;k++)block(x,y+k*7,w,7,6+k*2,id===active?'#fbc985':color,'#514335','1',id)}
     else block(x,y,w,d,id==='patio'?5:8,id===active?'#f9c57d':color,'#394d4d',floor==='todos'&&lv==='AZ'&&id!==active?'.8':'1',id);
-    const p=point(x+w/2,y+d/2,z+(id==='escalera'?18:13));
+    for(const [fx,fy,fw,fd,fh,fc] of furniture[id]||[])block(fx,fy,fw,fd,fh,fc,'#61533e','1',id);
+    const p=point(x+w/2,y+d/2,z+(id==='escalera'?20:furniture[id]?21:13));
     const text=item('text',{x:p[0],y:p[1],fill:'#132f34',stroke:'#f2e4cf','stroke-width':2.8,'paint-order':'stroke','font-size':id===active?15:12,'font-weight':750,'font-family':'system-ui,sans-serif','text-anchor':'middle'},names[id]);
     text.dataset.meshSpace=id;
    }
