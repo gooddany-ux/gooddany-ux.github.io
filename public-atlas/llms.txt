@@ -1,0 +1,8 @@
+# CC Arquitectura | Atlas público
+
+> Un prototipo de asistente arquitectónico que conecta el encargo, el diseño, la coordinación técnica y la entrega de obra.
+
+- [Atlas público](https://gooddany-ux.github.io/)
+- [Resumen público en Markdown para IA](https://gooddany-ux.github.io/cc-arquitectura-publico.md)
+
+Hay comprobaciones parciales documentadas. Este Atlas no demuestra todavía que CC genere, corrija y entregue por sí solo una vivienda completa de principio a fin. Tampoco acredita un cálculo estructural, un permiso, una compatibilidad universal ni la sustitución del responsable profesional.

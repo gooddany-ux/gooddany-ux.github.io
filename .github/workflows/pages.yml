@@ -2,7 +2,7 @@ name: Publicar documentación de CC
 on:
   push:
     branches: [main]
-    paths: ['site/**', '.github/workflows/pages.yml']
+    paths: ['public-atlas/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,10 +26,20 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
         run: |
           test -z "$BASE_PATH" || { echo 'Este sitio conserva rutas desde raíz: usar sitio de usuario/dominio propio o adaptar antes.'; exit 1; }
-          test -f site/index.html
-          test ! -d site/server
+          test -f public-atlas/index.html
+          test ! -d public-atlas/server
+      - name: Preparar solo los archivos aprobados del Atlas público
+        run: |
+          set -eu
+          mkdir -p _pages/lectura
+          for f in index.html atlas-publico.css cc-arquitectura-publico.md llms.txt; do
+            test -f "public-atlas/$f" && test ! -L "public-atlas/$f"
+            cp "public-atlas/$f" "_pages/$f"
+          done
+          cp _pages/index.html _pages/lectura/coleccion-r26.html
+          test "$(find _pages -type f | wc -l)" -eq 5
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: _pages
       - uses: actions/deploy-pages@v4
         id: deployment
