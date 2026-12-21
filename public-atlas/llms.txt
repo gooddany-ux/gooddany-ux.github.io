@@ -1,5 +1,7 @@
 # CC Arquitectura · Atlas visual
 
+[Índice maestro · IM-01](https://gooddany-ux.github.io/indice.html) · Las tres megaetapas son las tres etapas fundamentales de la metodología. Los 52 capítulos recorren 21 etapas de trabajo. Las 12 consultas transversales sirven en distintos momentos. La presencia de un tema en el índice no acredita su ejecución.
+
 > Edición documental del 20 de diciembre de 2026. El estado de una capacidad depende de la prueba y del recorrido que la utilizó. El séptimo hito del Plan Único sigue por comprobar.
 
 ## Recorrido de CC Arquitectura
@@ -60,3 +62,5 @@ El índice estructurado contiene el objeto atlas_integral. Conserva el alcance d
 - [T11 · Marco normativo y expediente jurídico](https://gooddany-ux.github.io/#cc-tomo-11) · Lecturas de este tema · L20
 - [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/#cc-tomo-12) · Lecturas de este tema · L21, L72
 - [T13 · Publicidad y ventas](https://gooddany-ux.github.io/#cc-tomo-13) · Lecturas de este tema · L57
+
+Cada capítulo propone una pregunta y una comprobación. Los tomos orientan la lectura. Las fichas de evidencia acreditan sólo el caso y alcance que describen. Sin evidencia directa del uso que buscas, el resultado queda por comprobar. Consulta el objeto indice_maestro del JSON para cruzar las etapas, capítulos, fichas y tomos. Los apartados A–L son transversales.

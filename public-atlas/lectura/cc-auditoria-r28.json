@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "edicion": "CC-WEB-20261220-SISTEMA-EMPRESA-R28",
+  "edicion": "CC-WEB-20261220-IM01",
   "fecha_editorial": "2026-12-20",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -29,7 +29,8 @@
     "ciclo": "/ciclo.html",
     "diseno": "/diseno.html",
     "construccion": "/construccion.html",
-    "desarrollo": "/desarrollo.html"
+    "desarrollo": "/desarrollo.html",
+    "indice_maestro": "/indice.html"
   },
   "grupos": [
     {
@@ -31411,7 +31412,8 @@
             "nombre": "Director, Juez y especialistas"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=1#consulta"
       },
       {
         "id": "etapa-02",
@@ -31437,7 +31439,8 @@
         ],
         "evidencia_relacionada": [
           "F03",
-          "F16"
+          "F16",
+          "F17"
         ],
         "lecturas": [
           "L19",
@@ -31453,7 +31456,8 @@
             "nombre": "Topografía y terreno"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=2#consulta"
       },
       {
         "id": "etapa-03",
@@ -31496,7 +31500,8 @@
             "nombre": "Topografía y terreno"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=3#consulta"
       },
       {
         "id": "etapa-04",
@@ -31545,7 +31550,8 @@
             "nombre": "Piezas, maniobras y holguras"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=4#consulta"
       },
       {
         "id": "etapa-05",
@@ -31575,7 +31581,12 @@
           "F07",
           "F08",
           "F10",
-          "F11"
+          "F11",
+          "F13",
+          "F14",
+          "F15",
+          "F17",
+          "F18"
         ],
         "lecturas": [
           "L02",
@@ -31597,7 +31608,8 @@
             "nombre": "Ensayo, corrección y adopción"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=5#consulta"
       },
       {
         "id": "etapa-06",
@@ -31628,7 +31640,11 @@
           "F10",
           "F21",
           "F22",
-          "F26"
+          "F26",
+          "F20",
+          "F23",
+          "F25",
+          "F30"
         ],
         "lecturas": [
           "L08",
@@ -31650,7 +31666,8 @@
             "nombre": "De la planta a la fachada"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=6#consulta"
       },
       {
         "id": "etapa-07",
@@ -31678,7 +31695,8 @@
           "F24",
           "F28",
           "F29",
-          "F31"
+          "F31",
+          "F32"
         ],
         "lecturas": [
           "L15",
@@ -31694,7 +31712,8 @@
             "nombre": "Estructura y nueve instalaciones"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=7#consulta"
       },
       {
         "id": "etapa-08",
@@ -31723,7 +31742,9 @@
         "evidencia_relacionada": [
           "F22",
           "F24",
-          "F28"
+          "F28",
+          "F23",
+          "F30"
         ],
         "lecturas": [
           "L35",
@@ -31744,7 +31765,8 @@
             "nombre": "Estructura y nueve instalaciones"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16",
+        "indice_maestro": "/indice.html?etapa=8#consulta"
       },
       {
         "id": "etapa-09",
@@ -31774,7 +31796,8 @@
           "F03",
           "F34",
           "F35",
-          "F36"
+          "F36",
+          "F20"
         ],
         "lecturas": [
           "L50",
@@ -31790,7 +31813,8 @@
             "nombre": "Cómo se dibuja una misma pieza"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=9#consulta"
       },
       {
         "id": "etapa-10",
@@ -31838,7 +31862,8 @@
             "nombre": "Las once dimensiones de CC"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=10#consulta"
       },
       {
         "id": "etapa-11",
@@ -31887,7 +31912,8 @@
             "nombre": "De la planta a la fachada"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=11#consulta"
       },
       {
         "id": "etapa-12",
@@ -31935,7 +31961,8 @@
             "nombre": "Firme, piso y acabado"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=12#consulta"
       },
       {
         "id": "etapa-13",
@@ -31976,7 +32003,8 @@
             "nombre": "De los conceptos a las compras"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=13#consulta"
       },
       {
         "id": "etapa-14",
@@ -32017,7 +32045,8 @@
             "nombre": "Presupuesto y programa de obra"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=14#consulta"
       },
       {
         "id": "etapa-15",
@@ -32061,7 +32090,8 @@
             "nombre": "Tres destinos de una entrega"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=15#consulta"
       },
       {
         "id": "etapa-16",
@@ -32111,7 +32141,8 @@
             "nombre": "De la prueba al uso real"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17",
+        "indice_maestro": "/indice.html?etapa=16#consulta"
       },
       {
         "id": "etapa-17",
@@ -32156,7 +32187,8 @@
             "nombre": "Trece fases de ejecución"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18",
+        "indice_maestro": "/indice.html?etapa=17#consulta"
       },
       {
         "id": "etapa-18",
@@ -32202,7 +32234,8 @@
             "nombre": "Director, Juez y especialistas"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18",
+        "indice_maestro": "/indice.html?etapa=18#consulta"
       },
       {
         "id": "etapa-19",
@@ -32243,7 +32276,8 @@
             "nombre": "Del registro de campo a las llaves"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18",
+        "indice_maestro": "/indice.html?etapa=19#consulta"
       },
       {
         "id": "etapa-20",
@@ -32284,7 +32318,8 @@
             "nombre": "Del registro de campo a las llaves"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18",
+        "indice_maestro": "/indice.html?etapa=20#consulta"
       },
       {
         "id": "etapa-21",
@@ -32329,7 +32364,8 @@
             "nombre": "Qué conserva el sistema"
           }
         ],
-        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18"
+        "referencia": "R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18",
+        "indice_maestro": "/indice.html?etapa=21#consulta"
       }
     ],
     "secuencia": [
@@ -37692,5 +37728,2840 @@
       "privacidad": "F18 · H03 · C38",
       "prueba_pendiente": "Comparar dos accesos en la misma vivienda. Reabrir la anotación de cada alternativa y comprobar qué se ve en la planta guardada. Una decisión de selección requeriría una regla adicional y su prueba."
     }
+  },
+  "indice_maestro": {
+    "edicion": "IM-01",
+    "url": "https://gooddany-ux.github.io/indice.html",
+    "grupos": [
+      "Encargo y diseño",
+      "Coordinación y entrega",
+      "Obra y aprendizaje",
+      "Consultas transversales"
+    ],
+    "descriptores": [
+      "Diseño arquitectónico y anteproyecto",
+      "Ingeniería y proyecto ejecutivo",
+      "Construcción, supervisión de obra, entrega y garantías",
+      "Referencias compartidas por las tres megaetapas"
+    ],
+    "capitulos": [
+      {
+        "id": "1.1",
+        "titulo": "Inicio del sistema y recepción del encargo",
+        "etapas": [
+          1
+        ],
+        "tomos": [
+          1,
+          4
+        ],
+        "ancla": "#cap-1-1",
+        "pregunta": "¿Cómo se distingue un proyecto nuevo de la continuación de uno abierto?",
+        "comprobar": "Conserva el encargo, sus adjuntos y la última decisión confirmada. Al volver a abrirlo, comprueba que una repetición no haya creado una segunda vivienda.",
+        "lectura": "/funcionamiento.html#expediente",
+        "fichas": [
+          "F01",
+          "F02",
+          "F06"
+        ],
+        "url": "/indice.html#cap-1-1",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-01"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F01",
+          "/auditoria.html#estado-F02",
+          "/auditoria.html#estado-F06"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/04.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.2",
+        "titulo": "Interpretación de las necesidades del cliente",
+        "etapas": [
+          1,
+          4
+        ],
+        "tomos": [
+          3,
+          4
+        ],
+        "ancla": "#cap-1-2",
+        "pregunta": "¿Qué pidió el cliente y qué interpretó el programa?",
+        "comprobar": "Separa cantidades, condiciones obligatorias y preferencias. Si de tres recámaras una va abajo, la ficha y los planos deben seguir sumando tres.",
+        "lectura": "/funcionamiento.html#programa",
+        "fichas": [
+          "F01",
+          "F04"
+        ],
+        "url": "/indice.html#cap-1-2",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-04"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F01",
+          "/auditoria.html#estado-F04"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/04.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.3",
+        "titulo": "Clasificación de los géneros arquitectónicos",
+        "etapas": [
+          1,
+          4
+        ],
+        "tomos": [
+          3,
+          7
+        ],
+        "ancla": "#cap-1-3",
+        "pregunta": "¿Qué cambia al pasar de una vivienda a un local o un edificio mixto?",
+        "comprobar": "Identifica ocupantes, actividades, horarios y accesos compartidos. Revisa qué requisitos necesitan una regla propia antes de reutilizar una distribución residencial.",
+        "lectura": "/lectura/proposito-generos.html",
+        "fichas": [],
+        "url": "/indice.html#cap-1-3",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-04"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/07.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "1.4",
+        "titulo": "Localización geográfica y estudio del terreno",
+        "etapas": [
+          2
+        ],
+        "tomos": [
+          3,
+          7,
+          8
+        ],
+        "ancla": "#cap-1-4",
+        "pregunta": "¿Dónde se puede apoyar la primera propuesta?",
+        "comprobar": "Relaciona ubicación, norte, linderos, accesos, cotas y pendientes con su fuente. Distingue el relieve aproximado de la topografía medida y comprueba su lectura en un corte.",
+        "lectura": "/diseno.html#terreno",
+        "fichas": [
+          "F03",
+          "F16"
+        ],
+        "url": "/indice.html#cap-1-4",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-02"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F03",
+          "/auditoria.html#estado-F16"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/07.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.5",
+        "titulo": "Normativa y factibilidad",
+        "etapas": [
+          3
+        ],
+        "tomos": [
+          7,
+          12
+        ],
+        "ancla": "#cap-1-5",
+        "pregunta": "¿Qué parte del predio se puede ocupar y con qué condiciones?",
+        "comprobar": "Identifica jurisdicción, uso, retiros, restricciones, riesgos y sustento de cada dato. Señala qué falta verificar en el lote antes de dibujar dentro del área disponible.",
+        "lectura": "/funcionamiento.html#reglas",
+        "fichas": [
+          "F33"
+        ],
+        "url": "/indice.html#cap-1-5",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-03"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F33"
+        ],
+        "tomos_relacionados": [
+          "/tomos/07.html",
+          "/tomos/12.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.6",
+        "titulo": "Desarrollo del programa arquitectónico",
+        "etapas": [
+          4
+        ],
+        "tomos": [
+          3,
+          8
+        ],
+        "ancla": "#cap-1-6",
+        "pregunta": "¿Cómo se transforma una necesidad en un espacio medible?",
+        "comprobar": "Relaciona cada actividad con capacidad, equipo, nivel y superficie útil. Una cochera parcialmente descubierta puede cumplir una sola función aunque se midan por separado sus superficies.",
+        "lectura": "/diseno.html#areas",
+        "fichas": [
+          "F04",
+          "F12",
+          "F19"
+        ],
+        "url": "/indice.html#cap-1-6",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-04"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F04",
+          "/auditoria.html#estado-F12",
+          "/auditoria.html#estado-F19"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.7",
+        "titulo": "Enciclopedia de espacios y relaciones arquitectónicas",
+        "etapas": [
+          4,
+          5
+        ],
+        "tomos": [
+          3,
+          7
+        ],
+        "ancla": "#cap-1-7",
+        "pregunta": "¿Qué significa que dos espacios estén relacionados?",
+        "comprobar": "Anota si se requiere cercanía, contacto, puerta, vista, privacidad o una ruta sin atravesar otro recinto. Dibuja el trayecto de una visita al baño y contrástalo con la zona privada.",
+        "lectura": "/diseno.html#areas",
+        "fichas": [
+          "F12",
+          "F13",
+          "F18"
+        ],
+        "url": "/indice.html#cap-1-7",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-04",
+          "/ciclo.html#etapa-05"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F12",
+          "/auditoria.html#estado-F13",
+          "/auditoria.html#estado-F18"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.8",
+        "titulo": "Mobiliario, ergonomía y comportamiento humano",
+        "etapas": [
+          5,
+          6
+        ],
+        "tomos": [
+          3,
+          7,
+          8
+        ],
+        "ancla": "#cap-1-8",
+        "pregunta": "¿Qué superficie necesita el mobiliario cuando alguien lo utiliza?",
+        "comprobar": "Mide cada pieza, su maniobra y el paso. Usa la unión de las huellas para contar la superficie una sola vez y revisa si dos usos simultáneos se estorban, por ejemplo al retirar una silla.",
+        "lectura": "/diseno.html#mobiliario",
+        "fichas": [
+          "F14",
+          "F15",
+          "F19",
+          "F20",
+          "F30"
+        ],
+        "url": "/indice.html#cap-1-8",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-06"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F14",
+          "/auditoria.html#estado-F15",
+          "/auditoria.html#estado-F19",
+          "/auditoria.html#estado-F20",
+          "/auditoria.html#estado-F30"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/07.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.9",
+        "titulo": "El proceso creativo del arquitecto virtual",
+        "etapas": [
+          5
+        ],
+        "tomos": [
+          1,
+          3
+        ],
+        "ancla": "#cap-1-9",
+        "pregunta": "¿Qué cambió entre la idea inicial y cada boceto?",
+        "comprobar": "Sigue la intención hasta la zonificación y las plantas por nivel. Compara alternativas con diferencias en acceso, posición de la escalera o relación con el patio y conserva la razón del cambio.",
+        "lectura": "/diseno.html#creatividad",
+        "fichas": [
+          "F05",
+          "F07"
+        ],
+        "url": "/indice.html#cap-1-9",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F05",
+          "/auditoria.html#estado-F07"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/03.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.10",
+        "titulo": "Patrones de distribución arquitectónica",
+        "etapas": [
+          5
+        ],
+        "tomos": [
+          3,
+          7
+        ],
+        "ancla": "#cap-1-10",
+        "pregunta": "¿Cuándo convienen dos franjas, un patio o una distribución por alas?",
+        "comprobar": "Contrasta frente y fondo útiles, vecindad, orientación y recorridos. Pide la medida o relación que mejoró al aplicar la referencia y el conflicto que todavía deja.",
+        "lectura": "/diseno.html#partidos",
+        "fichas": [
+          "F11",
+          "F16",
+          "F17"
+        ],
+        "url": "/indice.html#cap-1-10",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F11",
+          "/auditoria.html#estado-F16",
+          "/auditoria.html#estado-F17"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.11",
+        "titulo": "Diseño multinivel y circulación vertical",
+        "etapas": [
+          5,
+          6
+        ],
+        "tomos": [
+          3,
+          4,
+          8
+        ],
+        "ancla": "#cap-1-11",
+        "pregunta": "¿La escalera funciona al salir de un nivel y llegar al siguiente?",
+        "comprobar": "Cruza arranque, tramos, descanso, hueco de losa, altura libre, desembarco y protecciones en ambas plantas y en sección. Verifica la continuidad del pasillo superior.",
+        "lectura": "/diseno.html#niveles",
+        "fichas": [
+          "F21",
+          "F22",
+          "F23",
+          "F25"
+        ],
+        "url": "/indice.html#cap-1-11",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-06"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F21",
+          "/auditoria.html#estado-F22",
+          "/auditoria.html#estado-F23",
+          "/auditoria.html#estado-F25"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/04.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.12",
+        "titulo": "Diseño de fachadas y volumetrías",
+        "etapas": [
+          5,
+          6
+        ],
+        "tomos": [
+          3,
+          4
+        ],
+        "ancla": "#cap-1-12",
+        "pregunta": "¿Qué parte de la distribución explica cada volumen de fachada?",
+        "comprobar": "Relaciona cada vano con un recinto, cada saliente con su soporte y cada remetimiento con su efecto en luz o privacidad. Si cambia el frente, revisa otra vez la planta y el corte.",
+        "lectura": "/diseno.html#fachadas",
+        "fichas": [
+          "F26",
+          "F27"
+        ],
+        "url": "/indice.html#cap-1-12",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-06"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F26",
+          "/auditoria.html#estado-F27"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/04.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.13",
+        "titulo": "Interiorismo, paisaje y ambiente",
+        "etapas": [
+          5,
+          6
+        ],
+        "tomos": [
+          3,
+          7
+        ],
+        "ancla": "#cap-1-13",
+        "pregunta": "¿Dónde conviene abrir la casa y qué se puede hacer en el exterior?",
+        "comprobar": "Distingue jardín de acceso, patio de luz, terraza y servicio. Verifica vistas, recorridos, sombra, materiales y mobiliario. Comprueba qué superficie puede quedar descubierta sin perder función.",
+        "lectura": "/diseno.html#exteriores",
+        "fichas": [
+          "F12",
+          "F16",
+          "F25",
+          "F32"
+        ],
+        "url": "/indice.html#cap-1-13",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-06"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F12",
+          "/auditoria.html#estado-F16",
+          "/auditoria.html#estado-F25",
+          "/auditoria.html#estado-F32"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.14",
+        "titulo": "Simulación y evaluación del proyecto",
+        "etapas": [
+          5,
+          6
+        ],
+        "tomos": [
+          3,
+          6,
+          8
+        ],
+        "ancla": "#cap-1-14",
+        "pregunta": "¿Qué alternativa permite vivir mejor con el mismo programa?",
+        "comprobar": "Ensaya el acceso con el coche estacionado, la circulación durante la comida y la privacidad al entrar. Separa lo medido de lo que realmente fue usado para descartar u ordenar las opciones.",
+        "lectura": "/diseno.html#ensayo",
+        "fichas": [
+          "F05",
+          "F13",
+          "F17",
+          "F18"
+        ],
+        "url": "/indice.html#cap-1-14",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-06"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F05",
+          "/auditoria.html#estado-F13",
+          "/auditoria.html#estado-F17",
+          "/auditoria.html#estado-F18"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/06.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "1.15",
+        "titulo": "Resultado y cierre de la primera megaetapa",
+        "etapas": [
+          6
+        ],
+        "tomos": [
+          3,
+          6
+        ],
+        "ancla": "#cap-1-15",
+        "pregunta": "¿Qué planta se eligió y qué quedó guardado?",
+        "comprobar": "Identifica candidata, revisión y motivo. Reabre el modelo y compara programa, plantas, corte y fachada. Si sólo hay una preferencia o una alternativa de respaldo, conserva el impedimento para adoptar.",
+        "lectura": "/funcionamiento.html#adopcion",
+        "fichas": [
+          "F08",
+          "F10"
+        ],
+        "url": "/indice.html#cap-1-15",
+        "grupo": "diseno",
+        "referencias": [
+          "/ciclo.html#etapa-06"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F08",
+          "/auditoria.html#estado-F10"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.1",
+        "titulo": "Consolidación del modelo arquitectónico",
+        "etapas": [
+          8,
+          9
+        ],
+        "tomos": [
+          2,
+          4,
+          5
+        ],
+        "ancla": "#cap-2-1",
+        "pregunta": "¿Todas las disciplinas parten de la misma vivienda?",
+        "comprobar": "Fija la revisión de partida, unidades, origen, ejes, niveles y vacíos. Selecciona un vano y comprueba su identidad en planta, alzado, corte y modelo antes de coordinar cambios.",
+        "lectura": "/elementos.html#identificadores",
+        "fichas": [],
+        "url": "/indice.html#cap-2-1",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-08",
+          "/ciclo.html#etapa-09"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/04.html",
+          "/tomos/05.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "2.2",
+        "titulo": "Enciclopedia de elementos constructivos",
+        "etapas": [
+          7,
+          8,
+          9
+        ],
+        "tomos": [
+          4,
+          5,
+          7
+        ],
+        "ancla": "#cap-2-2",
+        "pregunta": "¿Qué información lleva un muro además de su contorno?",
+        "comprobar": "Rastrea tipo, capas, material, espesor, altura, apoyo, vanos y encuentros. Contrasta cómo afecta una modificación a losa, piso, acabado y cantidades.",
+        "lectura": "/construccion.html#muros",
+        "fichas": [
+          "F20"
+        ],
+        "url": "/indice.html#cap-2-2",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-07",
+          "/ciclo.html#etapa-08",
+          "/ciclo.html#etapa-09"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F20"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/05.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.3",
+        "titulo": "Física, estabilidad y constructibilidad",
+        "etapas": [
+          7,
+          8
+        ],
+        "tomos": [
+          5,
+          6,
+          8
+        ],
+        "ancla": "#cap-2-3",
+        "pregunta": "¿Cómo se comprueba que una solución se puede construir?",
+        "comprobar": "Relaciona geometría, apoyos y secuencia. Identifica interferencias, accesos de montaje y alturas realmente disponibles bajo elementos estructurales. Deja visibles las hipótesis técnicas.",
+        "lectura": "/construccion.html#cruces",
+        "fichas": [
+          "F24",
+          "F29"
+        ],
+        "url": "/indice.html#cap-2-3",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-07",
+          "/ciclo.html#etapa-08"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F24",
+          "/auditoria.html#estado-F29"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/06.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.4",
+        "titulo": "Ingeniería estructural",
+        "etapas": [
+          7,
+          8
+        ],
+        "tomos": [
+          5,
+          6
+        ],
+        "ancla": "#cap-2-4",
+        "pregunta": "¿Cómo llega el modelo al análisis estructural?",
+        "comprobar": "Relaciona claros, apoyos, cargas y materiales con los elementos físicos. Exige concordancia entre geometría, hipótesis, resultados, memoria y planos antes de la revisión del responsable.",
+        "lectura": "/sistema.html#area-est",
+        "fichas": [
+          "F29"
+        ],
+        "url": "/indice.html#cap-2-4",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-07",
+          "/ciclo.html#etapa-08"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F29"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.5",
+        "titulo": "Ingeniería de instalaciones",
+        "etapas": [
+          7,
+          8
+        ],
+        "tomos": [
+          5,
+          8
+        ],
+        "ancla": "#cap-2-5",
+        "pregunta": "¿Dónde pasan las redes y cómo se mantienen?",
+        "comprobar": "Ubica aparatos, conexiones, registros, pasos y equipos. Contrasta rutas verticales, pendientes y espacios de mantenimiento con losas, trabes y recintos contiguos.",
+        "lectura": "/sistema.html#area-mep",
+        "fichas": [
+          "F28",
+          "F31",
+          "F32"
+        ],
+        "url": "/indice.html#cap-2-5",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-07",
+          "/ciclo.html#etapa-08"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F28",
+          "/auditoria.html#estado-F31",
+          "/auditoria.html#estado-F32"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.6",
+        "titulo": "Coordinación de especialidades",
+        "etapas": [
+          8
+        ],
+        "tomos": [
+          1,
+          5,
+          6
+        ],
+        "ancla": "#cap-2-6",
+        "pregunta": "¿Quién corrige un cruce y cómo se demuestra que quedó resuelto?",
+        "comprobar": "Identifica los dos elementos, nivel, revisión y responsable. Después del ajuste revisa el cruce original y los espacios que recibieron la modificación.",
+        "lectura": "/construccion.html#cruces",
+        "fichas": [
+          "F22",
+          "F24",
+          "F28"
+        ],
+        "url": "/indice.html#cap-2-6",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-08"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F22",
+          "/auditoria.html#estado-F24",
+          "/auditoria.html#estado-F28"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.7",
+        "titulo": "Cómo dibuja CC Arquitectura",
+        "etapas": [
+          9
+        ],
+        "tomos": [
+          4,
+          5
+        ],
+        "ancla": "#cap-2-7",
+        "pregunta": "¿Por qué una línea aparece en planta y desaparece en corte?",
+        "comprobar": "Distingue lo cortado, visible, proyectado y oculto. Verifica ejes, cotas, niveles, grosores y textos a escala de impresión. La identidad del elemento permite localizar el mismo cambio en otras vistas.",
+        "lectura": "/construccion.html#vistas",
+        "fichas": [
+          "F03",
+          "F34",
+          "F35"
+        ],
+        "url": "/indice.html#cap-2-7",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-09"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F03",
+          "/auditoria.html#estado-F34",
+          "/auditoria.html#estado-F35"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/05.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.8",
+        "titulo": "Catálogo de planos y documentos técnicos",
+        "etapas": [
+          9,
+          15
+        ],
+        "tomos": [
+          4,
+          12
+        ],
+        "ancla": "#cap-2-8",
+        "pregunta": "¿Qué láminas y documentos requiere el encargo?",
+        "comprobar": "Construye un índice por nivel, disciplina, revisión y destino. Incluye plantas, secciones, alzados, albañilería, detalles, ingenierías y memorias según alcance. Reabre PDF y editables por separado.",
+        "lectura": "/construccion.html#grafica",
+        "fichas": [
+          "F34",
+          "F35",
+          "F36"
+        ],
+        "url": "/indice.html#cap-2-8",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-09",
+          "/ciclo.html#etapa-15"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F34",
+          "/auditoria.html#estado-F35",
+          "/auditoria.html#estado-F36"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/12.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.9",
+        "titulo": "Metodología BIM de 1D a 11D",
+        "etapas": [
+          10
+        ],
+        "tomos": [
+          2,
+          5
+        ],
+        "ancla": "#cap-2-9",
+        "pregunta": "¿Qué dimensión BIM tiene datos aprovechables en este proyecto?",
+        "comprobar": "Usa la convención de CC para localizar el dato, su responsable y el archivo que lo transporta. Comprueba unidades, niveles e identificadores con el receptor antes de afirmar interoperabilidad.",
+        "lectura": "/desarrollo.html#bim",
+        "fichas": [
+          "F37"
+        ],
+        "url": "/indice.html#cap-2-9",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-10"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F37"
+        ],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/05.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.10",
+        "titulo": "Modelado tridimensional, visualización y renderizado",
+        "etapas": [
+          11
+        ],
+        "tomos": [
+          4,
+          5,
+          7
+        ],
+        "ancla": "#cap-2-10",
+        "pregunta": "¿La imagen comunica lo que contiene el modelo?",
+        "comprobar": "Vincula cámara, niveles, materiales, escala de texturas, luz y aberturas. Compara una previa con el alzado y revisa que el render y su posproducción mantengan la geometría adoptada.",
+        "lectura": "/lectura/motor-3d-render.html",
+        "fichas": [
+          "F09",
+          "F26",
+          "F27"
+        ],
+        "url": "/indice.html#cap-2-10",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-11"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F09",
+          "/auditoria.html#estado-F26",
+          "/auditoria.html#estado-F27"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/05.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.11",
+        "titulo": "Cuantificación y presupuesto",
+        "etapas": [
+          12
+        ],
+        "tomos": [
+          5,
+          7,
+          8
+        ],
+        "ancla": "#cap-2-11",
+        "pregunta": "¿De dónde sale la cantidad y qué importe sigue pendiente?",
+        "comprobar": "Sigue un muro desde el modelo hasta el generador de cantidades y la partida. Separa descuentos por vanos, unidad, rendimiento, precio, fecha y conceptos que aún necesitan cotización.",
+        "lectura": "/construccion.html#medicion",
+        "fichas": [
+          "F39"
+        ],
+        "url": "/indice.html#cap-2-11",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-12"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F39"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/07.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.12",
+        "titulo": "Compras, suministros y fabricación",
+        "etapas": [
+          13
+        ],
+        "tomos": [
+          5,
+          7
+        ],
+        "ancla": "#cap-2-12",
+        "pregunta": "¿Qué se fabrica, qué se compra terminado y quién lo suministra?",
+        "comprobar": "Para cada partida diferencia insumos de transformación, prefabricados, montaje y aportaciones del cliente. Comprueba que la misma pieza no se compre y cobre dos veces.",
+        "lectura": "/construccion.html#compras",
+        "fichas": [
+          "F40"
+        ],
+        "url": "/indice.html#cap-2-12",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-13"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F40"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.13",
+        "titulo": "Programación y planeación de la construcción",
+        "etapas": [
+          14
+        ],
+        "tomos": [
+          5,
+          8
+        ],
+        "ancla": "#cap-2-13",
+        "pregunta": "¿En qué secuencia se ejecutará y qué debe llegar antes?",
+        "comprobar": "Asocia actividades a frentes, cantidades, responsables, predecesoras y fechas de suministro. Conserva la línea de partida para comparar después contra el avance observado.",
+        "lectura": "/construccion.html#programa",
+        "fichas": [
+          "F41"
+        ],
+        "url": "/indice.html#cap-2-13",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-14"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F41"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.14",
+        "titulo": "Licencias, permisos y responsables profesionales",
+        "etapas": [
+          15,
+          16
+        ],
+        "tomos": [
+          6,
+          12
+        ],
+        "ancla": "#cap-2-14",
+        "pregunta": "¿Qué queda para revisión profesional y qué corresponde a la autoridad?",
+        "comprobar": "Confronta el expediente con el lugar y trámite concretos. Identifica al profesional elegido, revisión, correcciones, firmas y constancia de presentación, cada una con evidencia independiente.",
+        "lectura": "/empresa.html#tema-revision",
+        "fichas": [
+          "F37",
+          "F38"
+        ],
+        "url": "/indice.html#cap-2-14",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-15",
+          "/ciclo.html#etapa-16"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F37",
+          "/auditoria.html#estado-F38"
+        ],
+        "tomos_relacionados": [
+          "/tomos/06.html",
+          "/tomos/12.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "2.15",
+        "titulo": "Los tres grandes paquetes de entregables",
+        "etapas": [
+          15,
+          16
+        ],
+        "tomos": [
+          4,
+          6,
+          12
+        ],
+        "ancla": "#cap-2-15",
+        "pregunta": "¿Qué recibe cada destinatario y cómo se controla la vigencia?",
+        "comprobar": "Distingue la carpeta de trámite y revisión del DRO, la presentación al cliente y el paquete técnico de ejecución. Registra destinatario, revisión, formato, piezas faltantes y acuse en cada entrega.",
+        "lectura": "/ciclo.html#destinos",
+        "fichas": [
+          "F35",
+          "F36",
+          "F37",
+          "F38"
+        ],
+        "url": "/indice.html#cap-2-15",
+        "grupo": "coordinacion",
+        "referencias": [
+          "/ciclo.html#etapa-15",
+          "/ciclo.html#etapa-16"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F35",
+          "/auditoria.html#estado-F36",
+          "/auditoria.html#estado-F37",
+          "/auditoria.html#estado-F38"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/06.html",
+          "/tomos/12.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.1",
+        "titulo": "Apertura de la obra",
+        "etapas": [
+          17
+        ],
+        "tomos": [
+          1,
+          6
+        ],
+        "ancla": "#cap-3-1",
+        "pregunta": "¿Con qué documentos y responsables se abre el frente de obra?",
+        "comprobar": "Registra el alcance contratado, revisión para construir, permisos comprobados, responsables, pendientes y programa inicial. Distingue la fecha prevista del inicio registrado en campo.",
+        "lectura": "/empresa.html#tema-preparacion",
+        "fichas": [
+          "F41"
+        ],
+        "url": "/indice.html#cap-3-1",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-17"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F41"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.2",
+        "titulo": "Preparación del terreno y replanteo",
+        "etapas": [
+          17,
+          18
+        ],
+        "tomos": [
+          4,
+          8
+        ],
+        "ancla": "#cap-3-2",
+        "pregunta": "¿Se está trazando la casa en el lugar y a la altura acordados?",
+        "comprobar": "Relaciona banco de nivel, referencias topográficas, linderos, ejes y cotas de desplante. Si aparece una diferencia, localiza su impacto en accesos y niveles antes de resolverla.",
+        "lectura": "/diseno.html#terreno",
+        "fichas": [
+          "F03"
+        ],
+        "url": "/indice.html#cap-3-2",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-17",
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F03"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.3",
+        "titulo": "Secuencia completa de construcción",
+        "etapas": [
+          17,
+          18
+        ],
+        "tomos": [
+          5,
+          7
+        ],
+        "ancla": "#cap-3-3",
+        "pregunta": "¿En qué orden se puede ejecutar y revisar cada parte de la obra?",
+        "comprobar": "Recorre la secuencia desde los trabajos preliminares hasta acabados y pruebas. Para cada partida identifica su antecedente, control antes de cubrir, unidad de medición y siguiente oficio.",
+        "lectura": "/construccion.html#secuencia",
+        "fichas": [
+          "F41"
+        ],
+        "url": "/indice.html#cap-3-3",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-17",
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F41"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.4",
+        "titulo": "Dirección de oficios",
+        "etapas": [
+          17,
+          18
+        ],
+        "tomos": [
+          1,
+          5
+        ],
+        "ancla": "#cap-3-4",
+        "pregunta": "¿Qué debe recibir un oficio antes de iniciar y qué deja al siguiente?",
+        "comprobar": "Asocia frente, responsable, plano vigente, materiales, tolerancias acordadas y condición de entrega. Una instalación pendiente de revisión puede afectar el cierre de un muro.",
+        "lectura": "/empresa.html#tema-ejecucion",
+        "fichas": [],
+        "url": "/indice.html#cap-3-4",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-17",
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/05.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.5",
+        "titulo": "Bitácora digital y registro diario",
+        "etapas": [
+          18
+        ],
+        "tomos": [
+          4,
+          6
+        ],
+        "ancla": "#cap-3-5",
+        "pregunta": "¿Qué cambió en la jornada y quién lo dejó registrado?",
+        "comprobar": "Vincula la fecha, ubicación, oficio, actividad, cantidad y evidencia con una incidencia o acuerdo. Conserva la instrucción original, responsable de atenderla y verificación posterior.",
+        "lectura": "/funcionamiento.html#obra",
+        "fichas": [
+          "F41"
+        ],
+        "url": "/indice.html#cap-3-5",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F41"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.6",
+        "titulo": "Supervisión mediante fotografías, videos y levantamientos",
+        "etapas": [
+          18
+        ],
+        "tomos": [
+          4,
+          6,
+          8
+        ],
+        "ancla": "#cap-3-6",
+        "pregunta": "¿Qué se puede asegurar a partir de una fotografía de obra?",
+        "comprobar": "Identifica fecha, frente, nivel y elemento. Compara la toma con la revisión vigente y distingue observación, medida calibrada y aceptación del trabajo. Señala lo que quedó oculto.",
+        "lectura": "/lectura/opencv-alcance.html",
+        "fichas": [],
+        "url": "/indice.html#cap-3-6",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/06.html",
+          "/tomos/08.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.7",
+        "titulo": "Realidad aumentada, realidad mixta y supervisión visual",
+        "etapas": [
+          18
+        ],
+        "tomos": [
+          2,
+          4
+        ],
+        "ancla": "#cap-3-7",
+        "pregunta": "¿Cómo se comprobaría una superposición del modelo en campo?",
+        "comprobar": "Contrasta puntos de referencia, escala, orientación y desfase medido. Para acreditar el uso de realidad aumentada o mixta hace falta una prueba en el dispositivo y en el lugar de trabajo.",
+        "lectura": "/construccion.html#campo",
+        "fichas": [],
+        "url": "/indice.html#cap-3-7",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/04.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.8",
+        "titulo": "Control del avance físico",
+        "etapas": [
+          18
+        ],
+        "tomos": [
+          5,
+          8
+        ],
+        "ancla": "#cap-3-8",
+        "pregunta": "¿Qué se ejecutó realmente respecto al programa?",
+        "comprobar": "Contrasta cantidades previstas, ejecutadas y aceptadas por partida y fecha. Usa unidades y ponderaciones comparables. Conserva el motivo de la diferencia y la próxima comprobación.",
+        "lectura": "/lectura/obra-roles-cliente.html",
+        "fichas": [
+          "F41"
+        ],
+        "url": "/indice.html#cap-3-8",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F41"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.9",
+        "titulo": "Control económico y financiero de la obra",
+        "etapas": [
+          18,
+          19
+        ],
+        "tomos": [
+          5,
+          6
+        ],
+        "ancla": "#cap-3-9",
+        "pregunta": "¿Qué parte del avance se estimó, autorizó y pagó?",
+        "comprobar": "Relaciona cantidades aceptadas, precios, anticipos, estimaciones y comprobantes de pago. Distingue lo ya ejecutado del importe pendiente de autorizar y del saldo por pagar.",
+        "lectura": "/empresa.html#tema-pagos",
+        "fichas": [
+          "F39",
+          "F42"
+        ],
+        "url": "/indice.html#cap-3-9",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18",
+          "/ciclo.html#etapa-19"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F39",
+          "/auditoria.html#estado-F42"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.10",
+        "titulo": "Control de materiales y almacén",
+        "etapas": [
+          18
+        ],
+        "tomos": [
+          5,
+          7
+        ],
+        "ancla": "#cap-3-10",
+        "pregunta": "¿El material recibido llegó a su destino?",
+        "comprobar": "Sigue la relación pedido, recepción, almacén, salida, instalación y devolución. Comprueba existencias por unidad y registra mermas, cambios o suministro directo del propietario.",
+        "lectura": "/empresa.html#tema-compras",
+        "fichas": [
+          "F40"
+        ],
+        "url": "/indice.html#cap-3-10",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F40"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.11",
+        "titulo": "Control de calidad",
+        "etapas": [
+          18,
+          19
+        ],
+        "tomos": [
+          5,
+          6
+        ],
+        "ancla": "#cap-3-11",
+        "pregunta": "¿Con qué criterio se aceptó o rechazó un trabajo?",
+        "comprobar": "Registra la especificación aplicable, zona, inspección, resultado y responsable. Para cerrar una corrección conserva el hallazgo inicial y el resultado de volver a inspeccionar.",
+        "lectura": "/construccion.html#campo",
+        "fichas": [],
+        "url": "/indice.html#cap-3-11",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18",
+          "/ciclo.html#etapa-19"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.12",
+        "titulo": "Seguridad y condiciones de trabajo",
+        "etapas": [
+          17,
+          18
+        ],
+        "tomos": [
+          1,
+          6
+        ],
+        "ancla": "#cap-3-12",
+        "pregunta": "¿Qué condición del frente requiere intervención del responsable?",
+        "comprobar": "Ubica actividad, riesgo observado, medida indicada, persona responsable y evidencia de revisión. Identifica quién puede autorizar el inicio o la reanudación conforme al procedimiento de la obra.",
+        "lectura": "/empresa.html#tema-ejecucion",
+        "fichas": [],
+        "url": "/indice.html#cap-3-12",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-17",
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/06.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.13",
+        "titulo": "Órdenes de cambio y modificaciones durante la obra",
+        "etapas": [
+          18,
+          19
+        ],
+        "tomos": [
+          2,
+          6
+        ],
+        "ancla": "#cap-3-13",
+        "pregunta": "¿Qué ocurrió cuando la obra cambió respecto del proyecto?",
+        "comprobar": "Traza la solicitud y la autorización hasta el elemento modificado. Localiza planos, cantidades, costos, plazos y registros de ejecución afectados y conserva la referencia anterior.",
+        "lectura": "/funcionamiento.html#cambios",
+        "fichas": [
+          "F42"
+        ],
+        "url": "/indice.html#cap-3-13",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-18",
+          "/ciclo.html#etapa-19"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F42"
+        ],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.14",
+        "titulo": "Terminación de la obra",
+        "etapas": [
+          19,
+          20
+        ],
+        "tomos": [
+          4,
+          6
+        ],
+        "ancla": "#cap-3-14",
+        "pregunta": "¿Qué falta para considerar terminada la obra física?",
+        "comprobar": "Haz un recorrido por zona y sistema, asigna responsable y fecha a cada pendiente y confirma su atención. Registra por separado terminación física, pruebas, recepción y pendientes aceptados.",
+        "lectura": "/construccion.html#campo",
+        "fichas": [],
+        "url": "/indice.html#cap-3-14",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-19",
+          "/ciclo.html#etapa-20"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/06.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.15",
+        "titulo": "Pruebas y puesta en funcionamiento",
+        "etapas": [
+          19,
+          20
+        ],
+        "tomos": [
+          5,
+          6
+        ],
+        "ancla": "#cap-3-15",
+        "pregunta": "¿Qué equipos e instalaciones se probaron antes de la entrega?",
+        "comprobar": "Pide por sistema el protocolo aplicable, identificación del equipo, resultado, incidencia, corrección y aceptación del responsable. Vincula las pruebas con la versión instalada en sitio.",
+        "lectura": "/construccion.html#campo",
+        "fichas": [],
+        "url": "/indice.html#cap-3-15",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-19",
+          "/ciclo.html#etapa-20"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.16",
+        "titulo": "Proyecto conforme a lo construido · As Built",
+        "etapas": [
+          19
+        ],
+        "tomos": [
+          4,
+          5,
+          6
+        ],
+        "ancla": "#cap-3-16",
+        "pregunta": "¿El plano final representa lo que quedó construido?",
+        "comprobar": "Contrasta el levantamiento de cierre y los cambios autorizados con la última revisión. Actualiza planos y modelo, registra instalaciones ocultas con respaldo y señala partes sin verificar.",
+        "lectura": "/funcionamiento.html#cambios",
+        "fichas": [
+          "F42"
+        ],
+        "url": "/indice.html#cap-3-16",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-19"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F42"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.17",
+        "titulo": "Cierre administrativo y económico",
+        "etapas": [
+          19
+        ],
+        "tomos": [
+          1,
+          6
+        ],
+        "ancla": "#cap-3-17",
+        "pregunta": "¿Qué obligaciones quedaron saldadas o pendientes?",
+        "comprobar": "Concilia contrato, cantidades aceptadas, adicionales, deducciones, pagos y retenciones. Identifica saldos y acuerdos abiertos junto al finiquito y a la evidencia de conformidad.",
+        "lectura": "/empresa.html#tema-pagos",
+        "fichas": [
+          "F42"
+        ],
+        "url": "/indice.html#cap-3-17",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-19"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F42"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.18",
+        "titulo": "Entrega física de la vivienda",
+        "etapas": [
+          20
+        ],
+        "tomos": [
+          4,
+          6
+        ],
+        "ancla": "#cap-3-18",
+        "pregunta": "¿Qué recibió el propietario, cuándo y en qué condiciones?",
+        "comprobar": "Asocia el acta a la vivienda, responsables, fecha efectiva, llaves, controles, equipos, documentos y explicación de uso. Identifica reservas, responsables de corregirlas y evidencia de recepción.",
+        "lectura": "/funcionamiento.html#recepcion",
+        "fichas": [],
+        "url": "/indice.html#cap-3-18",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-20"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/06.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "3.19",
+        "titulo": "Expediente de garantías",
+        "etapas": [
+          20,
+          21
+        ],
+        "tomos": [
+          4,
+          6
+        ],
+        "ancla": "#cap-3-19",
+        "pregunta": "¿Qué cubre cada garantía y qué documento la respalda?",
+        "comprobar": "Relaciona elemento, proveedor, comprobante, condiciones, inicio acreditado, vigencia y canal de atención. Si falta una fecha o respaldo, deja el vencimiento por confirmar.",
+        "lectura": "/empresa.html#tema-posventa",
+        "fichas": [
+          "F43"
+        ],
+        "url": "/indice.html#cap-3-19",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-20",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F43"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.20",
+        "titulo": "Manual del propietario",
+        "etapas": [
+          20,
+          21
+        ],
+        "tomos": [
+          4,
+          7
+        ],
+        "ancla": "#cap-3-20",
+        "pregunta": "¿Cómo encuentra el propietario la información para cuidar su casa?",
+        "comprobar": "Organiza instrucciones por espacio y equipo, planos finales, contactos de atención, fichas, mantenimientos y garantías. Verifica que los archivos abran y correspondan al inmueble recibido.",
+        "lectura": "/funcionamiento.html#obra",
+        "fichas": [
+          "F43"
+        ],
+        "url": "/indice.html#cap-3-20",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-20",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F43"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html",
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.21",
+        "titulo": "Posventa, mantenimiento y vida útil",
+        "etapas": [
+          21
+        ],
+        "tomos": [
+          5,
+          8
+        ],
+        "ancla": "#cap-3-21",
+        "pregunta": "¿Qué sigue abierto una vez entregadas las llaves?",
+        "comprobar": "Relaciona avisos, visitas y mantenimiento con activos concretos. Distingue una tarea programada de una realizada y vuelve a calcular su siguiente fecha a partir del registro válido.",
+        "lectura": "/funcionamiento.html#recepcion",
+        "fichas": [
+          "F43"
+        ],
+        "url": "/indice.html#cap-3-21",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F43"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "3.22",
+        "titulo": "Retroalimentación y aprendizaje del sistema",
+        "etapas": [
+          21
+        ],
+        "tomos": [
+          3,
+          6
+        ],
+        "ancla": "#cap-3-22",
+        "pregunta": "¿Cuándo debe una incidencia cambiar el diseño de la próxima casa?",
+        "comprobar": "Describe el defecto, su contexto y la causa comprobada. Formula una hipótesis, busca un contraejemplo y contrasta otro caso antes de proponer una nueva regla para el sistema.",
+        "lectura": "/desarrollo.html#aprendizaje",
+        "fichas": [],
+        "url": "/indice.html#cap-3-22",
+        "grupo": "obra",
+        "referencias": [
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/06.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "A",
+        "titulo": "Filosofía e historia",
+        "etapas": [
+          1,
+          21
+        ],
+        "tomos": [
+          1,
+          3
+        ],
+        "ancla": "#cap-a",
+        "pregunta": "¿Qué problema busca resolver CC y cómo ha cambiado su alcance?",
+        "comprobar": "Distingue las decisiones de producto, el desarrollo histórico y las comprobaciones actuales. Conserva fecha y alcance al comparar dos cortes del sistema.",
+        "lectura": "/desarrollo.html#versiones",
+        "fichas": [],
+        "url": "/indice.html#cap-a",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/03.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "B",
+        "titulo": "Cerebro y organigrama",
+        "etapas": [
+          1,
+          8,
+          17
+        ],
+        "tomos": [
+          1,
+          5
+        ],
+        "ancla": "#cap-b",
+        "pregunta": "¿Quién coordina el proyecto y quién toma cada decisión?",
+        "comprobar": "Sigue el encargo del director a las especialidades y de regreso. Distingue quien propone, quien calcula, quien revisa y quien puede autorizar el resultado.",
+        "lectura": "/ciclo.html#organigrama",
+        "fichas": [],
+        "url": "/indice.html#cap-b",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-08",
+          "/ciclo.html#etapa-17"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/05.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "C",
+        "titulo": "Arquitectura matemática",
+        "etapas": [
+          4,
+          5,
+          7,
+          12,
+          18
+        ],
+        "tomos": [
+          3,
+          8
+        ],
+        "ancla": "#cap-c",
+        "pregunta": "¿Cómo se convierte una intención en una medición comprobable?",
+        "comprobar": "Identifica dato de origen, unidad, geometría, restricción y criterio de comparación. Coteja el efecto de cambiar el dato y señala si la medición influye en la elección.",
+        "lectura": "/desarrollo.html#medidores",
+        "fichas": [
+          "F15",
+          "F18"
+        ],
+        "url": "/indice.html#cap-c",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-04",
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-07",
+          "/ciclo.html#etapa-12",
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F15",
+          "/auditoria.html#estado-F18"
+        ],
+        "tomos_relacionados": [
+          "/tomos/03.html",
+          "/tomos/08.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "D",
+        "titulo": "Inteligencia artificial",
+        "etapas": [
+          1,
+          5,
+          11,
+          21
+        ],
+        "tomos": [
+          1,
+          2,
+          3
+        ],
+        "ancla": "#cap-d",
+        "pregunta": "¿Qué parte del trabajo corresponde a la IA?",
+        "comprobar": "Distingue interpretación y apoyo al diseño de los cálculos geométricos y las decisiones profesionales. Sigue una condición expresada en lenguaje natural hasta la comprobación en el modelo.",
+        "lectura": "/funcionamiento.html#modelos",
+        "fichas": [
+          "F01",
+          "F04"
+        ],
+        "url": "/indice.html#cap-d",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-11",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F01",
+          "/auditoria.html#estado-F04"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/02.html",
+          "/tomos/03.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "E",
+        "titulo": "Bibliotecas y conocimiento",
+        "etapas": [
+          2,
+          5,
+          12,
+          13
+        ],
+        "tomos": [
+          7
+        ],
+        "ancla": "#cap-e",
+        "pregunta": "¿Qué referencias utilizó el proyecto y cómo se escogieron?",
+        "comprobar": "Identifica procedencia, vigencia, escala, licencia de uso y coincidencia con el caso. Localiza qué dato salió del catálogo y dónde se aplicó.",
+        "lectura": "/desarrollo.html#bibliotecas",
+        "fichas": [
+          "F11"
+        ],
+        "url": "/indice.html#cap-e",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-02",
+          "/ciclo.html#etapa-05",
+          "/ciclo.html#etapa-12",
+          "/ciclo.html#etapa-13"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F11"
+        ],
+        "tomos_relacionados": [
+          "/tomos/07.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "F",
+        "titulo": "Arquitectura del software",
+        "etapas": [
+          1,
+          8,
+          10,
+          19
+        ],
+        "tomos": [
+          2,
+          5
+        ],
+        "ancla": "#cap-f",
+        "pregunta": "¿Qué conecta la entrada del usuario con el resultado que se guarda?",
+        "comprobar": "Sigue un dato desde la interfaz hasta la función que lo transforma y el documento que lo consume. Identifica qué sucede si se interrumpe la solicitud y se vuelve a abrir.",
+        "lectura": "/desarrollo.html#recorrido",
+        "fichas": [
+          "F02"
+        ],
+        "url": "/indice.html#cap-f",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-08",
+          "/ciclo.html#etapa-10",
+          "/ciclo.html#etapa-19"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F02"
+        ],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/05.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "G",
+        "titulo": "Interfaces",
+        "etapas": [
+          1,
+          6,
+          16,
+          18
+        ],
+        "tomos": [
+          4
+        ],
+        "ancla": "#cap-g",
+        "pregunta": "¿Qué muestra cada pantalla durante una misma solicitud?",
+        "comprobar": "Distingue la entrada, los proyectos guardados, el visor y el seguimiento. Compara el identificador, la revisión y el último evento confirmado antes de interpretar el avance.",
+        "lectura": "/ciclo.html#interfaz",
+        "fichas": [
+          "F06",
+          "F09"
+        ],
+        "url": "/indice.html#cap-g",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-06",
+          "/ciclo.html#etapa-16",
+          "/ciclo.html#etapa-18"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F06",
+          "/auditoria.html#estado-F09"
+        ],
+        "tomos_relacionados": [
+          "/tomos/04.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "H",
+        "titulo": "BIM e interoperabilidad",
+        "etapas": [
+          6,
+          10,
+          19,
+          21
+        ],
+        "tomos": [
+          2,
+          5
+        ],
+        "ancla": "#cap-h",
+        "pregunta": "¿Qué información llega al programa de destino?",
+        "comprobar": "Abre el intercambio en el receptor acordado, busca el mismo objeto y coteja unidades, niveles, propiedades y pérdidas. Documenta el alcance de lectura y edición demostrado.",
+        "lectura": "/construccion.html#intercambio",
+        "fichas": [
+          "F36",
+          "F37"
+        ],
+        "url": "/indice.html#cap-h",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-06",
+          "/ciclo.html#etapa-10",
+          "/ciclo.html#etapa-19",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F36",
+          "/auditoria.html#estado-F37"
+        ],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/05.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "I",
+        "titulo": "Auditoría y validación",
+        "etapas": [
+          6,
+          8,
+          16,
+          18,
+          20
+        ],
+        "tomos": [
+          5,
+          6
+        ],
+        "ancla": "#cap-i",
+        "pregunta": "¿Hasta dónde llega la evidencia de una función?",
+        "comprobar": "Distingue una referencia en código, un ensayo aislado, la instalación y el uso en el recorrido real. Sigue el hallazgo hasta su próxima comprobación y la revisión que lo resolvería.",
+        "lectura": "/auditoria.html#funciones",
+        "fichas": [
+          "F08",
+          "F10"
+        ],
+        "url": "/indice.html#cap-i",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-06",
+          "/ciclo.html#etapa-08",
+          "/ciclo.html#etapa-16",
+          "/ciclo.html#etapa-18",
+          "/ciclo.html#etapa-20"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F08",
+          "/auditoria.html#estado-F10"
+        ],
+        "tomos_relacionados": [
+          "/tomos/05.html",
+          "/tomos/06.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      },
+      {
+        "id": "J",
+        "titulo": "Desarrollo y mantenimiento del programa",
+        "etapas": [
+          1,
+          16,
+          21
+        ],
+        "tomos": [
+          2,
+          5
+        ],
+        "ancla": "#cap-j",
+        "pregunta": "¿Cuándo se puede atribuir una mejora a la versión que se usa?",
+        "comprobar": "Relaciona versión, cambio, pruebas, instalación y proceso efectivo. Verifica que la interfaz que consulta el usuario esté leyendo la revisión correspondiente.",
+        "lectura": "/desarrollo.html#versiones",
+        "fichas": [],
+        "url": "/indice.html#cap-j",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-16",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/02.html",
+          "/tomos/05.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "K",
+        "titulo": "Empresa y modelo de negocio",
+        "etapas": [
+          1,
+          16,
+          21
+        ],
+        "tomos": [
+          9,
+          10,
+          13
+        ],
+        "ancla": "#cap-k",
+        "pregunta": "¿Qué se puede ofrecer y qué necesita una demostración adicional?",
+        "comprobar": "Cruza el servicio, sus destinatarios, alcance, entregables y evidencia. Distingue lo incluido en una propuesta comercial de lo que ya fue aceptado por quien recibe.",
+        "lectura": "/empresa.html#ambitos",
+        "fichas": [],
+        "url": "/indice.html#cap-k",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-16",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/09.html",
+          "/tomos/10.html",
+          "/tomos/13.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo."
+      },
+      {
+        "id": "L",
+        "titulo": "Gobierno y responsabilidad",
+        "etapas": [
+          3,
+          6,
+          15,
+          18,
+          20
+        ],
+        "tomos": [
+          1,
+          6,
+          12
+        ],
+        "ancla": "#cap-l",
+        "pregunta": "¿Quién responde por cada revisión, entrega o cambio?",
+        "comprobar": "Identifica fuente, responsable, alcance y evidencia de cada decisión. Distingue la preparación del expediente, el acto profesional, la resolución de la autoridad y la aceptación del cliente.",
+        "lectura": "/empresa.html#grupo-gobierno",
+        "fichas": [
+          "F38"
+        ],
+        "url": "/indice.html#cap-l",
+        "grupo": "transversales",
+        "referencias": [
+          "/ciclo.html#etapa-03",
+          "/ciclo.html#etapa-06",
+          "/ciclo.html#etapa-15",
+          "/ciclo.html#etapa-18",
+          "/ciclo.html#etapa-20"
+        ],
+        "evidencia_relacionada": [
+          "/auditoria.html#estado-F38"
+        ],
+        "tomos_relacionados": [
+          "/tomos/01.html",
+          "/tomos/06.html",
+          "/tomos/12.html"
+        ],
+        "limite": "La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar."
+      }
+    ],
+    "campos": [
+      "Identidad",
+      "Definición",
+      "Propósito",
+      "Momento",
+      "Responsable",
+      "Entrada",
+      "Procedencia",
+      "Variables",
+      "Matemáticas",
+      "Restricciones",
+      "Funcionamiento",
+      "Dependencias",
+      "Relaciones",
+      "Decisión",
+      "Persistencia",
+      "Representación",
+      "Salida",
+      "Formato",
+      "Destinatario",
+      "Ejemplo",
+      "Limitaciones",
+      "Errores",
+      "Evidencia",
+      "Estado",
+      "Continuidad"
+    ],
+    "estados": [
+      "Validado en el flujo real",
+      "Instalado y activo",
+      "Probado en copia",
+      "Desarrollado",
+      "Parcial",
+      "Por comprobar",
+      "Desconectado",
+      "Error comprobado",
+      "Propuesto",
+      "Retirado"
+    ],
+    "alcance": "Las tres megaetapas son las tres etapas fundamentales de la metodología. Los 52 capítulos recorren 21 etapas de trabajo. Las 12 consultas transversales sirven en distintos momentos. La presencia de un tema en el índice no acredita su ejecución.",
+    "orientacion": "Cada capítulo propone una pregunta y una comprobación. Los tomos orientan la lectura. Las fichas de evidencia acreditan sólo el caso y alcance que describen. Sin evidencia directa del uso que buscas, el resultado queda por comprobar.",
+    "escala": "El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proyecto, ejecución y operación. El Plan Único mide 7 hitos de desarrollo, con 6 de 7 comprobados en el corte del Atlas. El caso de 8 × 18 m sigue sin una planta adoptada y verificada en planta y corte.",
+    "fecha_editorial": "2026-12-20",
+    "bloques": [
+      {
+        "id": "diseno",
+        "nombre": "Encargo y diseño",
+        "subtitulo": "Diseño arquitectónico y anteproyecto",
+        "etapas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "tipo": "megaetapa",
+        "resumen": "El encargo se traduce en espacios, recorridos y alternativas sobre el terreno. La planta se revisa junto con la sección y la fachada.",
+        "criterio": "Identificar la opción adoptada y reabrir la misma revisión. Si falta un requisito, documentar el bloqueo antes de avanzar.",
+        "url": "/indice.html#diseno"
+      },
+      {
+        "id": "coordinacion",
+        "nombre": "Coordinación y entrega",
+        "subtitulo": "Ingeniería y proyecto ejecutivo",
+        "etapas": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "tipo": "megaetapa",
+        "resumen": "La revisión adoptada reúne estructura, instalaciones, planos, costos y documentos. Cada destinatario recibe lo que necesita para decidir o ejecutar.",
+        "criterio": "Cotejar planos, modelo y documentos reabiertos por destino. Registrar por separado el visto bueno profesional, la entrega y la recepción.",
+        "url": "/indice.html#coordinacion"
+      },
+      {
+        "id": "obra",
+        "nombre": "Obra y aprendizaje",
+        "subtitulo": "Construcción, supervisión de obra, entrega y garantías",
+        "etapas": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "tipo": "megaetapa",
+        "resumen": "La obra se contrasta con el proyecto. Se registran cambios, se comprueba la entrega física y se da continuidad a garantías y mantenimiento.",
+        "criterio": "Conciliar lo construido, los pendientes y los pagos. Registrar acta, llaves, garantías y próxima atención. Una mejora futura requiere otra prueba.",
+        "url": "/indice.html#obra"
+      },
+      {
+        "id": "transversales",
+        "nombre": "Consultas transversales",
+        "subtitulo": "Referencias compartidas por las tres megaetapas",
+        "etapas": [],
+        "tipo": "consulta",
+        "resumen": "Estas preguntas atraviesan el ciclo. Sirven para averiguar quién decide, con qué datos, qué calculó el sistema y qué evidencia queda.",
+        "criterio": "Empezar por el tema, localizar una etapa y contrastar su evidencia. El índice se puede consultar en ambos sentidos.",
+        "url": "/indice.html#transversales"
+      }
+    ],
+    "estados_lectura": [
+      "El resultado se comprobó en el recorrido y la revisión indicados.",
+      "Se verificaron la versión instalada y la activación en el entorno citado.",
+      "El ensayo se realizó en una copia con condiciones delimitadas.",
+      "Hay una implementación identificada. Su uso debe verificarse por separado.",
+      "Se conoce la parte que funciona y se identifica lo que falta.",
+      "Falta evidencia suficiente para la afirmación concreta.",
+      "Se comprobó la ausencia de una conexión necesaria en el recorrido señalado.",
+      "Existe un caso reproducible con diferencia entre lo esperado y lo observado.",
+      "Hay una intención o un criterio documentado pendiente de implementación.",
+      "Se conserva como antecedente y se identifica el alcance que dejó de estar vigente."
+    ],
+    "ejemplo": [
+      [
+        "Una puerta al jardín",
+        "Comprueba si el comedor necesita vista, paso directo o ambos. Traza la ruta con las sillas retiradas.",
+        "1.7"
+      ],
+      [
+        "La misma puerta en los planos",
+        "Coteja el vano en planta, alzado y modelo. Revisa sus medidas y la cantidad que pasó al presupuesto.",
+        "2.7"
+      ],
+      [
+        "La puerta que se instaló",
+        "Si cambió en obra, busca autorización, plano actualizado, prueba de apertura y garantía asociada al elemento.",
+        "3.19"
+      ]
+    ],
+    "etapas": [
+      {
+        "numero": 1,
+        "nombre": "Entender y registrar el encargo",
+        "url": "/ciclo.html#etapa-01",
+        "capitulos": [
+          "1.1",
+          "1.2",
+          "1.3",
+          "A",
+          "B",
+          "D",
+          "F",
+          "G",
+          "J",
+          "K"
+        ]
+      },
+      {
+        "numero": 2,
+        "nombre": "Leer el predio y lo existente",
+        "url": "/ciclo.html#etapa-02",
+        "capitulos": [
+          "1.4",
+          "E"
+        ]
+      },
+      {
+        "numero": 3,
+        "nombre": "Determinar factibilidad y restricciones",
+        "url": "/ciclo.html#etapa-03",
+        "capitulos": [
+          "1.5",
+          "L"
+        ]
+      },
+      {
+        "numero": 4,
+        "nombre": "Formalizar programa y entregas",
+        "url": "/ciclo.html#etapa-04",
+        "capitulos": [
+          "1.2",
+          "1.3",
+          "1.6",
+          "1.7",
+          "C"
+        ]
+      },
+      {
+        "numero": 5,
+        "nombre": "Buscar y comparar alternativas",
+        "url": "/ciclo.html#etapa-05",
+        "capitulos": [
+          "1.7",
+          "1.8",
+          "1.9",
+          "1.10",
+          "1.11",
+          "1.12",
+          "1.13",
+          "1.14",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "numero": 6,
+        "nombre": "Desarrollar y adoptar arquitectura",
+        "url": "/ciclo.html#etapa-06",
+        "capitulos": [
+          "1.8",
+          "1.11",
+          "1.12",
+          "1.13",
+          "1.14",
+          "1.15",
+          "G",
+          "H",
+          "I",
+          "L"
+        ]
+      },
+      {
+        "numero": 7,
+        "nombre": "Calcular ingenierías pertinentes",
+        "url": "/ciclo.html#etapa-07",
+        "capitulos": [
+          "2.2",
+          "2.3",
+          "2.4",
+          "2.5",
+          "C"
+        ]
+      },
+      {
+        "numero": 8,
+        "nombre": "Coordinar, evaluar y corregir",
+        "url": "/ciclo.html#etapa-08",
+        "capitulos": [
+          "2.1",
+          "2.2",
+          "2.3",
+          "2.4",
+          "2.5",
+          "2.6",
+          "B",
+          "F",
+          "I"
+        ]
+      },
+      {
+        "numero": 9,
+        "nombre": "Publicar planos técnicos y de oficio",
+        "url": "/ciclo.html#etapa-09",
+        "capitulos": [
+          "2.1",
+          "2.2",
+          "2.7",
+          "2.8"
+        ]
+      },
+      {
+        "numero": 10,
+        "nombre": "Exportar y validar intercambio BIM",
+        "url": "/ciclo.html#etapa-10",
+        "capitulos": [
+          "2.9",
+          "F",
+          "H"
+        ]
+      },
+      {
+        "numero": 11,
+        "nombre": "Preparar 3D, renders y presentación",
+        "url": "/ciclo.html#etapa-11",
+        "capitulos": [
+          "2.10",
+          "D"
+        ]
+      },
+      {
+        "numero": 12,
+        "nombre": "Medir y presupuestar",
+        "url": "/ciclo.html#etapa-12",
+        "capitulos": [
+          "2.11",
+          "C",
+          "E"
+        ]
+      },
+      {
+        "numero": 13,
+        "nombre": "Vincular compras y fabricación",
+        "url": "/ciclo.html#etapa-13",
+        "capitulos": [
+          "2.12",
+          "E"
+        ]
+      },
+      {
+        "numero": 14,
+        "nombre": "Programar obra y suministros",
+        "url": "/ciclo.html#etapa-14",
+        "capitulos": [
+          "2.13"
+        ]
+      },
+      {
+        "numero": 15,
+        "nombre": "Consolidar expediente y documentos",
+        "url": "/ciclo.html#etapa-15",
+        "capitulos": [
+          "2.8",
+          "2.14",
+          "2.15",
+          "L"
+        ]
+      },
+      {
+        "numero": 16,
+        "nombre": "Comprobar y entregar el proyecto",
+        "url": "/ciclo.html#etapa-16",
+        "capitulos": [
+          "2.14",
+          "2.15",
+          "G",
+          "I",
+          "J",
+          "K"
+        ]
+      },
+      {
+        "numero": 17,
+        "nombre": "Preparar ejecución de obra",
+        "url": "/ciclo.html#etapa-17",
+        "capitulos": [
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4",
+          "3.12",
+          "B"
+        ]
+      },
+      {
+        "numero": 18,
+        "nombre": "Ejecutar, medir y controlar obra",
+        "url": "/ciclo.html#etapa-18",
+        "capitulos": [
+          "3.2",
+          "3.3",
+          "3.4",
+          "3.5",
+          "3.6",
+          "3.7",
+          "3.8",
+          "3.9",
+          "3.10",
+          "3.11",
+          "3.12",
+          "3.13",
+          "C",
+          "G",
+          "I",
+          "L"
+        ]
+      },
+      {
+        "numero": 19,
+        "nombre": "Conciliar modelo y cierre económico",
+        "url": "/ciclo.html#etapa-19",
+        "capitulos": [
+          "3.9",
+          "3.11",
+          "3.13",
+          "3.14",
+          "3.15",
+          "3.16",
+          "3.17",
+          "F",
+          "H"
+        ]
+      },
+      {
+        "numero": 20,
+        "nombre": "Entregar el inmueble con evidencia",
+        "url": "/ciclo.html#etapa-20",
+        "capitulos": [
+          "3.14",
+          "3.15",
+          "3.18",
+          "3.19",
+          "3.20",
+          "I",
+          "L"
+        ]
+      },
+      {
+        "numero": 21,
+        "nombre": "Operar, mantener y retroalimentar",
+        "url": "/ciclo.html#etapa-21",
+        "capitulos": [
+          "3.19",
+          "3.20",
+          "3.21",
+          "3.22",
+          "A",
+          "D",
+          "H",
+          "J",
+          "K"
+        ]
+      }
+    ],
+    "tomos": [
+      {
+        "numero": 1,
+        "nombre": "Arquitectura general y gobierno",
+        "url": "/tomos/01.html",
+        "capitulos": [
+          "1.1",
+          "1.9",
+          "2.6",
+          "3.1",
+          "3.4",
+          "3.12",
+          "3.17",
+          "A",
+          "B",
+          "D",
+          "L"
+        ]
+      },
+      {
+        "numero": 2,
+        "nombre": "Ingeniería de software e integraciones",
+        "url": "/tomos/02.html",
+        "capitulos": [
+          "2.1",
+          "2.9",
+          "3.7",
+          "3.13",
+          "D",
+          "F",
+          "H",
+          "J"
+        ]
+      },
+      {
+        "numero": 3,
+        "nombre": "Diseño, evaluación y aprendizaje",
+        "url": "/tomos/03.html",
+        "capitulos": [
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.6",
+          "1.7",
+          "1.8",
+          "1.9",
+          "1.10",
+          "1.11",
+          "1.12",
+          "1.13",
+          "1.14",
+          "1.15",
+          "3.22",
+          "A",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "numero": 4,
+        "nombre": "Uso, interfaz y lectura de planos",
+        "url": "/tomos/04.html",
+        "capitulos": [
+          "1.1",
+          "1.2",
+          "1.11",
+          "1.12",
+          "2.1",
+          "2.2",
+          "2.7",
+          "2.8",
+          "2.10",
+          "2.15",
+          "3.2",
+          "3.5",
+          "3.6",
+          "3.7",
+          "3.14",
+          "3.16",
+          "3.18",
+          "3.19",
+          "3.20",
+          "G"
+        ]
+      },
+      {
+        "numero": 5,
+        "nombre": "Referencia técnica, módulos y pruebas",
+        "url": "/tomos/05.html",
+        "capitulos": [
+          "2.1",
+          "2.2",
+          "2.3",
+          "2.4",
+          "2.5",
+          "2.6",
+          "2.7",
+          "2.9",
+          "2.10",
+          "2.11",
+          "2.12",
+          "2.13",
+          "3.3",
+          "3.4",
+          "3.8",
+          "3.9",
+          "3.10",
+          "3.11",
+          "3.15",
+          "3.16",
+          "3.21",
+          "B",
+          "F",
+          "H",
+          "I",
+          "J"
+        ]
+      },
+      {
+        "numero": 6,
+        "nombre": "Evidencia, tesis y validación profesional",
+        "url": "/tomos/06.html",
+        "capitulos": [
+          "1.14",
+          "1.15",
+          "2.3",
+          "2.4",
+          "2.6",
+          "2.14",
+          "2.15",
+          "3.1",
+          "3.5",
+          "3.6",
+          "3.9",
+          "3.11",
+          "3.12",
+          "3.13",
+          "3.14",
+          "3.15",
+          "3.16",
+          "3.17",
+          "3.18",
+          "3.19",
+          "3.22",
+          "I",
+          "L"
+        ]
+      },
+      {
+        "numero": 7,
+        "nombre": "Bibliotecas, datos y conocimiento",
+        "url": "/tomos/07.html",
+        "capitulos": [
+          "1.3",
+          "1.4",
+          "1.5",
+          "1.7",
+          "1.8",
+          "1.10",
+          "1.13",
+          "2.2",
+          "2.10",
+          "2.11",
+          "2.12",
+          "3.3",
+          "3.10",
+          "3.20",
+          "E"
+        ]
+      },
+      {
+        "numero": 8,
+        "nombre": "Catálogo de variables y medidores",
+        "url": "/tomos/08.html",
+        "capitulos": [
+          "1.4",
+          "1.6",
+          "1.8",
+          "1.11",
+          "1.14",
+          "2.3",
+          "2.5",
+          "2.11",
+          "2.13",
+          "3.2",
+          "3.6",
+          "3.8",
+          "3.21",
+          "C"
+        ]
+      },
+      {
+        "numero": 9,
+        "nombre": "Mercado y competencia",
+        "url": "/tomos/09.html",
+        "capitulos": [
+          "K"
+        ]
+      },
+      {
+        "numero": 10,
+        "nombre": "Modelo comercial, SaaS e inversión",
+        "url": "/tomos/10.html",
+        "capitulos": [
+          "K"
+        ]
+      },
+      {
+        "numero": 11,
+        "nombre": "Referencia privada",
+        "url": null,
+        "capitulos": []
+      },
+      {
+        "numero": 12,
+        "nombre": "DRO, colegios y demostración profesional",
+        "url": "/tomos/12.html",
+        "capitulos": [
+          "1.5",
+          "2.8",
+          "2.14",
+          "2.15",
+          "L"
+        ]
+      },
+      {
+        "numero": 13,
+        "nombre": "Publicidad y ventas",
+        "url": "/tomos/13.html",
+        "capitulos": [
+          "K"
+        ]
+      }
+    ]
   }
 }
