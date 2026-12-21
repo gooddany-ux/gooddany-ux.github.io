@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6",
-  "edicion": "CC-WEB-20261220-IM01B-PE",
-  "fecha_editorial": "2026-12-20",
+  "edicion": "CC-WEB-20261221-IM01B-IA",
+  "fecha_editorial": "2026-12-21",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
     "base_web": "R26 · 2026-12-07",
@@ -3116,7 +3116,8 @@
           "lector": "Cliente y responsable del programa",
           "para_que": "La distribución debe conservar el número acordado y la ubicación pedida.",
           "lectura": "/lectura/recorrido.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F01"
         },
         {
           "area": "encargo",
@@ -3136,7 +3137,8 @@
           "lector": "Coordinación del encargo",
           "para_que": "Reanudar la ficha correcta evita crear un proyecto repetido.",
           "lectura": "/lectura/registro-central.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F02"
         },
         {
           "area": "encargo",
@@ -3156,7 +3158,8 @@
           "lector": "Arquitectura y dibujo",
           "para_que": "El desnivel sitúa el acceso y sirve para leer cotas entre terreno y edificación.",
           "lectura": "/lectura/superficies-coeficientes.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F03"
         },
         {
           "area": "encargo",
@@ -3178,7 +3181,8 @@
           "lector": "Proyectista y cliente",
           "para_que": "La familia necesita comprobar qué habitación se puede utilizar sin subir.",
           "lectura": "/lectura/programa-y-dimensiones.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F04"
         },
         {
           "area": "encargo",
@@ -3198,7 +3202,8 @@
           "lector": "Equipo que compara alternativas",
           "para_que": "Las preferencias permiten elegir entre propuestas que cumplen lo obligatorio.",
           "lectura": "/lectura/formacion-arquitecto.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F05"
         },
         {
           "area": "seguimiento",
@@ -3220,7 +3225,8 @@
           "lector": "Responsable del seguimiento",
           "para_que": "El estado distingue avance, espera y término de una ejecución.",
           "lectura": "/lectura/tiempos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F06"
         },
         {
           "area": "seguimiento",
@@ -3242,7 +3248,8 @@
           "lector": "Revisión de anteproyecto",
           "para_que": "Comparar ambos pisos permite detectar una condición que desaparece al armar el modelo.",
           "lectura": "/lectura/ciclo-demo.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F07"
         },
         {
           "area": "seguimiento",
@@ -3262,7 +3269,8 @@
           "lector": "Dirección de proyecto",
           "para_que": "La etapa siguiente debe recibir la opción guardada y distinguirla de la que sólo aparece primero.",
           "lectura": "/lectura/ciclo-demo.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F08"
         },
         {
           "area": "seguimiento",
@@ -3282,7 +3290,8 @@
           "lector": "Visualización y coordinación",
           "para_que": "El estado del proceso indica si falta ejecutar, publicar o revisar una imagen.",
           "lectura": "/lectura/motor-3d-render.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F09"
         },
         {
           "area": "seguimiento",
@@ -3304,7 +3313,8 @@
           "lector": "Dirección de proyecto y cliente",
           "para_que": "Para entregar plantas hace falta una opción adoptada con su revisión identificada.",
           "lectura": "/lectura/atlas-visual.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F10"
         },
         {
           "area": "distribucion",
@@ -3326,7 +3336,8 @@
           "lector": "Diseño conceptual",
           "para_que": "Una referencia sugiere una organización que todavía debe funcionar en el predio.",
           "lectura": "/lectura/formacion-arquitecto.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F11"
         },
         {
           "area": "distribucion",
@@ -3346,7 +3357,8 @@
           "lector": "Arquitectura e interiorismo",
           "para_que": "La distribución y los vanos deben responder a la relación solicitada.",
           "lectura": "/lectura/programa-y-dimensiones.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F12"
         },
         {
           "area": "distribucion",
@@ -3368,7 +3380,8 @@
           "lector": "Diseño y revisión de accesibilidad",
           "para_que": "Se comprueba quién circula, por dónde y qué recintos invade.",
           "lectura": "/lectura/laberinto-recorridos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F13"
         },
         {
           "area": "distribucion",
@@ -3388,7 +3401,8 @@
           "lector": "Interiorismo y diseño de planta",
           "para_que": "La ubicación del mueble se contrasta con el paso libre que deja al usarlo.",
           "lectura": "/lectura/acomodo-ciclo.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F14"
         },
         {
           "area": "distribucion",
@@ -3408,7 +3422,8 @@
           "lector": "Diseño y costos",
           "para_que": "Permite estudiar reducciones de construcción sin reducir la capacidad útil.",
           "lectura": "/lectura/superficies-coeficientes.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F15"
         },
         {
           "area": "distribucion",
@@ -3428,7 +3443,8 @@
           "lector": "Paisaje y arquitectura",
           "para_que": "Se coordina la franja exterior con acceso, jardín y espacio habitable.",
           "lectura": "/lectura/paisaje-fachadas-contexto.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F16"
         },
         {
           "area": "interiores",
@@ -3448,7 +3464,8 @@
           "lector": "Proyectista y usuario de la vivienda",
           "para_que": "Se revisa que la entrada peatonal siga disponible con el auto en su lugar.",
           "lectura": "/lectura/laberinto-recorridos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F17"
         },
         {
           "area": "interiores",
@@ -3470,7 +3487,8 @@
           "lector": "Responsable de distribución",
           "para_que": "Una posible vista directa orienta la comparación de accesos y filtros de privacidad.",
           "lectura": "/lectura/fuentes-percepcion.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F18"
         },
         {
           "area": "interiores",
@@ -3490,7 +3508,8 @@
           "lector": "Interiorismo y habitantes",
           "para_que": "La mesa se elige por capacidad real en uso y por la ruta que queda disponible.",
           "lectura": "/lectura/personas-posturas.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F19"
         },
         {
           "area": "interiores",
@@ -3510,7 +3529,8 @@
           "lector": "Interiorismo y acabados",
           "para_que": "Las piezas fijas condicionan paños libres, juntas y remates.",
           "lectura": "/lectura/apoyo-vertical.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F20"
         },
         {
           "area": "niveles",
@@ -3530,7 +3550,8 @@
           "lector": "Proyectista de ambos niveles",
           "para_que": "Debe reservar un origen y una llegada desde que organiza los recintos.",
           "lectura": "/lectura/dibujo-plantas-alzados.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F21"
         },
         {
           "area": "niveles",
@@ -3550,7 +3571,8 @@
           "lector": "Coordinación de arquitectura y estructura",
           "para_que": "Se verifica que la abertura de la losa y las llegadas se correspondan entre vistas.",
           "lectura": "/lectura/equipos-domos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F22"
         },
         {
           "area": "niveles",
@@ -3572,7 +3594,8 @@
           "lector": "Revisión de circulaciones",
           "para_que": "El paso entre descanso y distribuidor debe continuar hasta los espacios de destino.",
           "lectura": "/lectura/laberinto-recorridos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F23"
         },
         {
           "area": "niveles",
@@ -3592,7 +3615,8 @@
           "lector": "Arquitectura y estructura",
           "para_que": "El claro efectivo del acceso se lee hasta la cara inferior del obstáculo.",
           "lectura": "/lectura/constructibilidad-interna.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F24"
         },
         {
           "area": "fachada",
@@ -3612,7 +3636,8 @@
           "lector": "Arquitectura y coordinación de cubierta",
           "para_que": "La luz y la continuidad del vacío se contrastan con los niveles superiores.",
           "lectura": "/lectura/equipos-domos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F25"
         },
         {
           "area": "fachada",
@@ -3634,7 +3659,8 @@
           "lector": "Diseño de fachada",
           "para_que": "La modulación de huecos debe responder a la planta y sus usos.",
           "lectura": "/lectura/entorno-sol-interiorismo.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F26"
         },
         {
           "area": "fachada",
@@ -3654,7 +3680,8 @@
           "lector": "Diseño de detalle y modelado",
           "para_que": "El relieve debe mantenerse en alzado, sección e imagen.",
           "lectura": "/lectura/materiales-catalogados.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F27"
         },
         {
           "area": "estructura",
@@ -3676,7 +3703,8 @@
           "lector": "Coordinación de instalaciones",
           "para_que": "La posición relativa de los locales permite revisar conductos y pasos verticales.",
           "lectura": "/lectura/ingenierias-planos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F28"
         },
         {
           "area": "estructura",
@@ -3698,7 +3726,8 @@
           "lector": "Responsable estructural",
           "para_que": "El modelo de cálculo y sus resultados necesitan revisión por elemento y caso de carga.",
           "lectura": "/lectura/opensees-orquestacion.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F29"
         },
         {
           "area": "servicios",
@@ -3718,7 +3747,8 @@
           "lector": "Arquitectura e instalaciones",
           "para_que": "El uso de las piezas sanitarias debe conservar tomas, acceso y espacio de maniobra.",
           "lectura": "/lectura/acomodo-ciclo.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F30"
         },
         {
           "area": "servicios",
@@ -3738,7 +3768,8 @@
           "lector": "Instalaciones y ventilación",
           "para_que": "Debe comprobarse la solución de extracción y su salida al exterior.",
           "lectura": "/lectura/equipos-domos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F31"
         },
         {
           "area": "servicios",
@@ -3760,7 +3791,8 @@
           "lector": "Diseño y servicios",
           "para_que": "La posición del lavado determina la relación con cubierta y ventilación.",
           "lectura": "/lectura/equipos-domos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F32"
         },
         {
           "area": "servicios",
@@ -3782,7 +3814,8 @@
           "lector": "Responsable del predio y del expediente",
           "para_que": "Los criterios aplicables al lugar se contrastan con las superficies de proyecto.",
           "lectura": "/lectura/superficies-coeficientes.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F33"
         },
         {
           "area": "planos",
@@ -3802,7 +3835,8 @@
           "lector": "Dibujo y edición",
           "para_que": "Las vistas se colocan a escala con márgenes, títulos y referencias legibles.",
           "lectura": "/lectura/plumas-trazos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F34"
         },
         {
           "area": "planos",
@@ -3824,7 +3858,8 @@
           "lector": "Revisión de planos",
           "para_que": "La comprobación se hace sobre el PDF generado, a su tamaño de salida.",
           "lectura": "/lectura/cotas-ejes-automaticos.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F35"
         },
         {
           "area": "planos",
@@ -3846,7 +3881,8 @@
           "lector": "Despacho que recibe editables",
           "para_que": "Hace falta saber qué formato se produjo y cuál se pudo reabrir realmente.",
           "lectura": "/lectura/interoperabilidad-detalle.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F36"
         },
         {
           "area": "planos",
@@ -3868,7 +3904,8 @@
           "lector": "Coordinación de entrega",
           "para_que": "Separa las piezas del cliente, las de revisión profesional y las de obra.",
           "lectura": "/lectura/capacidades-detalladas.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F37"
         },
         {
           "area": "planos",
@@ -3888,7 +3925,8 @@
           "lector": "Propietario y profesional responsable",
           "para_que": "La carpeta ayuda a revisar el expediente. La aceptación y la firma son actos separados.",
           "lectura": "/lectura/precios-bibliotecas-leyes.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F38"
         },
         {
           "area": "obra",
@@ -3908,7 +3946,8 @@
           "lector": "Costos y cliente",
           "para_que": "Se distinguen las partidas valoradas y aquellas pendientes de cotización.",
           "lectura": "/lectura/precios-bibliotecas-leyes.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F39"
         },
         {
           "area": "obra",
@@ -3928,7 +3967,8 @@
           "lector": "Compras y ejecución",
           "para_que": "Evita volver a comprar un suministro incluido o aportado por el cliente.",
           "lectura": "/lectura/fabricacion-talleres.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F40"
         },
         {
           "area": "obra",
@@ -3948,7 +3988,8 @@
           "lector": "Residente y administración",
           "para_que": "Una medición de campo sirve para contrastar la actividad prevista con la realizada.",
           "lectura": "/lectura/obra-roles-cliente.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F41"
         },
         {
           "area": "obra",
@@ -3968,7 +4009,8 @@
           "lector": "Administración y modelado",
           "para_que": "Una orden autorizada puede cambiar las cantidades y el modelo conforme a obra.",
           "lectura": "/lectura/obra-roles-cliente.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F42"
         },
         {
           "area": "obra",
@@ -3988,7 +4030,8 @@
           "lector": "Propietario y mantenimiento",
           "para_que": "La fecha de entrega y el historial de tareas permiten revisar próximos vencimientos.",
           "lectura": "/lectura/obra-roles-cliente.html",
-          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha."
+          "uso": "Destinatario funcional para revisión. El alcance observado se indica en la evidencia de la ficha.",
+          "atribucion_cc": "atribucion_cc.funciones.F43"
         }
       ],
       "hallazgos": [
@@ -31430,7 +31473,8 @@
           "prueba": "La prueba de lectura conserva la última corrección explícita y evita agregar una cuarta recámara.",
           "comprobacion": "Comprobar que la distribución y el cuadro de áreas conserven todas las condiciones de la ficha.",
           "ficha": "/lectura/atlas-visual.html#f-encargo",
-          "url": "/auditoria.html#estado-F01"
+          "url": "/auditoria.html#estado-F01",
+          "atribucion_cc": "atribucion_cc.funciones.F01"
         },
         {
           "clave": "F02",
@@ -31444,7 +31488,8 @@
           "prueba": "El ingreso protege un encargo activo. Tras una detención registrada, una solicitud nueva puede abrir otro estudio y conservar el anterior.",
           "comprobacion": "Al reabrir, distinguir el estudio anterior del nuevo. Un nombre dado por el usuario que ya existe requiere resolver la coincidencia.",
           "ficha": "/lectura/atlas-visual.html#f-repetir",
-          "url": "/auditoria.html#estado-F02"
+          "url": "/auditoria.html#estado-F02",
+          "atribucion_cc": "atribucion_cc.funciones.F02"
         },
         {
           "clave": "F03",
@@ -31458,7 +31503,8 @@
           "prueba": "El lector del esquema actual exige la fuente para esa cota. El nivel de piso terminado por sí solo resulta insuficiente.",
           "comprobacion": "Contrastar el supuesto con el levantamiento y revisar que la lámina explique qué se midió y qué falta confirmar.",
           "ficha": "/lectura/atlas-visual.html#f-terreno",
-          "url": "/auditoria.html#estado-F03"
+          "url": "/auditoria.html#estado-F03",
+          "atribucion_cc": "atribucion_cc.funciones.F03"
         },
         {
           "clave": "F04",
@@ -31472,7 +31518,8 @@
           "prueba": "En el estudio se observaron alternativas que llegaron a la comparación pero incumplían la condición de planta baja.",
           "comprobacion": "Generar una opción que satisfaga el requisito junto con luz, accesos y el resto del programa. Verificar después su adopción.",
           "ficha": "/lectura/atlas-visual.html#f-recamara",
-          "url": "/auditoria.html#estado-F04"
+          "url": "/auditoria.html#estado-F04",
+          "atribucion_cc": "atribucion_cc.funciones.F04"
         },
         {
           "clave": "F05",
@@ -31486,7 +31533,8 @@
           "prueba": "El cotejo publicado documenta un cambio de orden entre opciones aptas al variar la prioridad del encargo.",
           "comprobacion": "Repetir la comparación en otro terreno y conservar las restricciones obligatorias en ambos casos.",
           "ficha": "/lectura/atlas-visual.html#f-prioridades",
-          "url": "/auditoria.html#estado-F05"
+          "url": "/auditoria.html#estado-F05",
+          "atribucion_cc": "atribucion_cc.funciones.F05"
         },
         {
           "clave": "F06",
@@ -31500,7 +31548,8 @@
           "prueba": "En la consulta del 20 de diciembre el visor reconoció un objetivo detenido. Conservó sus etapas y dejó el porcentaje sin valor.",
           "comprobacion": "Observar otra ejecución completa desde el ingreso. El avance de una tarea interna no permite calcular cuánto falta para entregar la casa.",
           "ficha": "/lectura/atlas-visual.html#f-avance",
-          "url": "/auditoria.html#estado-F06"
+          "url": "/auditoria.html#estado-F06",
+          "atribucion_cc": "atribucion_cc.funciones.F06"
         },
         {
           "clave": "F07",
@@ -31514,7 +31563,8 @@
           "prueba": "Las pruebas distinguen bocetos históricos y vigentes, y comparan alternativas a la misma escala. Si falta una vista se indica el faltante.",
           "comprobacion": "Observar la secuencia completa al diseñar una vivienda nueva. Cada etapa depende de los dibujos y eventos que el programa haya guardado.",
           "ficha": "/lectura/atlas-visual.html#f-vistas",
-          "url": "/auditoria.html#estado-F07"
+          "url": "/auditoria.html#estado-F07",
+          "atribucion_cc": "atribucion_cc.funciones.F07"
         },
         {
           "clave": "F08",
@@ -31528,7 +31578,8 @@
           "prueba": "Las pruebas distinguen descarte, preferencia, ausencia de adopción y prototipo de respaldo. Con datos suficientes se puede consultar el criterio de comparación.",
           "comprobacion": "Reabrir la revisión adoptada y cotejar las láminas. La aprobación profesional queda a cargo del responsable.",
           "ficha": "/lectura/atlas-visual.html#f-eleccion",
-          "url": "/auditoria.html#estado-F08"
+          "url": "/auditoria.html#estado-F08",
+          "atribucion_cc": "atribucion_cc.funciones.F08"
         },
         {
           "clave": "F09",
@@ -31542,7 +31593,8 @@
           "prueba": "La lectura distingue una pasada intermedia, la imagen final y la posproducción disponible. Una pasada puede aparecer mientras sigue el cálculo.",
           "comprobacion": "Confirmar la cámara y la revisión de la imagen final frente al modelo. El porcentaje de muestras describe solo el render.",
           "ficha": "/lectura/atlas-visual.html#f-render",
-          "url": "/auditoria.html#estado-F09"
+          "url": "/auditoria.html#estado-F09",
+          "atribucion_cc": "atribucion_cc.funciones.F09"
         },
         {
           "clave": "F10",
@@ -31556,7 +31608,8 @@
           "prueba": "Las dos ejecuciones de estudio registraron propuestas y filtros. Ninguna llegó a guardar una opción adoptada ni a emitir la entrega final.",
           "comprobacion": "Cerrar una alternativa apta y reabrir sus plantas, cortes, fachada, modelo y láminas de una misma revisión.",
           "ficha": "/lectura/atlas-visual.html#f-cierre",
-          "url": "/auditoria.html#estado-F10"
+          "url": "/auditoria.html#estado-F10",
+          "atribucion_cc": "atribucion_cc.funciones.F10"
         },
         {
           "clave": "F11",
@@ -31570,7 +31623,8 @@
           "prueba": "El lector comprueba la compatibilidad y puede descartar una referencia inaplicable. El cotejo actual dejó pendiente confirmar la parte que influye en la decisión.",
           "comprobacion": "Comparar las mismas opciones con y sin la referencia y comprobar qué decisión de planta cambió realmente.",
           "ficha": "/lectura/atlas-visual.html#f-patrones",
-          "url": "/auditoria.html#estado-F11"
+          "url": "/auditoria.html#estado-F11",
+          "atribucion_cc": "atribucion_cc.funciones.F11"
         },
         {
           "clave": "F12",
@@ -31584,7 +31638,8 @@
           "prueba": "La comparación coteja las relaciones de la ficha asociada al estudio. Un ancho desconocido o una vista probable quedan señalados para revisión.",
           "comprobacion": "Mostrar la abertura en la planta reabierta y contrastar la vista desde el punto de uso.",
           "ficha": "/lectura/atlas-visual.html#f-relaciones",
-          "url": "/auditoria.html#estado-F12"
+          "url": "/auditoria.html#estado-F12",
+          "atribucion_cc": "atribucion_cc.funciones.F12"
         },
         {
           "clave": "F13",
@@ -31598,7 +31653,8 @@
           "prueba": "El selector recibe los incumplimientos, pide una corrección cuando está disponible y vuelve a medir. Si faltan datos, indica qué recorrido falta comprobar.",
           "comprobacion": "Confirmar que la revisión elegida conserva el paso útil, el destino y los espacios que cada persona debe evitar.",
           "ficha": "/lectura/atlas-visual.html#f-rutas",
-          "url": "/auditoria.html#estado-F13"
+          "url": "/auditoria.html#estado-F13",
+          "atribucion_cc": "atribucion_cc.funciones.F13"
         },
         {
           "clave": "F14",
@@ -31612,7 +31668,8 @@
           "prueba": "En pruebas se liberó una salida bloqueada por mobiliario automático. Una pieza fijada por el arquitecto se conservó y el conflicto siguió visible.",
           "comprobacion": "Si persiste el bloqueo, revisar la abertura o la distribución. Esta corrección de muebles conserva los muros y las puertas.",
           "ficha": "/lectura/atlas-visual.html#f-reacomodo",
-          "url": "/auditoria.html#estado-F14"
+          "url": "/auditoria.html#estado-F14",
+          "atribucion_cc": "atribucion_cc.funciones.F14"
         },
         {
           "clave": "F15",
@@ -31626,7 +31683,8 @@
           "prueba": "Se probó el cálculo por local y el orden de las opciones por superficie sobrante. Al faltar mobiliario o entradas, la medida tiene límites explícitos.",
           "comprobacion": "Comprobar que reducir la superficie conserve el programa y la circulación. La medición por sí sola no transforma el excedente en jardín.",
           "ficha": "/lectura/atlas-visual.html#f-superficie",
-          "url": "/auditoria.html#estado-F15"
+          "url": "/auditoria.html#estado-F15",
+          "atribucion_cc": "atribucion_cc.funciones.F15"
         },
         {
           "clave": "F16",
@@ -31640,7 +31698,8 @@
           "prueba": "El lector usa los límites del jardín para revisar el recorrido y conserva su uso exterior en el proyecto. Una reserva de paso todavía puede carecer de piso o pendiente definidos.",
           "comprobacion": "Verificar el trazado, la continuidad y la pendiente del camino construido entre calle y puerta, con el vehículo en su lugar.",
           "ficha": "/lectura/atlas-visual.html#f-jardines",
-          "url": "/auditoria.html#estado-F16"
+          "url": "/auditoria.html#estado-F16",
+          "atribucion_cc": "atribucion_cc.funciones.F16"
         },
         {
           "clave": "F17",
@@ -31654,7 +31713,8 @@
           "prueba": "Se probaron un paso libre, un acceso compartido y un automóvil que obstruye la llegada. El segundo cálculo queda anotado para comparar.",
           "comprobacion": "Comprobar en la planta elegida el paso con el vehículo real y la puerta abierta. La medición adicional no modifica por sí sola el orden de las opciones.",
           "ficha": "/lectura/atlas-visual.html#f-acceso",
-          "url": "/auditoria.html#estado-F17"
+          "url": "/auditoria.html#estado-F17",
+          "atribucion_cc": "atribucion_cc.funciones.F17"
         },
         {
           "clave": "F18",
@@ -31668,7 +31728,8 @@
           "prueba": "La medición distingue una llegada hacia la sala de otra hacia el baño. Si falta la entrada, indica que el dato está ausente. Al armar una candidata se anota el resultado disponible. Las pruebas separan esa anotación de la puntuación.",
           "comprobacion": "Comparar dos accesos en la misma vivienda. Reabrir la anotación de cada alternativa y comprobar qué se ve en la planta guardada. Una decisión de selección requeriría una regla adicional y su prueba.",
           "ficha": "/lectura/atlas-visual.html#f-privacidad",
-          "url": "/auditoria.html#estado-F18"
+          "url": "/auditoria.html#estado-F18",
+          "atribucion_cc": "atribucion_cc.funciones.F18"
         },
         {
           "clave": "F19",
@@ -31682,7 +31743,8 @@
           "prueba": "La evaluación comparte el criterio de conteo de plazas y distingue una mesa arrimada de otra accesible por ambos lados.",
           "comprobacion": "Cotejar las sillas dibujadas y medir el paso al jardín con las sillas retiradas y ocupadas.",
           "ficha": "/lectura/atlas-visual.html#f-comedor",
-          "url": "/auditoria.html#estado-F19"
+          "url": "/auditoria.html#estado-F19",
+          "atribucion_cc": "atribucion_cc.funciones.F19"
         },
         {
           "clave": "F20",
@@ -31696,7 +31758,8 @@
           "prueba": "La prueba comprueba que el catálogo alimenta las reglas de asignación y de corte de acabados. También revisa la tolerancia al ajustar el modelo de biblioteca.",
           "comprobacion": "Cotejar el mueble elegido, su apoyo y el tramo de zoclo en la misma revisión de planta y modelo.",
           "ficha": "/lectura/atlas-visual.html#f-fijos",
-          "url": "/auditoria.html#estado-F20"
+          "url": "/auditoria.html#estado-F20",
+          "atribucion_cc": "atribucion_cc.funciones.F20"
         },
         {
           "clave": "F21",
@@ -31710,7 +31773,8 @@
           "prueba": "Cuando el control detecta la ausencia, el selector descarta la alternativa aunque otras cualidades le den una buena calificación.",
           "comprobacion": "Revisar por separado el enlace físico. Si el control no logra medir, la ausencia de un aviso tampoco acredita que la escalera funcione.",
           "ficha": "/lectura/atlas-visual.html#f-escalera",
-          "url": "/auditoria.html#estado-F21"
+          "url": "/auditoria.html#estado-F21",
+          "atribucion_cc": "atribucion_cc.funciones.F21"
         },
         {
           "clave": "F22",
@@ -31724,7 +31788,8 @@
           "prueba": "La revisión de acomodo recibe los conflictos de enlace. Una escalera heredada sin datos suficientes puede quedar sin comprobar.",
           "comprobacion": "Cotejar el corte publicado con las dos plantas y verificar el recorrido hasta el distribuidor. Esta revisión por sí sola no rediseña la escalera.",
           "ficha": "/lectura/atlas-visual.html#f-enlace",
-          "url": "/auditoria.html#estado-F22"
+          "url": "/auditoria.html#estado-F22",
+          "atribucion_cc": "atribucion_cc.funciones.F22"
         },
         {
           "clave": "F23",
@@ -31738,7 +31803,8 @@
           "prueba": "La prueba en copia identificó la falta de salida hacia los pasillos como causa para orientar el replanteo.",
           "comprobacion": "Acreditar la incorporación de esa corrección concreta y comprobar el replanteo adoptado en planta alta y corte.",
           "ficha": "/lectura/atlas-visual.html#f-desembarco",
-          "url": "/auditoria.html#estado-F23"
+          "url": "/auditoria.html#estado-F23",
+          "atribucion_cc": "atribucion_cc.funciones.F23"
         },
         {
           "clave": "F24",
@@ -31752,7 +31818,8 @@
           "prueba": "La ruta exige una alternativa que pase su revisión y vuelve a comprobar la sección. Puede informar que no hubo una variante útil.",
           "comprobacion": "Revisar el claro a lo largo de la trayectoria del vehículo y someter la solución estructural al profesional responsable.",
           "ficha": "/lectura/atlas-visual.html#f-cochera",
-          "url": "/auditoria.html#estado-F24"
+          "url": "/auditoria.html#estado-F24",
+          "atribucion_cc": "atribucion_cc.funciones.F24"
         },
         {
           "clave": "F25",
@@ -31766,7 +31833,8 @@
           "prueba": "El armado distingue patio abierto y recinto cubierto. Las pruebas documentan el hueco y la relación con sus vanos.",
           "comprobacion": "Cotejar planta y corte de la misma revisión y medir la iluminación y la ventilación efectivas del espacio.",
           "ficha": "/lectura/atlas-visual.html#f-patio",
-          "url": "/auditoria.html#estado-F25"
+          "url": "/auditoria.html#estado-F25",
+          "atribucion_cc": "atribucion_cc.funciones.F25"
         },
         {
           "clave": "F26",
@@ -31780,7 +31848,8 @@
           "prueba": "El estudio de la variante puede guardar criterios para ubicar el acceso, tratar los vanos y resguardar la privacidad.",
           "comprobacion": "Demostrar que se usaron esos criterios al generar el alzado elegido y comprobar las vistas reales desde la calle.",
           "ficha": "/lectura/atlas-visual.html#f-frente",
-          "url": "/auditoria.html#estado-F26"
+          "url": "/auditoria.html#estado-F26",
+          "atribucion_cc": "atribucion_cc.funciones.F26"
         },
         {
           "clave": "F27",
@@ -31794,7 +31863,8 @@
           "prueba": "En propuestas comparables cambiaron espesores del abocinado y se conservaron los vanos. Este ajuste funciona por separado del estudio de frente.",
           "comprobacion": "Comprobar qué propuesta se adoptó y que el alzado, el modelo y la imagen final representen el mismo relieve.",
           "ficha": "/lectura/atlas-visual.html#f-relieve",
-          "url": "/auditoria.html#estado-F27"
+          "url": "/auditoria.html#estado-F27",
+          "atribucion_cc": "atribucion_cc.funciones.F27"
         },
         {
           "clave": "F28",
@@ -31808,7 +31878,8 @@
           "prueba": "El coordinador también puede revisar apoyos, claros y pasos de instalaciones. Sus avisos y el criterio de comparación llegan por dos mecanismos independientes.",
           "comprobacion": "Identificar en la propuesta elegida los puntos que se revisaron, las correcciones realizadas y las comprobaciones técnicas que siguen abiertas.",
           "ficha": "/lectura/atlas-visual.html#f-constructibilidad",
-          "url": "/auditoria.html#estado-F28"
+          "url": "/auditoria.html#estado-F28",
+          "atribucion_cc": "atribucion_cc.funciones.F28"
         },
         {
           "clave": "F29",
@@ -31822,7 +31893,8 @@
           "prueba": "La lectura del programa identifica el envío y el regreso de los datos. Si falta el motor o el archivo de resultados, esta ruta informa el fallo.",
           "comprobacion": "Revisar las hipótesis y comprobar que el cálculo pertenece a los elementos y la revisión que se van a documentar. Se requiere validación profesional.",
           "ficha": "/lectura/atlas-visual.html#f-calculo",
-          "url": "/auditoria.html#estado-F29"
+          "url": "/auditoria.html#estado-F29",
+          "atribucion_cc": "atribucion_cc.funciones.F29"
         },
         {
           "clave": "F30",
@@ -31836,7 +31908,8 @@
           "prueba": "La prueba identificó el baño que necesitaba el ajuste y dejó fuera una recámara. Se comprobó cuándo se pide la corrección.",
           "comprobacion": "Reabrir el resultado y volver a medir las tres piezas, la puerta y el paso. Detectar el conflicto es solo el primer paso.",
           "ficha": "/lectura/atlas-visual.html#f-bano",
-          "url": "/auditoria.html#estado-F30"
+          "url": "/auditoria.html#estado-F30",
+          "atribucion_cc": "atribucion_cc.funciones.F30"
         },
         {
           "clave": "F31",
@@ -31850,7 +31923,8 @@
           "prueba": "En el caso de prueba se reabrió la propuesta y se comprobó que el símbolo persistía sin duplicarse.",
           "comprobacion": "El proyecto de instalaciones aún debe resolver equipo, caudal, ducto y descarga al exterior.",
           "ficha": "/lectura/atlas-visual.html#f-extraccion",
-          "url": "/auditoria.html#estado-F31"
+          "url": "/auditoria.html#estado-F31",
+          "atribucion_cc": "atribucion_cc.funciones.F31"
         },
         {
           "clave": "F32",
@@ -31864,7 +31938,8 @@
           "prueba": "En el caso bajo planta alta se comprobó la propuesta de luminaria y extractor. Para una cubierta libre se verificó la solicitud de apertura.",
           "comprobacion": "Cotejar el hueco final en losa y corte cuando proceda y revisar el desempeño de la solución elegida.",
           "ficha": "/lectura/atlas-visual.html#f-lavado",
-          "url": "/auditoria.html#estado-F32"
+          "url": "/auditoria.html#estado-F32",
+          "atribucion_cc": "atribucion_cc.funciones.F32"
         },
         {
           "clave": "F33",
@@ -31878,7 +31953,8 @@
           "prueba": "El control distingue un caso pendiente de dictamen de un incumplimiento. En ese supuesto, permite continuar la comparación y conserva el pendiente.",
           "comprobacion": "Confirmar la zona y el criterio aplicable antes de dar por resuelta la revisión del predio. El avance en diseño no otorga una licencia.",
           "ficha": "/lectura/atlas-visual.html#f-ocupacion",
-          "url": "/auditoria.html#estado-F33"
+          "url": "/auditoria.html#estado-F33",
+          "atribucion_cc": "atribucion_cc.funciones.F33"
         },
         {
           "clave": "F34",
@@ -31892,7 +31968,8 @@
           "prueba": "Las pruebas del acomodador verifican escalas, alineación y ocupación de las hojas. La doble carta mide 11 × 17 pulgadas.",
           "comprobacion": "Reabrir el PDF final, comprobar que las cotas sean legibles y cotejar la impresión a tamaño real. El juego para licencia tiene su propio recorrido.",
           "ficha": "/lectura/atlas-visual.html#f-laminas",
-          "url": "/auditoria.html#estado-F34"
+          "url": "/auditoria.html#estado-F34",
+          "atribucion_cc": "atribucion_cc.funciones.F34"
         },
         {
           "clave": "F35",
@@ -31906,7 +31983,8 @@
           "prueba": "Se probaron plantas a escalas distintas y hojas con vacíos. El informe puede devolver avisos o indicar que la revisión no estuvo disponible.",
           "comprobacion": "Revisar cada hallazgo. La existencia de un PDF por sí sola no garantiza una buena impresión.",
           "ficha": "/lectura/atlas-visual.html#f-papel",
-          "url": "/auditoria.html#estado-F35"
+          "url": "/auditoria.html#estado-F35",
+          "atribucion_cc": "atribucion_cc.funciones.F35"
         },
         {
           "clave": "F36",
@@ -31920,7 +31998,8 @@
           "prueba": "La conversión depende de una herramienta compatible y puede terminar después del PDF. Los DXF se conservan si la conversión queda pendiente.",
           "comprobacion": "Verificar el archivo solicitado, abrirlo y comparar claves, escala y revisión con la entrega en PDF.",
           "ficha": "/lectura/atlas-visual.html#f-editables",
-          "url": "/auditoria.html#estado-F36"
+          "url": "/auditoria.html#estado-F36",
+          "atribucion_cc": "atribucion_cc.funciones.F36"
         },
         {
           "clave": "F37",
@@ -31934,7 +32013,8 @@
           "prueba": "Se probaron archivos modificados, revisiones anteriores y autorizaciones distintas. El informe explica los motivos de inclusión y exclusión.",
           "comprobacion": "Confirmar que el paquete real aporta todos esos datos y que el resultado de la consulta se aplicó al preparar la entrega.",
           "ficha": "/lectura/atlas-visual.html#f-destino",
-          "url": "/auditoria.html#estado-F37"
+          "url": "/auditoria.html#estado-F37",
+          "atribucion_cc": "atribucion_cc.funciones.F37"
         },
         {
           "clave": "F38",
@@ -31948,7 +32028,8 @@
           "prueba": "El estado para revisión del Director Responsable de Obra (DRO) se obtiene del manifiesto de entrega. La referencia de un directorio no designa al profesional.",
           "comprobacion": "Confirmar la jurisdicción, el registro y la vigencia del profesional elegido. Su revisión, firma y el trámite siguen siendo pasos independientes.",
           "ficha": "/lectura/atlas-visual.html#f-dro",
-          "url": "/auditoria.html#estado-F38"
+          "url": "/auditoria.html#estado-F38",
+          "atribucion_cc": "atribucion_cc.funciones.F38"
         },
         {
           "clave": "F39",
@@ -31962,7 +32043,8 @@
           "prueba": "La salida conserva el estado de precios, las partidas sin cotizar y las referencias usadas para que puedan revisarse.",
           "comprobacion": "Completar los precios y confirmar unidades, fecha y alcance antes de tomar el importe como cotización del proyecto.",
           "ficha": "/lectura/atlas-visual.html#f-presupuesto",
-          "url": "/auditoria.html#estado-F39"
+          "url": "/auditoria.html#estado-F39",
+          "atribucion_cc": "atribucion_cc.funciones.F39"
         },
         {
           "clave": "F40",
@@ -31976,7 +32058,8 @@
           "prueba": "La prueba comprueba la clasificación. La entrega prepara dos listas CSV y un resumen en JSON por revisión. Quedan visibles artículos por elegir o cotizar.",
           "comprobacion": "Verificar cantidades, productos y cotizaciones con proveedores. Generar las listas no realiza pedidos.",
           "ficha": "/lectura/atlas-visual.html#f-compras",
-          "url": "/auditoria.html#estado-F40"
+          "url": "/auditoria.html#estado-F40",
+          "atribucion_cc": "atribucion_cc.funciones.F40"
         },
         {
           "clave": "F41",
@@ -31990,7 +32073,8 @@
           "prueba": "Se probaron capturas por nivel, registros coincidentes y datos en conflicto. Sin evidencia de avance se mantiene la vista de lo programado.",
           "comprobacion": "Confirmar en sitio la cantidad ejecutada y resolver discrepancias. Una fotografía por sí sola no determina el porcentaje de obra.",
           "ficha": "/lectura/atlas-visual.html#f-obra",
-          "url": "/auditoria.html#estado-F41"
+          "url": "/auditoria.html#estado-F41",
+          "atribucion_cc": "atribucion_cc.funciones.F41"
         },
         {
           "clave": "F42",
@@ -32004,7 +32088,8 @@
           "prueba": "Se verificaron órdenes autorizadas, rechazadas y marcas de actualización. El cálculo del saldo y las modificaciones al modelo tienen controles distintos.",
           "comprobacion": "Comprobar en sitio lo construido y registrar la recepción. Resolver las marcas registradas solo acredita esos cambios.",
           "ficha": "/lectura/atlas-visual.html#f-cambios",
-          "url": "/auditoria.html#estado-F42"
+          "url": "/auditoria.html#estado-F42",
+          "atribucion_cc": "atribucion_cc.funciones.F42"
         },
         {
           "clave": "F43",
@@ -32018,7 +32103,8 @@
           "prueba": "Se probaron casos sin fecha y con tareas registradas. La salida puede preparar manual del propietario, tablero y libro de activos según los formatos disponibles.",
           "comprobacion": "Cotejar fichas de proveedores, fechas y archivos del inmueble entregado. Si falta la entrega real, los vencimientos quedan abiertos.",
           "ficha": "/lectura/atlas-visual.html#f-operacion",
-          "url": "/auditoria.html#estado-F43"
+          "url": "/auditoria.html#estado-F43",
+          "atribucion_cc": "atribucion_cc.funciones.F43"
         }
       ],
       "registro": [
@@ -67811,6 +67897,897 @@
         "concepto": "Inversión en CC",
         "pregunta": "¿Qué recursos requiere desarrollar y mantener el producto?",
         "url": "/indice.html#apoyo-k7"
+      }
+    ],
+    "referencias_de_ejecucion": {
+      "apartados": [
+        "D1",
+        "D2",
+        "D11",
+        "D17",
+        "G23",
+        "G25",
+        "I5"
+      ],
+      "atribucion": "/auditoria.html#quien-ejecuta",
+      "traslado": "/auditoria.html#saas"
+    }
+  },
+  "atribucion_cc": {
+    "titulo": "¿Quién hizo el trabajo?",
+    "url": "/auditoria.html#quien-ejecuta",
+    "fecha_revision": "2026-12-20",
+    "criterio": "Identifica quién inició la acción, qué hizo CC, qué modelo o herramienta intervino y qué resultado se guardó. Si una IA externa da una orden por MCP, atribuye la solicitud a ese asistente y el cálculo a quien lo realizó. Si CC llama a una IA integrada, atribuye la coordinación al programa y la respuesta al modelo que contestó.",
+    "limite": "Las fichas describen capacidades y pruebas anteriores. La marca MCP indica una operación relacionada en el código. La participación de una IA en cada caso queda por comprobar con registros de la misma ejecución. La ausencia de una marca tampoco descarta otras conexiones.",
+    "visor": "En el visor 2027, abre un proyecto y pulsa Ctrl + K. Busca «Lo que hizo la IA» en Ajustes. El filtro «Solo la IA» también agrupa automatismos internos de CC. «Todo» añade acciones humanas. Una propuesta del registro común puede aparecer por coincidencia de horario. Comprueba su vínculo con el proyecto antes de atribuirla.",
+    "compacta": "En Compacta, «Ver cómo se calculó» muestra el método y la fuente cuando la tarjeta lo ofrece. En Desarrollar vivienda, «Ver plan» anticipa los pasos, «Iniciar o continuar» solicita la ejecución y el seguimiento permite leer su estado.",
+    "ejemplos": [
+      {
+        "id": "origen-inicio",
+        "url": "/auditoria.html#origen-inicio",
+        "rotulo": "Visor",
+        "titulo": "El usuario inicia un encargo",
+        "recorrido": "Arquitecto → Inicio → CC",
+        "inicio": "Desde Inicio se recibe la petición por la vía local. CC registra el encargo y reconoce si la solicitud se repite.",
+        "ejecucion": "CC recibe y organiza la solicitud. El origen local identifica la entrada. Para saber si después se consultó un modelo hay que revisar ese paso.",
+        "verificar": "Entrada del visor, solicitud y encargo vinculados. Para afirmar que se generó la casa, comprueba además la revisión guardada.",
+        "ficha": "F01",
+        "alcance": "Ejemplo de lectura"
+      },
+      {
+        "id": "origen-mcp",
+        "url": "/auditoria.html#origen-mcp",
+        "rotulo": "IA externa por MCP",
+        "titulo": "Un asistente pide un presupuesto",
+        "recorrido": "Asistente → MCP → CC",
+        "inicio": "Por ejemplo, Claude o Codex envían la orden desde fuera. MCP es el conector que lleva la petición y devuelve el resultado.",
+        "ejecucion": "La petición y la explicación añadida en el chat corresponden al asistente. CC calcula las partidas con los datos disponibles. Un precio pendiente sigue pendiente.",
+        "verificar": "Busca el registro del cliente MCP, la operación solicitada y la revisión del presupuesto. El canal MCP por sí mismo no identifica al asistente.",
+        "ficha": "F39",
+        "alcance": "Ejemplo de lectura"
+      },
+      {
+        "id": "origen-local",
+        "url": "/auditoria.html#origen-local",
+        "rotulo": "IA integrada · local",
+        "titulo": "CC pide una propuesta a un modelo local",
+        "recorrido": "CC → modelo local → CC",
+        "inicio": "El agente proponente, integrado en CC, puede pedir un ajuste al modelo configurado en el equipo.",
+        "ejecucion": "El modelo sugiere un cambio. El motor de distribución de CC ensaya y comprueba la alternativa. Una propuesta simulada aún requiere una decisión.",
+        "verificar": "Comprueba el modelo que respondió, la propuesta, el ensayo y la revisión de destino. El agente que consulta los resultados guardados puede limitarse a leerlos.",
+        "ficha": "F08",
+        "alcance": "Ejemplo de lectura"
+      },
+      {
+        "id": "origen-proveedor",
+        "url": "/auditoria.html#origen-proveedor",
+        "rotulo": "IA integrada · proveedor",
+        "titulo": "CC solicita una interpretación externa",
+        "recorrido": "CC → proveedor → CC",
+        "inicio": "En Diseño y materiales se puede extraer una paleta localmente. Si se pide interpretar la foto con el proveedor configurado, CC gestiona esa consulta.",
+        "ejecucion": "La integración pertenece a CC. Si hubo una consulta nueva, la interpretación la produjo el proveedor. Un resultado reutilizado puede venir de una lectura anterior.",
+        "verificar": "Identifica la opción elegida, el proveedor efectivo y si la respuesta fue nueva o reutilizada. Una conexión disponible no prueba la consulta ni su coste.",
+        "ficha": null,
+        "alcance": "Ejemplo de lectura"
+      },
+      {
+        "id": "origen-segunda",
+        "url": "/auditoria.html#origen-segunda",
+        "rotulo": "Segunda opinión",
+        "titulo": "El agente de CC busca otra propuesta",
+        "recorrido": "CC → proveedor → evaluación de CC",
+        "inicio": "Si el modelo local no deja propuestas y la función está habilitada y disponible, el agente de CC puede recurrir a un proveedor para una segunda opinión.",
+        "ejecucion": "CC dirige el proceso. El proveedor propone y CC vuelve a comprobar. Es una consulta iniciada por el programa, aunque el proveedor también pueda usarse fuera de CC.",
+        "verificar": "Revisa las consultas efectivas y cada respuesta con su comprobación. Si intervinieron varios modelos, evita atribuir todas las ideas al último.",
+        "ficha": "F08",
+        "alcance": "Ejemplo de lectura"
+      },
+      {
+        "id": "origen-herramienta",
+        "url": "/auditoria.html#origen-herramienta",
+        "rotulo": "Otro programa",
+        "titulo": "CC prepara dibujos y solicita el DWG",
+        "recorrido": "CC → conversor CAD → archivo",
+        "inicio": "Una solicitud de planos puede llegar desde el programa o desde un cliente MCP. CC prepara la documentación y puede pedir la conversión de formato.",
+        "ejecucion": "El conversor CAD es una herramienta especializada. Para atribuir la lámina, la conversión y una revisión posterior, comprueba cada resultado por separado.",
+        "verificar": "Vincula PDF, DXF y DWG a la revisión correcta y abre el formato solicitado. El archivo de origen no acredita por sí mismo el resultado de la conversión.",
+        "ficha": "F36",
+        "alcance": "Ejemplo de lectura"
+      },
+      {
+        "id": "origen-fuera",
+        "url": "/auditoria.html#origen-fuera",
+        "rotulo": "Trabajo fuera de CC",
+        "titulo": "Una IA sugiere cambios en un chat",
+        "recorrido": "Chat externo → decisión del usuario",
+        "inicio": "Un asistente puede recomendar un patio, revisar un plano o ayudar a escribir código sin conectarse al proyecto.",
+        "ejecucion": "La sugerencia pertenece al trabajo externo. Si el arquitecto la incorpora, registra esa intervención. Si CC ejecuta después una regla programada, el cálculo pertenece a CC.",
+        "verificar": "Identifica el cambio aplicado y la revisión que lo conserva. Sin una orden recibida no se puede atribuir al chat una acción dentro de CC.",
+        "ficha": null,
+        "alcance": "Ejemplo de lectura"
+      }
+    ],
+    "funciones": {
+      "F01": {
+        "clave": "F01",
+        "url": "/auditoria.html#estado-F01",
+        "paso": "inicio",
+        "etiqueta": "Entrada en CC",
+        "momento": "Inicio · texto y correcciones",
+        "accion_cc": "CC identifica los datos del encargo y prepara una ficha. Aquí se prueba el conteo de recámaras, sin garantizar dónde se dibujan.",
+        "distincion": "La conversación conectada es otra vía. Para saber si intervino un modelo, pide el evento de interpretación de esta solicitud.",
+        "via": "via-mcp",
+        "entrada_mcp": "Un asistente puede transmitir el texto por MCP. CC lo recibe por la entrada de encargos y conserva el canal de origen. Para atribuir la redacción hay que cotejar la solicitud.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F02": {
+        "clave": "F02",
+        "url": "/auditoria.html#estado-F02",
+        "paso": "inicio",
+        "etiqueta": "Entrada en CC",
+        "momento": "Inicio · volver al mismo encargo",
+        "accion_cc": "CC contrasta la identidad y el contenido de la solicitud. Puede recuperar la espera de datos.",
+        "distincion": "Recuperar una petición no demuestra quién interpretó el texto ni quién reanudó el proyecto.",
+        "via": "via-mcp",
+        "entrada_mcp": "El cliente MCP puede repetir la solicitud. CC comprueba su identidad y la vincula con el encargo anterior cuando corresponde.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F03": {
+        "clave": "F03",
+        "url": "/auditoria.html#estado-F03",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Dibujo · alzado y corte",
+        "accion_cc": "El dibujante de CC utiliza la referencia de terreno al proyectar las vistas.",
+        "distincion": "El levantamiento puede venir de un tercero. Faltaría comprobar la cota real en el dibujo emitido.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite pedir propuestas de cortes y alzados. La propuesta se devuelve sin guardarla. Para verificar la cota hay que cotejar el dibujo emitido.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F04": {
+        "clave": "F04",
+        "url": "/auditoria.html#estado-F04",
+        "paso": "estudio",
+        "etiqueta": "Estudio en copia",
+        "momento": "Estudio · distribución en dos niveles",
+        "accion_cc": "La condición de planta baja tiene que sobrevivir en los recintos dibujados y en la planta guardada.",
+        "distincion": "Conservar la frase del cliente o sugerir una distribución en otro chat no satisface la condición.",
+        "via": "en-estudio",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F05": {
+        "clave": "F05",
+        "url": "/auditoria.html#estado-F05",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · propuestas elegibles",
+        "accion_cc": "CC puede ordenar plantas aptas con preferencias del encargo.",
+        "distincion": "Una preferencia puede venir del cliente. Sólo el registro de selección acredita que afectó al orden.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F06": {
+        "clave": "F06",
+        "url": "/auditoria.html#estado-F06",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Seguimiento automático · estado del encargo",
+        "accion_cc": "El monitor lee el estado y las etapas registradas por CC. Si no hay base para un porcentaje lo deja sin dato.",
+        "distincion": "El visor puede mostrar un encargo detenido sin llamar a una IA. Esa consulta no prueba que haya una casa en desarrollo.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite leer el estado de trabajo del proyecto. La consulta de estado y el seguimiento de un encargo concreto requieren cotejar la ejecución.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F07": {
+        "clave": "F07",
+        "url": "/auditoria.html#estado-F07",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Seguimiento · vistas por nivel",
+        "accion_cc": "CC recupera dibujos intermedios de la corrida cuando se guardaron.",
+        "distincion": "Distinguir dibujo recuperado de dibujo recién producido. Ver una vista no identifica quién generó la geometría.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F08": {
+        "clave": "F08",
+        "url": "/auditoria.html#estado-F08",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Seguimiento · comparación y selección",
+        "accion_cc": "La pantalla distingue una opción preferida, una adoptada y un respaldo. CC conserva su estado por ejecución.",
+        "distincion": "Para hablar de elección automática hay que identificar quién adoptó la alternativa y reabrir su revisión.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F09": {
+        "clave": "F09",
+        "url": "/auditoria.html#estado-F09",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Seguimiento · trabajo de render",
+        "accion_cc": "CC muestra el estado y la imagen disponibles del trabajo de render.",
+        "distincion": "Blender es una herramienta de render. Una imagen existente no informa por sí sola si hubo retoque externo.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite solicitar un render y consultar su estado en operaciones distintas. La ejecución se acredita con la tarea y sus archivos.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F10": {
+        "clave": "F10",
+        "url": "/auditoria.html#estado-F10",
+        "paso": "estudio",
+        "etiqueta": "Estudio en copia",
+        "momento": "Caso 8 × 18 m · historial de estudio",
+        "accion_cc": "Las alternativas del caso documentado llegaron a evaluación. El corte no acredita que alguna se adoptara.",
+        "distincion": "Una preferencia humana o de un asistente fuera de CC no equivale a una planta guardada por el sistema.",
+        "via": "en-estudio",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F11": {
+        "clave": "F11",
+        "url": "/auditoria.html#estado-F11",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Generación · referencias de planta",
+        "accion_cc": "CC puede recuperar antecedentes compatibles y usarlos como punto de partida.",
+        "distincion": "Un plano de referencia no demuestra uso de IA. Para medir su efecto hace falta identificar la variante que cambió.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F12": {
+        "clave": "F12",
+        "url": "/auditoria.html#estado-F12",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Programa · vista, puerta y recorrido",
+        "accion_cc": "CC distingue relaciones geométricas y comprueba el efecto de cada una en la propuesta.",
+        "distincion": "Un intérprete puede estructurar la frase. La puerta y la ruta deben medirse en el modelo.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F13": {
+        "clave": "F13",
+        "url": "/auditoria.html#estado-F13",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · recorridos de la vivienda",
+        "accion_cc": "CC analiza el paso de visita, familia y servicio por las zonas del proyecto.",
+        "distincion": "Las reglas pueden haberse programado con ayuda de IA. La intervención por vivienda se comprueba aparte.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F14": {
+        "clave": "F14",
+        "url": "/auditoria.html#estado-F14",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · paso entre muebles",
+        "accion_cc": "CC comprueba el bloqueo, intenta mover piezas automáticas y vuelve a medir.",
+        "distincion": "La prueba conserva los muebles fijados por el arquitecto. Para atribuir la corrección al ciclo se necesitan la propuesta y la revisión posteriores.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F15": {
+        "clave": "F15",
+        "url": "/auditoria.html#estado-F15",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · superficie útil",
+        "accion_cc": "CC mide el aprovechamiento de la planta amueblada.",
+        "distincion": "Medir excedente no comprueba que la vivienda se haya reducido. Revisa el área construida resultante.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F16": {
+        "clave": "F16",
+        "url": "/auditoria.html#estado-F16",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Diseño · jardín, cochera y acceso",
+        "accion_cc": "El estudio identifica una franja exterior en relación con la entrada y el jardín.",
+        "distincion": "La intención del cliente define el uso. La superficie y su continuidad se comprueban en planta.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F17": {
+        "clave": "F17",
+        "url": "/auditoria.html#estado-F17",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · itinerario de entrada",
+        "accion_cc": "CC contrasta el recorrido peatonal con el vehículo colocado.",
+        "distincion": "La medición del paso y su uso para descartar opciones tienen evidencias distintas.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F18": {
+        "clave": "F18",
+        "url": "/auditoria.html#estado-F18",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Diseño · privacidad de la llegada",
+        "accion_cc": "El estudio anota qué se ve desde el acceso. En el corte documentado esa medición no cambia la puntuación.",
+        "distincion": "Revisar una vista o recibir una crítica de IA no equivale a modificar la elección.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F19": {
+        "clave": "F19",
+        "url": "/auditoria.html#estado-F19",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Evaluación · comedor en uso",
+        "accion_cc": "CC estima las plazas utilizables por la posición de la mesa y sus bordes accesibles.",
+        "distincion": "La capacidad pedida por el cliente debe contrastarse con las plazas comprobadas.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F20": {
+        "clave": "F20",
+        "url": "/auditoria.html#estado-F20",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Modelado · piezas fijas y acabados",
+        "accion_cc": "Las reglas de CC vinculan montaje, altura y encuentros de acabados.",
+        "distincion": "Comprueba la pieza en la revisión del plano y del modelo. Un catálogo o una imagen no prueban que se haya aplicado.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F21": {
+        "clave": "F21",
+        "url": "/auditoria.html#estado-F21",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · conexión entre niveles",
+        "accion_cc": "CC detecta si la solución de varios niveles contiene escalera.",
+        "distincion": "La existencia de una escalera no acredita desembarco, altura libre ni aprobación.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F22": {
+        "clave": "F22",
+        "url": "/auditoria.html#estado-F22",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Revisión · escalera en planta y sección",
+        "accion_cc": "CC revisa tramos, hueco, losa y obstáculos con los datos del modelo.",
+        "distincion": "El diagnóstico no garantiza que el generador haya corregido el conflicto antes de elegir.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F23": {
+        "clave": "F23",
+        "url": "/auditoria.html#estado-F23",
+        "paso": "estudio",
+        "etiqueta": "Estudio en copia",
+        "momento": "Estudio · desembarco",
+        "accion_cc": "Se examinó una llegada sin continuidad hacia el distribuidor.",
+        "distincion": "Identificar el defecto en una copia no acredita su corrección en el visor.",
+        "via": "en-estudio",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F24": {
+        "clave": "F24",
+        "url": "/auditoria.html#estado-F24",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Diseño · sección de cochera",
+        "accion_cc": "CC compara altura libre y geometría de la trabe cuando dispone de los datos.",
+        "distincion": "Cualquier modificación estructural requiere el control correspondiente. Una sugerencia visual no demuestra viabilidad.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F25": {
+        "clave": "F25",
+        "url": "/auditoria.html#estado-F25",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Armado · patio entre plantas",
+        "accion_cc": "CC comprueba la continuidad del patio al coordinar vanos y losas.",
+        "distincion": "Para comprobar la solución se cotejan plantas y corte de la misma revisión.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F26": {
+        "clave": "F26",
+        "url": "/auditoria.html#estado-F26",
+        "paso": "opcional",
+        "etiqueta": "Opción de CC",
+        "momento": "Diseño · estudio del frente",
+        "accion_cc": "CC contiene una evaluación de frente, acceso y vanos que el corte del Atlas señala como opcional.",
+        "distincion": "Para afirmar que intervino hacen falta el estado de la opción y la alternativa que cambió. La fachada obtenida por otra ruta no lo demuestra.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F27": {
+        "clave": "F27",
+        "url": "/auditoria.html#estado-F27",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Fachada · composición volumétrica",
+        "accion_cc": "CC puede variar profundidad, marcos y encuentros al componer una fachada compatible.",
+        "distincion": "Un render retocado fuera del modelo no modifica por sí solo los elementos de la fachada.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F28": {
+        "clave": "F28",
+        "url": "/auditoria.html#estado-F28",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Coordinación · zonas húmedas",
+        "accion_cc": "CC puede cotejar coincidencias de baños y servicios entre niveles.",
+        "distincion": "El cotejo geométrico y el trazado definitivo de instalaciones se verifican por separado.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F29": {
+        "clave": "F29",
+        "url": "/auditoria.html#estado-F29",
+        "paso": "herramienta",
+        "etiqueta": "CC y otra herramienta",
+        "momento": "Ingeniería · análisis estructural",
+        "accion_cc": "CC prepara datos y lee la respuesta de un motor de análisis, como OpenSees.",
+        "distincion": "Es una dependencia de cálculo. El motor no equivale a una IA generativa. Se requiere resultado y revisión del especialista.",
+        "via": "con-herramienta",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F30": {
+        "clave": "F30",
+        "url": "/auditoria.html#estado-F30",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Comparación · mobiliario del baño",
+        "accion_cc": "CC ensaya posiciones de las piezas y comprueba conflictos de uso.",
+        "distincion": "El caso acotado requiere contraste en una vivienda nueva para afirmar que el ciclo lo resolvió solo.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F31": {
+        "clave": "F31",
+        "url": "/auditoria.html#estado-F31",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Diseño e instalaciones · ventilación",
+        "accion_cc": "CC examina la situación del baño y puede identificar una necesidad de extracción.",
+        "distincion": "La indicación, la disposición dibujada y la solución revisada son resultados diferentes.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F32": {
+        "clave": "F32",
+        "url": "/auditoria.html#estado-F32",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Diseño e instalaciones · lavado",
+        "accion_cc": "CC revisa qué ocupa el nivel superior para tratar el área de lavado.",
+        "distincion": "La revisión se acredita con la cobertura real de ese espacio y el resultado que se conservó.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F33": {
+        "clave": "F33",
+        "url": "/auditoria.html#estado-F33",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Sitio · ocupación del lote",
+        "accion_cc": "CC compara el proyecto con los datos normativos disponibles y señala información faltante.",
+        "distincion": "La fuente territorial aplicable requiere verificación. Un resumen hecho por una IA no aporta por sí mismo la determinación del predio.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F34": {
+        "clave": "F34",
+        "url": "/auditoria.html#estado-F34",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Láminas · acomodo y escalas",
+        "accion_cc": "CC distribuye las vistas dentro del papel. El formato doble carta y el de 90 × 60 cm tienen controles distintos.",
+        "distincion": "Se puede iniciar una publicación desde fuera del programa. El acomodo sigue siendo cálculo de CC. Falta probar cada formato por la misma ruta.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite solicitar láminas de cliente e indicar el papel. CC organiza las vistas. Hay que abrir el PDF para verificar el acomodo.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F35": {
+        "clave": "F35",
+        "url": "/auditoria.html#estado-F35",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Láminas · revisión del PDF",
+        "accion_cc": "CC puede reabrir la lámina y hacer comprobaciones de dibujo y ocupación.",
+        "distincion": "La revisión geométrica es distinta de una segunda opinión visual de IA o la aprobación del arquitecto.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F36": {
+        "clave": "F36",
+        "url": "/auditoria.html#estado-F36",
+        "paso": "herramienta",
+        "etiqueta": "CC y otra herramienta",
+        "momento": "Publicación · PDF, DXF y DWG",
+        "accion_cc": "CC prepara los archivos de dibujo. La producción del DWG requiere un conversor compatible.",
+        "distincion": "El conversor CAD es software adicional. Pedir el formato y obtener un DWG reabierto son evidencias diferentes.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite solicitar la publicación de planos. CC prepara las láminas y delega la conversión a DWG cuando se pide y está disponible.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F37": {
+        "clave": "F37",
+        "url": "/auditoria.html#estado-F37",
+        "paso": "motor",
+        "etiqueta": "Proceso de CC",
+        "momento": "Entrega · selección por destinatario",
+        "accion_cc": "CC revisa la cobertura, revisión y autorización de los archivos de entrega.",
+        "distincion": "Una lista de archivos no acredita entrega al cliente ni visto bueno de un responsable.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F38": {
+        "clave": "F38",
+        "url": "/auditoria.html#estado-F38",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Compacta · tarjeta de entrega para el DRO",
+        "accion_cc": "La tarjeta consulta el manifiesto y los pendientes de la revisión. El directorio profesional es una referencia aparte.",
+        "distincion": "La elección, aceptación y firma del director responsable de obra corresponden a personas.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite solicitar la carpeta de cliente. La tarjeta de revisión profesional es una consulta diferente. La firma pertenece al responsable.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F39": {
+        "clave": "F39",
+        "url": "/auditoria.html#estado-F39",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Presupuesto · partidas y precios",
+        "accion_cc": "La interfaz de presupuesto permite revisar las partidas y el resultado disponible.",
+        "distincion": "Las cotizaciones necesitan fuente y vigencia. Un importe provisional no prueba una oferta del proveedor.",
+        "via": "via-mcp",
+        "entrada_mcp": "El conector permite pedir un presupuesto. El motor de CC genera partidas con los datos disponibles y señala los precios pendientes.",
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F40": {
+        "clave": "F40",
+        "url": "/auditoria.html#estado-F40",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Entrega · resumen de compras",
+        "accion_cc": "La tarjeta consulta el estado de la lista. La preparación de archivos de compra pertenece a otro paso.",
+        "distincion": "Decidir proveedor y efectuar compras requiere confirmación aparte. Una lista no es un pedido.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F41": {
+        "clave": "F41",
+        "url": "/auditoria.html#estado-F41",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Vista 3D · 4D atraso y cambios",
+        "accion_cc": "CC compara programa y registros según la fecha consultada.",
+        "distincion": "Los datos de campo requieren captura y contraste. Ver una animación de calendario no demuestra avance físico.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F42": {
+        "clave": "F42",
+        "url": "/auditoria.html#estado-F42",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Vista 3D · cambios de obra",
+        "accion_cc": "CC puede señalar diferencias pendientes de llevar al modelo. El registro y el finiquito tienen controles propios.",
+        "distincion": "La vista muestra el estado. Comprobar aparte la autorización de cada cambio y el cierre económico.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      },
+      "F43": {
+        "clave": "F43",
+        "url": "/auditoria.html#estado-F43",
+        "paso": "consulta",
+        "etiqueta": "Consulta en pantalla",
+        "momento": "Panel BIM · mantenimiento 7D",
+        "accion_cc": "La interfaz puede consultar el plan de mantenimiento. La ficha también comprende garantías y registros de operación.",
+        "distincion": "El botón de consulta no acredita la emisión del libro completo ni la ejecución real de la visita.",
+        "via": "cc",
+        "entrada_mcp": null,
+        "intervencion_ia_en_el_caso": "Por comprobar"
+      }
+    },
+    "etiquetas": {
+      "inicio": "Entrada en CC",
+      "consulta": "Consulta en pantalla",
+      "motor": "Proceso de CC",
+      "estudio": "Estudio en copia",
+      "opcional": "Opción de CC",
+      "herramienta": "CC y otra herramienta"
+    },
+    "lectura": "Cada ficha identifica un paso. El canal de entrada, el ejecutor y la decisión final son datos independientes.",
+    "evidencia_necesaria": [
+      "Proyecto y encargo",
+      "Solicitud y canal de entrada",
+      "Motor, modelo o herramienta efectivos",
+      "Respuesta nueva o reutilizada",
+      "Revisión y resultado reabierto"
+    ],
+    "fuentes": [
+      {
+        "clave": "D1",
+        "url": "/indice.html#apoyo-d1"
+      },
+      {
+        "clave": "D2",
+        "url": "/indice.html#apoyo-d2"
+      },
+      {
+        "clave": "D17",
+        "url": "/indice.html#apoyo-d17"
+      },
+      {
+        "clave": "G23",
+        "url": "/indice.html#apoyo-g23"
+      },
+      {
+        "clave": "G25",
+        "url": "/indice.html#apoyo-g25"
+      }
+    ]
+  },
+  "traslado_saas": {
+    "conteos": {
+      "directa": 8,
+      "parcial": 4,
+      "externa": 1,
+      "infra": 1
+    },
+    "url": "/auditoria.html#saas",
+    "titulo": "¿Qué cambiaría al pasar a la nube?",
+    "descripcion": "Quitar MCP elimina la vía de trabajo desde un asistente conectado. Llevar CC a un servidor plantea otra pregunta. ¿Estarán disponibles el motor, los datos y las herramientas que hoy usa cada operación?",
+    "alcance": "Se identificaron ocho rutas propias del visor y cuatro con acceso parcial o condicionado. También se revisaron el trabajo desde otro asistente y la operación entre despachos. Los 14 recorridos están por comprobar en la nube.",
+    "grupos": {
+      "base": "Programa y datos",
+      "ia": "Modelo o proveedor",
+      "puesto": "Equipo o servicio especializado",
+      "cliente": "Asistente externo",
+      "operacion": "Operación de la plataforma"
+    },
+    "accesos": {
+      "directa": "Ruta en el visor",
+      "parcial": "Acceso parcial o condicionado",
+      "externa": "Fuera del visor",
+      "infra": "Infraestructura"
+    },
+    "recorridos": [
+      {
+        "id": "saas-encargo",
+        "url": "/auditoria.html#saas-encargo",
+        "titulo": "Encargo y correcciones",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "Inicio permite enviar el texto y recuperar una solicitud anterior. El servidor del visor y el conector de encargos indican orígenes distintos al entrar en CC.",
+        "relacion_mcp": "El canal MCP es alternativo. Al quitarlo se pierde el envío desde ese asistente. La entrada propia tiene su ruta en CC.",
+        "dependencia": "Se necesitan el servicio de CC, los datos del programa y el registro de solicitudes. Copiar sólo la interfaz dejaría el formulario sin proceso que lo atienda.",
+        "prueba": "Sin MCP, enviar una corrección, repetir la misma solicitud y reabrir un único encargo con las condiciones correctas.",
+        "ficha": "F01",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-vivienda",
+        "url": "/auditoria.html#saas-vivienda",
+        "titulo": "Distribución de una vivienda",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "Desarrollar vivienda permite ver un plan e iniciar o continuar el borrador coordinado. Los motores de CC generan y comparan propuestas.",
+        "relacion_mcp": "Un asistente puede solicitar ese trabajo por MCP. La orden de la pantalla tiene una vía propia. Falta demostrar la resolución completa del caso.",
+        "dependencia": "Conservar reglas, catálogos, bibliotecas, recursos de cálculo y trabajos en segundo plano. Si se pierde la revisión, no se sabe qué planta se adoptó.",
+        "prueba": "En el caso de 8 × 18 m, sin MCP ni ayuda manual de diseño, identificar la opción adoptada y reabrir planta baja, planta alta y corte. El estudio registrado no llegó a esa adopción.",
+        "ficha": "F10",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-avance",
+        "url": "/auditoria.html#saas-avance",
+        "titulo": "Seguimiento y recuperación",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "Seguimiento automático consulta la ejecución y los dibujos guardados. El historial de acciones muestra también pasos del propio CC.",
+        "relacion_mcp": "Una consulta por MCP puede pedir estado. La pantalla de seguimiento no requiere que un asistente la mantenga abierta.",
+        "dependencia": "Los eventos y dibujos tienen que seguir ligados a su proyecto, encargo y revisión. Si se agrupan sólo por hora se pueden mezclar propuestas de trabajos simultáneos.",
+        "prueba": "Abrir dos proyectos en paralelo, interrumpir uno y volver a conectar. Comprobar que cada pantalla conserve sus eventos, propuesta y estado.",
+        "ficha": "F06",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-lectura",
+        "url": "/auditoria.html#saas-lectura",
+        "titulo": "Interpretación y propuestas con IA",
+        "grupo": "ia",
+        "acceso": "parcial",
+        "visor": "La conversación puede usar un intérprete de CC o un modelo configurado. El agente proponente también tiene una ruta con modelo local. Su ejecución en cada encargo se verifica aparte.",
+        "relacion_mcp": "CC puede iniciar estas consultas sin un cliente MCP. Si solicita una segunda opinión a un proveedor, esa respuesta procede de fuera.",
+        "dependencia": "Un modelo que corre en la computadora necesita un servicio equivalente o una estación conectada. Su ausencia puede limitar propuestas o cambiar el intérprete efectivo.",
+        "prueba": "Comparar el mismo encargo con los modelos desconectados y con un modelo habilitado. Anotar la regla o el modelo que actuó, cualquier sustitución y la decisión final.",
+        "ficha": "F08",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-foto",
+        "url": "/auditoria.html#saas-foto",
+        "titulo": "Foto de referencia y acabados",
+        "grupo": "ia",
+        "acceso": "directa",
+        "visor": "Diseño y materiales permite obtener la paleta y solicitar por separado la interpretación de una foto con el proveedor configurado.",
+        "relacion_mcp": "El análisis solicitado desde CC es una integración propia. Una IA que envía instrucciones por MCP usa otra vía.",
+        "dependencia": "Sin el proveedor podría faltar la interpretación asistida. La paleta local tiene otro cálculo. Hay que conservar imagen, procedencia, respuesta y asociación con el espacio.",
+        "prueba": "Con una foto de prueba nueva, contrastar paleta local, lectura asistida y reutilización del resultado. Comprobar el acabado en el espacio correcto.",
+        "ficha": null,
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-laminas",
+        "url": "/auditoria.html#saas-laminas",
+        "titulo": "Licencia y láminas del cliente",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "En PDF publicados, el visor distingue la licencia municipal de la entrega para el cliente. El tamaño y la orientación de la lámina de cliente se eligen por separado.",
+        "relacion_mcp": "El conector puede pedir láminas. El visor tiene órdenes propias para generarlas. Una solicitud admitida no acredita la emisión.",
+        "dependencia": "Se necesitan el publicador, tipografías, plantillas y el acceso a cada archivo de la revisión. Una descarga existente no prueba que el servidor pueda regenerarla.",
+        "prueba": "Regenerar y descargar el PDF de cliente en doble carta y el municipal en su formato. Comparar escalas, ejes, cajetín y revisión con el DXF correspondiente.",
+        "ficha": "F34",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-dwg",
+        "url": "/auditoria.html#saas-dwg",
+        "titulo": "DWG y apertura en CAD",
+        "grupo": "puesto",
+        "acceso": "parcial",
+        "visor": "El visor puede mostrar archivos CAD y pedir su apertura en la estación. El botón de PDF no garantiza que se haya solicitado el DWG.",
+        "relacion_mcp": "MCP permite pedir la conversión. Quien convierte es una herramienta CAD compatible. El conector no sustituye a esa herramienta.",
+        "dependencia": "Sin conversor puede quedar el DXF y faltar el DWG. Abrir el programa en la computadora del usuario requiere una descarga o un enlace con la estación correspondiente.",
+        "prueba": "Convertir una lámina en el entorno de destino, abrirla en CAD y cotejar textos, capas y escala. Probar también la entrega cuando no hay conversor.",
+        "ficha": "F36",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-escena",
+        "url": "/auditoria.html#saas-escena",
+        "titulo": "Modelo y exportación IFC",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "En Cantidades, presupuesto e IFC, el visor permite solicitar una exportación del modelo de la revisión. CC prepara el archivo.",
+        "relacion_mcp": "La solicitud de IFC tiene una entrada propia. Puede pedirse también por MCP. Abrirlo en otro programa es un paso adicional.",
+        "dependencia": "Se requieren dependencias de exportación, unidades y archivos asociados. La edición en una aplicación de escritorio requiere su propio entorno.",
+        "prueba": "Volver a abrir el IFC en un lector distinto y comparar niveles, elementos, huecos e identificadores con la revisión de origen.",
+        "ficha": null,
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-render",
+        "url": "/auditoria.html#saas-render",
+        "titulo": "Render, texturas y mobiliario",
+        "grupo": "puesto",
+        "acceso": "parcial",
+        "visor": "El visor permite autorizar y avanzar el render. CC prepara el trabajo, registra el progreso y consulta el resultado. Blender procesa la escena.",
+        "relacion_mcp": "MCP también puede pedir el render. El motor gráfico y los recursos son dependencias separadas de la IA y del conector.",
+        "dependencia": "Existe una vía con el módulo de Blender para escenas compatibles. En la ruta revisada esa alternativa no abre una escena .blend base. Sin bibliotecas pueden faltar materiales o muebles.",
+        "prueba": "Probar una escena generada y otra con archivo base. Comparar con la misma cámara el mobiliario, los mapas, los relieves, la iluminación y la imagen final.",
+        "ficha": "F09",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-costos",
+        "url": "/auditoria.html#saas-costos",
+        "titulo": "Presupuesto y precios",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "La pantalla Presupuesto permite recalcular y preparar documentos. El presupuesto nativo también se puede pedir por MCP. Los dos recorridos tienen salidas que conviene comparar.",
+        "relacion_mcp": "La orden externa pertenece al asistente. CC calcula. Los precios vigentes y las cotizaciones dependen de sus fuentes.",
+        "dependencia": "Conservar bases de precios, análisis unitarios, cantidades, configuración de la obra y revisiones. Si faltan, el importe puede quedar parcial aunque la pantalla abra.",
+        "prueba": "Comparar el mismo catálogo y revisión por las dos vías. Conciliar cantidades, partidas sin precio y alcance de cada total. No presuponer importes idénticos.",
+        "ficha": "F39",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-carpeta",
+        "url": "/auditoria.html#saas-carpeta",
+        "titulo": "Carpeta para el cliente",
+        "grupo": "base",
+        "acceso": "directa",
+        "visor": "El visor puede pedir a CC que reúna los archivos existentes del proyecto. Preparar la carpeta y generar un render son operaciones separadas.",
+        "relacion_mcp": "MCP puede solicitar el armado. El programa también dispone de su propio punto de entrada.",
+        "dependencia": "El servidor debe poder resolver originales, imágenes, planos y vínculos de una misma revisión. Las rutas exclusivas de la estación pueden dejar enlaces rotos.",
+        "prueba": "Descargar y abrir la carpeta en otro equipo sin acceso al disco original. Revisar vínculos y comprobar que sólo contenga los archivos autorizados.",
+        "ficha": "F38",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-obra",
+        "url": "/auditoria.html#saas-obra",
+        "titulo": "Seguimiento de obra y garantías",
+        "grupo": "base",
+        "acceso": "parcial",
+        "visor": "La vista 3D y el panel BIM permiten consultar avance, cambios y datos de mantenimiento. El dato físico proviene del trabajo de campo.",
+        "relacion_mcp": "La consulta programada se distingue de la captura y validación del avance. Una IA externa no sustituye al responsable de obra.",
+        "dependencia": "Preservar fotos, fechas, cambios y relación con el modelo. Una vista sin los registros de campo no basta para acreditar el avance ni cerrar una garantía.",
+        "prueba": "Registrar un cambio de prueba, recargar desde otra sesión autorizada y seguirlo hasta su revisión, el modelo y la entrega correspondiente.",
+        "ficha": "F43",
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-asistente",
+        "url": "/auditoria.html#saas-asistente",
+        "titulo": "Trabajo desde Claude o ChatGPT",
+        "grupo": "cliente",
+        "acceso": "externa",
+        "visor": "El usuario puede iniciar la conversación en otra aplicación. Desde allí un cliente con acceso configurado puede solicitar herramientas de CC.",
+        "relacion_mcp": "Esta forma concreta de dar órdenes necesita el conector. Un chat sin conexión sólo aporta ideas o instrucciones que alguien debe incorporar.",
+        "dependencia": "Sin un conector accesible al servicio se pierde la operación desde ese chat, la secuencia que dirigía el asistente y la devolución del resultado. El motor de CC puede conservar otras entradas.",
+        "prueba": "Comprobar primero el resultado desde el visor. Después conectar un cliente autorizado, repetir la operación sobre datos de prueba y atribuir cada paso a su origen.",
+        "ficha": null,
+        "estado_en_nube": "Por comprobar"
+      },
+      {
+        "id": "saas-despacho",
+        "url": "/auditoria.html#saas-despacho",
+        "titulo": "Cuentas, proyectos y archivos de cada despacho",
+        "grupo": "operacion",
+        "acceso": "infra",
+        "visor": "El visor local dispone de controles de acceso y de proyecto. Para ofrecer CC como servicio a varios despachos se necesita comprobar la separación completa de su trabajo.",
+        "relacion_mcp": "Este requisito corresponde a la plataforma, incluso cuando no intervienen IA ni MCP.",
+        "dependencia": "Separar proyectos, memoria, resultados, cuotas, credenciales y descargas por despacho. Mantener la continuidad de los trabajos y comprobar la recuperación de respaldos.",
+        "prueba": "Usar dos cuentas de prueba con proyectos de igual nombre. Comprobar separación de lecturas, cambios, registros, colas y descargas. Restaurar un proyecto sin afectar al otro.",
+        "ficha": null,
+        "estado_en_nube": "Por comprobar"
+      }
+    ],
+    "ensayos": [
+      {
+        "titulo": "Sólo CC",
+        "prueba": "En una copia y con un proyecto de prueba, trabajar desde Inicio sin MCP ni modelos externos o locales. Registrar la primera intervención manual que haga falta."
+      },
+      {
+        "titulo": "CC con IA integrada",
+        "prueba": "Repetir con el modelo local y, por separado, con un proveedor autorizado. Comparar qué cambió en la propuesta y qué se conservó en la revisión."
+      },
+      {
+        "titulo": "Asistente por MCP",
+        "prueba": "Con los mismos datos, permitir que un asistente coordine el encargo. Separar cada orden añadida, los cálculos de CC y las correcciones del asistente."
+      },
+      {
+        "titulo": "Servidor de prueba",
+        "prueba": "Repetir las rutas en el servidor y reabrir los mismos entregables. Separar lo que funciona allí de lo que sigue dependiendo de una estación de trabajo."
       }
     ]
   }

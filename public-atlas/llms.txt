@@ -18,6 +18,16 @@
 
 En el JSON, indice_maestro.ambitos identifica las dos entradas. Cada ficha conserva su clave y su campo ambito. El prefijo histórico de la dirección web de K1 a K8 mantiene los enlaces previos. Para clasificar la ficha, usa ambito. Los enlaces_empresa de capítulos y pasos son referencias de gestión. Las comprobaciones de cada caso se leen en la ficha de la función correspondiente.
 
+## [CC, IA y MCP](https://gooddany-ux.github.io/auditoria.html#quien-ejecuta) · [Traslado a SaaS](https://gooddany-ux.github.io/auditoria.html#saas)
+
+Identifica quién inició la acción, qué hizo CC, qué modelo o herramienta intervino y qué resultado se guardó. Si una IA externa da una orden por MCP, atribuye la solicitud a ese asistente y el cálculo a quien lo realizó. Si CC llama a una IA integrada, atribuye la coordinación al programa y la respuesta al modelo que contestó.
+
+Las fichas describen capacidades y pruebas anteriores. La marca MCP indica una operación relacionada en el código. La participación de una IA en cada caso queda por comprobar con registros de la misma ejecución. La ausencia de una marca tampoco descarta otras conexiones.
+
+Se identificaron ocho rutas propias del visor y cuatro con acceso parcial o condicionado. También se revisaron el trabajo desde otro asistente y la operación entre despachos. Los 14 recorridos están por comprobar en la nube.
+
+En el JSON, atribucion_cc separa los ejemplos de la evidencia disponible para las funciones F01 a F43. traslado_saas clasifica 14 recorridos, sus dependencias y el ensayo que falta. Para cada trabajo real, distingue canal, cálculo, proveedor y adopción. Conserva «Por comprobar» si falta el registro de uso.
+
 **Consultas frecuentes del programa**
 
 [G26 · Seguimiento del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g26) · [G6 · Inicio y visores](https://gooddany-ux.github.io/indice.html#apoyo-g6) · [D4 · Cuatro habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d4) · [D11 · Trabajo con IA](https://gooddany-ux.github.io/indice.html#apoyo-d11) · [E31 · Diccionarios](https://gooddany-ux.github.io/indice.html#apoyo-e31) · [E45 · Bibliotecas](https://gooddany-ux.github.io/indice.html#apoyo-e45) · [E11 · Áreas y mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-e11) · [H4 · Elementos](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [I4 · Siete hitos](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [I8 · Hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i8)

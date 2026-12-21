@@ -18,6 +18,197 @@
 
 En el JSON, indice_maestro.ambitos identifica las dos entradas. Cada ficha conserva su clave y su campo ambito. El prefijo histórico de la dirección web de K1 a K8 mantiene los enlaces previos. Para clasificar la ficha, usa ambito. Los enlaces_empresa de capítulos y pasos son referencias de gestión. Las comprobaciones de cada caso se leen en la ficha de la función correspondiente.
 
+## [CC, IA integrada y asistentes por MCP](https://gooddany-ux.github.io/auditoria.html#quien-ejecuta)
+
+Identifica quién inició la acción, qué hizo CC, qué modelo o herramienta intervino y qué resultado se guardó. Si una IA externa da una orden por MCP, atribuye la solicitud a ese asistente y el cálculo a quien lo realizó. Si CC llama a una IA integrada, atribuye la coordinación al programa y la respuesta al modelo que contestó.
+
+Las fichas describen capacidades y pruebas anteriores. La marca MCP indica una operación relacionada en el código. La participación de una IA en cada caso queda por comprobar con registros de la misma ejecución. La ausencia de una marca tampoco descarta otras conexiones.
+
+En el visor 2027, abre un proyecto y pulsa Ctrl + K. Busca «Lo que hizo la IA» en Ajustes. El filtro «Solo la IA» también agrupa automatismos internos de CC. «Todo» añade acciones humanas. Una propuesta del registro común puede aparecer por coincidencia de horario. Comprueba su vínculo con el proyecto antes de atribuirla.
+
+En Compacta, «Ver cómo se calculó» muestra el método y la fuente cuando la tarjeta lo ofrece. En Desarrollar vivienda, «Ver plan» anticipa los pasos, «Iniciar o continuar» solicita la ejecución y el seguimiento permite leer su estado.
+
+- **[Visor](https://gooddany-ux.github.io/auditoria.html#origen-inicio)** · Arquitecto → Inicio → CC. Desde Inicio se recibe la petición por la vía local. CC registra el encargo y reconoce si la solicitud se repite. CC recibe y organiza la solicitud. El origen local identifica la entrada. Para saber si después se consultó un modelo hay que revisar ese paso. Entrada del visor, solicitud y encargo vinculados. Para afirmar que se generó la casa, comprueba además la revisión guardada.
+- **[IA externa por MCP](https://gooddany-ux.github.io/auditoria.html#origen-mcp)** · Asistente → MCP → CC. Por ejemplo, Claude o Codex envían la orden desde fuera. MCP es el conector que lleva la petición y devuelve el resultado. La petición y la explicación añadida en el chat corresponden al asistente. CC calcula las partidas con los datos disponibles. Un precio pendiente sigue pendiente. Busca el registro del cliente MCP, la operación solicitada y la revisión del presupuesto. El canal MCP por sí mismo no identifica al asistente.
+- **[IA integrada · local](https://gooddany-ux.github.io/auditoria.html#origen-local)** · CC → modelo local → CC. El agente proponente, integrado en CC, puede pedir un ajuste al modelo configurado en el equipo. El modelo sugiere un cambio. El motor de distribución de CC ensaya y comprueba la alternativa. Una propuesta simulada aún requiere una decisión. Comprueba el modelo que respondió, la propuesta, el ensayo y la revisión de destino. El agente que consulta los resultados guardados puede limitarse a leerlos.
+- **[IA integrada · proveedor](https://gooddany-ux.github.io/auditoria.html#origen-proveedor)** · CC → proveedor → CC. En Diseño y materiales se puede extraer una paleta localmente. Si se pide interpretar la foto con el proveedor configurado, CC gestiona esa consulta. La integración pertenece a CC. Si hubo una consulta nueva, la interpretación la produjo el proveedor. Un resultado reutilizado puede venir de una lectura anterior. Identifica la opción elegida, el proveedor efectivo y si la respuesta fue nueva o reutilizada. Una conexión disponible no prueba la consulta ni su coste.
+- **[Segunda opinión](https://gooddany-ux.github.io/auditoria.html#origen-segunda)** · CC → proveedor → evaluación de CC. Si el modelo local no deja propuestas y la función está habilitada y disponible, el agente de CC puede recurrir a un proveedor para una segunda opinión. CC dirige el proceso. El proveedor propone y CC vuelve a comprobar. Es una consulta iniciada por el programa, aunque el proveedor también pueda usarse fuera de CC. Revisa las consultas efectivas y cada respuesta con su comprobación. Si intervinieron varios modelos, evita atribuir todas las ideas al último.
+- **[Otro programa](https://gooddany-ux.github.io/auditoria.html#origen-herramienta)** · CC → conversor CAD → archivo. Una solicitud de planos puede llegar desde el programa o desde un cliente MCP. CC prepara la documentación y puede pedir la conversión de formato. El conversor CAD es una herramienta especializada. Para atribuir la lámina, la conversión y una revisión posterior, comprueba cada resultado por separado. Vincula PDF, DXF y DWG a la revisión correcta y abre el formato solicitado. El archivo de origen no acredita por sí mismo el resultado de la conversión.
+- **[Trabajo fuera de CC](https://gooddany-ux.github.io/auditoria.html#origen-fuera)** · Chat externo → decisión del usuario. Un asistente puede recomendar un patio, revisar un plano o ayudar a escribir código sin conectarse al proyecto. La sugerencia pertenece al trabajo externo. Si el arquitecto la incorpora, registra esa intervención. Si CC ejecuta después una regla programada, el cálculo pertenece a CC. Identifica el cambio aplicado y la revisión que lo conserva. Sin una orden recibida no se puede atribuir al chat una acción dentro de CC.
+
+## [CC en la nube y traslado a SaaS](https://gooddany-ux.github.io/auditoria.html#saas)
+
+Quitar MCP elimina la vía de trabajo desde un asistente conectado. Llevar CC a un servidor plantea otra pregunta. ¿Estarán disponibles el motor, los datos y las herramientas que hoy usa cada operación?
+
+Se identificaron ocho rutas propias del visor y cuatro con acceso parcial o condicionado. También se revisaron el trabajo desde otro asistente y la operación entre despachos. Los 14 recorridos están por comprobar en la nube.
+
+### [Encargo y correcciones](https://gooddany-ux.github.io/auditoria.html#saas-encargo)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+Inicio permite enviar el texto y recuperar una solicitud anterior. El servidor del visor y el conector de encargos indican orígenes distintos al entrar en CC. El canal MCP es alternativo. Al quitarlo se pierde el envío desde ese asistente. La entrada propia tiene su ruta en CC.
+
+Se necesitan el servicio de CC, los datos del programa y el registro de solicitudes. Copiar sólo la interfaz dejaría el formulario sin proceso que lo atienda. Sin MCP, enviar una corrección, repetir la misma solicitud y reabrir un único encargo con las condiciones correctas.
+
+### [Distribución de una vivienda](https://gooddany-ux.github.io/auditoria.html#saas-vivienda)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+Desarrollar vivienda permite ver un plan e iniciar o continuar el borrador coordinado. Los motores de CC generan y comparan propuestas. Un asistente puede solicitar ese trabajo por MCP. La orden de la pantalla tiene una vía propia. Falta demostrar la resolución completa del caso.
+
+Conservar reglas, catálogos, bibliotecas, recursos de cálculo y trabajos en segundo plano. Si se pierde la revisión, no se sabe qué planta se adoptó. En el caso de 8 × 18 m, sin MCP ni ayuda manual de diseño, identificar la opción adoptada y reabrir planta baja, planta alta y corte. El estudio registrado no llegó a esa adopción.
+
+### [Seguimiento y recuperación](https://gooddany-ux.github.io/auditoria.html#saas-avance)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+Seguimiento automático consulta la ejecución y los dibujos guardados. El historial de acciones muestra también pasos del propio CC. Una consulta por MCP puede pedir estado. La pantalla de seguimiento no requiere que un asistente la mantenga abierta.
+
+Los eventos y dibujos tienen que seguir ligados a su proyecto, encargo y revisión. Si se agrupan sólo por hora se pueden mezclar propuestas de trabajos simultáneos. Abrir dos proyectos en paralelo, interrumpir uno y volver a conectar. Comprobar que cada pantalla conserve sus eventos, propuesta y estado.
+
+### [Interpretación y propuestas con IA](https://gooddany-ux.github.io/auditoria.html#saas-lectura)
+
+Acceso parcial o condicionado · Modelo o proveedor · Nube por comprobar
+
+La conversación puede usar un intérprete de CC o un modelo configurado. El agente proponente también tiene una ruta con modelo local. Su ejecución en cada encargo se verifica aparte. CC puede iniciar estas consultas sin un cliente MCP. Si solicita una segunda opinión a un proveedor, esa respuesta procede de fuera.
+
+Un modelo que corre en la computadora necesita un servicio equivalente o una estación conectada. Su ausencia puede limitar propuestas o cambiar el intérprete efectivo. Comparar el mismo encargo con los modelos desconectados y con un modelo habilitado. Anotar la regla o el modelo que actuó, cualquier sustitución y la decisión final.
+
+### [Foto de referencia y acabados](https://gooddany-ux.github.io/auditoria.html#saas-foto)
+
+Ruta en el visor · Modelo o proveedor · Nube por comprobar
+
+Diseño y materiales permite obtener la paleta y solicitar por separado la interpretación de una foto con el proveedor configurado. El análisis solicitado desde CC es una integración propia. Una IA que envía instrucciones por MCP usa otra vía.
+
+Sin el proveedor podría faltar la interpretación asistida. La paleta local tiene otro cálculo. Hay que conservar imagen, procedencia, respuesta y asociación con el espacio. Con una foto de prueba nueva, contrastar paleta local, lectura asistida y reutilización del resultado. Comprobar el acabado en el espacio correcto.
+
+### [Licencia y láminas del cliente](https://gooddany-ux.github.io/auditoria.html#saas-laminas)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+En PDF publicados, el visor distingue la licencia municipal de la entrega para el cliente. El tamaño y la orientación de la lámina de cliente se eligen por separado. El conector puede pedir láminas. El visor tiene órdenes propias para generarlas. Una solicitud admitida no acredita la emisión.
+
+Se necesitan el publicador, tipografías, plantillas y el acceso a cada archivo de la revisión. Una descarga existente no prueba que el servidor pueda regenerarla. Regenerar y descargar el PDF de cliente en doble carta y el municipal en su formato. Comparar escalas, ejes, cajetín y revisión con el DXF correspondiente.
+
+### [DWG y apertura en CAD](https://gooddany-ux.github.io/auditoria.html#saas-dwg)
+
+Acceso parcial o condicionado · Equipo o servicio especializado · Nube por comprobar
+
+El visor puede mostrar archivos CAD y pedir su apertura en la estación. El botón de PDF no garantiza que se haya solicitado el DWG. MCP permite pedir la conversión. Quien convierte es una herramienta CAD compatible. El conector no sustituye a esa herramienta.
+
+Sin conversor puede quedar el DXF y faltar el DWG. Abrir el programa en la computadora del usuario requiere una descarga o un enlace con la estación correspondiente. Convertir una lámina en el entorno de destino, abrirla en CAD y cotejar textos, capas y escala. Probar también la entrega cuando no hay conversor.
+
+### [Modelo y exportación IFC](https://gooddany-ux.github.io/auditoria.html#saas-escena)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+En Cantidades, presupuesto e IFC, el visor permite solicitar una exportación del modelo de la revisión. CC prepara el archivo. La solicitud de IFC tiene una entrada propia. Puede pedirse también por MCP. Abrirlo en otro programa es un paso adicional.
+
+Se requieren dependencias de exportación, unidades y archivos asociados. La edición en una aplicación de escritorio requiere su propio entorno. Volver a abrir el IFC en un lector distinto y comparar niveles, elementos, huecos e identificadores con la revisión de origen.
+
+### [Render, texturas y mobiliario](https://gooddany-ux.github.io/auditoria.html#saas-render)
+
+Acceso parcial o condicionado · Equipo o servicio especializado · Nube por comprobar
+
+El visor permite autorizar y avanzar el render. CC prepara el trabajo, registra el progreso y consulta el resultado. Blender procesa la escena. MCP también puede pedir el render. El motor gráfico y los recursos son dependencias separadas de la IA y del conector.
+
+Existe una vía con el módulo de Blender para escenas compatibles. En la ruta revisada esa alternativa no abre una escena .blend base. Sin bibliotecas pueden faltar materiales o muebles. Probar una escena generada y otra con archivo base. Comparar con la misma cámara el mobiliario, los mapas, los relieves, la iluminación y la imagen final.
+
+### [Presupuesto y precios](https://gooddany-ux.github.io/auditoria.html#saas-costos)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+La pantalla Presupuesto permite recalcular y preparar documentos. El presupuesto nativo también se puede pedir por MCP. Los dos recorridos tienen salidas que conviene comparar. La orden externa pertenece al asistente. CC calcula. Los precios vigentes y las cotizaciones dependen de sus fuentes.
+
+Conservar bases de precios, análisis unitarios, cantidades, configuración de la obra y revisiones. Si faltan, el importe puede quedar parcial aunque la pantalla abra. Comparar el mismo catálogo y revisión por las dos vías. Conciliar cantidades, partidas sin precio y alcance de cada total. No presuponer importes idénticos.
+
+### [Carpeta para el cliente](https://gooddany-ux.github.io/auditoria.html#saas-carpeta)
+
+Ruta en el visor · Programa y datos · Nube por comprobar
+
+El visor puede pedir a CC que reúna los archivos existentes del proyecto. Preparar la carpeta y generar un render son operaciones separadas. MCP puede solicitar el armado. El programa también dispone de su propio punto de entrada.
+
+El servidor debe poder resolver originales, imágenes, planos y vínculos de una misma revisión. Las rutas exclusivas de la estación pueden dejar enlaces rotos. Descargar y abrir la carpeta en otro equipo sin acceso al disco original. Revisar vínculos y comprobar que sólo contenga los archivos autorizados.
+
+### [Seguimiento de obra y garantías](https://gooddany-ux.github.io/auditoria.html#saas-obra)
+
+Acceso parcial o condicionado · Programa y datos · Nube por comprobar
+
+La vista 3D y el panel BIM permiten consultar avance, cambios y datos de mantenimiento. El dato físico proviene del trabajo de campo. La consulta programada se distingue de la captura y validación del avance. Una IA externa no sustituye al responsable de obra.
+
+Preservar fotos, fechas, cambios y relación con el modelo. Una vista sin los registros de campo no basta para acreditar el avance ni cerrar una garantía. Registrar un cambio de prueba, recargar desde otra sesión autorizada y seguirlo hasta su revisión, el modelo y la entrega correspondiente.
+
+### [Trabajo desde Claude o ChatGPT](https://gooddany-ux.github.io/auditoria.html#saas-asistente)
+
+Fuera del visor · Asistente externo · Nube por comprobar
+
+El usuario puede iniciar la conversación en otra aplicación. Desde allí un cliente con acceso configurado puede solicitar herramientas de CC. Esta forma concreta de dar órdenes necesita el conector. Un chat sin conexión sólo aporta ideas o instrucciones que alguien debe incorporar.
+
+Sin un conector accesible al servicio se pierde la operación desde ese chat, la secuencia que dirigía el asistente y la devolución del resultado. El motor de CC puede conservar otras entradas. Comprobar primero el resultado desde el visor. Después conectar un cliente autorizado, repetir la operación sobre datos de prueba y atribuir cada paso a su origen.
+
+### [Cuentas, proyectos y archivos de cada despacho](https://gooddany-ux.github.io/auditoria.html#saas-despacho)
+
+Infraestructura · Operación de la plataforma · Nube por comprobar
+
+El visor local dispone de controles de acceso y de proyecto. Para ofrecer CC como servicio a varios despachos se necesita comprobar la separación completa de su trabajo. Este requisito corresponde a la plataforma, incluso cuando no intervienen IA ni MCP.
+
+Separar proyectos, memoria, resultados, cuotas, credenciales y descargas por despacho. Mantener la continuidad de los trabajos y comprobar la recuperación de respaldos. Usar dos cuentas de prueba con proyectos de igual nombre. Comprobar separación de lecturas, cambios, registros, colas y descargas. Restaurar un proyecto sin afectar al otro.
+
+### Comprobar el traslado con el mismo encargo
+
+1. **Sólo CC** · En una copia y con un proyecto de prueba, trabajar desde Inicio sin MCP ni modelos externos o locales. Registrar la primera intervención manual que haga falta.
+2. **CC con IA integrada** · Repetir con el modelo local y, por separado, con un proveedor autorizado. Comparar qué cambió en la propuesta y qué se conservó en la revisión.
+3. **Asistente por MCP** · Con los mismos datos, permitir que un asistente coordine el encargo. Separar cada orden añadida, los cálculos de CC y las correcciones del asistente.
+4. **Servidor de prueba** · Repetir las rutas en el servidor y reabrir los mismos entregables. Separar lo que funciona allí de lo que sigue dependiendo de una estación de trabajo.
+
+### [Atribución por función](https://gooddany-ux.github.io/auditoria.html#funciones)
+
+- [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · Inicio · texto y correcciones · Entrada en CC. CC identifica los datos del encargo y prepara una ficha. Aquí se prueba el conteo de recámaras, sin garantizar dónde se dibujan. La conversación conectada es otra vía. Para saber si intervino un modelo, pide el evento de interpretación de esta solicitud. Un asistente puede transmitir el texto por MCP. CC lo recibe por la entrada de encargos y conserva el canal de origen. Para atribuir la redacción hay que cotejar la solicitud.
+- [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · Inicio · volver al mismo encargo · Entrada en CC. CC contrasta la identidad y el contenido de la solicitud. Puede recuperar la espera de datos. Recuperar una petición no demuestra quién interpretó el texto ni quién reanudó el proyecto. El cliente MCP puede repetir la solicitud. CC comprueba su identidad y la vincula con el encargo anterior cuando corresponde.
+- [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · Dibujo · alzado y corte · Proceso de CC. El dibujante de CC utiliza la referencia de terreno al proyectar las vistas. El levantamiento puede venir de un tercero. Faltaría comprobar la cota real en el dibujo emitido. El conector permite pedir propuestas de cortes y alzados. La propuesta se devuelve sin guardarla. Para verificar la cota hay que cotejar el dibujo emitido.
+- [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04) · Estudio · distribución en dos niveles · Estudio en copia. La condición de planta baja tiene que sobrevivir en los recintos dibujados y en la planta guardada. Conservar la frase del cliente o sugerir una distribución en otro chat no satisface la condición.
+- [F05](https://gooddany-ux.github.io/auditoria.html#estado-F05) · Comparación · propuestas elegibles · Proceso de CC. CC puede ordenar plantas aptas con preferencias del encargo. Una preferencia puede venir del cliente. Sólo el registro de selección acredita que afectó al orden.
+- [F06](https://gooddany-ux.github.io/auditoria.html#estado-F06) · Seguimiento automático · estado del encargo · Consulta en pantalla. El monitor lee el estado y las etapas registradas por CC. Si no hay base para un porcentaje lo deja sin dato. El visor puede mostrar un encargo detenido sin llamar a una IA. Esa consulta no prueba que haya una casa en desarrollo. El conector permite leer el estado de trabajo del proyecto. La consulta de estado y el seguimiento de un encargo concreto requieren cotejar la ejecución.
+- [F07](https://gooddany-ux.github.io/auditoria.html#estado-F07) · Seguimiento · vistas por nivel · Consulta en pantalla. CC recupera dibujos intermedios de la corrida cuando se guardaron. Distinguir dibujo recuperado de dibujo recién producido. Ver una vista no identifica quién generó la geometría.
+- [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · Seguimiento · comparación y selección · Consulta en pantalla. La pantalla distingue una opción preferida, una adoptada y un respaldo. CC conserva su estado por ejecución. Para hablar de elección automática hay que identificar quién adoptó la alternativa y reabrir su revisión.
+- [F09](https://gooddany-ux.github.io/auditoria.html#estado-F09) · Seguimiento · trabajo de render · Consulta en pantalla. CC muestra el estado y la imagen disponibles del trabajo de render. Blender es una herramienta de render. Una imagen existente no informa por sí sola si hubo retoque externo. El conector permite solicitar un render y consultar su estado en operaciones distintas. La ejecución se acredita con la tarea y sus archivos.
+- [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · Caso 8 × 18 m · historial de estudio · Estudio en copia. Las alternativas del caso documentado llegaron a evaluación. El corte no acredita que alguna se adoptara. Una preferencia humana o de un asistente fuera de CC no equivale a una planta guardada por el sistema.
+- [F11](https://gooddany-ux.github.io/auditoria.html#estado-F11) · Generación · referencias de planta · Proceso de CC. CC puede recuperar antecedentes compatibles y usarlos como punto de partida. Un plano de referencia no demuestra uso de IA. Para medir su efecto hace falta identificar la variante que cambió.
+- [F12](https://gooddany-ux.github.io/auditoria.html#estado-F12) · Programa · vista, puerta y recorrido · Proceso de CC. CC distingue relaciones geométricas y comprueba el efecto de cada una en la propuesta. Un intérprete puede estructurar la frase. La puerta y la ruta deben medirse en el modelo.
+- [F13](https://gooddany-ux.github.io/auditoria.html#estado-F13) · Comparación · recorridos de la vivienda · Proceso de CC. CC analiza el paso de visita, familia y servicio por las zonas del proyecto. Las reglas pueden haberse programado con ayuda de IA. La intervención por vivienda se comprueba aparte.
+- [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · Comparación · paso entre muebles · Proceso de CC. CC comprueba el bloqueo, intenta mover piezas automáticas y vuelve a medir. La prueba conserva los muebles fijados por el arquitecto. Para atribuir la corrección al ciclo se necesitan la propuesta y la revisión posteriores.
+- [F15](https://gooddany-ux.github.io/auditoria.html#estado-F15) · Comparación · superficie útil · Proceso de CC. CC mide el aprovechamiento de la planta amueblada. Medir excedente no comprueba que la vivienda se haya reducido. Revisa el área construida resultante.
+- [F16](https://gooddany-ux.github.io/auditoria.html#estado-F16) · Diseño · jardín, cochera y acceso · Proceso de CC. El estudio identifica una franja exterior en relación con la entrada y el jardín. La intención del cliente define el uso. La superficie y su continuidad se comprueban en planta.
+- [F17](https://gooddany-ux.github.io/auditoria.html#estado-F17) · Comparación · itinerario de entrada · Proceso de CC. CC contrasta el recorrido peatonal con el vehículo colocado. La medición del paso y su uso para descartar opciones tienen evidencias distintas.
+- [F18](https://gooddany-ux.github.io/auditoria.html#estado-F18) · Diseño · privacidad de la llegada · Proceso de CC. El estudio anota qué se ve desde el acceso. En el corte documentado esa medición no cambia la puntuación. Revisar una vista o recibir una crítica de IA no equivale a modificar la elección.
+- [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · Evaluación · comedor en uso · Proceso de CC. CC estima las plazas utilizables por la posición de la mesa y sus bordes accesibles. La capacidad pedida por el cliente debe contrastarse con las plazas comprobadas.
+- [F20](https://gooddany-ux.github.io/auditoria.html#estado-F20) · Modelado · piezas fijas y acabados · Proceso de CC. Las reglas de CC vinculan montaje, altura y encuentros de acabados. Comprueba la pieza en la revisión del plano y del modelo. Un catálogo o una imagen no prueban que se haya aplicado.
+- [F21](https://gooddany-ux.github.io/auditoria.html#estado-F21) · Comparación · conexión entre niveles · Proceso de CC. CC detecta si la solución de varios niveles contiene escalera. La existencia de una escalera no acredita desembarco, altura libre ni aprobación.
+- [F22](https://gooddany-ux.github.io/auditoria.html#estado-F22) · Revisión · escalera en planta y sección · Proceso de CC. CC revisa tramos, hueco, losa y obstáculos con los datos del modelo. El diagnóstico no garantiza que el generador haya corregido el conflicto antes de elegir.
+- [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · Estudio · desembarco · Estudio en copia. Se examinó una llegada sin continuidad hacia el distribuidor. Identificar el defecto en una copia no acredita su corrección en el visor.
+- [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · Diseño · sección de cochera · Proceso de CC. CC compara altura libre y geometría de la trabe cuando dispone de los datos. Cualquier modificación estructural requiere el control correspondiente. Una sugerencia visual no demuestra viabilidad.
+- [F25](https://gooddany-ux.github.io/auditoria.html#estado-F25) · Armado · patio entre plantas · Proceso de CC. CC comprueba la continuidad del patio al coordinar vanos y losas. Para comprobar la solución se cotejan plantas y corte de la misma revisión.
+- [F26](https://gooddany-ux.github.io/auditoria.html#estado-F26) · Diseño · estudio del frente · Opción de CC. CC contiene una evaluación de frente, acceso y vanos que el corte del Atlas señala como opcional. Para afirmar que intervino hacen falta el estado de la opción y la alternativa que cambió. La fachada obtenida por otra ruta no lo demuestra.
+- [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · Fachada · composición volumétrica · Proceso de CC. CC puede variar profundidad, marcos y encuentros al componer una fachada compatible. Un render retocado fuera del modelo no modifica por sí solo los elementos de la fachada.
+- [F28](https://gooddany-ux.github.io/auditoria.html#estado-F28) · Coordinación · zonas húmedas · Proceso de CC. CC puede cotejar coincidencias de baños y servicios entre niveles. El cotejo geométrico y el trazado definitivo de instalaciones se verifican por separado.
+- [F29](https://gooddany-ux.github.io/auditoria.html#estado-F29) · Ingeniería · análisis estructural · CC y otra herramienta. CC prepara datos y lee la respuesta de un motor de análisis, como OpenSees. Es una dependencia de cálculo. El motor no equivale a una IA generativa. Se requiere resultado y revisión del especialista.
+- [F30](https://gooddany-ux.github.io/auditoria.html#estado-F30) · Comparación · mobiliario del baño · Proceso de CC. CC ensaya posiciones de las piezas y comprueba conflictos de uso. El caso acotado requiere contraste en una vivienda nueva para afirmar que el ciclo lo resolvió solo.
+- [F31](https://gooddany-ux.github.io/auditoria.html#estado-F31) · Diseño e instalaciones · ventilación · Proceso de CC. CC examina la situación del baño y puede identificar una necesidad de extracción. La indicación, la disposición dibujada y la solución revisada son resultados diferentes.
+- [F32](https://gooddany-ux.github.io/auditoria.html#estado-F32) · Diseño e instalaciones · lavado · Proceso de CC. CC revisa qué ocupa el nivel superior para tratar el área de lavado. La revisión se acredita con la cobertura real de ese espacio y el resultado que se conservó.
+- [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · Sitio · ocupación del lote · Proceso de CC. CC compara el proyecto con los datos normativos disponibles y señala información faltante. La fuente territorial aplicable requiere verificación. Un resumen hecho por una IA no aporta por sí mismo la determinación del predio.
+- [F34](https://gooddany-ux.github.io/auditoria.html#estado-F34) · Láminas · acomodo y escalas · Proceso de CC. CC distribuye las vistas dentro del papel. El formato doble carta y el de 90 × 60 cm tienen controles distintos. Se puede iniciar una publicación desde fuera del programa. El acomodo sigue siendo cálculo de CC. Falta probar cada formato por la misma ruta. El conector permite solicitar láminas de cliente e indicar el papel. CC organiza las vistas. Hay que abrir el PDF para verificar el acomodo.
+- [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · Láminas · revisión del PDF · Proceso de CC. CC puede reabrir la lámina y hacer comprobaciones de dibujo y ocupación. La revisión geométrica es distinta de una segunda opinión visual de IA o la aprobación del arquitecto.
+- [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · Publicación · PDF, DXF y DWG · CC y otra herramienta. CC prepara los archivos de dibujo. La producción del DWG requiere un conversor compatible. El conversor CAD es software adicional. Pedir el formato y obtener un DWG reabierto son evidencias diferentes. El conector permite solicitar la publicación de planos. CC prepara las láminas y delega la conversión a DWG cuando se pide y está disponible.
+- [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · Entrega · selección por destinatario · Proceso de CC. CC revisa la cobertura, revisión y autorización de los archivos de entrega. Una lista de archivos no acredita entrega al cliente ni visto bueno de un responsable.
+- [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · Compacta · tarjeta de entrega para el DRO · Consulta en pantalla. La tarjeta consulta el manifiesto y los pendientes de la revisión. El directorio profesional es una referencia aparte. La elección, aceptación y firma del director responsable de obra corresponden a personas. El conector permite solicitar la carpeta de cliente. La tarjeta de revisión profesional es una consulta diferente. La firma pertenece al responsable.
+- [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · Presupuesto · partidas y precios · Consulta en pantalla. La interfaz de presupuesto permite revisar las partidas y el resultado disponible. Las cotizaciones necesitan fuente y vigencia. Un importe provisional no prueba una oferta del proveedor. El conector permite pedir un presupuesto. El motor de CC genera partidas con los datos disponibles y señala los precios pendientes.
+- [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · Entrega · resumen de compras · Consulta en pantalla. La tarjeta consulta el estado de la lista. La preparación de archivos de compra pertenece a otro paso. Decidir proveedor y efectuar compras requiere confirmación aparte. Una lista no es un pedido.
+- [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · Vista 3D · 4D atraso y cambios · Consulta en pantalla. CC compara programa y registros según la fecha consultada. Los datos de campo requieren captura y contraste. Ver una animación de calendario no demuestra avance físico.
+- [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · Vista 3D · cambios de obra · Consulta en pantalla. CC puede señalar diferencias pendientes de llevar al modelo. El registro y el finiquito tienen controles propios. La vista muestra el estado. Comprobar aparte la autorización de cada cambio y el cierre económico.
+- [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · Panel BIM · mantenimiento 7D · Consulta en pantalla. La interfaz puede consultar el plan de mantenimiento. La ficha también comprende garantías y registros de operación. El botón de consulta no acredita la emisión del libro completo ni la ejecución real de la visita.
+
+En el JSON, atribucion_cc separa los ejemplos de la evidencia disponible para las funciones F01 a F43. traslado_saas clasifica 14 recorridos, sus dependencias y el ensayo que falta. Para cada trabajo real, distingue canal, cálculo, proveedor y adopción. Conserva «Por comprobar» si falta el registro de uso.
+
 **Consultas frecuentes del programa**
 
 [G26 · Seguimiento del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g26) · [G6 · Inicio y visores](https://gooddany-ux.github.io/indice.html#apoyo-g6) · [D4 · Cuatro habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d4) · [D11 · Trabajo con IA](https://gooddany-ux.github.io/indice.html#apoyo-d11) · [E31 · Diccionarios](https://gooddany-ux.github.io/indice.html#apoyo-e31) · [E45 · Bibliotecas](https://gooddany-ux.github.io/indice.html#apoyo-e45) · [E11 · Áreas y mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-e11) · [H4 · Elementos](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [I4 · Siete hitos](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [I8 · Hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i8)
