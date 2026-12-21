@@ -1,6 +1,6 @@
 {
   "schema_version": "1.6",
-  "edicion": "CC-WEB-20261221-IM01B-IA",
+  "edicion": "CC-WEB-20261221-IM01D",
   "fecha_editorial": "2026-12-21",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -39297,7 +39297,7 @@
     }
   },
   "indice_maestro": {
-    "edicion": "IM-01B",
+    "edicion": "IM-01D",
     "url": "https://gooddany-ux.github.io/indice.html",
     "grupos": [
       "Encargo y diseño",
@@ -47844,7 +47844,7 @@
     "alcance": "El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.",
     "orientacion": "Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar. Programa se comprueba en el proyecto. Empresa se estudia con el alcance del servicio, sus costos y sus compromisos.",
     "escala": "El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proyecto, ejecución y operación. El Plan Único mide 7 hitos de desarrollo, con 6 de 7 comprobados en el corte del Atlas. El caso de 8 × 18 m sigue sin una planta adoptada y verificada en planta y corte.",
-    "fecha_editorial": "2026-12-20",
+    "fecha_editorial": "2026-12-21",
     "bloques": [
       {
         "id": "diseno",
@@ -49091,7 +49091,7 @@
         "ambito": "empresa"
       }
     ],
-    "anterior": "IM-01",
+    "anterior": "IM-01B-PE",
     "partes": [
       "Encargo y diseño",
       "Coordinación y entrega",
@@ -66093,7 +66093,7 @@
           6,
           12
         ],
-        "descripcion": "IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.",
+        "descripcion": "IM-01D enlaza el índice público con la enciclopedia privada y la evidencia por capítulo. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.",
         "bloques": [
           {
             "columnas": [
@@ -67786,7 +67786,7 @@
         ]
       }
     ],
-    "revision_web": "IM-01B-PE",
+    "revision_web": "IM-01D-VER",
     "ambitos": [
       {
         "id": "programa",
@@ -67911,6 +67911,2047 @@
       ],
       "atribucion": "/auditoria.html#quien-ejecuta",
       "traslado": "/auditoria.html#saas"
+    },
+    "verificacion": {
+      "edicion": "IM-01D",
+      "version_mapa": 1,
+      "corte_editorial": "2026-12-21",
+      "corte_funciones": "2026-12-20",
+      "url": "/indice.html#verificacion",
+      "criterio": "Responsables propuestos para revisión. Cada estado indica hasta dónde llega la evidencia seleccionada. El paso guía orienta la lectura. Los pasos vinculados corresponden al ciclo. La validez del capítulo completo exige un caso reabierto con su propia evidencia.",
+      "pasos": [
+        {
+          "paso": 1,
+          "nombre": "Entender y registrar el encargo",
+          "responsable_revision": "Proyectista y cliente",
+          "resultado": "Una ficha de encargo con sus referencias y una lista de condiciones por confirmar.",
+          "comprobar": "Reabrir por identidad, verificar la última corrección y comprobar que una repetición no creó otro proyecto. Una solicitud aceptada aún necesita evidencia del arranque.",
+          "fichas": [
+            "F01",
+            "F02",
+            "F06"
+          ],
+          "estado": "Recepción probada por partes",
+          "evidencia": "La lectura conserva la corrección y el visor llegó a distinguir una tarea detenida. La admisión y la puesta en marcha se registran por separado.",
+          "condicion": "Continúa al recuperar un solo encargo y su último texto. Para declarar el arranque, exige una tarea identificada con actividad propia.",
+          "url": "/ciclo.html#etapa-01",
+          "detalle": "/indice.html#control-01",
+          "folio": 23
+        },
+        {
+          "paso": 2,
+          "nombre": "Leer el predio y lo existente",
+          "responsable_revision": "Topógrafo y proyectista",
+          "resultado": "Un conjunto de geometría y contexto, con las fuentes asociadas y su incertidumbre.",
+          "comprobar": "Comparar la huella usada para diseñar con la que se recibió. Seguir un punto desde su cota hasta el perfil que aparece en el corte.",
+          "fichas": [
+            "F03",
+            "F16"
+          ],
+          "estado": "Recorrido localizado en código",
+          "evidencia": "La importación puede conservar puntos, unidades y referencia vertical. El perfil usa la superficie disponible y el acceso depende del lindero.",
+          "condicion": "Continúa con una base identificada. Si la cota es provisional, conserva el aviso y pide el levantamiento antes de fijar el desplante.",
+          "url": "/ciclo.html#etapa-02",
+          "detalle": "/indice.html#control-02",
+          "folio": 23
+        },
+        {
+          "paso": 3,
+          "nombre": "Determinar factibilidad y restricciones",
+          "responsable_revision": "Responsable normativo y proyectista",
+          "resultado": "Una evaluación por predio y jurisdicción. Cada restricción queda asociada a su fuente o a una consulta pendiente.",
+          "comprobar": "Verificar si el generador utilizó el polígono admisible. Si se desconoce la zona aplicable, la capacidad máxima sigue por confirmar.",
+          "fichas": [
+            "F33"
+          ],
+          "estado": "Prueba acotada",
+          "evidencia": "El control de ocupación distingue un exceso de una comprobación pendiente. La cifra de un mapa de consulta puede ser provisional.",
+          "condicion": "Usa las restricciones respaldadas por fuentes y fecha. Si falta dictamen o zona aplicable, mantén abierta la capacidad máxima.",
+          "url": "/ciclo.html#etapa-03",
+          "detalle": "/indice.html#control-03",
+          "folio": 23
+        },
+        {
+          "paso": 4,
+          "nombre": "Formalizar programa y entregas",
+          "responsable_revision": "Proyectista y usuarios",
+          "resultado": "Un programa de uso y una lista de entregables requeridos, con una identidad por recinto o actividad cuando corresponda.",
+          "comprobar": "Cotejar número de usuarios, piezas, niveles y relaciones. Un medio baño y un baño completo requieren equipamiento distinto. Un jardín visible puede carecer de acceso.",
+          "fichas": [
+            "F04",
+            "F12",
+            "F19"
+          ],
+          "estado": "Estudio y comprobaciones parciales",
+          "evidencia": "Se distinguen nivel, vista, paso y plazas. La lectura de una condición puede sobrevivir en el texto y perderse al generar una planta.",
+          "condicion": "Pasa a opciones con usuarios, relaciones y capacidades identificados. Devuelve a consulta las incompatibilidades que cambiarían el programa.",
+          "url": "/ciclo.html#etapa-04",
+          "detalle": "/indice.html#control-04",
+          "folio": 24
+        },
+        {
+          "paso": 5,
+          "nombre": "Buscar y comparar alternativas",
+          "responsable_revision": "Equipo de diseño",
+          "resultado": "Las alternativas realmente producidas, sus motivos de descarte y una comparación cuando procede.",
+          "comprobar": "Comprobar que cambió la distribución y que la comparación usó las mismas condiciones. Identificar por separado la favorita, la elegible y la guardada.",
+          "fichas": [
+            "F05",
+            "F07",
+            "F14"
+          ],
+          "estado": "Pruebas de selección y uso",
+          "evidencia": "Se compararon bocetos por nivel y preferencias entre alternativas aptas. Existe una prueba de salida bloqueada por un mueble.",
+          "condicion": "Compara bajo las mismas restricciones. Conserva el motivo de cada rechazo y corrige la distribución si ninguna alternativa resulta elegible.",
+          "url": "/ciclo.html#etapa-05",
+          "detalle": "/indice.html#control-05",
+          "folio": 24
+        },
+        {
+          "paso": 6,
+          "nombre": "Desarrollar y adoptar arquitectura",
+          "responsable_revision": "Dirección de proyecto y cliente",
+          "resultado": "Un modelo vigente y el registro de la decisión. Una casa de referencia usada como recurso alterno debe quedar identificada.",
+          "comprobar": "Comparar el identificador adoptado con la revisión reabierta. Si ninguna propuesta cumple, explicar el bloqueo y conservar las opciones como estudio.",
+          "fichas": [
+            "F08",
+            "F10",
+            "F23"
+          ],
+          "estado": "Estudio sin adopción",
+          "evidencia": "En el caso de 8 × 18 m se generaron opciones. Los dos estudios del corte terminaron sin planta adoptada. El séptimo hito sigue abierto.",
+          "condicion": "Exige la identidad elegida y la revisión reabierta con ambas plantas, corte y comprobación del programa. Una favorita sola no habilita la emisión.",
+          "url": "/ciclo.html#etapa-06",
+          "detalle": "/indice.html#control-06",
+          "folio": 24
+        },
+        {
+          "paso": 7,
+          "nombre": "Calcular ingenierías pertinentes",
+          "responsable_revision": "Especialistas de cada disciplina",
+          "resultado": "Resultado y memoria por cada sistema que requiera cálculo, con hipótesis, unidades, alcance y pendientes.",
+          "comprobar": "Seguir una carga a su apoyo y una descarga a su destino. Verificar entradas, método, revisión, responsable y límites de cada sistema.",
+          "fichas": [
+            "F24",
+            "F29",
+            "F31"
+          ],
+          "estado": "Código y pruebas parciales",
+          "evidencia": "Hay trazas de revisión de claros, enlace con el análisis estructural y extracción de aire. Cada cálculo conserva su propio alcance.",
+          "condicion": "Continúa con datos de entrada, método, unidades y memoria revisables. Mantén pendientes las hipótesis sin responsable o sin resultado del cálculo.",
+          "url": "/ciclo.html#etapa-07",
+          "detalle": "/indice.html#control-07",
+          "folio": 25
+        },
+        {
+          "paso": 8,
+          "nombre": "Coordinar, evaluar y corregir",
+          "responsable_revision": "Coordinador de especialidades",
+          "resultado": "Una revisión coordinada con incidencias, responsable y solución o pendiente por interferencia.",
+          "comprobar": "Reabrir la corrección y comprobar que resolvió el conflicto original sin trasladarlo a otra planta o especialidad.",
+          "fichas": [
+            "F22",
+            "F24",
+            "F28"
+          ],
+          "estado": "Recorridos localizados en código",
+          "evidencia": "Los conflictos de escalera, trabe y bajantes llegan a comprobaciones distintas. La resolución conjunta depende de la revisión del modelo.",
+          "condicion": "Cierra cada incidencia con el elemento corregido y su vecino comprobados en ambos niveles. Vuelve a cálculo si cambió una carga o una sección.",
+          "url": "/ciclo.html#etapa-08",
+          "detalle": "/indice.html#control-08",
+          "folio": 25
+        },
+        {
+          "paso": 9,
+          "nombre": "Publicar planos técnicos y de oficio",
+          "responsable_revision": "Responsable de planos",
+          "resultado": "Juegos de láminas identificados por destino y especialidad. Se cuentan por separado vistas, láminas y archivos.",
+          "comprobar": "Abrir el PDF final y revisar escala, textos, ejes, márgenes y coincidencia entre planta y corte. Verificar que el editable sea de la misma revisión.",
+          "fichas": [
+            "F34",
+            "F35",
+            "F36"
+          ],
+          "estado": "Pruebas de lámina y revisión",
+          "evidencia": "Se verificaron ajustes de escala y lectura del PDF en casos acotados. La conversión a DWG requiere su propia apertura.",
+          "condicion": "Avanza por formato al reabrir la emisión, cotejar ejes y cotas y ubicar el mismo vano en planta y corte. Deja pendiente el editable ausente.",
+          "url": "/ciclo.html#etapa-09",
+          "detalle": "/indice.html#control-09",
+          "folio": 25
+        },
+        {
+          "paso": 10,
+          "nombre": "Exportar y validar intercambio BIM",
+          "responsable_revision": "Coordinador BIM y receptor",
+          "resultado": "Un modelo por emisión o por disciplina acordada, con su validación e incidencias pendientes.",
+          "comprobar": "Volver a abrir el archivo y muestrear un muro, su vano y un tramo de red. Contar omisiones y distinguir geometría real de representación esquemática.",
+          "fichas": [
+            "F37"
+          ],
+          "estado": "Intercambio IFC de prueba",
+          "evidencia": "Se verificó el regreso de un archivo IFC desde Archicad. La ficha F37 revisa la entrega del archivo. La comparación geométrica tiene evidencia propia.",
+          "condicion": "Concilia identidad, unidades, huecos y diferencias del retorno con el receptor. Exige una comprobación separada por aplicación de destino.",
+          "url": "/ciclo.html#etapa-10",
+          "detalle": "/indice.html#control-10",
+          "folio": 26
+        },
+        {
+          "paso": 11,
+          "nombre": "Preparar 3D, renders y presentación",
+          "responsable_revision": "Visualización y proyectista",
+          "resultado": "Escena y recursos, vistas requeridas y presentación. Si hay posproducción se conserva el original para contrastar.",
+          "comprobar": "Reabrir escena y comparar la misma cámara con el alzado y el corte. Revisar textura, escala, luz, relieve y ausencia de piezas inventadas en el retoque.",
+          "fichas": [
+            "F09",
+            "F26",
+            "F27"
+          ],
+          "estado": "Pruebas parciales de fachada",
+          "evidencia": "El estudio guarda criterios del frente y se ensayaron cambios de profundidad en vanos. La fase de render se identifica por separado.",
+          "condicion": "Contrasta la cámara con el modelo reabierto. Conserva original, recursos y versión retocada. Devuelve a modelo cualquier pieza sin sustento.",
+          "url": "/ciclo.html#etapa-11",
+          "detalle": "/indice.html#control-11",
+          "folio": 26
+        },
+        {
+          "paso": 12,
+          "nombre": "Medir y presupuestar",
+          "responsable_revision": "Responsable de costos",
+          "resultado": "Una cuantificación y un presupuesto vigente, con desglose, cobertura y precios pendientes.",
+          "comprobar": "Elegir una partida y rehacer cantidad, unidad, precio y subtotal desde su fuente. Separar lo medido, lo valuado y lo que todavía falta.",
+          "fichas": [
+            "F39"
+          ],
+          "estado": "Medición comprobada y precio parcial",
+          "evidencia": "Un ejemplo de dos niveles conservó las cantidades en el presupuesto. Gran parte quedó sin precio y la vigencia de las referencias seguía pendiente.",
+          "condicion": "Admite el borrador con faltantes visibles. Para cerrar el importe exige cantidad, unidad, precio, fuente, fecha y alcance de cada partida.",
+          "url": "/ciclo.html#etapa-12",
+          "detalle": "/indice.html#control-12",
+          "folio": 26
+        },
+        {
+          "paso": 13,
+          "nombre": "Vincular compras y fabricación",
+          "responsable_revision": "Compras y responsables de oficio",
+          "resultado": "Lista de compra y, por oficio aplicable, despiece o juego de fabricación. Se identifica quién aporta y quién instala.",
+          "comprobar": "Contrastar el área neta de piso con cajas, reserva y piezas sobrantes. Evitar cobrar por segunda vez un suministro externo.",
+          "fichas": [
+            "F40"
+          ],
+          "estado": "Prueba de clasificación",
+          "evidencia": "La prueba separa materiales para fabricar, piezas para instalar y suministros del cliente. El listado identifica su tratamiento.",
+          "condicion": "Autoriza una orden al conciliar cantidades, especificación, proveedor y responsable. Evita cobrar de nuevo lo que aporta el cliente.",
+          "url": "/ciclo.html#etapa-13",
+          "detalle": "/indice.html#control-13",
+          "folio": 27
+        },
+        {
+          "paso": 14,
+          "nombre": "Programar obra y suministros",
+          "responsable_revision": "Planeación y residencia de obra",
+          "resultado": "Un programa vigente con fechas y dependencias. La simulación temporal es una salida adicional cuando se incluye.",
+          "comprobar": "Comprobar la fecha de una preparación antes de ocultarla. Una actividad programada con rendimiento provisional necesita revisión antes de comprometer una fecha.",
+          "fichas": [
+            "F41"
+          ],
+          "estado": "Prueba acotada",
+          "evidencia": "Se comprobaron capturas de avance y conflictos entre registros. La secuencia de una obra real necesita recursos y dependencias propios.",
+          "condicion": "Confirma frentes, calendario, compras críticas y restricciones de acceso. Una fecha prevista no acredita avance físico.",
+          "url": "/ciclo.html#etapa-14",
+          "detalle": "/indice.html#control-14",
+          "folio": 27
+        },
+        {
+          "paso": 15,
+          "nombre": "Consolidar expediente y documentos",
+          "responsable_revision": "Proyectista y responsable del trámite",
+          "resultado": "Índice, manifiesto de entrega y anexos exigibles por destino. Las ausencias quedan visibles.",
+          "comprobar": "Cruzar cada obligación con un archivo actual. Distinguir directorio de responsables, elección de profesional, revisión, firma y acto de presentación.",
+          "fichas": [
+            "F37",
+            "F38"
+          ],
+          "estado": "Expediente parcialmente verificado",
+          "evidencia": "Existen controles por revisión y destinatario. El formato de regularización se distingue en una ruta, con una diferencia pendiente en el cierre automático.",
+          "condicion": "Comprueba motivo, jurisdicción, vigencia y formato generado. Conserva firmas, ingreso y resolución como actos con sus propios comprobantes.",
+          "url": "/ciclo.html#etapa-15",
+          "detalle": "/indice.html#control-15",
+          "folio": 27
+        },
+        {
+          "paso": 16,
+          "nombre": "Comprobar y entregar el proyecto",
+          "responsable_revision": "Coordinación de entrega y receptor",
+          "resultado": "Resumen del cumplimiento y los paquetes seleccionados.",
+          "comprobar": "Abrir muestras desde la carpeta entregada. Si falta una pieza obligatoria, conservar el estado parcial y el motivo aun cuando el proceso haya terminado.",
+          "fichas": [
+            "F35",
+            "F36",
+            "F37",
+            "F38"
+          ],
+          "estado": "Controles por archivo",
+          "evidencia": "Se ensayó la separación por destinatario y la integridad de documentos. Queda por confirmar cada paquete ordinario y su recepción.",
+          "condicion": "Entrega sólo las piezas autorizadas que abren en la revisión correspondiente. Identifica las faltantes por destino y conserva acuse.",
+          "url": "/ciclo.html#etapa-16",
+          "detalle": "/indice.html#control-16",
+          "folio": 28
+        },
+        {
+          "paso": 17,
+          "nombre": "Preparar ejecución de obra",
+          "responsable_revision": "Residente y responsable de replanteo",
+          "resultado": "Emisión base y fichas por oficio, con dependencias, medidas, materiales y revisiones requeridas.",
+          "comprobar": "Confirmar que el plano disponible en campo sea la última emisión aprobada para ese uso. Una presentación al cliente no autoriza la ejecución.",
+          "fichas": [
+            "F03",
+            "F41"
+          ],
+          "estado": "Referencias parciales",
+          "evidencia": "Hay recorrido de elevaciones y un control de avance por nivel. El replanteo requiere mediciones y referencias propias de la obra.",
+          "condicion": "Antes de iniciar el frente contrasta ejes, cotas, límites y versión entregada con el acta de trazo. Resuelve diferencias antes de ejecutar.",
+          "url": "/ciclo.html#etapa-17",
+          "detalle": "/indice.html#control-17",
+          "folio": 28
+        },
+        {
+          "paso": 18,
+          "nombre": "Ejecutar, medir y controlar obra",
+          "responsable_revision": "Supervisión y responsables de oficio",
+          "resultado": "Registros de campo por evento, informes del periodo y pendientes. El cambio de proyecto se trata por separado.",
+          "comprobar": "Cambiar la fecha en una simulación y compararla con la evidencia del sitio. Detectar una captura ya registrada antes de volver a sumarla.",
+          "fichas": [
+            "F40",
+            "F41",
+            "F42"
+          ],
+          "estado": "Pruebas de registro y cambio",
+          "evidencia": "Se ensayaron capturas, conflictos y órdenes de cambio. Las fotografías y registros por sí solos dejan abierta la aceptación del trabajo.",
+          "condicion": "Valida cada frente con ubicación, cantidad, prueba pertinente y persona responsable. Una orden que modifica el alcance reabre plazo, costo y planos.",
+          "url": "/ciclo.html#etapa-18",
+          "detalle": "/indice.html#control-18",
+          "folio": 28
+        },
+        {
+          "paso": 19,
+          "nombre": "Conciliar modelo y cierre económico",
+          "responsable_revision": "Dirección de obra y costos",
+          "resultado": "Una revisión conforme a obra y un cierre económico del alcance con pendientes explícitos.",
+          "comprobar": "Seguir una modificación desde su autorización hasta el plano final y la cuenta correspondiente. Cerrar la cuenta no resuelve por sí mismo los defectos físicos.",
+          "fichas": [
+            "F42"
+          ],
+          "estado": "Prueba de cambio autorizado",
+          "evidencia": "El control distingue cambios autorizados y rechazados. Una marca de actualización deja por contrastar el resultado conforme a obra.",
+          "condicion": "Concilia cantidades finales, ensayos, planos, pagos y pendientes. Un saldo calculado requiere revisión y aceptación para cerrar el finiquito.",
+          "url": "/ciclo.html#etapa-19",
+          "detalle": "/indice.html#control-19",
+          "folio": 29
+        },
+        {
+          "paso": 20,
+          "nombre": "Entregar el inmueble con evidencia",
+          "responsable_revision": "Propietario y responsable de entrega",
+          "resultado": "Registro de recepción, manual y fichas de equipos y garantías aplicables. Se preservan las reservas del cliente.",
+          "comprobar": "Comprobar responsable, fecha real, pendientes y vínculo con el estado entregado antes de iniciar garantías o mantenimiento.",
+          "fichas": [
+            "F43"
+          ],
+          "estado": "Documentos probados por partes",
+          "evidencia": "Se ensayaron casos con fechas ausentes y tareas registradas. Una garantía preparada no acredita que el propietario recibió las llaves.",
+          "condicion": "Conserva acta, inventario, manual, garantías y pendientes con fecha. Vincula cada activo entregado con su cobertura y responsable.",
+          "url": "/ciclo.html#etapa-20",
+          "detalle": "/indice.html#control-20",
+          "folio": 29
+        },
+        {
+          "paso": 21,
+          "nombre": "Operar, mantener y retroalimentar",
+          "responsable_revision": "Posventa y responsable del producto",
+          "resultado": "Plan de operación y registros de intervenciones, incidencias, responsables y próximos vencimientos.",
+          "comprobar": "Reabrir la ficha del activo desde su ubicación y contrastar la última visita. Un reporte guardado no demuestra que haya cambiado el algoritmo.",
+          "fichas": [
+            "F43"
+          ],
+          "estado": "Prueba de mantenimiento",
+          "evidencia": "El sistema distingue fechas desconocidas y tareas previstas. La comprobación del servicio realizado y del aprendizaje requiere evidencia posterior.",
+          "condicion": "Reabre un caso con intervención, diagnóstico y resultado. Para cambiar una regla del sistema, reproduce el problema y compara la corrección.",
+          "url": "/ciclo.html#etapa-21",
+          "detalle": "/indice.html#control-21",
+          "folio": 29
+        }
+      ],
+      "capitulos": [
+        {
+          "id": "1.1",
+          "pasos": [
+            1
+          ],
+          "paso_guia": 1,
+          "apoyos": [
+            "G7",
+            "G24",
+            "D1",
+            "D4"
+          ],
+          "empresa": [],
+          "ficha_directa": "F01",
+          "evidencia": "Prueba acotada",
+          "proxima": "Reintentar en el mismo canal, comprobar una sola tarea y reabrir la última corrección.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-1",
+          "folio": 75,
+          "folio_evidencia": 30
+        },
+        {
+          "id": "1.2",
+          "pasos": [
+            1,
+            4
+          ],
+          "paso_guia": 1,
+          "apoyos": [
+            "D1",
+            "E2",
+            "A1",
+            "D11"
+          ],
+          "empresa": [],
+          "ficha_directa": "F04",
+          "evidencia": "Estudio en copia",
+          "proxima": "Seguir la recámara pedida en planta baja desde el texto hasta la planta guardada.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-2",
+          "folio": 76,
+          "folio_evidencia": 30
+        },
+        {
+          "id": "1.3",
+          "pasos": [
+            1,
+            4
+          ],
+          "paso_guia": 1,
+          "apoyos": [
+            "E7",
+            "E8"
+          ],
+          "empresa": [
+            "K1"
+          ],
+          "ficha_directa": null,
+          "evidencia": "Código y caso pendiente",
+          "proxima": "Confirmar que vivienda y local conservan sus accesos, áreas y requisitos distintos.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-3",
+          "folio": 77,
+          "folio_evidencia": 30
+        },
+        {
+          "id": "1.4",
+          "pasos": [
+            2
+          ],
+          "paso_guia": 2,
+          "apoyos": [
+            "E25",
+            "E22",
+            "L1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F03",
+          "evidencia": "Código localizado",
+          "proxima": "Rastrear una cota del levantamiento al perfil impreso, con fuente y cobertura.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-4",
+          "folio": 78,
+          "folio_evidencia": 30
+        },
+        {
+          "id": "1.5",
+          "pasos": [
+            3
+          ],
+          "paso_guia": 3,
+          "apoyos": [
+            "E26",
+            "B2",
+            "L1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F33",
+          "evidencia": "Prueba acotada",
+          "proxima": "Separar referencia, dictamen aplicable y capacidad autorizada de ese predio.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-5",
+          "folio": 79,
+          "folio_evidencia": 30
+        },
+        {
+          "id": "1.6",
+          "pasos": [
+            4
+          ],
+          "paso_guia": 4,
+          "apoyos": [
+            "E2",
+            "E3",
+            "E4",
+            "E34"
+          ],
+          "empresa": [],
+          "ficha_directa": "F19",
+          "evidencia": "Prueba acotada",
+          "proxima": "Contar usuarios, muebles utilizables y capacidades al reabrir el programa.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-6",
+          "folio": 80,
+          "folio_evidencia": 31
+        },
+        {
+          "id": "1.7",
+          "pasos": [
+            4,
+            5
+          ],
+          "paso_guia": 4,
+          "apoyos": [
+            "E11",
+            "E12",
+            "E13",
+            "E14"
+          ],
+          "empresa": [],
+          "ficha_directa": "F18",
+          "evidencia": "Medición aislada",
+          "proxima": "Trazar vista y recorrido al jardín por separado, con la puerta y el paso reales.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-7",
+          "folio": 81,
+          "folio_evidencia": 31
+        },
+        {
+          "id": "1.8",
+          "pasos": [
+            5,
+            6
+          ],
+          "paso_guia": 5,
+          "apoyos": [
+            "C4",
+            "C3",
+            "E14"
+          ],
+          "empresa": [],
+          "ficha_directa": "F14",
+          "evidencia": "Prueba acotada",
+          "proxima": "Retirar sillas, abrir hojas y repetir la ruta sin eliminar plazas solicitadas.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-8",
+          "folio": 82,
+          "folio_evidencia": 31
+        },
+        {
+          "id": "1.9",
+          "pasos": [
+            5
+          ],
+          "paso_guia": 5,
+          "apoyos": [
+            "B1",
+            "B2",
+            "E23"
+          ],
+          "empresa": [],
+          "ficha_directa": "F07",
+          "evidencia": "Prueba acotada",
+          "proxima": "Explicar dos geometrías distintas y su comparación bajo el mismo encargo.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-9",
+          "folio": 83,
+          "folio_evidencia": 31
+        },
+        {
+          "id": "1.10",
+          "pasos": [
+            5
+          ],
+          "paso_guia": 5,
+          "apoyos": [
+            "E23",
+            "E10",
+            "C5"
+          ],
+          "empresa": [],
+          "ficha_directa": "F11",
+          "evidencia": "Código localizado",
+          "proxima": "Documentar qué antecedente cambió la planta y qué condición lo justifica.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-10",
+          "folio": 86,
+          "folio_evidencia": 31
+        },
+        {
+          "id": "1.11",
+          "pasos": [
+            5,
+            6
+          ],
+          "paso_guia": 6,
+          "apoyos": [
+            "H1",
+            "C1",
+            "B2"
+          ],
+          "empresa": [],
+          "ficha_directa": "F23",
+          "evidencia": "Estudio en copia",
+          "proxima": "Cotejar arranque, desembarco, altura libre y hueco entre plantas y sección.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-11",
+          "folio": 87,
+          "folio_evidencia": 32
+        },
+        {
+          "id": "1.12",
+          "pasos": [
+            5,
+            6
+          ],
+          "paso_guia": 6,
+          "apoyos": [
+            "E24",
+            "E23",
+            "H1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F27",
+          "evidencia": "Prueba acotada",
+          "proxima": "Seguir la misma abertura desde la pieza en planta hasta el volumen de fachada.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-12",
+          "folio": 88,
+          "folio_evidencia": 32
+        },
+        {
+          "id": "1.13",
+          "pasos": [
+            5,
+            6
+          ],
+          "paso_guia": 6,
+          "apoyos": [
+            "E27",
+            "E22",
+            "C2"
+          ],
+          "empresa": [],
+          "ficha_directa": "F32",
+          "evidencia": "Prueba parcial",
+          "proxima": "Comprobar cubierta y condición exterior del lavado en la revisión elegida.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-13",
+          "folio": 89,
+          "folio_evidencia": 32
+        },
+        {
+          "id": "1.14",
+          "pasos": [
+            5,
+            6
+          ],
+          "paso_guia": 6,
+          "apoyos": [
+            "I1",
+            "I2",
+            "I4"
+          ],
+          "empresa": [],
+          "ficha_directa": "F18",
+          "evidencia": "Medición aislada",
+          "proxima": "Verificar privacidad y acceso desde la calle, con el vehículo en su sitio.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-14",
+          "folio": 90,
+          "folio_evidencia": 32
+        },
+        {
+          "id": "1.15",
+          "pasos": [
+            6
+          ],
+          "paso_guia": 6,
+          "apoyos": [
+            "I4",
+            "B2",
+            "G13"
+          ],
+          "empresa": [],
+          "ficha_directa": "F10",
+          "evidencia": "Sin adopción",
+          "proxima": "Identificar una ganadora apta en 8 × 18 m y reabrir planta baja, alta y corte.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-1-15",
+          "folio": 91,
+          "folio_evidencia": 32
+        },
+        {
+          "id": "2.1",
+          "pasos": [
+            8,
+            9
+          ],
+          "paso_guia": 8,
+          "apoyos": [
+            "H1",
+            "F1",
+            "J1"
+          ],
+          "empresa": [],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Comparar identificadores, niveles, muros y vanos al consolidar la revisión base.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-1",
+          "folio": 96,
+          "folio_evidencia": 33
+        },
+        {
+          "id": "2.2",
+          "pasos": [
+            7,
+            8,
+            9
+          ],
+          "paso_guia": 7,
+          "apoyos": [
+            "H4",
+            "H3",
+            "H2"
+          ],
+          "empresa": [],
+          "ficha_directa": "F20",
+          "evidencia": "Prueba acotada",
+          "proxima": "Inspeccionar encuentro de clóset, muro y zoclo en planos y modelo.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-2",
+          "folio": 97,
+          "folio_evidencia": 33
+        },
+        {
+          "id": "2.3",
+          "pasos": [
+            7,
+            8
+          ],
+          "paso_guia": 7,
+          "apoyos": [
+            "C1",
+            "F3",
+            "B2"
+          ],
+          "empresa": [],
+          "ficha_directa": "F24",
+          "evidencia": "Código localizado",
+          "proxima": "Medir el claro bajo la trabe y confirmar la solución en la sección emitida.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-3",
+          "folio": 98,
+          "folio_evidencia": 33
+        },
+        {
+          "id": "2.4",
+          "pasos": [
+            7,
+            8
+          ],
+          "paso_guia": 7,
+          "apoyos": [
+            "F3",
+            "H1",
+            "L1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F29",
+          "evidencia": "Código localizado",
+          "proxima": "Recalcular una carga y cotejar reacciones, apoyo y memoria de la misma versión.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-4",
+          "folio": 99,
+          "folio_evidencia": 33
+        },
+        {
+          "id": "2.5",
+          "pasos": [
+            7,
+            8
+          ],
+          "paso_guia": 7,
+          "apoyos": [
+            "F3",
+            "H4",
+            "G5"
+          ],
+          "empresa": [],
+          "ficha_directa": "F31",
+          "evidencia": "Prueba acotada",
+          "proxima": "Verificar el equipo propuesto y la continuidad de su descarga hasta el exterior.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-5",
+          "folio": 100,
+          "folio_evidencia": 33
+        },
+        {
+          "id": "2.6",
+          "pasos": [
+            8
+          ],
+          "paso_guia": 8,
+          "apoyos": [
+            "B3",
+            "G5",
+            "F1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F28",
+          "evidencia": "Código localizado",
+          "proxima": "Reabrir una interferencia corregida entre instalaciones, estructura y acabado.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-6",
+          "folio": 101,
+          "folio_evidencia": 34
+        },
+        {
+          "id": "2.7",
+          "pasos": [
+            9
+          ],
+          "paso_guia": 9,
+          "apoyos": [
+            "H5",
+            "H6",
+            "H8",
+            "D5"
+          ],
+          "empresa": [],
+          "ficha_directa": "F35",
+          "evidencia": "Prueba acotada",
+          "proxima": "Comprobar qué se corta, qué se ve y qué se proyecta en dos escalas impresas.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-7",
+          "folio": 102,
+          "folio_evidencia": 34
+        },
+        {
+          "id": "2.8",
+          "pasos": [
+            9,
+            15
+          ],
+          "paso_guia": 9,
+          "apoyos": [
+            "H8",
+            "H7",
+            "H11"
+          ],
+          "empresa": [],
+          "ficha_directa": "F34",
+          "evidencia": "Prueba acotada",
+          "proxima": "Cruzar planos pedidos, hojas impresas y editables que realmente abren.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-8",
+          "folio": 103,
+          "folio_evidencia": 34
+        },
+        {
+          "id": "2.9",
+          "pasos": [
+            10
+          ],
+          "paso_guia": 10,
+          "apoyos": [
+            "H10",
+            "H9",
+            "H11"
+          ],
+          "empresa": [],
+          "ficha_directa": "F37",
+          "evidencia": "Retorno IFC probado",
+          "proxima": "Verificar la geometría del intercambio aparte de la integridad del archivo.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-9",
+          "folio": 104,
+          "folio_evidencia": 34
+        },
+        {
+          "id": "2.10",
+          "pasos": [
+            11
+          ],
+          "paso_guia": 11,
+          "apoyos": [
+            "E27",
+            "D6",
+            "D7",
+            "D9"
+          ],
+          "empresa": [],
+          "ficha_directa": "F27",
+          "evidencia": "Prueba parcial",
+          "proxima": "Reabrir la misma cámara con las texturas y cotejar vanos contra el alzado.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-10",
+          "folio": 105,
+          "folio_evidencia": 34
+        },
+        {
+          "id": "2.11",
+          "pasos": [
+            12
+          ],
+          "paso_guia": 12,
+          "apoyos": [
+            "E28",
+            "C1",
+            "E43"
+          ],
+          "empresa": [
+            "K2"
+          ],
+          "ficha_directa": "F39",
+          "evidencia": "Presupuesto parcial",
+          "proxima": "Cerrar discrepancias de precio, fuente y fecha en la revisión cuantificada.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-11",
+          "folio": 106,
+          "folio_evidencia": 35
+        },
+        {
+          "id": "2.12",
+          "pasos": [
+            13
+          ],
+          "paso_guia": 13,
+          "apoyos": [
+            "E22",
+            "H1",
+            "E41"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F40",
+          "evidencia": "Prueba acotada",
+          "proxima": "Rastrear una pieza fabricada, una instalada y una aportada hasta la compra.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-12",
+          "folio": 107,
+          "folio_evidencia": 35
+        },
+        {
+          "id": "2.13",
+          "pasos": [
+            14
+          ],
+          "paso_guia": 14,
+          "apoyos": [
+            "H10",
+            "F3"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F41",
+          "evidencia": "Prueba parcial",
+          "proxima": "Vincular suministro, fecha prevista, fecha real e incidencia de un mismo frente.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-13",
+          "folio": 108,
+          "folio_evidencia": 35
+        },
+        {
+          "id": "2.14",
+          "pasos": [
+            15,
+            16
+          ],
+          "paso_guia": 15,
+          "apoyos": [
+            "L1",
+            "E26",
+            "I5"
+          ],
+          "empresa": [],
+          "ficha_directa": "F38",
+          "evidencia": "Código localizado",
+          "proxima": "Comprobar el motivo del trámite y la correspondencia con el formato emitido.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-14",
+          "folio": 109,
+          "folio_evidencia": 35
+        },
+        {
+          "id": "2.15",
+          "pasos": [
+            15,
+            16
+          ],
+          "paso_guia": 16,
+          "apoyos": [
+            "H11",
+            "L2"
+          ],
+          "empresa": [
+            "K1"
+          ],
+          "ficha_directa": "F37",
+          "evidencia": "Prueba acotada",
+          "proxima": "Reabrir las tres carpetas por destinatario y revisar autorizaciones y acuses.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-2-15",
+          "folio": 110,
+          "folio_evidencia": 35
+        },
+        {
+          "id": "3.1",
+          "pasos": [
+            17
+          ],
+          "paso_guia": 17,
+          "apoyos": [
+            "B4",
+            "L1"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F41",
+          "evidencia": "Prueba parcial",
+          "proxima": "Vincular el acta de apertura a la revisión y al primer frente autorizado.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-1",
+          "folio": 114,
+          "folio_evidencia": 36
+        },
+        {
+          "id": "3.2",
+          "pasos": [
+            17,
+            18
+          ],
+          "paso_guia": 17,
+          "apoyos": [
+            "E25",
+            "C1",
+            "H1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F03",
+          "evidencia": "Código localizado",
+          "proxima": "Cotejar banco de nivel, ejes y replanteo medido contra la planta emitida.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-2",
+          "folio": 115,
+          "folio_evidencia": 36
+        },
+        {
+          "id": "3.3",
+          "pasos": [
+            17,
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "F3",
+            "H2"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F41",
+          "evidencia": "Prueba parcial",
+          "proxima": "Demostrar precedencias entre frentes y su avance físico aceptado.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-3",
+          "folio": 116,
+          "folio_evidencia": 36
+        },
+        {
+          "id": "3.4",
+          "pasos": [
+            17,
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "B3",
+            "B4"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Vincular la instrucción del oficio con la versión entregada, ejecución y visto bueno.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-4",
+          "folio": 119,
+          "folio_evidencia": 36
+        },
+        {
+          "id": "3.5",
+          "pasos": [
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "G11",
+            "F6",
+            "J2",
+            "D8"
+          ],
+          "empresa": [],
+          "ficha_directa": "F41",
+          "evidencia": "Prueba acotada",
+          "proxima": "Resolver una captura duplicada y otra en conflicto sin perder sus fuentes.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-5",
+          "folio": 120,
+          "folio_evidencia": 36
+        },
+        {
+          "id": "3.6",
+          "pasos": [
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "G19",
+            "D2",
+            "L2"
+          ],
+          "empresa": [],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Referir una fotografía al elemento, fecha, escala y medición corroborada.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-6",
+          "folio": 121,
+          "folio_evidencia": 36
+        },
+        {
+          "id": "3.7",
+          "pasos": [
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "G19",
+            "H11",
+            "D2"
+          ],
+          "empresa": [],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Medir el error de registro entre modelo y sitio antes de aceptar una desviación.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-7",
+          "folio": 122,
+          "folio_evidencia": 37
+        },
+        {
+          "id": "3.8",
+          "pasos": [
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "I9",
+            "C1"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F41",
+          "evidencia": "Prueba acotada",
+          "proxima": "Rehacer el porcentaje con cantidades, denominador y frente identificados.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-8",
+          "folio": 123,
+          "folio_evidencia": 37
+        },
+        {
+          "id": "3.9",
+          "pasos": [
+            18,
+            19
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "E28"
+          ],
+          "empresa": [
+            "K2",
+            "K8"
+          ],
+          "ficha_directa": "F42",
+          "evidencia": "Prueba parcial",
+          "proxima": "Conciliar avance, autorización de cambio, precio y pago comprobado.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-9",
+          "folio": 124,
+          "folio_evidencia": 37
+        },
+        {
+          "id": "3.10",
+          "pasos": [
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "E22",
+            "E28"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F40",
+          "evidencia": "Prueba parcial",
+          "proxima": "Vincular entrada, consumo, devolución y saldo de una partida en almacén.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-10",
+          "folio": 125,
+          "folio_evidencia": 37
+        },
+        {
+          "id": "3.11",
+          "pasos": [
+            18,
+            19
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "L1",
+            "I9",
+            "I1"
+          ],
+          "empresa": [],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Conservar prueba de aceptación, incidencia, corrección y nueva inspección.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-11",
+          "folio": 126,
+          "folio_evidencia": 37
+        },
+        {
+          "id": "3.12",
+          "pasos": [
+            17,
+            18
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "L1",
+            "H10"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Asociar una condición de trabajo a revisión, responsable y evidencia de cierre.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-12",
+          "folio": 127,
+          "folio_evidencia": 37
+        },
+        {
+          "id": "3.13",
+          "pasos": [
+            18,
+            19
+          ],
+          "paso_guia": 18,
+          "apoyos": [
+            "G5",
+            "F6",
+            "J1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F42",
+          "evidencia": "Prueba acotada",
+          "proxima": "Comprobar que la orden autorizada cambió plano, cantidad, costo y plazo.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-13",
+          "folio": 128,
+          "folio_evidencia": 38
+        },
+        {
+          "id": "3.14",
+          "pasos": [
+            19,
+            20
+          ],
+          "paso_guia": 19,
+          "apoyos": [
+            "I9",
+            "H1"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Separar partida terminada de recepción y documentar las observaciones abiertas.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-14",
+          "folio": 129,
+          "folio_evidencia": 38
+        },
+        {
+          "id": "3.15",
+          "pasos": [
+            19,
+            20
+          ],
+          "paso_guia": 19,
+          "apoyos": [
+            "I9",
+            "L1",
+            "I1"
+          ],
+          "empresa": [],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Conservar ensayo por equipo, resultado, ajuste y acta de puesta en servicio.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-15",
+          "folio": 130,
+          "folio_evidencia": 38
+        },
+        {
+          "id": "3.16",
+          "pasos": [
+            19
+          ],
+          "paso_guia": 19,
+          "apoyos": [
+            "H1",
+            "H11",
+            "F1"
+          ],
+          "empresa": [],
+          "ficha_directa": "F42",
+          "evidencia": "Prueba parcial",
+          "proxima": "Levantar un cambio y reabrir su plano conforme a obra en la revisión correcta.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-16",
+          "folio": 131,
+          "folio_evidencia": 38
+        },
+        {
+          "id": "3.17",
+          "pasos": [
+            19
+          ],
+          "paso_guia": 19,
+          "apoyos": [
+            "L1"
+          ],
+          "empresa": [
+            "K2",
+            "K8"
+          ],
+          "ficha_directa": "F42",
+          "evidencia": "Prueba parcial",
+          "proxima": "Conciliar saldo y retenciones con pagos aceptados y finiquito firmado.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-17",
+          "folio": 132,
+          "folio_evidencia": 38
+        },
+        {
+          "id": "3.18",
+          "pasos": [
+            20
+          ],
+          "paso_guia": 20,
+          "apoyos": [
+            "L3",
+            "I9"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Identificar la recepción física, inventario, llaves y pendientes del propietario.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-18",
+          "folio": 133,
+          "folio_evidencia": 39
+        },
+        {
+          "id": "3.19",
+          "pasos": [
+            20,
+            21
+          ],
+          "paso_guia": 20,
+          "apoyos": [
+            "L1",
+            "E22"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F43",
+          "evidencia": "Prueba acotada",
+          "proxima": "Vincular garantía, equipo, vigencia, exclusiones y responsable de atención.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-19",
+          "folio": 134,
+          "folio_evidencia": 39
+        },
+        {
+          "id": "3.20",
+          "pasos": [
+            20,
+            21
+          ],
+          "paso_guia": 20,
+          "apoyos": [
+            "L2",
+            "H11"
+          ],
+          "empresa": [
+            "K1"
+          ],
+          "ficha_directa": "F43",
+          "evidencia": "Prueba parcial",
+          "proxima": "Confirmar manual y datos de operación de los equipos realmente instalados.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-20",
+          "folio": 135,
+          "folio_evidencia": 39
+        },
+        {
+          "id": "3.21",
+          "pasos": [
+            21
+          ],
+          "paso_guia": 21,
+          "apoyos": [
+            "I9",
+            "B5"
+          ],
+          "empresa": [
+            "K8"
+          ],
+          "ficha_directa": "F43",
+          "evidencia": "Prueba acotada",
+          "proxima": "Vincular aviso, visita efectuada, intervención y fecha de siguiente servicio.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-21",
+          "folio": 136,
+          "folio_evidencia": 39
+        },
+        {
+          "id": "3.22",
+          "pasos": [
+            21
+          ],
+          "paso_guia": 21,
+          "apoyos": [
+            "B5",
+            "A1",
+            "J2",
+            "D19"
+          ],
+          "empresa": [],
+          "ficha_directa": null,
+          "evidencia": "Documentado",
+          "proxima": "Comparar la solución en otro proyecto antes de cambiar una regla común.",
+          "validacion_integral": "Por comprobar",
+          "url": "/indice.html#cap-3-22",
+          "folio": 137,
+          "folio_evidencia": 39
+        }
+      ],
+      "folios": {
+        "A": 151,
+        "A1": 152,
+        "A2": 153,
+        "A3": 154,
+        "B": 164,
+        "B1": 165,
+        "B2": 166,
+        "B3": 167,
+        "B4": 168,
+        "B5": 170,
+        "B6": 171,
+        "C": 172,
+        "C1": 173,
+        "C2": 174,
+        "C3": 175,
+        "C4": 176,
+        "C5": 177,
+        "D": 178,
+        "D1": 179,
+        "D2": 180,
+        "D3": 181,
+        "D4": 182,
+        "D5": 183,
+        "D6": 184,
+        "D7": 185,
+        "D8": 186,
+        "D9": 187,
+        "D10": 188,
+        "D11": 189,
+        "D12": 190,
+        "D13": 191,
+        "D14": 192,
+        "D15": 193,
+        "D16": 194,
+        "D17": 196,
+        "D18": 197,
+        "D19": 198,
+        "D20": 199,
+        "D21": 200,
+        "E": 201,
+        "E1": 202,
+        "E2": 203,
+        "E3": 204,
+        "E4": 205,
+        "E5": 206,
+        "E6": 209,
+        "E7": 214,
+        "E8": 215,
+        "E9": 216,
+        "E10": 217,
+        "E11": 218,
+        "E12": 219,
+        "E13": 223,
+        "E14": 228,
+        "E15": 232,
+        "E16": 233,
+        "E17": 234,
+        "E18": 235,
+        "E19": 236,
+        "E20": 237,
+        "E21": 243,
+        "E22": 246,
+        "E23": 247,
+        "E24": 248,
+        "E25": 251,
+        "E26": 252,
+        "E27": 253,
+        "E28": 254,
+        "E29": 255,
+        "E30": 256,
+        "E31": 271,
+        "E32": 272,
+        "E33": 282,
+        "E34": 284,
+        "E35": 287,
+        "E36": 289,
+        "E37": 290,
+        "E38": 293,
+        "E39": 294,
+        "E40": 295,
+        "E41": 296,
+        "E42": 297,
+        "E43": 298,
+        "E44": 299,
+        "E45": 300,
+        "F": 301,
+        "F1": 302,
+        "F2": 303,
+        "F3": 305,
+        "F4": 318,
+        "F5": 319,
+        "F6": 320,
+        "G": 321,
+        "G1": 322,
+        "G2": 323,
+        "G3": 324,
+        "G4": 325,
+        "G5": 326,
+        "G6": 327,
+        "G7": 328,
+        "G8": 329,
+        "G9": 330,
+        "G10": 331,
+        "G11": 332,
+        "G12": 333,
+        "G13": 334,
+        "G14": 335,
+        "G15": 336,
+        "G16": 337,
+        "G17": 338,
+        "G18": 339,
+        "G19": 340,
+        "G20": 341,
+        "G21": 344,
+        "G22": 345,
+        "G23": 346,
+        "G24": 347,
+        "G25": 348,
+        "G26": 349,
+        "H": 350,
+        "H1": 351,
+        "H2": 352,
+        "H3": 353,
+        "H4": 355,
+        "H5": 378,
+        "H6": 379,
+        "H7": 380,
+        "H8": 381,
+        "H9": 384,
+        "H10": 385,
+        "H11": 387,
+        "I": 388,
+        "I1": 389,
+        "I2": 390,
+        "I3": 392,
+        "I4": 393,
+        "I5": 395,
+        "I6": 403,
+        "I7": 410,
+        "I8": 411,
+        "I9": 415,
+        "J": 416,
+        "J1": 417,
+        "J2": 418,
+        "J3": 419,
+        "K": 425,
+        "K1": 426,
+        "K2": 427,
+        "K3": 428,
+        "K4": 429,
+        "K5": 430,
+        "K6": 432,
+        "K7": 433,
+        "K8": 434,
+        "L": 420,
+        "L1": 421,
+        "L2": 422,
+        "L3": 423,
+        "L4": 424,
+        "1.1": 75,
+        "1.2": 76,
+        "1.3": 77,
+        "1.4": 78,
+        "1.5": 79,
+        "1.6": 80,
+        "1.7": 81,
+        "1.8": 82,
+        "1.9": 83,
+        "1.10": 86,
+        "1.11": 87,
+        "1.12": 88,
+        "1.13": 89,
+        "1.14": 90,
+        "1.15": 91,
+        "2.1": 96,
+        "2.2": 97,
+        "2.3": 98,
+        "2.4": 99,
+        "2.5": 100,
+        "2.6": 101,
+        "2.7": 102,
+        "2.8": 103,
+        "2.9": 104,
+        "2.10": 105,
+        "2.11": 106,
+        "2.12": 107,
+        "2.13": 108,
+        "2.14": 109,
+        "2.15": 110,
+        "3.1": 114,
+        "3.2": 115,
+        "3.3": 116,
+        "3.4": 119,
+        "3.5": 120,
+        "3.6": 121,
+        "3.7": 122,
+        "3.8": 123,
+        "3.9": 124,
+        "3.10": 125,
+        "3.11": 126,
+        "3.12": 127,
+        "3.13": 128,
+        "3.14": 129,
+        "3.15": 130,
+        "3.16": 131,
+        "3.17": 132,
+        "3.18": 133,
+        "3.19": 134,
+        "3.20": 135,
+        "3.21": 136,
+        "3.22": 137
+      },
+      "numero_paginas": 435,
+      "contrastes": [
+        {
+          "id": "V01",
+          "titulo": "Un encargo, dos mensajes",
+          "alcance": "Admisión probada en un entorno de prueba",
+          "pregunta": "Si se confirma dos veces el mismo encargo, ¿se abre la misma vivienda y se conserva la última corrección?",
+          "lectura": "La prueba de admisión por MCP recuperó una revisión y contó una sola solicitud de arranque. El lanzamiento estaba sustituido. La identidad del reintento incluye el canal. Queda por comprobar la continuidad cuando se cambia de canal.",
+          "siguiente": "Reenviar en el mismo canal y luego cambiar de canal con identidad comprobada. Contar encargos, tareas y revisiones. Un canal diferente puede crear otra identidad de solicitud.",
+          "referencias": [
+            "1.1",
+            "1.2",
+            "G7",
+            "G24",
+            "F01",
+            "F02"
+          ],
+          "folio": 40
+        },
+        {
+          "id": "V02",
+          "titulo": "De «moderna» a una decisión",
+          "alcance": "Criterio de proyecto y fuentes de consulta",
+          "pregunta": "Una familia pide dos niveles, tres recámaras y una casa moderna. ¿Cómo distinguir una preferencia de una instrucción de proyecto?",
+          "lectura": "La palabra «moderna» abre una decisión. Conviene identificar la referencia, el rasgo buscado y la medida o vista que cambiaría. E23 y E24 orientan el lenguaje de la fachada. Verificar en el modelo si el vano cambió y qué ocurrió en el recinto.",
+          "siguiente": "Cambiar una sola referencia con terreno y programa fijos. Comparar el parámetro alterado, la fachada reabierta, el efecto sobre el interior y la justificación de la elección.",
+          "referencias": [
+            "1.12",
+            "E8",
+            "E21",
+            "E23",
+            "E24",
+            "F27"
+          ],
+          "folio": 41
+        },
+        {
+          "id": "V03",
+          "titulo": "Seguir una cota hasta el corte",
+          "alcance": "Lectura de código y cálculo ilustrativo",
+          "pregunta": "Si cambia la referencia de elevación, ¿cómo se conserva la pendiente real del predio?",
+          "lectura": "El recorrido DXF puede trasladar cotas al modelo a partir de una referencia declarada y alimentar el perfil de una sección. La siguiente prueba es seguir un punto hasta el PDF y revisar cómo se indica la falta de cobertura.",
+          "siguiente": "Seguir el punto desde el archivo hasta la sección exportada. Contrastar la cota y la etiqueta del tramo sin cobertura con lo que ve el lector del PDF.",
+          "referencias": [
+            "1.4",
+            "E25",
+            "F03",
+            "2.7"
+          ],
+          "folio": 42
+        },
+        {
+          "id": "V04",
+          "titulo": "Un límite pendiente de dictamen",
+          "alcance": "Regla localizada y prueba acotada",
+          "pregunta": "¿Qué conclusión puede emitirse cuando una vivienda queda debajo de un límite cartográfico provisional?",
+          "lectura": "El motor reúne restricciones y datos ausentes. La revisión F33 comprueba que una referencia provisional de ocupación puede seguir pendiente aun bajo el límite. Para cerrar el caso hay que identificar la fuente aplicable al predio y su vigencia.",
+          "siguiente": "Cambiar sólo la fuente provisional por el dato acreditado. Conservar entrada, regla, operación, revisión y responsable. Revisar la consecuencia sobre el polígono usado para diseñar.",
+          "referencias": [
+            "1.5",
+            "E26",
+            "B2",
+            "F33",
+            "L1"
+          ],
+          "folio": 43
+        },
+        {
+          "id": "V05",
+          "titulo": "Vivienda, comercio y preexistencias",
+          "alcance": "Caso propuesto y diferencia entre canales",
+          "pregunta": "Un local ocupa la planta baja de una casa existente con dos frentes. La familia ampliará arriba. ¿Qué podría perderse al iniciar el proyecto?",
+          "lectura": "Una casa con local puede registrar el uso adicional. Hay un caso de referencia que vuelve a vivienda. Comparar ambos accesos y el programa guardado. En regularización, revisar por separado el motivo capturado y el formato obtenido en cada canal.",
+          "siguiente": "Probar un expediente sintético por ambos canales. Revisar los dos usos, los accesos, las piezas conservadas y el motivo impreso. Mantener pendiente el trámite si cambia el formato.",
+          "referencias": [
+            "1.3",
+            "E7",
+            "2.14",
+            "1.4",
+            "F38"
+          ],
+          "folio": 44
+        },
+        {
+          "id": "V06",
+          "titulo": "Seis sillas y un paso al jardín",
+          "alcance": "Geometría didáctica · propuesta de prueba",
+          "pregunta": "¿Por qué dos acomodos con exactamente los mismos metros cuadrados pueden funcionar de manera distinta?",
+          "lectura": "La comparación entre una mesa girada y otra longitudinal es un ejemplo didáctico. La prueba de una salida obstruida y el conteo de plazas tienen alcances propios. Para cerrar el caso se necesita el mismo comedor amueblado y una ruta continua hasta el jardín.",
+          "siguiente": "Repetir con los muebles elegidos, comprobar la ruta completa y conservar las seis plazas. Si la salida falla, ensayar otro acomodo o ajustar los límites del comedor.",
+          "referencias": [
+            "1.7",
+            "1.8",
+            "C4",
+            "F14",
+            "F19",
+            "L3"
+          ],
+          "folio": 45,
+          "ejemplo": {
+            "alcance": "Geometría didáctica en planta. La meta es una hipótesis del ejemplo.",
+            "unidades": "cm",
+            "recinto": [
+              400,
+              360
+            ],
+            "objetivo": 90,
+            "retirada": 30,
+            "retirada_maxima": 60,
+            "huella_m2": 2.97,
+            "leyenda": "Cada pieza conserva su número. Las coordenadas miden desde la esquina superior izquierda en el orden x, y, ancho y fondo. Las sillas están recogidas en el dato inicial. Se desplaza hacia la derecha la silla indicada.",
+            "variantes": [
+              {
+                "id": "A",
+                "nombre": "Mesa longitudinal",
+                "mesa": [
+                  110,
+                  135,
+                  180,
+                  90
+                ],
+                "sillas": [
+                  [
+                    65,
+                    155,
+                    45,
+                    50
+                  ],
+                  [
+                    290,
+                    155,
+                    45,
+                    50
+                  ],
+                  [
+                    126,
+                    90,
+                    50,
+                    45
+                  ],
+                  [
+                    224,
+                    90,
+                    50,
+                    45
+                  ],
+                  [
+                    126,
+                    225,
+                    50,
+                    45
+                  ],
+                  [
+                    224,
+                    225,
+                    50,
+                    45
+                  ]
+                ],
+                "retirar": 2,
+                "paso_inicial": 65,
+                "paso_ejemplo": 35
+              },
+              {
+                "id": "B",
+                "nombre": "Giro de 90° y ajuste",
+                "mesa": [
+                  145,
+                  90,
+                  90,
+                  180
+                ],
+                "sillas": [
+                  [
+                    165,
+                    45,
+                    50,
+                    45
+                  ],
+                  [
+                    165,
+                    270,
+                    50,
+                    45
+                  ],
+                  [
+                    235,
+                    106,
+                    45,
+                    50
+                  ],
+                  [
+                    235,
+                    204,
+                    45,
+                    50
+                  ],
+                  [
+                    100,
+                    106,
+                    45,
+                    50
+                  ],
+                  [
+                    100,
+                    204,
+                    45,
+                    50
+                  ]
+                ],
+                "retirar": 3,
+                "paso_inicial": 120,
+                "paso_ejemplo": 90
+              }
+            ]
+          }
+        },
+        {
+          "id": "V07",
+          "titulo": "La casa de 8 × 18 m",
+          "alcance": "Plan Único de Diseño · último corte documentado",
+          "pregunta": "¿Qué diferencia hay entre una propuesta prometedora, una alternativa elegible y una planta guardada?",
+          "lectura": "El hito 7 conserva el corte de 6 de 7. Las opciones de 8 × 18 m no llegaron a una planta adoptada. La comprobación pendiente exige la revisión reabierta, el programa en ambas plantas y un corte de escalera y losas.",
+          "siguiente": "El hito 7 sigue por comprobar. Para cambiarlo, registrar la planta elegida, su revisión y las verificaciones de planta y corte. El indicador del plan no mide la calidad del proyecto.",
+          "referencias": [
+            "1.15",
+            "I4",
+            "F08",
+            "F10",
+            "F23"
+          ],
+          "folio": 46
+        },
+        {
+          "id": "V08",
+          "titulo": "Una ida y vuelta en IFC",
+          "alcance": "Probeta sintética · aplicación externa real",
+          "pregunta": "¿Cómo se distingue el regreso de un archivo de la conservación de la identidad y la geometría de sus elementos?",
+          "lectura": "Una probeta de CC volvió de Archicad. Se agruparon partes antes de comparar envolventes. Esa prueba deja por verificar relaciones y aberturas. Para Revit se identificó una simulación y falta una devolución en una sesión real.",
+          "siguiente": "Conciliar un muro, su vano y un tramo de red tras la importación. Registrar elementos omitidos y cambios aprobados. La ficha de entrega del archivo cubre otro control.",
+          "referencias": [
+            "2.9",
+            "H1",
+            "H11",
+            "F37"
+          ],
+          "folio": 47
+        },
+        {
+          "id": "V09",
+          "titulo": "De la cantidad al presupuesto",
+          "alcance": "Probeta de dos niveles · presupuesto parcial",
+          "pregunta": "¿Se conservan las cantidades y qué parte de la relación de conceptos tiene precio propio?",
+          "lectura": "En una probeta se conservan clave, unidad y cantidad entre la medición y el presupuesto. Quedaron precios y fechas pendientes. El porcentaje de renglones valorados sólo describe cobertura de conceptos. El cierre monetario exige cotizaciones verificadas.",
+          "siguiente": "Tomar un renglón, volver al elemento, rehacer cantidad y unidad, confirmar fuente y vigencia y recalcular el subtotal. Documentar también quién cubre el concepto incluido.",
+          "referencias": [
+            "2.11",
+            "E28",
+            "E43",
+            "F39",
+            "K2"
+          ],
+          "folio": 48
+        },
+        {
+          "id": "V10",
+          "titulo": "Reabrir, migrar y recuperar",
+          "alcance": "Operación local · pruebas con alcances diferentes",
+          "pregunta": "¿Qué necesita comprobar el responsable técnico antes de declarar que una revisión se puede operar y recuperar?",
+          "lectura": "Hay comprobaciones de edición concurrente local y de migración de vanos con respaldo. La restauración completa de la versión que se vaya a desplegar y la separación entre despachos requieren ensayos propios.",
+          "siguiente": "Reponer el corte en una ubicación vacía y ensayar una segunda escritura desde una revisión vencida. Comprobar la recuperación, los roles y la imposibilidad de mezclar despachos.",
+          "referencias": [
+            "J1",
+            "J2",
+            "F6",
+            "L2",
+            "2.15"
+          ],
+          "folio": 49
+        },
+        {
+          "id": "V11",
+          "titulo": "Quién decidió y quién calculó",
+          "alcance": "Lectura del sistema y de los canales de trabajo",
+          "pregunta": "¿Una acción que aparece en el visor fue ejecutada por CC, propuesta por una IA o aceptada por una persona?",
+          "lectura": "Distingue quién solicitó la tarea, qué calculó CC y quién aceptó el resultado. Para atribuir una decisión a una IA o a la memoria hace falta evidencia de su intervención en esa revisión.",
+          "siguiente": "Repetir un caso con el mismo modelo y entradas, documentar qué canales estaban activos y comparar la salida reabierta. La guía del libro separa 43 funciones y 14 pruebas de traslado.",
+          "referencias": [
+            "B1",
+            "B2",
+            "B5",
+            "D1",
+            "J2",
+            "K6"
+          ],
+          "folio": 50
+        }
+      ],
+      "publicacion": "La lectura pública conserva la correspondencia por clave. El folio orienta al lector que tiene el libro privado. No incluye expedientes privados ni permite descargar el libro.",
+      "folios_funciones": {
+        "F01": 52,
+        "F02": 52,
+        "F03": 52,
+        "F04": 53,
+        "F05": 53,
+        "F06": 53,
+        "F07": 54,
+        "F08": 54,
+        "F09": 54,
+        "F10": 55,
+        "F11": 55,
+        "F12": 55,
+        "F13": 56,
+        "F14": 56,
+        "F15": 56,
+        "F16": 57,
+        "F17": 57,
+        "F18": 57,
+        "F19": 58,
+        "F20": 58,
+        "F21": 58,
+        "F22": 59,
+        "F23": 59,
+        "F24": 59,
+        "F25": 60,
+        "F26": 60,
+        "F27": 60,
+        "F28": 61,
+        "F29": 61,
+        "F30": 61,
+        "F31": 62,
+        "F32": 62,
+        "F33": 62,
+        "F34": 63,
+        "F35": 63,
+        "F36": 63,
+        "F37": 64,
+        "F38": 64,
+        "F39": 64,
+        "F40": 65,
+        "F41": 65,
+        "F42": 65,
+        "F43": 66
+      },
+      "folios_saas": {
+        "saas-encargo": 67,
+        "saas-vivienda": 67,
+        "saas-avance": 67,
+        "saas-lectura": 68,
+        "saas-foto": 68,
+        "saas-laminas": 68,
+        "saas-dwg": 69,
+        "saas-escena": 69,
+        "saas-render": 69,
+        "saas-costos": 70,
+        "saas-carpeta": 70,
+        "saas-obra": 70,
+        "saas-asistente": 71,
+        "saas-despacho": 71
+      }
     }
   },
   "atribucion_cc": {

@@ -1,6 +1,15 @@
 # CC Arquitectura · Atlas visual
 
-[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
+[Índice maestro · IM-01D](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
+
+## [Qué se ha comprobado · IM-01D](https://gooddany-ux.github.io/indice.html#verificacion)
+
+Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada integra el índice y conserva folios por clave. La web publica la explicación funcional y sus límites. Una prueba de componente cubre el caso indicado. El séptimo hito de diseño sigue abierto. En los dos estudios de la vivienda de 8 × 18 m no hay planta adoptada al corte del 20 de diciembre.
+
+- [21 pasos](https://gooddany-ux.github.io/indice.html#verificacion) con resultado esperado, responsable de revisión propuesto, evidencia, control y condición de avance.
+- [52 capítulos](https://gooddany-ux.github.io/indice.html#evidencia-capitulos) con una siguiente comprobación por capítulo. Hay 41 con fichas F relacionadas y 11 sin ficha F directa. La relación con una prueba nunca cierra por sí sola el capítulo.
+- [11 contrastes públicos](https://gooddany-ux.github.io/indice.html#contrastes) entre ideas, código observado, pruebas y resultados parciales.
+- El JSON conserva la correspondencia en `indice_maestro.verificacion`. Las claves de capítulo, paso, apoyo, función y tomo son distintas. Por ejemplo 1.3 interviene en 01 y 04. F1 es un apartado de software y F01 es una ficha de evidencia.
 
 **[Programa](https://gooddany-ux.github.io/indice.html#programa) · Proyecto y apoyo técnico**
 

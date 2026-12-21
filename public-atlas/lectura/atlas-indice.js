@@ -21,6 +21,7 @@
       else a.removeAttribute('aria-current');
     }
     home.hidden=company;
+    $('verificacion').hidden=company;
     business.hidden=!company;
     $('atajos').hidden=company;
     $('ejemplo').hidden=company;
@@ -38,7 +39,7 @@
   // Una coincidencia de un apartado no cuenta como coincidencia de todos sus vecinos.
   for (const el of entries) {
     const own = el.classList.contains('im-sub') ? el.querySelector('.im-body') : el.querySelector('.im-detail');
-    const parts = Array.from(own.children).filter(x => !x.matches('.im-children,.im-related,.im-return'));
+    const parts = Array.from(own.children).filter(x => !x.matches('.im-children,.im-related,.im-return,.rv-ref'));
     hay.set(el, plain([el.querySelector('summary').textContent,el.dataset.keys || '',...parts.map(n=>n.textContent)].join(' ')));
   }
   const displayed = () => top.filter(el=>!el.hidden);
@@ -124,6 +125,107 @@
     update();
     find.focus();
   }
+  // El panel usa los mismos enlaces del documento. Los tres repertorios quedan legibles sin JavaScript.
+  const controlEdicion = (() => {
+    const root=$('verificacion');
+    if(!root) return () => {};
+    const paneles=Array.from(root.querySelectorAll('.rv-panel'));
+    const tabs=Array.from(root.querySelectorAll('[data-go]'));
+    const barra=root.querySelector('.rv-find'),buscar=$('rv-q'),etapa=$('rv-st');
+    const falta=$('rv-faltantes'),anuncio=root.querySelector('.rv-tally'),vacio=root.querySelector('.rv-none');
+    const fichas=paneles.map(p=>Array.from(p.querySelectorAll('details.rv-card')));
+    const buscarEn=new Map();
+    let current=0, sinFicha=false;
+    function textoBusqueda(f) {
+      if(!buscarEn.has(f)) buscarEn.set(f,plain([...f.querySelectorAll('dt,dd,span,p,a')].map(n=>n.textContent).join(' ')));
+      return buscarEn.get(f);
+    }
+    function aplicar(){
+      falta.hidden=current!==1;
+      falta.setAttribute('aria-pressed',String(sinFicha));
+      $('rv-tipo').hidden=current===2;
+      let visibles=0;
+      const tokens=words(buscar.value);
+      for(const ficha of fichas[current]){
+        const ok=(!sinFicha || current!==1 || ficha.dataset.falta==='1') &&
+          (current===2 || !etapa.value || etapa.value===ficha.dataset.familia) &&
+          (!tokens.length || tokens.every(part=>textoBusqueda(ficha).includes(part)));
+        ficha.hidden=!ok;
+        if(ok)visibles++;
+      }
+      const etiqueta=['pasos','capítulos','contrastes'][current];
+      anuncio.textContent=visibles+' de '+fichas[current].length+' '+etiqueta;
+      vacio.hidden=visibles!==0;
+    }
+    function limpiar(){buscar.value='';etapa.value='';sinFicha=false;}
+    function mostrar(i,focusCard){
+      current=i;
+      paneles.forEach((p,j)=>{
+        p.hidden=j!==i;
+        if(i===j)tabs[j].setAttribute('aria-current','true');
+        else tabs[j].removeAttribute('aria-current');
+      });
+      limpiar();
+      if(focusCard) focusCard.open=true;
+      aplicar();
+    }
+    // En pantallas estrechas, el botón flotante no debe tapar el buscador ni los controles.
+    if ('IntersectionObserver' in window) {
+      const io=new IntersectionObserver(([entry])=>{
+        document.documentElement.classList.toggle('im-leyendo-control',entry.isIntersecting);
+      });
+      io.observe(root);
+    }
+    // Cambia sólo la retirada en la dirección de la franja. El programa de CC no interviene.
+    const figura=root.querySelector('.rv-comedor');
+    if(figura){
+      const ajuste=figura.querySelector('.rv-ajuste'), rango=$('rv-silla');
+      const minPaso=Number(figura.dataset.meta), escenas=[...figura.querySelectorAll('.rv-escena')];
+      function calcular(){
+        const cm=rango.valueAsNumber;
+        ajuste.querySelector('output').textContent=cm+' cm';
+        rango.setAttribute('aria-valuetext',cm+' centímetros');
+        const pasos=escenas.map((g,i)=>{
+          const claro=Number(g.dataset.claro)-cm;
+          g.dataset.cumple=claro>=minPaso?'1':'0';
+          g.querySelector('.rv-usa').setAttribute('transform','translate('+cm+' 0)');
+          g.querySelector('.rv-retira').setAttribute('width',String(cm));
+          g.querySelector('.rv-cota').setAttribute('d','M'+(400-claro)+' 311v18m0 -9H400m0 -9v18');
+          const dim=g.querySelector('.rv-medida');
+          dim.setAttribute('x',String(400-claro-9));
+          dim.textContent=claro+' cm';
+          g.querySelector('.rv-paso strong').textContent=claro+' cm libres';
+          const t=claro>=minPaso?'Cumple la meta':'Faltan '+(minPaso-claro)+' cm';
+          g.querySelector('.rv-paso span').textContent=t;
+          return ['A','B'][i]+', '+claro+' centímetros libres. '+t+'.';
+        });
+        figura.querySelector('.rv-aviso').textContent=pasos.join(' ');
+      }
+      rango.addEventListener('input',calcular);
+      ajuste.querySelector('button').addEventListener('click',()=>{rango.value=rango.defaultValue;calcular();rango.focus()});
+      ajuste.hidden=false;
+      calcular();
+    }
+    barra.hidden=false;
+    mostrar(0,null);
+    buscar.addEventListener('input',aplicar);
+    etapa.addEventListener('change',aplicar);
+    falta.addEventListener('click',()=>{sinFicha=!sinFicha;aplicar()});
+    $('rv-reset').addEventListener('click',()=>{limpiar();aplicar();buscar.focus()});
+    return (el)=>{
+      if(!el||!root.contains(el))return el;
+      const panel=el.closest('.rv-panel');
+      const ind=panel ? paneles.indexOf(panel):0;
+      const card=el.closest('.rv-card');
+      mostrar(ind,card);
+      if(!card){
+        const a=tabs[ind];a.focus({preventScroll:true});
+        return root;
+      }
+      return el;
+    };
+  })();
+
   let lastRestore = 0;
   function restore(){
     const request = ++lastRestore;
@@ -133,9 +235,11 @@
       if(f.selectedIndex===-1)f.selectedIndex=0;
     }
     const el = $(location.hash.slice(1));
+    const isCheck=!!el?.closest('#verificacion');
+    const scrollTarget=controlEdicion(el);
     const entrance=el===home || el===$('empresa');
     const section=el?.closest('.im-section');
-    if (entrance || section || ['ejemplo','vinculos','atajos'].includes(el?.id)){
+    if (entrance || isCheck || section || ['ejemplo','vinculos','atajos'].includes(el?.id)){
       const selected=entrance ? el.id : section?.dataset.ambito || (el.id==='vinculos'?'empresa':'programa');
       if (fields.some(f=>f.value)) {
         for(const f of fields) f.value='';
@@ -144,6 +248,7 @@
       scope.value=selected;
     }
     filter();
+    $('verificacion').hidden=scope.value==='empresa';
     if (!el) return;
     if (entrance || el.id==='vinculos') {
       if(scope.value==='empresa')$('cap-k').open=true;
@@ -167,7 +272,7 @@
     }
     const align = () => {
       if (request!==lastRestore || $(location.hash.slice(1))!==el) return;
-      el.scrollIntoView({block:'start',behavior:'instant'});
+      scrollTarget.scrollIntoView({block:'start',behavior:'instant'});
     };
     requestAnimationFrame(align);
     if (document.fonts) document.fonts.ready.then(align);

@@ -1,6 +1,419 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
-[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
+[Índice maestro · IM-01D](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
+
+## [Qué se ha comprobado · IM-01D](https://gooddany-ux.github.io/indice.html#verificacion)
+
+Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada integra el índice y conserva folios por clave. La web publica la explicación funcional y sus límites. Una prueba de componente cubre el caso indicado. El séptimo hito de diseño sigue abierto. En los dos estudios de la vivienda de 8 × 18 m no hay planta adoptada al corte del 20 de diciembre.
+
+- [21 pasos](https://gooddany-ux.github.io/indice.html#verificacion) con resultado esperado, responsable de revisión propuesto, evidencia, control y condición de avance.
+- [52 capítulos](https://gooddany-ux.github.io/indice.html#evidencia-capitulos) con una siguiente comprobación por capítulo. Hay 41 con fichas F relacionadas y 11 sin ficha F directa. La relación con una prueba nunca cierra por sí sola el capítulo.
+- [11 contrastes públicos](https://gooddany-ux.github.io/indice.html#contrastes) entre ideas, código observado, pruebas y resultados parciales.
+- El JSON conserva la correspondencia en `indice_maestro.verificacion`. Las claves de capítulo, paso, apoyo, función y tomo son distintas. Por ejemplo 1.3 interviene en 01 y 04. F1 es un apartado de software y F01 es una ficha de evidencia.
+
+### [Paso 01 · Entender y registrar el encargo](https://gooddany-ux.github.io/indice.html#control-01)
+
+- **Responsable propuesto** · Proyectista y cliente
+- **Resultado esperado** · Una ficha de encargo con sus referencias y una lista de condiciones por confirmar.
+- **Qué revisar** · Reabrir por identidad, verificar la última corrección y comprobar que una repetición no creó otro proyecto. Una solicitud aceptada aún necesita evidencia del arranque.
+- **Estado acotado** · Recepción probada por partes
+- **Evidencia** · La lectura conserva la corrección y el visor llegó a distinguir una tarea detenida. La admisión y la puesta en marcha se registran por separado.
+- **Para avanzar** · Continúa al recuperar un solo encargo y su último texto. Para declarar el arranque, exige una tarea identificada con actividad propia.
+- **Fichas** · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · [F06](https://gooddany-ux.github.io/auditoria.html#estado-F06) · IM-01D p. 23
+
+### [Paso 02 · Leer el predio y lo existente](https://gooddany-ux.github.io/indice.html#control-02)
+
+- **Responsable propuesto** · Topógrafo y proyectista
+- **Resultado esperado** · Un conjunto de geometría y contexto, con las fuentes asociadas y su incertidumbre.
+- **Qué revisar** · Comparar la huella usada para diseñar con la que se recibió. Seguir un punto desde su cota hasta el perfil que aparece en el corte.
+- **Estado acotado** · Recorrido localizado en código
+- **Evidencia** · La importación puede conservar puntos, unidades y referencia vertical. El perfil usa la superficie disponible y el acceso depende del lindero.
+- **Para avanzar** · Continúa con una base identificada. Si la cota es provisional, conserva el aviso y pide el levantamiento antes de fijar el desplante.
+- **Fichas** · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F16](https://gooddany-ux.github.io/auditoria.html#estado-F16) · IM-01D p. 23
+
+### [Paso 03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/indice.html#control-03)
+
+- **Responsable propuesto** · Responsable normativo y proyectista
+- **Resultado esperado** · Una evaluación por predio y jurisdicción. Cada restricción queda asociada a su fuente o a una consulta pendiente.
+- **Qué revisar** · Verificar si el generador utilizó el polígono admisible. Si se desconoce la zona aplicable, la capacidad máxima sigue por confirmar.
+- **Estado acotado** · Prueba acotada
+- **Evidencia** · El control de ocupación distingue un exceso de una comprobación pendiente. La cifra de un mapa de consulta puede ser provisional.
+- **Para avanzar** · Usa las restricciones respaldadas por fuentes y fecha. Si falta dictamen o zona aplicable, mantén abierta la capacidad máxima.
+- **Fichas** · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · IM-01D p. 23
+
+### [Paso 04 · Formalizar programa y entregas](https://gooddany-ux.github.io/indice.html#control-04)
+
+- **Responsable propuesto** · Proyectista y usuarios
+- **Resultado esperado** · Un programa de uso y una lista de entregables requeridos, con una identidad por recinto o actividad cuando corresponda.
+- **Qué revisar** · Cotejar número de usuarios, piezas, niveles y relaciones. Un medio baño y un baño completo requieren equipamiento distinto. Un jardín visible puede carecer de acceso.
+- **Estado acotado** · Estudio y comprobaciones parciales
+- **Evidencia** · Se distinguen nivel, vista, paso y plazas. La lectura de una condición puede sobrevivir en el texto y perderse al generar una planta.
+- **Para avanzar** · Pasa a opciones con usuarios, relaciones y capacidades identificados. Devuelve a consulta las incompatibilidades que cambiarían el programa.
+- **Fichas** · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04) · [F12](https://gooddany-ux.github.io/auditoria.html#estado-F12) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · IM-01D p. 24
+
+### [Paso 05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/indice.html#control-05)
+
+- **Responsable propuesto** · Equipo de diseño
+- **Resultado esperado** · Las alternativas realmente producidas, sus motivos de descarte y una comparación cuando procede.
+- **Qué revisar** · Comprobar que cambió la distribución y que la comparación usó las mismas condiciones. Identificar por separado la favorita, la elegible y la guardada.
+- **Estado acotado** · Pruebas de selección y uso
+- **Evidencia** · Se compararon bocetos por nivel y preferencias entre alternativas aptas. Existe una prueba de salida bloqueada por un mueble.
+- **Para avanzar** · Compara bajo las mismas restricciones. Conserva el motivo de cada rechazo y corrige la distribución si ninguna alternativa resulta elegible.
+- **Fichas** · [F05](https://gooddany-ux.github.io/auditoria.html#estado-F05) · [F07](https://gooddany-ux.github.io/auditoria.html#estado-F07) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · IM-01D p. 24
+
+### [Paso 06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/indice.html#control-06)
+
+- **Responsable propuesto** · Dirección de proyecto y cliente
+- **Resultado esperado** · Un modelo vigente y el registro de la decisión. Una casa de referencia usada como recurso alterno debe quedar identificada.
+- **Qué revisar** · Comparar el identificador adoptado con la revisión reabierta. Si ninguna propuesta cumple, explicar el bloqueo y conservar las opciones como estudio.
+- **Estado acotado** · Estudio sin adopción
+- **Evidencia** · En el caso de 8 × 18 m se generaron opciones. Los dos estudios del corte terminaron sin planta adoptada. El séptimo hito sigue abierto.
+- **Para avanzar** · Exige la identidad elegida y la revisión reabierta con ambas plantas, corte y comprobación del programa. Una favorita sola no habilita la emisión.
+- **Fichas** · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · IM-01D p. 24
+
+### [Paso 07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/indice.html#control-07)
+
+- **Responsable propuesto** · Especialistas de cada disciplina
+- **Resultado esperado** · Resultado y memoria por cada sistema que requiera cálculo, con hipótesis, unidades, alcance y pendientes.
+- **Qué revisar** · Seguir una carga a su apoyo y una descarga a su destino. Verificar entradas, método, revisión, responsable y límites de cada sistema.
+- **Estado acotado** · Código y pruebas parciales
+- **Evidencia** · Hay trazas de revisión de claros, enlace con el análisis estructural y extracción de aire. Cada cálculo conserva su propio alcance.
+- **Para avanzar** · Continúa con datos de entrada, método, unidades y memoria revisables. Mantén pendientes las hipótesis sin responsable o sin resultado del cálculo.
+- **Fichas** · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F29](https://gooddany-ux.github.io/auditoria.html#estado-F29) · [F31](https://gooddany-ux.github.io/auditoria.html#estado-F31) · IM-01D p. 25
+
+### [Paso 08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/indice.html#control-08)
+
+- **Responsable propuesto** · Coordinador de especialidades
+- **Resultado esperado** · Una revisión coordinada con incidencias, responsable y solución o pendiente por interferencia.
+- **Qué revisar** · Reabrir la corrección y comprobar que resolvió el conflicto original sin trasladarlo a otra planta o especialidad.
+- **Estado acotado** · Recorridos localizados en código
+- **Evidencia** · Los conflictos de escalera, trabe y bajantes llegan a comprobaciones distintas. La resolución conjunta depende de la revisión del modelo.
+- **Para avanzar** · Cierra cada incidencia con el elemento corregido y su vecino comprobados en ambos niveles. Vuelve a cálculo si cambió una carga o una sección.
+- **Fichas** · [F22](https://gooddany-ux.github.io/auditoria.html#estado-F22) · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F28](https://gooddany-ux.github.io/auditoria.html#estado-F28) · IM-01D p. 25
+
+### [Paso 09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/indice.html#control-09)
+
+- **Responsable propuesto** · Responsable de planos
+- **Resultado esperado** · Juegos de láminas identificados por destino y especialidad. Se cuentan por separado vistas, láminas y archivos.
+- **Qué revisar** · Abrir el PDF final y revisar escala, textos, ejes, márgenes y coincidencia entre planta y corte. Verificar que el editable sea de la misma revisión.
+- **Estado acotado** · Pruebas de lámina y revisión
+- **Evidencia** · Se verificaron ajustes de escala y lectura del PDF en casos acotados. La conversión a DWG requiere su propia apertura.
+- **Para avanzar** · Avanza por formato al reabrir la emisión, cotejar ejes y cotas y ubicar el mismo vano en planta y corte. Deja pendiente el editable ausente.
+- **Fichas** · [F34](https://gooddany-ux.github.io/auditoria.html#estado-F34) · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · IM-01D p. 25
+
+### [Paso 10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/indice.html#control-10)
+
+- **Responsable propuesto** · Coordinador BIM y receptor
+- **Resultado esperado** · Un modelo por emisión o por disciplina acordada, con su validación e incidencias pendientes.
+- **Qué revisar** · Volver a abrir el archivo y muestrear un muro, su vano y un tramo de red. Contar omisiones y distinguir geometría real de representación esquemática.
+- **Estado acotado** · Intercambio IFC de prueba
+- **Evidencia** · Se verificó el regreso de un archivo IFC desde Archicad. La ficha F37 revisa la entrega del archivo. La comparación geométrica tiene evidencia propia.
+- **Para avanzar** · Concilia identidad, unidades, huecos y diferencias del retorno con el receptor. Exige una comprobación separada por aplicación de destino.
+- **Fichas** · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · IM-01D p. 26
+
+### [Paso 11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/indice.html#control-11)
+
+- **Responsable propuesto** · Visualización y proyectista
+- **Resultado esperado** · Escena y recursos, vistas requeridas y presentación. Si hay posproducción se conserva el original para contrastar.
+- **Qué revisar** · Reabrir escena y comparar la misma cámara con el alzado y el corte. Revisar textura, escala, luz, relieve y ausencia de piezas inventadas en el retoque.
+- **Estado acotado** · Pruebas parciales de fachada
+- **Evidencia** · El estudio guarda criterios del frente y se ensayaron cambios de profundidad en vanos. La fase de render se identifica por separado.
+- **Para avanzar** · Contrasta la cámara con el modelo reabierto. Conserva original, recursos y versión retocada. Devuelve a modelo cualquier pieza sin sustento.
+- **Fichas** · [F09](https://gooddany-ux.github.io/auditoria.html#estado-F09) · [F26](https://gooddany-ux.github.io/auditoria.html#estado-F26) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · IM-01D p. 26
+
+### [Paso 12 · Medir y presupuestar](https://gooddany-ux.github.io/indice.html#control-12)
+
+- **Responsable propuesto** · Responsable de costos
+- **Resultado esperado** · Una cuantificación y un presupuesto vigente, con desglose, cobertura y precios pendientes.
+- **Qué revisar** · Elegir una partida y rehacer cantidad, unidad, precio y subtotal desde su fuente. Separar lo medido, lo valuado y lo que todavía falta.
+- **Estado acotado** · Medición comprobada y precio parcial
+- **Evidencia** · Un ejemplo de dos niveles conservó las cantidades en el presupuesto. Gran parte quedó sin precio y la vigencia de las referencias seguía pendiente.
+- **Para avanzar** · Admite el borrador con faltantes visibles. Para cerrar el importe exige cantidad, unidad, precio, fuente, fecha y alcance de cada partida.
+- **Fichas** · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · IM-01D p. 26
+
+### [Paso 13 · Vincular compras y fabricación](https://gooddany-ux.github.io/indice.html#control-13)
+
+- **Responsable propuesto** · Compras y responsables de oficio
+- **Resultado esperado** · Lista de compra y, por oficio aplicable, despiece o juego de fabricación. Se identifica quién aporta y quién instala.
+- **Qué revisar** · Contrastar el área neta de piso con cajas, reserva y piezas sobrantes. Evitar cobrar por segunda vez un suministro externo.
+- **Estado acotado** · Prueba de clasificación
+- **Evidencia** · La prueba separa materiales para fabricar, piezas para instalar y suministros del cliente. El listado identifica su tratamiento.
+- **Para avanzar** · Autoriza una orden al conciliar cantidades, especificación, proveedor y responsable. Evita cobrar de nuevo lo que aporta el cliente.
+- **Fichas** · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · IM-01D p. 27
+
+### [Paso 14 · Programar obra y suministros](https://gooddany-ux.github.io/indice.html#control-14)
+
+- **Responsable propuesto** · Planeación y residencia de obra
+- **Resultado esperado** · Un programa vigente con fechas y dependencias. La simulación temporal es una salida adicional cuando se incluye.
+- **Qué revisar** · Comprobar la fecha de una preparación antes de ocultarla. Una actividad programada con rendimiento provisional necesita revisión antes de comprometer una fecha.
+- **Estado acotado** · Prueba acotada
+- **Evidencia** · Se comprobaron capturas de avance y conflictos entre registros. La secuencia de una obra real necesita recursos y dependencias propios.
+- **Para avanzar** · Confirma frentes, calendario, compras críticas y restricciones de acceso. Una fecha prevista no acredita avance físico.
+- **Fichas** · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · IM-01D p. 27
+
+### [Paso 15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/indice.html#control-15)
+
+- **Responsable propuesto** · Proyectista y responsable del trámite
+- **Resultado esperado** · Índice, manifiesto de entrega y anexos exigibles por destino. Las ausencias quedan visibles.
+- **Qué revisar** · Cruzar cada obligación con un archivo actual. Distinguir directorio de responsables, elección de profesional, revisión, firma y acto de presentación.
+- **Estado acotado** · Expediente parcialmente verificado
+- **Evidencia** · Existen controles por revisión y destinatario. El formato de regularización se distingue en una ruta, con una diferencia pendiente en el cierre automático.
+- **Para avanzar** · Comprueba motivo, jurisdicción, vigencia y formato generado. Conserva firmas, ingreso y resolución como actos con sus propios comprobantes.
+- **Fichas** · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01D p. 27
+
+### [Paso 16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/indice.html#control-16)
+
+- **Responsable propuesto** · Coordinación de entrega y receptor
+- **Resultado esperado** · Resumen del cumplimiento y los paquetes seleccionados.
+- **Qué revisar** · Abrir muestras desde la carpeta entregada. Si falta una pieza obligatoria, conservar el estado parcial y el motivo aun cuando el proceso haya terminado.
+- **Estado acotado** · Controles por archivo
+- **Evidencia** · Se ensayó la separación por destinatario y la integridad de documentos. Queda por confirmar cada paquete ordinario y su recepción.
+- **Para avanzar** · Entrega sólo las piezas autorizadas que abren en la revisión correspondiente. Identifica las faltantes por destino y conserva acuse.
+- **Fichas** · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01D p. 28
+
+### [Paso 17 · Preparar ejecución de obra](https://gooddany-ux.github.io/indice.html#control-17)
+
+- **Responsable propuesto** · Residente y responsable de replanteo
+- **Resultado esperado** · Emisión base y fichas por oficio, con dependencias, medidas, materiales y revisiones requeridas.
+- **Qué revisar** · Confirmar que el plano disponible en campo sea la última emisión aprobada para ese uso. Una presentación al cliente no autoriza la ejecución.
+- **Estado acotado** · Referencias parciales
+- **Evidencia** · Hay recorrido de elevaciones y un control de avance por nivel. El replanteo requiere mediciones y referencias propias de la obra.
+- **Para avanzar** · Antes de iniciar el frente contrasta ejes, cotas, límites y versión entregada con el acta de trazo. Resuelve diferencias antes de ejecutar.
+- **Fichas** · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · IM-01D p. 28
+
+### [Paso 18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/indice.html#control-18)
+
+- **Responsable propuesto** · Supervisión y responsables de oficio
+- **Resultado esperado** · Registros de campo por evento, informes del periodo y pendientes. El cambio de proyecto se trata por separado.
+- **Qué revisar** · Cambiar la fecha en una simulación y compararla con la evidencia del sitio. Detectar una captura ya registrada antes de volver a sumarla.
+- **Estado acotado** · Pruebas de registro y cambio
+- **Evidencia** · Se ensayaron capturas, conflictos y órdenes de cambio. Las fotografías y registros por sí solos dejan abierta la aceptación del trabajo.
+- **Para avanzar** · Valida cada frente con ubicación, cantidad, prueba pertinente y persona responsable. Una orden que modifica el alcance reabre plazo, costo y planos.
+- **Fichas** · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · IM-01D p. 28
+
+### [Paso 19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/indice.html#control-19)
+
+- **Responsable propuesto** · Dirección de obra y costos
+- **Resultado esperado** · Una revisión conforme a obra y un cierre económico del alcance con pendientes explícitos.
+- **Qué revisar** · Seguir una modificación desde su autorización hasta el plano final y la cuenta correspondiente. Cerrar la cuenta no resuelve por sí mismo los defectos físicos.
+- **Estado acotado** · Prueba de cambio autorizado
+- **Evidencia** · El control distingue cambios autorizados y rechazados. Una marca de actualización deja por contrastar el resultado conforme a obra.
+- **Para avanzar** · Concilia cantidades finales, ensayos, planos, pagos y pendientes. Un saldo calculado requiere revisión y aceptación para cerrar el finiquito.
+- **Fichas** · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · IM-01D p. 29
+
+### [Paso 20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/indice.html#control-20)
+
+- **Responsable propuesto** · Propietario y responsable de entrega
+- **Resultado esperado** · Registro de recepción, manual y fichas de equipos y garantías aplicables. Se preservan las reservas del cliente.
+- **Qué revisar** · Comprobar responsable, fecha real, pendientes y vínculo con el estado entregado antes de iniciar garantías o mantenimiento.
+- **Estado acotado** · Documentos probados por partes
+- **Evidencia** · Se ensayaron casos con fechas ausentes y tareas registradas. Una garantía preparada no acredita que el propietario recibió las llaves.
+- **Para avanzar** · Conserva acta, inventario, manual, garantías y pendientes con fecha. Vincula cada activo entregado con su cobertura y responsable.
+- **Fichas** · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · IM-01D p. 29
+
+### [Paso 21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/indice.html#control-21)
+
+- **Responsable propuesto** · Posventa y responsable del producto
+- **Resultado esperado** · Plan de operación y registros de intervenciones, incidencias, responsables y próximos vencimientos.
+- **Qué revisar** · Reabrir la ficha del activo desde su ubicación y contrastar la última visita. Un reporte guardado no demuestra que haya cambiado el algoritmo.
+- **Estado acotado** · Prueba de mantenimiento
+- **Evidencia** · El sistema distingue fechas desconocidas y tareas previstas. La comprobación del servicio realizado y del aprendizaje requiere evidencia posterior.
+- **Para avanzar** · Reabre un caso con intervención, diagnóstico y resultado. Para cambiar una regla del sistema, reproduce el problema y compara la corrección.
+- **Fichas** · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · IM-01D p. 29
+
+### [Evidencia por capítulo](https://gooddany-ux.github.io/indice.html#evidencia-capitulos)
+
+La validación integral de cada capítulo queda por comprobar. Los estados corresponden al caso seleccionado. En particular, F37 comprueba la entrega de archivos. El retorno de IFC se documenta en V08 y el contraste del presupuesto parcial en V09.
+
+| Capítulo del programa | Pasos | Alcance | Siguiente comprobación | Folios de capítulo y evidencia |
+| --- | --- | --- | --- | --- |
+| [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#evidencia-1-1) | 01 | Prueba acotada · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) | Reintentar en el mismo canal, comprobar una sola tarea y reabrir la última corrección. | 75 · 30 |
+| [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#evidencia-1-2) | 01 · 04 | Estudio en copia · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04) | Seguir la recámara pedida en planta baja desde el texto hasta la planta guardada. | 76 · 30 |
+| [1.3 · Clasificación de los géneros arquitectónicos](https://gooddany-ux.github.io/indice.html#evidencia-1-3) | 01 · 04 | Código y caso pendiente · Sin ficha F directa | Confirmar que vivienda y local conservan sus accesos, áreas y requisitos distintos. | 77 · 30 |
+| [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#evidencia-1-4) | 02 | Código localizado · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) | Rastrear una cota del levantamiento al perfil impreso, con fuente y cobertura. | 78 · 30 |
+| [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#evidencia-1-5) | 03 | Prueba acotada · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) | Separar referencia, dictamen aplicable y capacidad autorizada de ese predio. | 79 · 30 |
+| [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#evidencia-1-6) | 04 | Prueba acotada · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) | Contar usuarios, muebles utilizables y capacidades al reabrir el programa. | 80 · 31 |
+| [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#evidencia-1-7) | 04 · 05 | Medición aislada · [F18](https://gooddany-ux.github.io/auditoria.html#estado-F18) | Trazar vista y recorrido al jardín por separado, con la puerta y el paso reales. | 81 · 31 |
+| [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#evidencia-1-8) | 05 · 06 | Prueba acotada · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) | Retirar sillas, abrir hojas y repetir la ruta sin eliminar plazas solicitadas. | 82 · 31 |
+| [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#evidencia-1-9) | 05 | Prueba acotada · [F07](https://gooddany-ux.github.io/auditoria.html#estado-F07) | Explicar dos geometrías distintas y su comparación bajo el mismo encargo. | 83 · 31 |
+| [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#evidencia-1-10) | 05 | Código localizado · [F11](https://gooddany-ux.github.io/auditoria.html#estado-F11) | Documentar qué antecedente cambió la planta y qué condición lo justifica. | 86 · 31 |
+| [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#evidencia-1-11) | 05 · 06 | Estudio en copia · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) | Cotejar arranque, desembarco, altura libre y hueco entre plantas y sección. | 87 · 32 |
+| [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#evidencia-1-12) | 05 · 06 | Prueba acotada · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) | Seguir la misma abertura desde la pieza en planta hasta el volumen de fachada. | 88 · 32 |
+| [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#evidencia-1-13) | 05 · 06 | Prueba parcial · [F32](https://gooddany-ux.github.io/auditoria.html#estado-F32) | Comprobar cubierta y condición exterior del lavado en la revisión elegida. | 89 · 32 |
+| [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#evidencia-1-14) | 05 · 06 | Medición aislada · [F18](https://gooddany-ux.github.io/auditoria.html#estado-F18) | Verificar privacidad y acceso desde la calle, con el vehículo en su sitio. | 90 · 32 |
+| [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#evidencia-1-15) | 06 | Sin adopción · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) | Identificar una ganadora apta en 8 × 18 m y reabrir planta baja, alta y corte. | 91 · 32 |
+| [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#evidencia-2-1) | 08 · 09 | Documentado · Sin ficha F directa | Comparar identificadores, niveles, muros y vanos al consolidar la revisión base. | 96 · 33 |
+| [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#evidencia-2-2) | 07 · 08 · 09 | Prueba acotada · [F20](https://gooddany-ux.github.io/auditoria.html#estado-F20) | Inspeccionar encuentro de clóset, muro y zoclo en planos y modelo. | 97 · 33 |
+| [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#evidencia-2-3) | 07 · 08 | Código localizado · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) | Medir el claro bajo la trabe y confirmar la solución en la sección emitida. | 98 · 33 |
+| [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#evidencia-2-4) | 07 · 08 | Código localizado · [F29](https://gooddany-ux.github.io/auditoria.html#estado-F29) | Recalcular una carga y cotejar reacciones, apoyo y memoria de la misma versión. | 99 · 33 |
+| [2.5 · Ingeniería de instalaciones](https://gooddany-ux.github.io/indice.html#evidencia-2-5) | 07 · 08 | Prueba acotada · [F31](https://gooddany-ux.github.io/auditoria.html#estado-F31) | Verificar el equipo propuesto y la continuidad de su descarga hasta el exterior. | 100 · 33 |
+| [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#evidencia-2-6) | 08 | Código localizado · [F28](https://gooddany-ux.github.io/auditoria.html#estado-F28) | Reabrir una interferencia corregida entre instalaciones, estructura y acabado. | 101 · 34 |
+| [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#evidencia-2-7) | 09 | Prueba acotada · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) | Comprobar qué se corta, qué se ve y qué se proyecta en dos escalas impresas. | 102 · 34 |
+| [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#evidencia-2-8) | 09 · 15 | Prueba acotada · [F34](https://gooddany-ux.github.io/auditoria.html#estado-F34) | Cruzar planos pedidos, hojas impresas y editables que realmente abren. | 103 · 34 |
+| [2.9 · Metodología BIM de 1D a 11D](https://gooddany-ux.github.io/indice.html#evidencia-2-9) | 10 | Retorno IFC probado · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) | Verificar la geometría del intercambio aparte de la integridad del archivo. | 104 · 34 |
+| [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#evidencia-2-10) | 11 | Prueba parcial · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) | Reabrir la misma cámara con las texturas y cotejar vanos contra el alzado. | 105 · 34 |
+| [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#evidencia-2-11) | 12 | Presupuesto parcial · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) | Cerrar discrepancias de precio, fuente y fecha en la revisión cuantificada. | 106 · 35 |
+| [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#evidencia-2-12) | 13 | Prueba acotada · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) | Rastrear una pieza fabricada, una instalada y una aportada hasta la compra. | 107 · 35 |
+| [2.13 · Programación y planeación de la construcción](https://gooddany-ux.github.io/indice.html#evidencia-2-13) | 14 | Prueba parcial · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) | Vincular suministro, fecha prevista, fecha real e incidencia de un mismo frente. | 108 · 35 |
+| [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#evidencia-2-14) | 15 · 16 | Código localizado · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) | Comprobar el motivo del trámite y la correspondencia con el formato emitido. | 109 · 35 |
+| [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#evidencia-2-15) | 15 · 16 | Prueba acotada · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) | Reabrir las tres carpetas por destinatario y revisar autorizaciones y acuses. | 110 · 35 |
+| [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#evidencia-3-1) | 17 | Prueba parcial · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) | Vincular el acta de apertura a la revisión y al primer frente autorizado. | 114 · 36 |
+| [3.2 · Preparación del terreno y replanteo](https://gooddany-ux.github.io/indice.html#evidencia-3-2) | 17 · 18 | Código localizado · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) | Cotejar banco de nivel, ejes y replanteo medido contra la planta emitida. | 115 · 36 |
+| [3.3 · Secuencia completa de construcción](https://gooddany-ux.github.io/indice.html#evidencia-3-3) | 17 · 18 | Prueba parcial · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) | Demostrar precedencias entre frentes y su avance físico aceptado. | 116 · 36 |
+| [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#evidencia-3-4) | 17 · 18 | Documentado · Sin ficha F directa | Vincular la instrucción del oficio con la versión entregada, ejecución y visto bueno. | 119 · 36 |
+| [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#evidencia-3-5) | 18 | Prueba acotada · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) | Resolver una captura duplicada y otra en conflicto sin perder sus fuentes. | 120 · 36 |
+| [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#evidencia-3-6) | 18 | Documentado · Sin ficha F directa | Referir una fotografía al elemento, fecha, escala y medición corroborada. | 121 · 36 |
+| [3.7 · Realidad aumentada, realidad mixta y supervisión visual](https://gooddany-ux.github.io/indice.html#evidencia-3-7) | 18 | Documentado · Sin ficha F directa | Medir el error de registro entre modelo y sitio antes de aceptar una desviación. | 122 · 37 |
+| [3.8 · Control del avance físico](https://gooddany-ux.github.io/indice.html#evidencia-3-8) | 18 | Prueba acotada · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) | Rehacer el porcentaje con cantidades, denominador y frente identificados. | 123 · 37 |
+| [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#evidencia-3-9) | 18 · 19 | Prueba parcial · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) | Conciliar avance, autorización de cambio, precio y pago comprobado. | 124 · 37 |
+| [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#evidencia-3-10) | 18 | Prueba parcial · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) | Vincular entrada, consumo, devolución y saldo de una partida en almacén. | 125 · 37 |
+| [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#evidencia-3-11) | 18 · 19 | Documentado · Sin ficha F directa | Conservar prueba de aceptación, incidencia, corrección y nueva inspección. | 126 · 37 |
+| [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#evidencia-3-12) | 17 · 18 | Documentado · Sin ficha F directa | Asociar una condición de trabajo a revisión, responsable y evidencia de cierre. | 127 · 37 |
+| [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#evidencia-3-13) | 18 · 19 | Prueba acotada · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) | Comprobar que la orden autorizada cambió plano, cantidad, costo y plazo. | 128 · 38 |
+| [3.14 · Terminación de la obra](https://gooddany-ux.github.io/indice.html#evidencia-3-14) | 19 · 20 | Documentado · Sin ficha F directa | Separar partida terminada de recepción y documentar las observaciones abiertas. | 129 · 38 |
+| [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#evidencia-3-15) | 19 · 20 | Documentado · Sin ficha F directa | Conservar ensayo por equipo, resultado, ajuste y acta de puesta en servicio. | 130 · 38 |
+| [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#evidencia-3-16) | 19 | Prueba parcial · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) | Levantar un cambio y reabrir su plano conforme a obra en la revisión correcta. | 131 · 38 |
+| [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#evidencia-3-17) | 19 | Prueba parcial · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) | Conciliar saldo y retenciones con pagos aceptados y finiquito firmado. | 132 · 38 |
+| [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#evidencia-3-18) | 20 | Documentado · Sin ficha F directa | Identificar la recepción física, inventario, llaves y pendientes del propietario. | 133 · 39 |
+| [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#evidencia-3-19) | 20 · 21 | Prueba acotada · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) | Vincular garantía, equipo, vigencia, exclusiones y responsable de atención. | 134 · 39 |
+| [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#evidencia-3-20) | 20 · 21 | Prueba parcial · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) | Confirmar manual y datos de operación de los equipos realmente instalados. | 135 · 39 |
+| [3.21 · Posventa, mantenimiento y vida útil](https://gooddany-ux.github.io/indice.html#evidencia-3-21) | 21 | Prueba acotada · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) | Vincular aviso, visita efectuada, intervención y fecha de siguiente servicio. | 136 · 39 |
+| [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#evidencia-3-22) | 21 | Documentado · Sin ficha F directa | Comparar la solución en otro proyecto antes de cambiar una regla común. | 137 · 39 |
+
+### [Contrastes y límites](https://gooddany-ux.github.io/indice.html#contrastes)
+
+#### [V01 · Un encargo, dos mensajes](https://gooddany-ux.github.io/indice.html#contraste-v01)
+
+Si se confirma dos veces el mismo encargo, ¿se abre la misma vivienda y se conserva la última corrección?
+
+Admisión probada en un entorno de prueba · La prueba de admisión por MCP recuperó una revisión y contó una sola solicitud de arranque. El lanzamiento estaba sustituido. La identidad del reintento incluye el canal. Queda por comprobar la continuidad cuando se cambia de canal.
+
+**Siguiente comprobación** · Reenviar en el mismo canal y luego cambiar de canal con identidad comprobada. Contar encargos, tareas y revisiones. Un canal diferente puede crear otra identidad de solicitud.
+
+[1.1](https://gooddany-ux.github.io/indice.html#cap-1-1) · [1.2](https://gooddany-ux.github.io/indice.html#cap-1-2) · [G7](https://gooddany-ux.github.io/indice.html#apoyo-g7) · [G24](https://gooddany-ux.github.io/indice.html#apoyo-g24) · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · IM-01D p. 40
+
+#### [V02 · De «moderna» a una decisión](https://gooddany-ux.github.io/indice.html#contraste-v02)
+
+Una familia pide dos niveles, tres recámaras y una casa moderna. ¿Cómo distinguir una preferencia de una instrucción de proyecto?
+
+Criterio de proyecto y fuentes de consulta · La palabra «moderna» abre una decisión. Conviene identificar la referencia, el rasgo buscado y la medida o vista que cambiaría. E23 y E24 orientan el lenguaje de la fachada. Verificar en el modelo si el vano cambió y qué ocurrió en el recinto.
+
+**Siguiente comprobación** · Cambiar una sola referencia con terreno y programa fijos. Comparar el parámetro alterado, la fachada reabierta, el efecto sobre el interior y la justificación de la elección.
+
+[1.12](https://gooddany-ux.github.io/indice.html#cap-1-12) · [E8](https://gooddany-ux.github.io/indice.html#apoyo-e8) · [E21](https://gooddany-ux.github.io/indice.html#apoyo-e21) · [E23](https://gooddany-ux.github.io/indice.html#apoyo-e23) · [E24](https://gooddany-ux.github.io/indice.html#apoyo-e24) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · IM-01D p. 41
+
+#### [V03 · Seguir una cota hasta el corte](https://gooddany-ux.github.io/indice.html#contraste-v03)
+
+Si cambia la referencia de elevación, ¿cómo se conserva la pendiente real del predio?
+
+Lectura de código y cálculo ilustrativo · El recorrido DXF puede trasladar cotas al modelo a partir de una referencia declarada y alimentar el perfil de una sección. La siguiente prueba es seguir un punto hasta el PDF y revisar cómo se indica la falta de cobertura.
+
+**Siguiente comprobación** · Seguir el punto desde el archivo hasta la sección exportada. Contrastar la cota y la etiqueta del tramo sin cobertura con lo que ve el lector del PDF.
+
+[1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) · [E25](https://gooddany-ux.github.io/indice.html#apoyo-e25) · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [2.7](https://gooddany-ux.github.io/indice.html#cap-2-7) · IM-01D p. 42
+
+#### [V04 · Un límite pendiente de dictamen](https://gooddany-ux.github.io/indice.html#contraste-v04)
+
+¿Qué conclusión puede emitirse cuando una vivienda queda debajo de un límite cartográfico provisional?
+
+Regla localizada y prueba acotada · El motor reúne restricciones y datos ausentes. La revisión F33 comprueba que una referencia provisional de ocupación puede seguir pendiente aun bajo el límite. Para cerrar el caso hay que identificar la fuente aplicable al predio y su vigencia.
+
+**Siguiente comprobación** · Cambiar sólo la fuente provisional por el dato acreditado. Conservar entrada, regla, operación, revisión y responsable. Revisar la consecuencia sobre el polígono usado para diseñar.
+
+[1.5](https://gooddany-ux.github.io/indice.html#cap-1-5) · [E26](https://gooddany-ux.github.io/indice.html#apoyo-e26) · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · [L1](https://gooddany-ux.github.io/indice.html#apoyo-l1) · IM-01D p. 43
+
+#### [V05 · Vivienda, comercio y preexistencias](https://gooddany-ux.github.io/indice.html#contraste-v05)
+
+Un local ocupa la planta baja de una casa existente con dos frentes. La familia ampliará arriba. ¿Qué podría perderse al iniciar el proyecto?
+
+Caso propuesto y diferencia entre canales · Una casa con local puede registrar el uso adicional. Hay un caso de referencia que vuelve a vivienda. Comparar ambos accesos y el programa guardado. En regularización, revisar por separado el motivo capturado y el formato obtenido en cada canal.
+
+**Siguiente comprobación** · Probar un expediente sintético por ambos canales. Revisar los dos usos, los accesos, las piezas conservadas y el motivo impreso. Mantener pendiente el trámite si cambia el formato.
+
+[1.3](https://gooddany-ux.github.io/indice.html#cap-1-3) · [E7](https://gooddany-ux.github.io/indice.html#apoyo-e7) · [2.14](https://gooddany-ux.github.io/indice.html#cap-2-14) · [1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01D p. 44
+
+#### [V06 · Seis sillas y un paso al jardín](https://gooddany-ux.github.io/indice.html#contraste-v06)
+
+¿Por qué dos acomodos con exactamente los mismos metros cuadrados pueden funcionar de manera distinta?
+
+Geometría didáctica · propuesta de prueba · La comparación entre una mesa girada y otra longitudinal es un ejemplo didáctico. La prueba de una salida obstruida y el conteo de plazas tienen alcances propios. Para cerrar el caso se necesita el mismo comedor amueblado y una ruta continua hasta el jardín.
+
+Con una retirada de 30 cm, el paso libre en el ejemplo de la página 45 es de 35 cm en A y de 90 cm en B. Ambas disposiciones ocupan 2.97 m² de huella. El control didáctico permite mover la silla de 0 a 60 cm. La meta ilustrativa de 90 cm se limita al ejercicio.
+
+**Siguiente comprobación** · Repetir con los muebles elegidos, comprobar la ruta completa y conservar las seis plazas. Si la salida falla, ensayar otro acomodo o ajustar los límites del comedor.
+
+[1.7](https://gooddany-ux.github.io/indice.html#cap-1-7) · [1.8](https://gooddany-ux.github.io/indice.html#cap-1-8) · [C4](https://gooddany-ux.github.io/indice.html#apoyo-c4) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · [L3](https://gooddany-ux.github.io/indice.html#apoyo-l3) · IM-01D p. 45
+
+#### [V07 · La casa de 8 × 18 m](https://gooddany-ux.github.io/indice.html#contraste-v07)
+
+¿Qué diferencia hay entre una propuesta prometedora, una alternativa elegible y una planta guardada?
+
+Plan Único de Diseño · último corte documentado · El hito 7 conserva el corte de 6 de 7. Las opciones de 8 × 18 m no llegaron a una planta adoptada. La comprobación pendiente exige la revisión reabierta, el programa en ambas plantas y un corte de escalera y losas.
+
+**Siguiente comprobación** · El hito 7 sigue por comprobar. Para cambiarlo, registrar la planta elegida, su revisión y las verificaciones de planta y corte. El indicador del plan no mide la calidad del proyecto.
+
+[1.15](https://gooddany-ux.github.io/indice.html#cap-1-15) · [I4](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · IM-01D p. 46
+
+#### [V08 · Una ida y vuelta en IFC](https://gooddany-ux.github.io/indice.html#contraste-v08)
+
+¿Cómo se distingue el regreso de un archivo de la conservación de la identidad y la geometría de sus elementos?
+
+Probeta sintética · aplicación externa real · Una probeta de CC volvió de Archicad. Se agruparon partes antes de comparar envolventes. Esa prueba deja por verificar relaciones y aberturas. Para Revit se identificó una simulación y falta una devolución en una sesión real.
+
+**Siguiente comprobación** · Conciliar un muro, su vano y un tramo de red tras la importación. Registrar elementos omitidos y cambios aprobados. La ficha de entrega del archivo cubre otro control.
+
+[2.9](https://gooddany-ux.github.io/indice.html#cap-2-9) · [H1](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [H11](https://gooddany-ux.github.io/indice.html#apoyo-h11) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · IM-01D p. 47
+
+#### [V09 · De la cantidad al presupuesto](https://gooddany-ux.github.io/indice.html#contraste-v09)
+
+¿Se conservan las cantidades y qué parte de la relación de conceptos tiene precio propio?
+
+Probeta de dos niveles · presupuesto parcial · En una probeta se conservan clave, unidad y cantidad entre la medición y el presupuesto. Quedaron precios y fechas pendientes. El porcentaje de renglones valorados sólo describe cobertura de conceptos. El cierre monetario exige cotizaciones verificadas.
+
+**Siguiente comprobación** · Tomar un renglón, volver al elemento, rehacer cantidad y unidad, confirmar fuente y vigencia y recalcular el subtotal. Documentar también quién cubre el concepto incluido.
+
+[2.11](https://gooddany-ux.github.io/indice.html#cap-2-11) · [E28](https://gooddany-ux.github.io/indice.html#apoyo-e28) · [E43](https://gooddany-ux.github.io/indice.html#apoyo-e43) · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · [K2](https://gooddany-ux.github.io/indice.html#apoyo-k2) · IM-01D p. 48
+
+#### [V10 · Reabrir, migrar y recuperar](https://gooddany-ux.github.io/indice.html#contraste-v10)
+
+¿Qué necesita comprobar el responsable técnico antes de declarar que una revisión se puede operar y recuperar?
+
+Operación local · pruebas con alcances diferentes · Hay comprobaciones de edición concurrente local y de migración de vanos con respaldo. La restauración completa de la versión que se vaya a desplegar y la separación entre despachos requieren ensayos propios.
+
+**Siguiente comprobación** · Reponer el corte en una ubicación vacía y ensayar una segunda escritura desde una revisión vencida. Comprobar la recuperación, los roles y la imposibilidad de mezclar despachos.
+
+[J1](https://gooddany-ux.github.io/indice.html#apoyo-j1) · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [F6](https://gooddany-ux.github.io/indice.html#apoyo-f6) · [L2](https://gooddany-ux.github.io/indice.html#apoyo-l2) · [2.15](https://gooddany-ux.github.io/indice.html#cap-2-15) · IM-01D p. 49
+
+#### [V11 · Quién decidió y quién calculó](https://gooddany-ux.github.io/indice.html#contraste-v11)
+
+¿Una acción que aparece en el visor fue ejecutada por CC, propuesta por una IA o aceptada por una persona?
+
+Lectura del sistema y de los canales de trabajo · Distingue quién solicitó la tarea, qué calculó CC y quién aceptó el resultado. Para atribuir una decisión a una IA o a la memoria hace falta evidencia de su intervención en esa revisión.
+
+**Siguiente comprobación** · Repetir un caso con el mismo modelo y entradas, documentar qué canales estaban activos y comparar la salida reabierta. La guía del libro separa 43 funciones y 14 pruebas de traslado.
+
+[B1](https://gooddany-ux.github.io/indice.html#apoyo-b1) · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [B5](https://gooddany-ux.github.io/indice.html#apoyo-b5) · [D1](https://gooddany-ux.github.io/indice.html#apoyo-d1) · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [K6](https://gooddany-ux.github.io/indice.html#apoyo-k6) · IM-01D p. 50
+
+
+### Correspondencia con el índice de la edición integrada
+
+Los números son folios del libro de consulta privada. Las claves abren entradas públicas con su propio alcance. La empresa se consulta por separado en K.
+
+- **I · Diseño** · [1.1](https://gooddany-ux.github.io/indice.html#cap-1-1) p. 75 · [1.2](https://gooddany-ux.github.io/indice.html#cap-1-2) p. 76 · [1.3](https://gooddany-ux.github.io/indice.html#cap-1-3) p. 77 · [1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) p. 78 · [1.5](https://gooddany-ux.github.io/indice.html#cap-1-5) p. 79 · [1.6](https://gooddany-ux.github.io/indice.html#cap-1-6) p. 80 · [1.7](https://gooddany-ux.github.io/indice.html#cap-1-7) p. 81 · [1.8](https://gooddany-ux.github.io/indice.html#cap-1-8) p. 82 · [1.9](https://gooddany-ux.github.io/indice.html#cap-1-9) p. 83 · [1.10](https://gooddany-ux.github.io/indice.html#cap-1-10) p. 86 · [1.11](https://gooddany-ux.github.io/indice.html#cap-1-11) p. 87 · [1.12](https://gooddany-ux.github.io/indice.html#cap-1-12) p. 88 · [1.13](https://gooddany-ux.github.io/indice.html#cap-1-13) p. 89 · [1.14](https://gooddany-ux.github.io/indice.html#cap-1-14) p. 90 · [1.15](https://gooddany-ux.github.io/indice.html#cap-1-15) p. 91
+- **II · Coordinación** · [2.1](https://gooddany-ux.github.io/indice.html#cap-2-1) p. 96 · [2.2](https://gooddany-ux.github.io/indice.html#cap-2-2) p. 97 · [2.3](https://gooddany-ux.github.io/indice.html#cap-2-3) p. 98 · [2.4](https://gooddany-ux.github.io/indice.html#cap-2-4) p. 99 · [2.5](https://gooddany-ux.github.io/indice.html#cap-2-5) p. 100 · [2.6](https://gooddany-ux.github.io/indice.html#cap-2-6) p. 101 · [2.7](https://gooddany-ux.github.io/indice.html#cap-2-7) p. 102 · [2.8](https://gooddany-ux.github.io/indice.html#cap-2-8) p. 103 · [2.9](https://gooddany-ux.github.io/indice.html#cap-2-9) p. 104 · [2.10](https://gooddany-ux.github.io/indice.html#cap-2-10) p. 105 · [2.11](https://gooddany-ux.github.io/indice.html#cap-2-11) p. 106 · [2.12](https://gooddany-ux.github.io/indice.html#cap-2-12) p. 107 · [2.13](https://gooddany-ux.github.io/indice.html#cap-2-13) p. 108 · [2.14](https://gooddany-ux.github.io/indice.html#cap-2-14) p. 109 · [2.15](https://gooddany-ux.github.io/indice.html#cap-2-15) p. 110
+- **III · Obra y entrega** · [3.1](https://gooddany-ux.github.io/indice.html#cap-3-1) p. 114 · [3.2](https://gooddany-ux.github.io/indice.html#cap-3-2) p. 115 · [3.3](https://gooddany-ux.github.io/indice.html#cap-3-3) p. 116 · [3.4](https://gooddany-ux.github.io/indice.html#cap-3-4) p. 119 · [3.5](https://gooddany-ux.github.io/indice.html#cap-3-5) p. 120 · [3.6](https://gooddany-ux.github.io/indice.html#cap-3-6) p. 121 · [3.7](https://gooddany-ux.github.io/indice.html#cap-3-7) p. 122 · [3.8](https://gooddany-ux.github.io/indice.html#cap-3-8) p. 123 · [3.9](https://gooddany-ux.github.io/indice.html#cap-3-9) p. 124 · [3.10](https://gooddany-ux.github.io/indice.html#cap-3-10) p. 125 · [3.11](https://gooddany-ux.github.io/indice.html#cap-3-11) p. 126 · [3.12](https://gooddany-ux.github.io/indice.html#cap-3-12) p. 127 · [3.13](https://gooddany-ux.github.io/indice.html#cap-3-13) p. 128 · [3.14](https://gooddany-ux.github.io/indice.html#cap-3-14) p. 129 · [3.15](https://gooddany-ux.github.io/indice.html#cap-3-15) p. 130 · [3.16](https://gooddany-ux.github.io/indice.html#cap-3-16) p. 131 · [3.17](https://gooddany-ux.github.io/indice.html#cap-3-17) p. 132 · [3.18](https://gooddany-ux.github.io/indice.html#cap-3-18) p. 133 · [3.19](https://gooddany-ux.github.io/indice.html#cap-3-19) p. 134 · [3.20](https://gooddany-ux.github.io/indice.html#cap-3-20) p. 135 · [3.21](https://gooddany-ux.github.io/indice.html#cap-3-21) p. 136 · [3.22](https://gooddany-ux.github.io/indice.html#cap-3-22) p. 137
+- **A · Filosofía e historia** · [A](https://gooddany-ux.github.io/indice.html#cap-a) p. 151 · [A1](https://gooddany-ux.github.io/indice.html#apoyo-a1) p. 152 · [A2](https://gooddany-ux.github.io/indice.html#apoyo-a2) p. 153 · [A3](https://gooddany-ux.github.io/indice.html#apoyo-a3) p. 154
+- **B · Cerebro y organigrama** · [B](https://gooddany-ux.github.io/indice.html#cap-b) p. 164 · [B1](https://gooddany-ux.github.io/indice.html#apoyo-b1) p. 165 · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) p. 166 · [B3](https://gooddany-ux.github.io/indice.html#apoyo-b3) p. 167 · [B4](https://gooddany-ux.github.io/indice.html#apoyo-b4) p. 168 · [B5](https://gooddany-ux.github.io/indice.html#apoyo-b5) p. 170 · [B6](https://gooddany-ux.github.io/indice.html#apoyo-b6) p. 171
+- **C · Arquitectura matemática** · [C](https://gooddany-ux.github.io/indice.html#cap-c) p. 172 · [C1](https://gooddany-ux.github.io/indice.html#apoyo-c1) p. 173 · [C2](https://gooddany-ux.github.io/indice.html#apoyo-c2) p. 174 · [C3](https://gooddany-ux.github.io/indice.html#apoyo-c3) p. 175 · [C4](https://gooddany-ux.github.io/indice.html#apoyo-c4) p. 176 · [C5](https://gooddany-ux.github.io/indice.html#apoyo-c5) p. 177
+- **D · Inteligencia artificial** · [D](https://gooddany-ux.github.io/indice.html#cap-d) p. 178 · [D1](https://gooddany-ux.github.io/indice.html#apoyo-d1) p. 179 · [D2](https://gooddany-ux.github.io/indice.html#apoyo-d2) p. 180 · [D3](https://gooddany-ux.github.io/indice.html#apoyo-d3) p. 181 · [D4](https://gooddany-ux.github.io/indice.html#apoyo-d4) p. 182 · [D5](https://gooddany-ux.github.io/indice.html#apoyo-d5) p. 183 · [D6](https://gooddany-ux.github.io/indice.html#apoyo-d6) p. 184 · [D7](https://gooddany-ux.github.io/indice.html#apoyo-d7) p. 185 · [D8](https://gooddany-ux.github.io/indice.html#apoyo-d8) p. 186 · [D9](https://gooddany-ux.github.io/indice.html#apoyo-d9) p. 187 · [D10](https://gooddany-ux.github.io/indice.html#apoyo-d10) p. 188 · [D11](https://gooddany-ux.github.io/indice.html#apoyo-d11) p. 189 · [D12](https://gooddany-ux.github.io/indice.html#apoyo-d12) p. 190 · [D13](https://gooddany-ux.github.io/indice.html#apoyo-d13) p. 191 · [D14](https://gooddany-ux.github.io/indice.html#apoyo-d14) p. 192 · [D15](https://gooddany-ux.github.io/indice.html#apoyo-d15) p. 193 · [D16](https://gooddany-ux.github.io/indice.html#apoyo-d16) p. 194 · [D17](https://gooddany-ux.github.io/indice.html#apoyo-d17) p. 196 · [D18](https://gooddany-ux.github.io/indice.html#apoyo-d18) p. 197 · [D19](https://gooddany-ux.github.io/indice.html#apoyo-d19) p. 198 · [D20](https://gooddany-ux.github.io/indice.html#apoyo-d20) p. 199 · [D21](https://gooddany-ux.github.io/indice.html#apoyo-d21) p. 200
+- **E · Bibliotecas y conocimiento** · [E](https://gooddany-ux.github.io/indice.html#cap-e) p. 201 · [E1](https://gooddany-ux.github.io/indice.html#apoyo-e1) p. 202 · [E2](https://gooddany-ux.github.io/indice.html#apoyo-e2) p. 203 · [E3](https://gooddany-ux.github.io/indice.html#apoyo-e3) p. 204 · [E4](https://gooddany-ux.github.io/indice.html#apoyo-e4) p. 205 · [E5](https://gooddany-ux.github.io/indice.html#apoyo-e5) p. 206 · [E6](https://gooddany-ux.github.io/indice.html#apoyo-e6) p. 209 · [E7](https://gooddany-ux.github.io/indice.html#apoyo-e7) p. 214 · [E8](https://gooddany-ux.github.io/indice.html#apoyo-e8) p. 215 · [E9](https://gooddany-ux.github.io/indice.html#apoyo-e9) p. 216 · [E10](https://gooddany-ux.github.io/indice.html#apoyo-e10) p. 217 · [E11](https://gooddany-ux.github.io/indice.html#apoyo-e11) p. 218 · [E12](https://gooddany-ux.github.io/indice.html#apoyo-e12) p. 219 · [E13](https://gooddany-ux.github.io/indice.html#apoyo-e13) p. 223 · [E14](https://gooddany-ux.github.io/indice.html#apoyo-e14) p. 228 · [E15](https://gooddany-ux.github.io/indice.html#apoyo-e15) p. 232 · [E16](https://gooddany-ux.github.io/indice.html#apoyo-e16) p. 233 · [E17](https://gooddany-ux.github.io/indice.html#apoyo-e17) p. 234 · [E18](https://gooddany-ux.github.io/indice.html#apoyo-e18) p. 235 · [E19](https://gooddany-ux.github.io/indice.html#apoyo-e19) p. 236 · [E20](https://gooddany-ux.github.io/indice.html#apoyo-e20) p. 237 · [E21](https://gooddany-ux.github.io/indice.html#apoyo-e21) p. 243 · [E22](https://gooddany-ux.github.io/indice.html#apoyo-e22) p. 246 · [E23](https://gooddany-ux.github.io/indice.html#apoyo-e23) p. 247 · [E24](https://gooddany-ux.github.io/indice.html#apoyo-e24) p. 248 · [E25](https://gooddany-ux.github.io/indice.html#apoyo-e25) p. 251 · [E26](https://gooddany-ux.github.io/indice.html#apoyo-e26) p. 252 · [E27](https://gooddany-ux.github.io/indice.html#apoyo-e27) p. 253 · [E28](https://gooddany-ux.github.io/indice.html#apoyo-e28) p. 254 · [E29](https://gooddany-ux.github.io/indice.html#apoyo-e29) p. 255 · [E30](https://gooddany-ux.github.io/indice.html#apoyo-e30) p. 256 · [E31](https://gooddany-ux.github.io/indice.html#apoyo-e31) p. 271 · [E32](https://gooddany-ux.github.io/indice.html#apoyo-e32) p. 272 · [E33](https://gooddany-ux.github.io/indice.html#apoyo-e33) p. 282 · [E34](https://gooddany-ux.github.io/indice.html#apoyo-e34) p. 284 · [E35](https://gooddany-ux.github.io/indice.html#apoyo-e35) p. 287 · [E36](https://gooddany-ux.github.io/indice.html#apoyo-e36) p. 289 · [E37](https://gooddany-ux.github.io/indice.html#apoyo-e37) p. 290 · [E38](https://gooddany-ux.github.io/indice.html#apoyo-e38) p. 293 · [E39](https://gooddany-ux.github.io/indice.html#apoyo-e39) p. 294 · [E40](https://gooddany-ux.github.io/indice.html#apoyo-e40) p. 295 · [E41](https://gooddany-ux.github.io/indice.html#apoyo-e41) p. 296 · [E42](https://gooddany-ux.github.io/indice.html#apoyo-e42) p. 297 · [E43](https://gooddany-ux.github.io/indice.html#apoyo-e43) p. 298 · [E44](https://gooddany-ux.github.io/indice.html#apoyo-e44) p. 299 · [E45](https://gooddany-ux.github.io/indice.html#apoyo-e45) p. 300
+- **F · Arquitectura del software** · [F](https://gooddany-ux.github.io/indice.html#cap-f) p. 301 · [F1](https://gooddany-ux.github.io/indice.html#apoyo-f1) p. 302 · [F2](https://gooddany-ux.github.io/indice.html#apoyo-f2) p. 303 · [F3](https://gooddany-ux.github.io/indice.html#apoyo-f3) p. 305 · [F4](https://gooddany-ux.github.io/indice.html#apoyo-f4) p. 318 · [F5](https://gooddany-ux.github.io/indice.html#apoyo-f5) p. 319 · [F6](https://gooddany-ux.github.io/indice.html#apoyo-f6) p. 320
+- **G · Interfaces** · [G](https://gooddany-ux.github.io/indice.html#cap-g) p. 321 · [G1](https://gooddany-ux.github.io/indice.html#apoyo-g1) p. 322 · [G2](https://gooddany-ux.github.io/indice.html#apoyo-g2) p. 323 · [G3](https://gooddany-ux.github.io/indice.html#apoyo-g3) p. 324 · [G4](https://gooddany-ux.github.io/indice.html#apoyo-g4) p. 325 · [G5](https://gooddany-ux.github.io/indice.html#apoyo-g5) p. 326 · [G6](https://gooddany-ux.github.io/indice.html#apoyo-g6) p. 327 · [G7](https://gooddany-ux.github.io/indice.html#apoyo-g7) p. 328 · [G8](https://gooddany-ux.github.io/indice.html#apoyo-g8) p. 329 · [G9](https://gooddany-ux.github.io/indice.html#apoyo-g9) p. 330 · [G10](https://gooddany-ux.github.io/indice.html#apoyo-g10) p. 331 · [G11](https://gooddany-ux.github.io/indice.html#apoyo-g11) p. 332 · [G12](https://gooddany-ux.github.io/indice.html#apoyo-g12) p. 333 · [G13](https://gooddany-ux.github.io/indice.html#apoyo-g13) p. 334 · [G14](https://gooddany-ux.github.io/indice.html#apoyo-g14) p. 335 · [G15](https://gooddany-ux.github.io/indice.html#apoyo-g15) p. 336 · [G16](https://gooddany-ux.github.io/indice.html#apoyo-g16) p. 337 · [G17](https://gooddany-ux.github.io/indice.html#apoyo-g17) p. 338 · [G18](https://gooddany-ux.github.io/indice.html#apoyo-g18) p. 339 · [G19](https://gooddany-ux.github.io/indice.html#apoyo-g19) p. 340 · [G20](https://gooddany-ux.github.io/indice.html#apoyo-g20) p. 341 · [G21](https://gooddany-ux.github.io/indice.html#apoyo-g21) p. 344 · [G22](https://gooddany-ux.github.io/indice.html#apoyo-g22) p. 345 · [G23](https://gooddany-ux.github.io/indice.html#apoyo-g23) p. 346 · [G24](https://gooddany-ux.github.io/indice.html#apoyo-g24) p. 347 · [G25](https://gooddany-ux.github.io/indice.html#apoyo-g25) p. 348 · [G26](https://gooddany-ux.github.io/indice.html#apoyo-g26) p. 349
+- **H · BIM e interoperabilidad** · [H](https://gooddany-ux.github.io/indice.html#cap-h) p. 350 · [H1](https://gooddany-ux.github.io/indice.html#apoyo-h1) p. 351 · [H2](https://gooddany-ux.github.io/indice.html#apoyo-h2) p. 352 · [H3](https://gooddany-ux.github.io/indice.html#apoyo-h3) p. 353 · [H4](https://gooddany-ux.github.io/indice.html#apoyo-h4) p. 355 · [H5](https://gooddany-ux.github.io/indice.html#apoyo-h5) p. 378 · [H6](https://gooddany-ux.github.io/indice.html#apoyo-h6) p. 379 · [H7](https://gooddany-ux.github.io/indice.html#apoyo-h7) p. 380 · [H8](https://gooddany-ux.github.io/indice.html#apoyo-h8) p. 381 · [H9](https://gooddany-ux.github.io/indice.html#apoyo-h9) p. 384 · [H10](https://gooddany-ux.github.io/indice.html#apoyo-h10) p. 385 · [H11](https://gooddany-ux.github.io/indice.html#apoyo-h11) p. 387
+- **I · Auditoría y validación** · [I](https://gooddany-ux.github.io/indice.html#cap-i) p. 388 · [I1](https://gooddany-ux.github.io/indice.html#apoyo-i1) p. 389 · [I2](https://gooddany-ux.github.io/indice.html#apoyo-i2) p. 390 · [I3](https://gooddany-ux.github.io/indice.html#apoyo-i3) p. 392 · [I4](https://gooddany-ux.github.io/indice.html#apoyo-i4) p. 393 · [I5](https://gooddany-ux.github.io/indice.html#apoyo-i5) p. 395 · [I6](https://gooddany-ux.github.io/indice.html#apoyo-i6) p. 403 · [I7](https://gooddany-ux.github.io/indice.html#apoyo-i7) p. 410 · [I8](https://gooddany-ux.github.io/indice.html#apoyo-i8) p. 411 · [I9](https://gooddany-ux.github.io/indice.html#apoyo-i9) p. 415
+- **J · Desarrollo y mantenimiento del programa** · [J](https://gooddany-ux.github.io/indice.html#cap-j) p. 416 · [J1](https://gooddany-ux.github.io/indice.html#apoyo-j1) p. 417 · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) p. 418 · [J3](https://gooddany-ux.github.io/indice.html#apoyo-j3) p. 419
+- **L · Gobierno y responsabilidad** · [L](https://gooddany-ux.github.io/indice.html#cap-l) p. 420 · [L1](https://gooddany-ux.github.io/indice.html#apoyo-l1) p. 421 · [L2](https://gooddany-ux.github.io/indice.html#apoyo-l2) p. 422 · [L3](https://gooddany-ux.github.io/indice.html#apoyo-l3) p. 423 · [L4](https://gooddany-ux.github.io/indice.html#apoyo-l4) p. 424
+- **K · Empresa y modelo de negocio** · [K](https://gooddany-ux.github.io/indice.html#cap-k) p. 425 · [K1](https://gooddany-ux.github.io/indice.html#apoyo-k1) p. 426 · [K2](https://gooddany-ux.github.io/indice.html#apoyo-k2) p. 427 · [K3](https://gooddany-ux.github.io/indice.html#apoyo-k3) p. 428 · [K4](https://gooddany-ux.github.io/indice.html#apoyo-k4) p. 429 · [K5](https://gooddany-ux.github.io/indice.html#apoyo-k5) p. 430 · [K6](https://gooddany-ux.github.io/indice.html#apoyo-k6) p. 432 · [K7](https://gooddany-ux.github.io/indice.html#apoyo-k7) p. 433 · [K8](https://gooddany-ux.github.io/indice.html#apoyo-k8) p. 434
 
 **[Programa](https://gooddany-ux.github.io/indice.html#programa) · Proyecto y apoyo técnico**
 
@@ -6625,7 +7038,7 @@ Vocabulario y representación prevista por el catálogo. El estado declarado de 
 - [ORG-PROPIEDAD · Propiedad personalizada](https://gooddany-ux.github.io/elementos.html#ORG-PROPIEDAD) — Parcial. propiedad, parámetro, dato del elemento. Propiedades · nombre, miembros. Vistas · Documentación.
 - [ORG-ELEM-LIBRE · Elemento libre (lo que proponga el cerebro creativo)](https://gooddany-ux.github.io/elementos.html#ORG-ELEM-LIBRE) — En desarrollo. elemento libre, elemento nuevo, lo que propone el cerebro, elemento a medida. Propiedades · nombre, miembros. Vistas · Documentación.
 
-## [Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html)
+## [Índice maestro · IM-01D](https://gooddany-ux.github.io/indice.html)
 
 El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
@@ -15374,7 +15787,7 @@ Ejemplo de método. Estas filas no describen una obra realizada. En un expedient
 
 **Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
 
-IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
+IM-01D enlaza el índice público con la enciclopedia privada y la evidencia por capítulo. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
 
 | Capa | Qué permite afirmar |
 |---|---|
