@@ -1,8 +1,192 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
-[Índice maestro · IM-01D](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
+[Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
-## [Qué se ha comprobado · IM-01D](https://gooddany-ux.github.io/indice.html#verificacion)
+## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)
+
+Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas con la versión instalada el 21 de diciembre de 2026. Lectura documental y del código instalado. Los ejemplos son didácticos. Ninguna prueba del producto se volvió a ejecutar para esta edición. Se conserva la clasificación del catálogo. Las fichas parciales distinguen lo que documenta la fuente y la comprobación que falta. El contraste detallado de implementación se delimita a los temas indicados.
+
+[Croquis](https://gooddany-ux.github.io/indice.html#croquis) · [Crujías](https://gooddany-ux.github.io/indice.html#crujias) · [Patrones de planta](https://gooddany-ux.github.io/indice.html#patrones-planta) · [Volumetría](https://gooddany-ux.github.io/indice.html#volumetria) · [Ornamentación](https://gooddany-ux.github.io/indice.html#ornamentos) · [Elementos de fachada](https://gooddany-ux.github.io/indice.html#piezas-fachada) · [Volado](https://gooddany-ux.github.io/indice.html#volado) · [Balcón francés](https://gooddany-ux.github.io/indice.html#balcon-frances) · [47 fichas parciales](https://gooddany-ux.github.io/indice.html#limites-elementos)
+
+### [Del croquis a una condición de planta](https://gooddany-ux.github.io/indice.html#croquis) · p. 437
+
+Un croquis registra una intención espacial. Un trazo puede sugerir que dos recintos se tocan sin demostrar el ancho del paso, la existencia de una puerta o la escala del dibujo.
+
+**¿Qué quiso conservar el cliente?** Separar lo observado, lo inferido y lo propuesto. Una línea observada puede ser el borde de un patio. Interpretarla como vidrio es una hipótesis. Abrir una puerta es una propuesta. Solo una instrucción expresa fija qué conservar.
+
+- **Ejemplo** · Si se pide ver el jardín desde el comedor, una ventana puede resolverlo. Si además se pide salir al jardín, hay que trazar una ruta a una puerta. La mesa y las sillas en uso deben dejarla libre.
+- **CC** · Cuando hay una lectura del croquis y el paso está activo, CC registra procedencia, escala conocida o pendiente, intención y condiciones por zona. La primera ficha conserva la propuesta anterior y deja la nueva sin adoptar.
+- **Límite** · Faltaba diferenciar una condición registrada de su efecto en la geometría. El dibujo sin escala no fija metros y guardar una interpretación no demuestra que el modelo la cumpla.
+- **Por comprobar** · Comparar dos encargos con el mismo croquis. En uno se pide vista y en el otro salida directa. Reabrir la planta y comprobar vano, relación visual y recorrido en cada caso.
+- **Vocabulario** · [El croquis técnico · Universidad Nacional de Rosario](https://www.fceia.unr.edu.ar/~gverger/descargas/El-Croquis-Tecnico-2011.pdf#page=3)
+- **Ver también** · [1.9](https://gooddany-ux.github.io/indice.html#cap-1-9) · [1.10](https://gooddany-ux.github.io/indice.html#cap-1-10) · [E39](https://gooddany-ux.github.io/indice.html#apoyo-e39)
+
+### [Crujía, eje y claro útil](https://gooddany-ux.github.io/indice.html#crujias) · p. 438
+
+En sentido constructivo, la crujía es el espacio entre dos líneas de apoyo, como muros de carga o hileras de columnas. Una franja de usos puede ocuparla completa, compartirla o cruzarla.
+
+**¿Qué distancia sirve para amueblar?** El eje localiza el apoyo. La luz se mide entre sus caras. Para conocer el espacio útil se descuentan acabados y obstáculos. Dos bandas de color en un esquema no bastan para identificar dos crujías estructurales.
+
+- **Ejemplo** · Ejemplo de frente de 8.00 m con tres muros de 0.20 m. Entre ejes hay 3.60 y 4.20 m. Entre caras quedan 3.40 y 4.00 m. Con 1.5 cm de acabado por cara interior quedan 3.37 y 3.97 m útiles.
+- **CC** · CC tiene una ruta específica que articula dos cuerpos de un nivel mediante un vestíbulo. Compara programa, lindero, calle, norte y cotas cuando recibe esa configuración. Es distinta de la búsqueda residencial por franjas.
+- **Límite** · Faltaba distinguir el reparto de actividades del sistema de apoyos. Este ejemplo de medidas no certifica una estructura ni extiende la ruta de un nivel a una vivienda de dos plantas.
+- **Por comprobar** · Acotar los mismos ejes en planta baja, planta alta y corte. Identificar los apoyos reales, la continuidad vertical y el ancho libre después de acabados antes de colocar el mobiliario.
+- **Vocabulario** · [Crujía · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1009889.html)
+- **Ver también** · [1.10](https://gooddany-ux.github.io/indice.html#cap-1-10) · [E32](https://gooddany-ux.github.io/indice.html#apoyo-e32) · [2.2](https://gooddany-ux.github.io/indice.html#cap-2-2)
+
+### [Dos franjas o un patio intermedio](https://gooddany-ux.github.io/indice.html#patrones-planta) · p. 439
+
+Un patrón de planta propone un orden de relaciones que se puede adaptar al predio. Para comparar dos patrones hay que mantener los mismos habitantes, muebles, restricciones y necesidades.
+
+**¿Cuándo cambia la distribución?** Dos franjas longitudinales pueden separar el acceso y los servicios de los espacios de convivencia. Un patio intermedio permite abrir un frente interior. En un predio ancho conviene contrastar también las alas alrededor de un jardín.
+
+- **Ejemplo** · En un lote de 8 × 18 m, comparar el paso desde la calle hasta el jardín y las ventanas de las recámaras. Un patio que interrumpe el recorrido o deja sin salida el comedor necesita otro acceso o una posición distinta.
+- **CC** · Una ruta de generación ensaya dos franjas para ciertos encargos de dos niveles con un auto. Por separado, CC mide anchos, longitud de muro por m² y el menor desfase entre divisiones de ambos pisos. Ese medidor registra el resultado.
+- **Límite** · Un valor bajo de desfase puede corresponder a un solo par de divisiones. No demuestra la alineación de todas. La existencia de una alternativa tampoco demuestra su elección.
+- **Por comprobar** · Comparar las plantas con los mismos muebles, alinear apoyos y revisar privacidad, recorridos y contacto con el exterior. Señalar qué condición cambió la selección o por qué no hubo ganadora.
+- **Vocabulario** · [Crujía · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1009889.html)
+- **Ver también** · [1.10](https://gooddany-ux.github.io/indice.html#cap-1-10) · [E23](https://gooddany-ux.github.io/indice.html#apoyo-e23) · [E38](https://gooddany-ux.github.io/indice.html#apoyo-e38) · [COMP-PATIO](https://gooddany-ux.github.io/elementos.html#COMP-PATIO)
+
+### [Cómo la planta cambia la fachada](https://gooddany-ux.github.io/indice.html#volumetria) · p. 440
+
+La volumetría relaciona cuerpos, vacíos y alturas. Un cambio de plano puede resultar de adelantar la planta alta, retirar la baja o abrir un patio. El alzado frontal por sí solo puede ocultar la diferencia.
+
+**¿Sale la losa o se retira el acceso?** Comparar el borde de cada losa con el paño de fachada y con los apoyos. Un hueco recortado en un cuerpo modifica la luz y la profundidad. Un marco sobrepuesto puede producir una sombra parecida sin ampliar la habitación.
+
+- **Ejemplo** · Dos alzados muestran un retranqueo de 0.90 m. En A se prolonga una losa fuera del paño. En B la losa termina en la misma alineación de siempre y la puerta retrocede. El corte aclara qué cambió en la superficie interior.
+- **CC** · Cuando dispone de un frente medible y de cuerpos identificables, CC puede leer masas, jerarquía y quiebres, y utilizar esas mediciones en la evaluación de fachada. Una entrada ausente puede dejar una verificación pendiente.
+- **Límite** · Faltaba mostrar qué decisión de planta explica cada saliente. Una lectura de composición no comprueba por sí misma el apoyo, el drenaje, la iluminación real o la adopción del diseño.
+- **Por comprobar** · Superponer las huellas, cortar por el acceso y comparar la misma abertura en alzado y modelo. Si cambió la profundidad, volver a revisar paso, sombra y superficie cubierta.
+- **Vocabulario** · [Voladizo · Fundación Musaat](https://fundacionmusaat.musaat.es/diccionario/voladizo/269/)
+- **Ver también** · [1.12](https://gooddany-ux.github.io/indice.html#cap-1-12) · [2.2](https://gooddany-ux.github.io/indice.html#cap-2-2) · [FAC-REMETIDO](https://gooddany-ux.github.io/elementos.html#FAC-REMETIDO) · [COMP-MASA](https://gooddany-ux.github.io/elementos.html#COMP-MASA)
+
+### [Ornamento, remate y función](https://gooddany-ux.github.io/indice.html#ornamentos) · p. 441
+
+Un ornamento expresa una intención. Por su forma puede ser un perfil, relieve, calado o trama. Por su motivo puede ser geométrico, vegetal o figurativo. En cada caso interesa dónde se coloca y qué aporta.
+
+**¿Qué aporta cada pieza?** Una moldura tiene un perfil. Una cornisa corona y sobresale. Una imposta puede marcar el arranque de un arco o separar pisos. Un gotero corta el retorno del agua. Una lacería enlaza líneas en un motivo geométrico.
+
+- **Ejemplo** · En una muestra didáctica, una cornisa por sombra y un zoclo por golpes tienen lugar y razón reconocibles. Una tercera pieza sin razón deja 2 de 3, o 66.7 %. Sin piezas el indicador queda sin dato.
+- **CC** · CC relaciona el ornamento con bordes y encuentros. Para cada pieza declarada comprueba si reconoce tanto el lugar como el motivo. Distingue agua, golpe, sombra y lenguaje. El resultado describe cuántas cumplen ambos campos.
+- **Límite** · Faltaba separar nombres de búsqueda, funciones y piezas generadas. Esa proporción mide datos declarados. No califica la belleza, la eficacia contra el agua ni la calidad constructiva.
+- **Por comprobar** · Conservar la abertura y comparar la fachada con y sin el remate. Identificar la pieza en corte, comprobar el efecto declarado y evitar sumar un adorno sin función o intención justificada.
+- **Vocabulario** · [Lacería · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1195551.html) · [Moldura · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1007537.html) · [Cornisa · Fundación Musaat](https://fundacionmusaat.musaat.es/diccionario/cornisa/106/) · [Imposta · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1007562.html)
+- **Ver también** · [E5](https://gooddany-ux.github.io/indice.html#apoyo-e5) · [E24](https://gooddany-ux.github.io/indice.html#apoyo-e24) · [FAC-CORNISA](https://gooddany-ux.github.io/elementos.html#FAC-CORNISA) · [FAC-GOTERO](https://gooddany-ux.github.io/elementos.html#FAC-GOTERO)
+
+### [Las 21 fichas de fachada](https://gooddany-ux.github.io/indice.html#piezas-fachada) · p. 442
+
+La familia de fachada reúne piezas, tratamientos y una ficha de propuesta. El catálogo agrupa temas de trabajo. Su clasificación no convierte cada entrada en un objeto tridimensional disponible.
+
+**¿Cómo se distingue una familia de una pieza?** Por su forma pueden leerse perfiles, planos, tramas, relieves y cuerpos. Por su cometido se distinguen protección, control solar, soporte, privacidad, acabado o expresión. Una celosía puede cumplir más de una función sin duplicarse.
+
+- **Ejemplo** · Una cornisa puede incorporar un gotero. Si la sección contiene ambos, se describen las dos funciones y se comprueba si se ejecutan en la misma pieza. Una ranura en el borde no demuestra una moldura añadida.
+- **CC** · La familia reúne 5 entradas disponibles, 8 en desarrollo, 6 pendientes y 2 parciales. Las dos últimas corresponden al volado y al balcón francés. Cada enlace conserva el estado del catálogo.
+- **Límite** · El catálogo BI-R02 es anterior al código revisado. Sus etiquetas indican el alcance declarado en esa fuente. Para conocer la capacidad actual hay que revisar además la operación concreta y quién recibe el resultado.
+- **Por comprobar** · Seguir un mismo identificador desde la planta al corte, el modelo y su cuantificación. Comprobar en cada vista la pieza, su nivel, apoyo, material y función, sin contar dos veces un componente.
+- **Vocabulario** · [Lacería · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1195551.html) · [Cornisa · Fundación Musaat](https://fundacionmusaat.musaat.es/diccionario/cornisa/106/)
+- **Ver también** · [H4](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [E24](https://gooddany-ux.github.io/indice.html#apoyo-e24) · [1.12](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+- [FAC-VOLADO · Volado (losa en cantiléver)](https://gooddany-ux.github.io/elementos.html#FAC-VOLADO) · Parcial
+- [FAC-MARCO-L · Marco arquitectónico en L invertida](https://gooddany-ux.github.io/elementos.html#FAC-MARCO-L) · En desarrollo
+- [FAC-MARCO-U · Marco envolvente en U](https://gooddany-ux.github.io/elementos.html#FAC-MARCO-U) · En desarrollo
+- [FAC-CARTELA · Cartela o pantalla vertical](https://gooddany-ux.github.io/elementos.html#FAC-CARTELA) · En desarrollo
+- [FAC-CEL · Celosía de fachada (segunda piel)](https://gooddany-ux.github.io/elementos.html#FAC-CEL) · Disponible
+- [FAC-QUIEBRA · Quiebrasol](https://gooddany-ux.github.io/elementos.html#FAC-QUIEBRA) · Disponible
+- [FAC-JARD · Jardinera arquitectónica](https://gooddany-ux.github.io/elementos.html#FAC-JARD) · En desarrollo
+- [FAC-PERG · Pérgola](https://gooddany-ux.github.io/elementos.html#FAC-PERG) · Disponible
+- [FAC-REMETIDO · Remetimiento de planta baja](https://gooddany-ux.github.io/elementos.html#FAC-REMETIDO) · En desarrollo
+- [FAC-ZOC · Zoclo o rodapié de fachada](https://gooddany-ux.github.io/elementos.html#FAC-ZOC) · Pendiente
+- [FAC-CORNISA · Cornisa o moldura](https://gooddany-ux.github.io/elementos.html#FAC-CORNISA) · Pendiente
+- [FAC-GOTERO · Gotero](https://gooddany-ux.github.io/elementos.html#FAC-GOTERO) · En desarrollo
+- [FAC-REJA · Reja o protección de ventana](https://gooddany-ux.github.io/elementos.html#FAC-REJA) · En desarrollo
+- [FAC-TOLDO · Toldo o marquesina](https://gooddany-ux.github.io/elementos.html#FAC-TOLDO) · Pendiente
+- [FAC-CHIMENEA · Chimenea](https://gooddany-ux.github.io/elementos.html#FAC-CHIMENEA) · Pendiente
+- [FAC-PROPUESTA · Propuesta de fachadas](https://gooddany-ux.github.io/elementos.html#FAC-PROPUESTA) · Disponible
+- [FAC-PIEL-METAL · Piel metálica](https://gooddany-ux.github.io/elementos.html#FAC-PIEL-METAL) · Disponible
+- [FAC-REVESTIMIENTO · Revestimiento ventilado](https://gooddany-ux.github.io/elementos.html#FAC-REVESTIMIENTO) · Pendiente
+- [FAC-BALCON-FRANCES · Balcón francés](https://gooddany-ux.github.io/elementos.html#FAC-BALCON-FRANCES) · Parcial
+- [FAC-ENREDADERA · Enredadera o muro trepador](https://gooddany-ux.github.io/elementos.html#FAC-ENREDADERA) · En desarrollo
+- [FAC-ROTULO · Número oficial y rótulo](https://gooddany-ux.github.io/elementos.html#FAC-ROTULO) · Pendiente
+
+### [Volado perimetral o por tramo](https://gooddany-ux.github.io/indice.html#volado) · p. 443
+
+Un volado se prolonga más allá de su apoyo. La distancia que sobresale del paño se mide en perpendicular. La posición del último apoyo se confirma en corte y puede ser distinta del plano de fachada.
+
+**¿Hacia dónde debe crecer la losa?** Una extensión perimetral afecta el contorno completo. Un vuelo por tramo se limita a una fachada entre dos extremos. Hay que reconocer el paño de partida, el nivel, el borde final y los demás lados que deben permanecer iguales.
+
+- **Ejemplo** · Para dar sombra a una puerta posterior, un tramo de 3.00 m que se prolonga 0.90 m añade 2.70 m² de proyección si parte de un borde recto sin vuelo previo. La sombra depende también del sol. El área interior puede permanecer igual.
+- **CC** · La ficha de octubre menciona la extensión perimetral. En la versión revisada también existe una orden por lado y tramo que modifica el contorno de la losa y admite canto, acabado inferior y gotero. Encontramos una prueba escrita para el fondo.
+- **Límite** · El catálogo quedó rezagado en este punto. La prueba escrita conserva el frente y los laterales como control. Falta acreditar que el ciclo elija el tramo correcto y lo mantenga al reabrir la misma revisión.
+- **Por comprobar** · Pedir sombra solo al fondo. Comparar el borde anterior y el nuevo en planta, cortar por el tramo y fuera de él, revisar la cara inferior y cotejar el modelo y la cantidad resultante.
+- **Vocabulario** · [Voladizo · Fundación Musaat](https://fundacionmusaat.musaat.es/diccionario/voladizo/269/)
+- **Ver también** · [FAC-VOLADO](https://gooddany-ux.github.io/elementos.html#FAC-VOLADO) · [FAC-GOTERO](https://gooddany-ux.github.io/elementos.html#FAC-GOTERO) · [CUB-ALERO](https://gooddany-ux.github.io/elementos.html#CUB-ALERO) · [1.12](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+### [Balcón francés o balcón transitable](https://gooddany-ux.github.io/indice.html#balcon-frances) · p. 444
+
+El balcón francés protege una abertura de altura completa sin ofrecer una plataforma exterior para salir. Un balcón transitable necesita piso exterior utilizable, acceso y protección en el borde.
+
+**¿Se puede salir o solo abrir el vano?** La vista frontal de ambos puede parecer igual. En sección se reconoce si hay una superficie exterior pisable detrás de la protección. El espesor de un umbral, una cornisa o una jardinera no basta para afirmar que existe balcón transitable.
+
+- **Ejemplo** · En una recámara se pide abrir dos hojas hacia dentro y mantener una vista despejada. Si solo hay una protección junto al vano, no se suma terraza ni superficie de estancia. Si se quiere salir, cambia el programa.
+- **CC** · La ficha de balcón francés utiliza un barandal genérico. La orden identifica extremos, nivel, altura, sección y material. El catálogo señala que falta el herraje propio de este tipo. El balcón con piso tiene otra ficha.
+- **Límite** · Faltaba distinguir la pieza de protección del conjunto vano, herraje y soporte. El dibujo de un barandal aislado no acredita que siga al vano al editarlo ni certifica sus fijaciones.
+- **Por comprobar** · Cambiar el ancho y la posición del vano. Comprobar si la protección lo sigue, si las hojas abren y si la sección conserva la ausencia de plataforma. Revisar los anclajes con el especialista.
+- **Vocabulario** · [Balcón francés · Hastings Borough Council](https://www.hastings.gov.uk/planning/need/balcony_decking/) · [Balcón · Ministerio de Cultura de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1009608.html)
+- **Ver también** · [FAC-BALCON-FRANCES](https://gooddany-ux.github.io/elementos.html#FAC-BALCON-FRANCES) · [COMP-BALC](https://gooddany-ux.github.io/elementos.html#COMP-BALC) · [1.12](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+### [47 elementos con alcance parcial](https://gooddany-ux.github.io/indice.html#limites-elementos)
+
+Se distinguen el límite del catálogo y la prueba propuesta. El catálogo anterior al código de la versión revisada puede tener información rezagada. Ver en particular FAC-VOLADO.
+
+- [COMP-RECT · Volumen rectangular (caja)](https://gooddany-ux.github.io/indice.html#limite-COMP-RECT) · p. 445. El caso descrito tiene un nivel y un corredor que divide el rectángulo. **Por comprobar** · Comparar otro reparto sin corredor y comprobar los accesos. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-RECT)
+- [COMP-PATIO · Patio de luz](https://gooddany-ux.github.io/indice.html#limite-COMP-PATIO) · p. 445. El patio figura como exterior. Declararlo no acredita el hueco en una losa superior. **Por comprobar** · Superponer plantas y cortar el vacío hasta el cielo. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-PATIO)
+- [COMP-ZAG · Zaguán](https://gooddany-ux.github.io/indice.html#limite-COMP-ZAG) · p. 445. El catálogo reconoce un local de transición sin resolver su cubierta propia. **Por comprobar** · Distinguir acceso directo, paso al aire libre y zaguán cubierto. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-ZAG)
+- [COMP-TERR · Terraza](https://gooddany-ux.github.io/indice.html#limite-COMP-TERR) · p. 445. Queda por resolver el caso elevado y descubierto sin muro inferior en el borde. **Por comprobar** · Revisar soporte, desnivel y salida en una sección. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-TERR)
+- [COMP-BALC · Balcón](https://gooddany-ux.github.io/indice.html#limite-COMP-BALC) · p. 445. La ficha combina losa y barandal. Otra orden permite un vuelo puntual. **Por comprobar** · Cotejar puerta, piso exterior y protección del mismo balcón. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-BALC)
+- [COMP-MASA · Masa conceptual](https://gooddany-ux.github.io/indice.html#limite-COMP-MASA) · p. 445. La ficha parte de un rectángulo. Una masa libre requiere más información. **Por comprobar** · Comparar dos huellas y comprobar entrantes en la envolvente. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-MASA)
+- [COMP-ATRIO · Atrio](https://gooddany-ux.github.io/indice.html#limite-COMP-ATRIO) · p. 445. El caso descrito abarca doble altura. Falta contrastar tres niveles. **Por comprobar** · Seguir el hueco y las protecciones en las tres plantas. [Ficha](https://gooddany-ux.github.io/elementos.html#COMP-ATRIO)
+- [ESP-CAJON · Cajón de estacionamiento](https://gooddany-ux.github.io/indice.html#limite-ESP-CAJON) · p. 445. El vehículo es mobiliario. Su huella por sí sola no define el cajón exigible. **Por comprobar** · Medir espacio de apertura, maniobra y acceso con el vehículo. [Ficha](https://gooddany-ux.github.io/elementos.html#ESP-CAJON)
+- [MUR-BARDA · Barda perimetral o colindancia](https://gooddany-ux.github.io/indice.html#limite-MUR-BARDA) · p. 446. Se representa mediante un muro. El remate y la cimentación requieren detalle. **Por comprobar** · Cotejar límite, encuentros y arranque en corte. [Ficha](https://gooddany-ux.github.io/elementos.html#MUR-BARDA)
+- [EST-CTRABE · Contratrabe](https://gooddany-ux.github.io/indice.html#limite-EST-CTRABE) · p. 446. La propuesta estructural puede producirla. La ficha no acredita una orden directa. **Por comprobar** · Rastrear su origen, sección y cantidad al editar la propuesta. [Ficha](https://gooddany-ux.github.io/elementos.html#EST-CTRABE)
+- [EST-IPR · Viga de acero IPR](https://gooddany-ux.github.io/indice.html#limite-EST-IPR) · p. 446. Se reconoce el perfil de la trabe. Queda por demostrar el dibujo de uniones. **Por comprobar** · Revisar encuentro, conexión y despiece en el mismo eje. [Ficha](https://gooddany-ux.github.io/elementos.html#EST-IPR)
+- [EST-ARMADO · Armado de refuerzo](https://gooddany-ux.github.io/indice.html#limite-EST-ARMADO) · p. 446. Los cuadros y la memoria describen el armado. Queda pendiente su modelado individual. **Por comprobar** · Conciliar marcas y cantidades con una pieza tridimensional. [Ficha](https://gooddany-ux.github.io/elementos.html#EST-ARMADO)
+- [EST-LOSA-INCL · Losa inclinada](https://gooddany-ux.github.io/indice.html#limite-EST-LOSA-INCL) · p. 446. Se documenta una cubierta inclinada. El entrepiso inclinado es otro caso. **Por comprobar** · Comprobar cotas y apoyos de una losa entre dos niveles. [Ficha](https://gooddany-ux.github.io/elementos.html#EST-LOSA-INCL)
+- [VAN-PTA-DOB · Puerta doble](https://gooddany-ux.github.io/indice.html#limite-VAN-PTA-DOB) · p. 446. Se registra el ancho del vano. La segunda hoja requiere representación propia. **Por comprobar** · Abrir cada hoja y cotejar los dos barridos y el paso libre. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-PTA-DOB)
+- [VAN-PORTON · Portón o puerta de cochera](https://gooddany-ux.github.io/indice.html#limite-VAN-PORTON) · p. 446. La ficha usa una puerta. Quedan por detallar motor, guías y herrería. **Por comprobar** · Probar apertura, espacio de guardado y paso peatonal. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-PORTON)
+- [VAN-VEN-FIJA · Ventana fija](https://gooddany-ux.github.io/indice.html#limite-VAN-VEN-FIJA) · p. 446. La operación se informa en la ficha de cancelería. **Por comprobar** · Comprobar vidrio fijo en plano, cuadro y cálculo de apertura. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-VEN-FIJA)
+- [VAN-VEN-PROY · Ventana proyectante](https://gooddany-ux.github.io/indice.html#limite-VAN-VEN-PROY) · p. 447. La ficha declara el tipo. Queda por verificar el movimiento dibujado. **Por comprobar** · Revisar pivote, proyección y choque con elementos exteriores. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-VEN-PROY)
+- [VAN-HUECO · Hueco en muro o losa](https://gooddany-ux.github.io/indice.html#limite-VAN-HUECO) · p. 447. El catálogo distingue huecos rectangulares en losa y vanos en muro. **Por comprobar** · Contrastar un contorno irregular en planta y sección. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-HUECO)
+- [VAN-DUCTO · Ducto vertical](https://gooddany-ux.github.io/indice.html#limite-VAN-DUCTO) · p. 447. Existe el hueco de losa. La continuidad del ducto requiere cotejo entre pisos. **Por comprobar** · Alinear pasos y sección libre en cada nivel. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-DUCTO)
+- [VAN-PORTICO-VID · Puerta de cristal templado](https://gooddany-ux.github.io/indice.html#limite-VAN-PORTICO-VID) · p. 447. La ficha parte de una puerta común y remite el detalle a cancelería. **Por comprobar** · Vincular herraje de piso, hoja de vidrio y arco de giro. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-PORTICO-VID)
+- [VAN-GUILLOTINA · Ventana de guillotina](https://gooddany-ux.github.io/indice.html#limite-VAN-GUILLOTINA) · p. 447. El tipo consta en cancelería. El claro útil al deslizar requiere comprobación. **Por comprobar** · Medir apertura vertical y reconocer las hojas superpuestas. [Ficha](https://gooddany-ux.github.io/elementos.html#VAN-GUILLOTINA)
+- [CUB-ALERO · Alero](https://gooddany-ux.github.io/indice.html#limite-CUB-ALERO) · p. 447. La ficha contempla cubierta inclinada y vuelo perimetral en losa plana. **Por comprobar** · Contrastar un solo borde, desagüe y cara inferior en corte. [Ficha](https://gooddany-ux.github.io/elementos.html#CUB-ALERO)
+- [CUB-IMPER · Impermeabilización](https://gooddany-ux.github.io/indice.html#limite-CUB-IMPER) · p. 447. El presupuesto reconoce el concepto. Falta cotejar la capa física. **Por comprobar** · Conciliar superficie, encuentros y retornos con el detalle. [Ficha](https://gooddany-ux.github.io/elementos.html#CUB-IMPER)
+- [CUB-PENDIENTE · Pendiente de azotea y relleno](https://gooddany-ux.github.io/indice.html#limite-CUB-PENDIENTE) · p. 447. Se dibuja la pendiente. El relleno no figura separado en esa ficha. **Por comprobar** · Comparar cotas de desagüe y volumen de relleno. [Ficha](https://gooddany-ux.github.io/elementos.html#CUB-PENDIENTE)
+- [CUB-IMPOSTA · Imposta o faldón](https://gooddany-ux.github.io/indice.html#limite-CUB-IMPOSTA) · p. 448. El catálogo la trata como parte del alero. **Por comprobar** · Delimitar su perfil y distinguirlo de una franja entre pisos. [Ficha](https://gooddany-ux.github.io/elementos.html#CUB-IMPOSTA)
+- [FAC-VOLADO · Volado (losa en cantiléver)](https://gooddany-ux.github.io/indice.html#limite-FAC-VOLADO) · p. 448. El catálogo describe una salida perimetral. Existe además una orden por lado y tramo. **Por comprobar** · Verificar el tramo elegido en planta, corte y modelo reabierto. [Ficha](https://gooddany-ux.github.io/elementos.html#FAC-VOLADO)
+- [FAC-BALCON-FRANCES · Balcón francés](https://gooddany-ux.github.io/indice.html#limite-FAC-BALCON-FRANCES) · p. 448. El barandal es genérico. La ficha deja sin definir el herraje específico del vano. **Por comprobar** · Mover el vano y verificar la protección sin añadir plataforma. [Ficha](https://gooddany-ux.github.io/elementos.html#FAC-BALCON-FRANCES)
+- [ESC-VOLADA · Escalera de huellas voladas](https://gooddany-ux.github.io/indice.html#limite-ESC-VOLADA) · p. 448. Hay peldaños en disposiciones I, L y U. El empotramiento requiere detalle. **Por comprobar** · Coordinar muro, peldaño y apoyo mediante sección. [Ficha](https://gooddany-ux.github.io/elementos.html#ESC-VOLADA)
+- [BAR-PASAM · Pasamanos](https://gooddany-ux.github.io/indice.html#limite-BAR-PASAM) · p. 448. Queda por verificar el pasamanos adosado al muro sin postes. **Por comprobar** · Diferenciar línea de apoyo manual y protección del borde. [Ficha](https://gooddany-ux.github.io/elementos.html#BAR-PASAM)
+- [PAI-ASADOR · Terraza gourmet con asador](https://gooddany-ux.github.io/indice.html#limite-PAI-ASADOR) · p. 448. Se contempla como mueble. Una barra equipada abre tareas adicionales. **Por comprobar** · Resolver tarja, acometidas, área de trabajo y paso exterior. [Ficha](https://gooddany-ux.github.io/elementos.html#PAI-ASADOR)
+- [PAI-ANDADOR · Andador](https://gooddany-ux.github.io/indice.html#limite-PAI-ANDADOR) · p. 448. La ficha describe una superficie gráfica de jardín. **Por comprobar** · Seguir ancho, cotas y continuidad del recorrido en el modelo. [Ficha](https://gooddany-ux.github.io/elementos.html#PAI-ANDADOR)
+- [PAI-JARDINERA · Jardinera de piso](https://gooddany-ux.github.io/indice.html#limite-PAI-JARDINERA) · p. 448. La representación de jardín cubre una superficie. Falta contrastar su volumen. **Por comprobar** · Medir contención, profundidad y salida de agua en corte. [Ficha](https://gooddany-ux.github.io/elementos.html#PAI-JARDINERA)
+- [PAI-PAV · Pavimento exterior](https://gooddany-ux.github.io/indice.html#limite-PAI-PAV) · p. 449. Existe un acabado de piso. Se requiere el despiece del pavimento. **Por comprobar** · Confrontar módulo, juntas y recortes con el área colocada. [Ficha](https://gooddany-ux.github.io/elementos.html#PAI-PAV)
+- [PAI-TERRENO · Terreno y topografía](https://gooddany-ux.github.io/indice.html#limite-PAI-TERRENO) · p. 449. El expediente contiene datos del sitio. Plataformas y taludes requieren contraste. **Por comprobar** · Comparar perfil natural y propuesto en la misma sección. [Ficha](https://gooddany-ux.github.io/elementos.html#PAI-TERRENO)
+- [PAI-BOLARDO · Bolardo y mobiliario urbano](https://gooddany-ux.github.io/indice.html#limite-PAI-BOLARDO) · p. 449. La referencia de mobiliario urbano describe una banca. No acredita un bolardo. **Por comprobar** · Identificar la pieza por su función y medir el paso libre. [Ficha](https://gooddany-ux.github.io/elementos.html#PAI-BOLARDO)
+- [ILU-CIRCUITO · Circuito y apagador de escena](https://gooddany-ux.github.io/indice.html#limite-ILU-CIRCUITO) · p. 449. Hay control por capa. Una escena programable exige identificar sus circuitos. **Por comprobar** · Cambiar de escena y comprobar qué luminarias responden. [Ficha](https://gooddany-ux.github.io/elementos.html#ILU-CIRCUITO)
+- [CAR-COCINA · Cocina integral](https://gooddany-ux.github.io/indice.html#limite-CAR-COCINA) · p. 449. La ficha deja pendiente el plano de modulación de la carpintería. **Por comprobar** · Revisar frentes, módulos y equipos contra el alzado. [Ficha](https://gooddany-ux.github.io/elementos.html#CAR-COCINA)
+- [CAR-PUERTA-CLOSET · Puerta de clóset](https://gooddany-ux.github.io/indice.html#limite-CAR-PUERTA-CLOSET) · p. 449. Se considera el clóset como mueble. Sus frentes requieren detalle separado. **Por comprobar** · Comprobar apertura de puertas y cajones con la cama en uso. [Ficha](https://gooddany-ux.github.io/elementos.html#CAR-PUERTA-CLOSET)
+- [ALU-PERSIANA · Persiana o cortina](https://gooddany-ux.github.io/indice.html#limite-ALU-PERSIANA) · p. 449. Existe un criterio de interiorismo. La pieza dibujada requiere verificación. **Por comprobar** · Cotejar hueco, cajón, guías y recorrido en el modelo. [Ficha](https://gooddany-ux.github.io/elementos.html#ALU-PERSIANA)
+- [ALU-VIDRIO · Vidrio especial](https://gooddany-ux.github.io/indice.html#limite-ALU-VIDRIO) · p. 449. Se distinguen tipos de vidrio. Doble acristalamiento y laminado requieren detalle. **Por comprobar** · Identificar capas, composición y encuentro con el marco. [Ficha](https://gooddany-ux.github.io/elementos.html#ALU-VIDRIO)
+- [DOC-DETALLE · Detalle constructivo](https://gooddany-ux.github.io/indice.html#limite-DOC-DETALLE) · p. 450. Se contemplan detalles tipo. Falta comprobar un detalle libre del proyecto. **Por comprobar** · Vincular un corte propio con su llamada y la revisión de origen. [Ficha](https://gooddany-ux.github.io/elementos.html#DOC-DETALLE)
+- [DOC-TEXTO · Texto o nota](https://gooddany-ux.github.io/indice.html#limite-DOC-TEXTO) · p. 450. Existen notas de instalaciones. El texto libre es un caso distinto. **Por comprobar** · Reabrir la lámina y verificar contenido, posición y escala. [Ficha](https://gooddany-ux.github.io/elementos.html#DOC-TEXTO)
+- [ORG-CONJUNTO · Conjunto o grupo](https://gooddany-ux.github.io/indice.html#limite-ORG-CONJUNTO) · p. 450. Se admiten espejo y duplicación. La identidad de un grupo nombrado queda abierta. **Por comprobar** · Guardar, reabrir y seleccionar el grupo sin perder miembros. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-CONJUNTO)
+- [ORG-MODULO · Módulo repetido](https://gooddany-ux.github.io/indice.html#limite-ORG-MODULO) · p. 450. Duplicar un nivel produce una copia. Falta confirmar cambios vinculados. **Por comprobar** · Editar el original y distinguir copias de instancias vinculadas. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-MODULO)
+- [ORG-VARIANTE · Opción de diseño o variante](https://gooddany-ux.github.io/indice.html#limite-ORG-VARIANTE) · p. 450. Hay propuestas alternativas. La ficha deja abierta su conservación simultánea. **Por comprobar** · Reabrir dos versiones y reconocer cuál fue adoptada. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-VARIANTE)
+- [ORG-CLASIF · Clasificación del elemento](https://gooddany-ux.github.io/indice.html#limite-ORG-CLASIF) · p. 450. Se asignan familia y clase IFC. La clasificación externa es un alcance adicional. **Por comprobar** · Comprobar código, esquema y versión después de exportar. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-CLASIF)
+- [ORG-PROPIEDAD · Propiedad personalizada](https://gooddany-ux.github.io/indice.html#limite-ORG-PROPIEDAD) · p. 450. Se copian propiedades existentes. Falta confirmar la creación libre de una nueva. **Por comprobar** · Añadir un campo con unidad y cotejarlo después de reabrir. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-PROPIEDAD)
+
+## [Qué se ha comprobado · IM-01E](https://gooddany-ux.github.io/indice.html#verificacion)
 
 Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada integra el índice y conserva folios por clave. La web publica la explicación funcional y sus límites. Una prueba de componente cubre el caso indicado. El séptimo hito de diseño sigue abierto. En los dos estudios de la vivienda de 8 × 18 m no hay planta adoptada al corte del 20 de diciembre.
 
@@ -19,7 +203,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Recepción probada por partes
 - **Evidencia** · La lectura conserva la corrección y el visor llegó a distinguir una tarea detenida. La admisión y la puesta en marcha se registran por separado.
 - **Para avanzar** · Continúa al recuperar un solo encargo y su último texto. Para declarar el arranque, exige una tarea identificada con actividad propia.
-- **Fichas** · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · [F06](https://gooddany-ux.github.io/auditoria.html#estado-F06) · IM-01D p. 23
+- **Fichas** · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · [F06](https://gooddany-ux.github.io/auditoria.html#estado-F06) · IM-01E p. 23
 
 ### [Paso 02 · Leer el predio y lo existente](https://gooddany-ux.github.io/indice.html#control-02)
 
@@ -29,7 +213,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Recorrido localizado en código
 - **Evidencia** · La importación puede conservar puntos, unidades y referencia vertical. El perfil usa la superficie disponible y el acceso depende del lindero.
 - **Para avanzar** · Continúa con una base identificada. Si la cota es provisional, conserva el aviso y pide el levantamiento antes de fijar el desplante.
-- **Fichas** · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F16](https://gooddany-ux.github.io/auditoria.html#estado-F16) · IM-01D p. 23
+- **Fichas** · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F16](https://gooddany-ux.github.io/auditoria.html#estado-F16) · IM-01E p. 23
 
 ### [Paso 03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/indice.html#control-03)
 
@@ -39,7 +223,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Prueba acotada
 - **Evidencia** · El control de ocupación distingue un exceso de una comprobación pendiente. La cifra de un mapa de consulta puede ser provisional.
 - **Para avanzar** · Usa las restricciones respaldadas por fuentes y fecha. Si falta dictamen o zona aplicable, mantén abierta la capacidad máxima.
-- **Fichas** · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · IM-01D p. 23
+- **Fichas** · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · IM-01E p. 23
 
 ### [Paso 04 · Formalizar programa y entregas](https://gooddany-ux.github.io/indice.html#control-04)
 
@@ -49,7 +233,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Estudio y comprobaciones parciales
 - **Evidencia** · Se distinguen nivel, vista, paso y plazas. La lectura de una condición puede sobrevivir en el texto y perderse al generar una planta.
 - **Para avanzar** · Pasa a opciones con usuarios, relaciones y capacidades identificados. Devuelve a consulta las incompatibilidades que cambiarían el programa.
-- **Fichas** · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04) · [F12](https://gooddany-ux.github.io/auditoria.html#estado-F12) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · IM-01D p. 24
+- **Fichas** · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04) · [F12](https://gooddany-ux.github.io/auditoria.html#estado-F12) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · IM-01E p. 24
 
 ### [Paso 05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/indice.html#control-05)
 
@@ -59,7 +243,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Pruebas de selección y uso
 - **Evidencia** · Se compararon bocetos por nivel y preferencias entre alternativas aptas. Existe una prueba de salida bloqueada por un mueble.
 - **Para avanzar** · Compara bajo las mismas restricciones. Conserva el motivo de cada rechazo y corrige la distribución si ninguna alternativa resulta elegible.
-- **Fichas** · [F05](https://gooddany-ux.github.io/auditoria.html#estado-F05) · [F07](https://gooddany-ux.github.io/auditoria.html#estado-F07) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · IM-01D p. 24
+- **Fichas** · [F05](https://gooddany-ux.github.io/auditoria.html#estado-F05) · [F07](https://gooddany-ux.github.io/auditoria.html#estado-F07) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · IM-01E p. 24
 
 ### [Paso 06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/indice.html#control-06)
 
@@ -69,7 +253,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Estudio sin adopción
 - **Evidencia** · En el caso de 8 × 18 m se generaron opciones. Los dos estudios del corte terminaron sin planta adoptada. El séptimo hito sigue abierto.
 - **Para avanzar** · Exige la identidad elegida y la revisión reabierta con ambas plantas, corte y comprobación del programa. Una favorita sola no habilita la emisión.
-- **Fichas** · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · IM-01D p. 24
+- **Fichas** · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · IM-01E p. 24
 
 ### [Paso 07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/indice.html#control-07)
 
@@ -79,7 +263,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Código y pruebas parciales
 - **Evidencia** · Hay trazas de revisión de claros, enlace con el análisis estructural y extracción de aire. Cada cálculo conserva su propio alcance.
 - **Para avanzar** · Continúa con datos de entrada, método, unidades y memoria revisables. Mantén pendientes las hipótesis sin responsable o sin resultado del cálculo.
-- **Fichas** · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F29](https://gooddany-ux.github.io/auditoria.html#estado-F29) · [F31](https://gooddany-ux.github.io/auditoria.html#estado-F31) · IM-01D p. 25
+- **Fichas** · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F29](https://gooddany-ux.github.io/auditoria.html#estado-F29) · [F31](https://gooddany-ux.github.io/auditoria.html#estado-F31) · IM-01E p. 25
 
 ### [Paso 08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/indice.html#control-08)
 
@@ -89,7 +273,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Recorridos localizados en código
 - **Evidencia** · Los conflictos de escalera, trabe y bajantes llegan a comprobaciones distintas. La resolución conjunta depende de la revisión del modelo.
 - **Para avanzar** · Cierra cada incidencia con el elemento corregido y su vecino comprobados en ambos niveles. Vuelve a cálculo si cambió una carga o una sección.
-- **Fichas** · [F22](https://gooddany-ux.github.io/auditoria.html#estado-F22) · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F28](https://gooddany-ux.github.io/auditoria.html#estado-F28) · IM-01D p. 25
+- **Fichas** · [F22](https://gooddany-ux.github.io/auditoria.html#estado-F22) · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F28](https://gooddany-ux.github.io/auditoria.html#estado-F28) · IM-01E p. 25
 
 ### [Paso 09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/indice.html#control-09)
 
@@ -99,7 +283,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Pruebas de lámina y revisión
 - **Evidencia** · Se verificaron ajustes de escala y lectura del PDF en casos acotados. La conversión a DWG requiere su propia apertura.
 - **Para avanzar** · Avanza por formato al reabrir la emisión, cotejar ejes y cotas y ubicar el mismo vano en planta y corte. Deja pendiente el editable ausente.
-- **Fichas** · [F34](https://gooddany-ux.github.io/auditoria.html#estado-F34) · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · IM-01D p. 25
+- **Fichas** · [F34](https://gooddany-ux.github.io/auditoria.html#estado-F34) · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · IM-01E p. 25
 
 ### [Paso 10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/indice.html#control-10)
 
@@ -109,7 +293,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Intercambio IFC de prueba
 - **Evidencia** · Se verificó el regreso de un archivo IFC desde Archicad. La ficha F37 revisa la entrega del archivo. La comparación geométrica tiene evidencia propia.
 - **Para avanzar** · Concilia identidad, unidades, huecos y diferencias del retorno con el receptor. Exige una comprobación separada por aplicación de destino.
-- **Fichas** · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · IM-01D p. 26
+- **Fichas** · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · IM-01E p. 26
 
 ### [Paso 11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/indice.html#control-11)
 
@@ -119,7 +303,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Pruebas parciales de fachada
 - **Evidencia** · El estudio guarda criterios del frente y se ensayaron cambios de profundidad en vanos. La fase de render se identifica por separado.
 - **Para avanzar** · Contrasta la cámara con el modelo reabierto. Conserva original, recursos y versión retocada. Devuelve a modelo cualquier pieza sin sustento.
-- **Fichas** · [F09](https://gooddany-ux.github.io/auditoria.html#estado-F09) · [F26](https://gooddany-ux.github.io/auditoria.html#estado-F26) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · IM-01D p. 26
+- **Fichas** · [F09](https://gooddany-ux.github.io/auditoria.html#estado-F09) · [F26](https://gooddany-ux.github.io/auditoria.html#estado-F26) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · IM-01E p. 26
 
 ### [Paso 12 · Medir y presupuestar](https://gooddany-ux.github.io/indice.html#control-12)
 
@@ -129,7 +313,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Medición comprobada y precio parcial
 - **Evidencia** · Un ejemplo de dos niveles conservó las cantidades en el presupuesto. Gran parte quedó sin precio y la vigencia de las referencias seguía pendiente.
 - **Para avanzar** · Admite el borrador con faltantes visibles. Para cerrar el importe exige cantidad, unidad, precio, fuente, fecha y alcance de cada partida.
-- **Fichas** · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · IM-01D p. 26
+- **Fichas** · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · IM-01E p. 26
 
 ### [Paso 13 · Vincular compras y fabricación](https://gooddany-ux.github.io/indice.html#control-13)
 
@@ -139,7 +323,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Prueba de clasificación
 - **Evidencia** · La prueba separa materiales para fabricar, piezas para instalar y suministros del cliente. El listado identifica su tratamiento.
 - **Para avanzar** · Autoriza una orden al conciliar cantidades, especificación, proveedor y responsable. Evita cobrar de nuevo lo que aporta el cliente.
-- **Fichas** · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · IM-01D p. 27
+- **Fichas** · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · IM-01E p. 27
 
 ### [Paso 14 · Programar obra y suministros](https://gooddany-ux.github.io/indice.html#control-14)
 
@@ -149,7 +333,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Prueba acotada
 - **Evidencia** · Se comprobaron capturas de avance y conflictos entre registros. La secuencia de una obra real necesita recursos y dependencias propios.
 - **Para avanzar** · Confirma frentes, calendario, compras críticas y restricciones de acceso. Una fecha prevista no acredita avance físico.
-- **Fichas** · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · IM-01D p. 27
+- **Fichas** · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · IM-01E p. 27
 
 ### [Paso 15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/indice.html#control-15)
 
@@ -159,7 +343,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Expediente parcialmente verificado
 - **Evidencia** · Existen controles por revisión y destinatario. El formato de regularización se distingue en una ruta, con una diferencia pendiente en el cierre automático.
 - **Para avanzar** · Comprueba motivo, jurisdicción, vigencia y formato generado. Conserva firmas, ingreso y resolución como actos con sus propios comprobantes.
-- **Fichas** · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01D p. 27
+- **Fichas** · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01E p. 27
 
 ### [Paso 16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/indice.html#control-16)
 
@@ -169,7 +353,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Controles por archivo
 - **Evidencia** · Se ensayó la separación por destinatario y la integridad de documentos. Queda por confirmar cada paquete ordinario y su recepción.
 - **Para avanzar** · Entrega sólo las piezas autorizadas que abren en la revisión correspondiente. Identifica las faltantes por destino y conserva acuse.
-- **Fichas** · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01D p. 28
+- **Fichas** · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01E p. 28
 
 ### [Paso 17 · Preparar ejecución de obra](https://gooddany-ux.github.io/indice.html#control-17)
 
@@ -179,7 +363,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Referencias parciales
 - **Evidencia** · Hay recorrido de elevaciones y un control de avance por nivel. El replanteo requiere mediciones y referencias propias de la obra.
 - **Para avanzar** · Antes de iniciar el frente contrasta ejes, cotas, límites y versión entregada con el acta de trazo. Resuelve diferencias antes de ejecutar.
-- **Fichas** · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · IM-01D p. 28
+- **Fichas** · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · IM-01E p. 28
 
 ### [Paso 18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/indice.html#control-18)
 
@@ -189,7 +373,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Pruebas de registro y cambio
 - **Evidencia** · Se ensayaron capturas, conflictos y órdenes de cambio. Las fotografías y registros por sí solos dejan abierta la aceptación del trabajo.
 - **Para avanzar** · Valida cada frente con ubicación, cantidad, prueba pertinente y persona responsable. Una orden que modifica el alcance reabre plazo, costo y planos.
-- **Fichas** · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · IM-01D p. 28
+- **Fichas** · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41) · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · IM-01E p. 28
 
 ### [Paso 19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/indice.html#control-19)
 
@@ -199,7 +383,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Prueba de cambio autorizado
 - **Evidencia** · El control distingue cambios autorizados y rechazados. Una marca de actualización deja por contrastar el resultado conforme a obra.
 - **Para avanzar** · Concilia cantidades finales, ensayos, planos, pagos y pendientes. Un saldo calculado requiere revisión y aceptación para cerrar el finiquito.
-- **Fichas** · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · IM-01D p. 29
+- **Fichas** · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42) · IM-01E p. 29
 
 ### [Paso 20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/indice.html#control-20)
 
@@ -209,7 +393,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Documentos probados por partes
 - **Evidencia** · Se ensayaron casos con fechas ausentes y tareas registradas. Una garantía preparada no acredita que el propietario recibió las llaves.
 - **Para avanzar** · Conserva acta, inventario, manual, garantías y pendientes con fecha. Vincula cada activo entregado con su cobertura y responsable.
-- **Fichas** · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · IM-01D p. 29
+- **Fichas** · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · IM-01E p. 29
 
 ### [Paso 21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/indice.html#control-21)
 
@@ -219,7 +403,7 @@ Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada int
 - **Estado acotado** · Prueba de mantenimiento
 - **Evidencia** · El sistema distingue fechas desconocidas y tareas previstas. La comprobación del servicio realizado y del aprendizaje requiere evidencia posterior.
 - **Para avanzar** · Reabre un caso con intervención, diagnóstico y resultado. Para cambiar una regla del sistema, reproduce el problema y compara la corrección.
-- **Fichas** · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · IM-01D p. 29
+- **Fichas** · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43) · IM-01E p. 29
 
 ### [Evidencia por capítulo](https://gooddany-ux.github.io/indice.html#evidencia-capitulos)
 
@@ -290,7 +474,7 @@ Admisión probada en un entorno de prueba · La prueba de admisión por MCP recu
 
 **Siguiente comprobación** · Reenviar en el mismo canal y luego cambiar de canal con identidad comprobada. Contar encargos, tareas y revisiones. Un canal diferente puede crear otra identidad de solicitud.
 
-[1.1](https://gooddany-ux.github.io/indice.html#cap-1-1) · [1.2](https://gooddany-ux.github.io/indice.html#cap-1-2) · [G7](https://gooddany-ux.github.io/indice.html#apoyo-g7) · [G24](https://gooddany-ux.github.io/indice.html#apoyo-g24) · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · IM-01D p. 40
+[1.1](https://gooddany-ux.github.io/indice.html#cap-1-1) · [1.2](https://gooddany-ux.github.io/indice.html#cap-1-2) · [G7](https://gooddany-ux.github.io/indice.html#apoyo-g7) · [G24](https://gooddany-ux.github.io/indice.html#apoyo-g24) · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02) · IM-01E p. 40
 
 #### [V02 · De «moderna» a una decisión](https://gooddany-ux.github.io/indice.html#contraste-v02)
 
@@ -300,7 +484,7 @@ Criterio de proyecto y fuentes de consulta · La palabra «moderna» abre una de
 
 **Siguiente comprobación** · Cambiar una sola referencia con terreno y programa fijos. Comparar el parámetro alterado, la fachada reabierta, el efecto sobre el interior y la justificación de la elección.
 
-[1.12](https://gooddany-ux.github.io/indice.html#cap-1-12) · [E8](https://gooddany-ux.github.io/indice.html#apoyo-e8) · [E21](https://gooddany-ux.github.io/indice.html#apoyo-e21) · [E23](https://gooddany-ux.github.io/indice.html#apoyo-e23) · [E24](https://gooddany-ux.github.io/indice.html#apoyo-e24) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · IM-01D p. 41
+[1.12](https://gooddany-ux.github.io/indice.html#cap-1-12) · [E8](https://gooddany-ux.github.io/indice.html#apoyo-e8) · [E21](https://gooddany-ux.github.io/indice.html#apoyo-e21) · [E23](https://gooddany-ux.github.io/indice.html#apoyo-e23) · [E24](https://gooddany-ux.github.io/indice.html#apoyo-e24) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27) · IM-01E p. 41
 
 #### [V03 · Seguir una cota hasta el corte](https://gooddany-ux.github.io/indice.html#contraste-v03)
 
@@ -310,7 +494,7 @@ Lectura de código y cálculo ilustrativo · El recorrido DXF puede trasladar co
 
 **Siguiente comprobación** · Seguir el punto desde el archivo hasta la sección exportada. Contrastar la cota y la etiqueta del tramo sin cobertura con lo que ve el lector del PDF.
 
-[1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) · [E25](https://gooddany-ux.github.io/indice.html#apoyo-e25) · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [2.7](https://gooddany-ux.github.io/indice.html#cap-2-7) · IM-01D p. 42
+[1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) · [E25](https://gooddany-ux.github.io/indice.html#apoyo-e25) · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [2.7](https://gooddany-ux.github.io/indice.html#cap-2-7) · IM-01E p. 42
 
 #### [V04 · Un límite pendiente de dictamen](https://gooddany-ux.github.io/indice.html#contraste-v04)
 
@@ -320,7 +504,7 @@ Regla localizada y prueba acotada · El motor reúne restricciones y datos ausen
 
 **Siguiente comprobación** · Cambiar sólo la fuente provisional por el dato acreditado. Conservar entrada, regla, operación, revisión y responsable. Revisar la consecuencia sobre el polígono usado para diseñar.
 
-[1.5](https://gooddany-ux.github.io/indice.html#cap-1-5) · [E26](https://gooddany-ux.github.io/indice.html#apoyo-e26) · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · [L1](https://gooddany-ux.github.io/indice.html#apoyo-l1) · IM-01D p. 43
+[1.5](https://gooddany-ux.github.io/indice.html#cap-1-5) · [E26](https://gooddany-ux.github.io/indice.html#apoyo-e26) · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [F33](https://gooddany-ux.github.io/auditoria.html#estado-F33) · [L1](https://gooddany-ux.github.io/indice.html#apoyo-l1) · IM-01E p. 43
 
 #### [V05 · Vivienda, comercio y preexistencias](https://gooddany-ux.github.io/indice.html#contraste-v05)
 
@@ -330,7 +514,7 @@ Caso propuesto y diferencia entre canales · Una casa con local puede registrar 
 
 **Siguiente comprobación** · Probar un expediente sintético por ambos canales. Revisar los dos usos, los accesos, las piezas conservadas y el motivo impreso. Mantener pendiente el trámite si cambia el formato.
 
-[1.3](https://gooddany-ux.github.io/indice.html#cap-1-3) · [E7](https://gooddany-ux.github.io/indice.html#apoyo-e7) · [2.14](https://gooddany-ux.github.io/indice.html#cap-2-14) · [1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01D p. 44
+[1.3](https://gooddany-ux.github.io/indice.html#cap-1-3) · [E7](https://gooddany-ux.github.io/indice.html#apoyo-e7) · [2.14](https://gooddany-ux.github.io/indice.html#cap-2-14) · [1.4](https://gooddany-ux.github.io/indice.html#cap-1-4) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38) · IM-01E p. 44
 
 #### [V06 · Seis sillas y un paso al jardín](https://gooddany-ux.github.io/indice.html#contraste-v06)
 
@@ -342,7 +526,7 @@ Con una retirada de 30 cm, el paso libre en el ejemplo de la página 45 es de 35
 
 **Siguiente comprobación** · Repetir con los muebles elegidos, comprobar la ruta completa y conservar las seis plazas. Si la salida falla, ensayar otro acomodo o ajustar los límites del comedor.
 
-[1.7](https://gooddany-ux.github.io/indice.html#cap-1-7) · [1.8](https://gooddany-ux.github.io/indice.html#cap-1-8) · [C4](https://gooddany-ux.github.io/indice.html#apoyo-c4) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · [L3](https://gooddany-ux.github.io/indice.html#apoyo-l3) · IM-01D p. 45
+[1.7](https://gooddany-ux.github.io/indice.html#cap-1-7) · [1.8](https://gooddany-ux.github.io/indice.html#cap-1-8) · [C4](https://gooddany-ux.github.io/indice.html#apoyo-c4) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · [L3](https://gooddany-ux.github.io/indice.html#apoyo-l3) · IM-01E p. 45
 
 #### [V07 · La casa de 8 × 18 m](https://gooddany-ux.github.io/indice.html#contraste-v07)
 
@@ -352,7 +536,7 @@ Plan Único de Diseño · último corte documentado · El hito 7 conserva el cor
 
 **Siguiente comprobación** · El hito 7 sigue por comprobar. Para cambiarlo, registrar la planta elegida, su revisión y las verificaciones de planta y corte. El indicador del plan no mide la calidad del proyecto.
 
-[1.15](https://gooddany-ux.github.io/indice.html#cap-1-15) · [I4](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · IM-01D p. 46
+[1.15](https://gooddany-ux.github.io/indice.html#cap-1-15) · [I4](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F23](https://gooddany-ux.github.io/auditoria.html#estado-F23) · IM-01E p. 46
 
 #### [V08 · Una ida y vuelta en IFC](https://gooddany-ux.github.io/indice.html#contraste-v08)
 
@@ -362,7 +546,7 @@ Probeta sintética · aplicación externa real · Una probeta de CC volvió de A
 
 **Siguiente comprobación** · Conciliar un muro, su vano y un tramo de red tras la importación. Registrar elementos omitidos y cambios aprobados. La ficha de entrega del archivo cubre otro control.
 
-[2.9](https://gooddany-ux.github.io/indice.html#cap-2-9) · [H1](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [H11](https://gooddany-ux.github.io/indice.html#apoyo-h11) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · IM-01D p. 47
+[2.9](https://gooddany-ux.github.io/indice.html#cap-2-9) · [H1](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [H11](https://gooddany-ux.github.io/indice.html#apoyo-h11) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · IM-01E p. 47
 
 #### [V09 · De la cantidad al presupuesto](https://gooddany-ux.github.io/indice.html#contraste-v09)
 
@@ -372,7 +556,7 @@ Probeta de dos niveles · presupuesto parcial · En una probeta se conservan cla
 
 **Siguiente comprobación** · Tomar un renglón, volver al elemento, rehacer cantidad y unidad, confirmar fuente y vigencia y recalcular el subtotal. Documentar también quién cubre el concepto incluido.
 
-[2.11](https://gooddany-ux.github.io/indice.html#cap-2-11) · [E28](https://gooddany-ux.github.io/indice.html#apoyo-e28) · [E43](https://gooddany-ux.github.io/indice.html#apoyo-e43) · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · [K2](https://gooddany-ux.github.io/indice.html#apoyo-k2) · IM-01D p. 48
+[2.11](https://gooddany-ux.github.io/indice.html#cap-2-11) · [E28](https://gooddany-ux.github.io/indice.html#apoyo-e28) · [E43](https://gooddany-ux.github.io/indice.html#apoyo-e43) · [F39](https://gooddany-ux.github.io/auditoria.html#estado-F39) · [K2](https://gooddany-ux.github.io/indice.html#apoyo-k2) · IM-01E p. 48
 
 #### [V10 · Reabrir, migrar y recuperar](https://gooddany-ux.github.io/indice.html#contraste-v10)
 
@@ -382,7 +566,7 @@ Operación local · pruebas con alcances diferentes · Hay comprobaciones de edi
 
 **Siguiente comprobación** · Reponer el corte en una ubicación vacía y ensayar una segunda escritura desde una revisión vencida. Comprobar la recuperación, los roles y la imposibilidad de mezclar despachos.
 
-[J1](https://gooddany-ux.github.io/indice.html#apoyo-j1) · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [F6](https://gooddany-ux.github.io/indice.html#apoyo-f6) · [L2](https://gooddany-ux.github.io/indice.html#apoyo-l2) · [2.15](https://gooddany-ux.github.io/indice.html#cap-2-15) · IM-01D p. 49
+[J1](https://gooddany-ux.github.io/indice.html#apoyo-j1) · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [F6](https://gooddany-ux.github.io/indice.html#apoyo-f6) · [L2](https://gooddany-ux.github.io/indice.html#apoyo-l2) · [2.15](https://gooddany-ux.github.io/indice.html#cap-2-15) · IM-01E p. 49
 
 #### [V11 · Quién decidió y quién calculó](https://gooddany-ux.github.io/indice.html#contraste-v11)
 
@@ -392,7 +576,7 @@ Lectura del sistema y de los canales de trabajo · Distingue quién solicitó la
 
 **Siguiente comprobación** · Repetir un caso con el mismo modelo y entradas, documentar qué canales estaban activos y comparar la salida reabierta. La guía del libro separa 43 funciones y 14 pruebas de traslado.
 
-[B1](https://gooddany-ux.github.io/indice.html#apoyo-b1) · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [B5](https://gooddany-ux.github.io/indice.html#apoyo-b5) · [D1](https://gooddany-ux.github.io/indice.html#apoyo-d1) · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [K6](https://gooddany-ux.github.io/indice.html#apoyo-k6) · IM-01D p. 50
+[B1](https://gooddany-ux.github.io/indice.html#apoyo-b1) · [B2](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [B5](https://gooddany-ux.github.io/indice.html#apoyo-b5) · [D1](https://gooddany-ux.github.io/indice.html#apoyo-d1) · [J2](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [K6](https://gooddany-ux.github.io/indice.html#apoyo-k6) · IM-01E p. 50
 
 
 ### Correspondencia con el índice de la edición integrada
@@ -7038,7 +7222,7 @@ Vocabulario y representación prevista por el catálogo. El estado declarado de 
 - [ORG-PROPIEDAD · Propiedad personalizada](https://gooddany-ux.github.io/elementos.html#ORG-PROPIEDAD) — Parcial. propiedad, parámetro, dato del elemento. Propiedades · nombre, miembros. Vistas · Documentación.
 - [ORG-ELEM-LIBRE · Elemento libre (lo que proponga el cerebro creativo)](https://gooddany-ux.github.io/elementos.html#ORG-ELEM-LIBRE) — En desarrollo. elemento libre, elemento nuevo, lo que propone el cerebro, elemento a medida. Propiedades · nombre, miembros. Vistas · Documentación.
 
-## [Índice maestro · IM-01D](https://gooddany-ux.github.io/indice.html)
+## [Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html)
 
 El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
@@ -15787,7 +15971,7 @@ Ejemplo de método. Estas filas no describen una obra realizada. En un expedient
 
 **Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
 
-IM-01D enlaza el índice público con la enciclopedia privada y la evidencia por capítulo. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
+IM-01E enlaza el índice público con la enciclopedia privada y la evidencia por capítulo. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
 
 | Capa | Qué permite afirmar |
 |---|---|

@@ -1,8 +1,14 @@
 # CC Arquitectura · Atlas visual
 
-[Índice maestro · IM-01D](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
+[Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
-## [Qué se ha comprobado · IM-01D](https://gooddany-ux.github.io/indice.html#verificacion)
+## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)
+
+Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas con la versión instalada el 21 de diciembre de 2026. Lectura documental y del código instalado. Los ejemplos son didácticos. Ninguna prueba del producto se volvió a ejecutar para esta edición. Se conserva la clasificación del catálogo. Las fichas parciales distinguen lo que documenta la fuente y la comprobación que falta. El contraste detallado de implementación se delimita a los temas indicados.
+
+[Croquis](https://gooddany-ux.github.io/indice.html#croquis) · [Crujías](https://gooddany-ux.github.io/indice.html#crujias) · [Patrones de planta](https://gooddany-ux.github.io/indice.html#patrones-planta) · [Volumetría](https://gooddany-ux.github.io/indice.html#volumetria) · [Ornamentación](https://gooddany-ux.github.io/indice.html#ornamentos) · [Elementos de fachada](https://gooddany-ux.github.io/indice.html#piezas-fachada) · [Volado](https://gooddany-ux.github.io/indice.html#volado) · [Balcón francés](https://gooddany-ux.github.io/indice.html#balcon-frances) · [47 fichas parciales](https://gooddany-ux.github.io/indice.html#limites-elementos)
+
+## [Qué se ha comprobado · IM-01E](https://gooddany-ux.github.io/indice.html#verificacion)
 
 Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada integra el índice y conserva folios por clave. La web publica la explicación funcional y sus límites. Una prueba de componente cubre el caso indicado. El séptimo hito de diseño sigue abierto. En los dos estudios de la vivienda de 8 × 18 m no hay planta adoptada al corte del 20 de diciembre.
 

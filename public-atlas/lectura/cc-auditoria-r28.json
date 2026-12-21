@@ -1,6 +1,6 @@
 {
   "schema_version": "1.6",
-  "edicion": "CC-WEB-20261221-IM01D",
+  "edicion": "CC-WEB-20261221-IM01E",
   "fecha_editorial": "2026-12-21",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -39297,7 +39297,7 @@
     }
   },
   "indice_maestro": {
-    "edicion": "IM-01D",
+    "edicion": "IM-01E",
     "url": "https://gooddany-ux.github.io/indice.html",
     "grupos": [
       "Encargo y diseño",
@@ -49091,7 +49091,7 @@
         "ambito": "empresa"
       }
     ],
-    "anterior": "IM-01B-PE",
+    "anterior": "IM-01D",
     "partes": [
       "Encargo y diseño",
       "Coordinación y entrega",
@@ -66093,7 +66093,7 @@
           6,
           12
         ],
-        "descripcion": "IM-01D enlaza el índice público con la enciclopedia privada y la evidencia por capítulo. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.",
+        "descripcion": "IM-01E enlaza el índice público con la enciclopedia privada y la evidencia por capítulo. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.",
         "bloques": [
           {
             "columnas": [
@@ -67786,7 +67786,7 @@
         ]
       }
     ],
-    "revision_web": "IM-01D-VER",
+    "revision_web": "IM-01E-DISENO",
     "ambitos": [
       {
         "id": "programa",
@@ -67913,7 +67913,7 @@
       "traslado": "/auditoria.html#saas"
     },
     "verificacion": {
-      "edicion": "IM-01D",
+      "edicion": "IM-01E",
       "version_mapa": 1,
       "corte_editorial": "2026-12-21",
       "corte_funciones": "2026-12-20",
@@ -69592,7 +69592,7 @@
         "3.21": 136,
         "3.22": 137
       },
-      "numero_paginas": 435,
+      "numero_paginas": 450,
       "contrastes": [
         {
           "id": "V01",
@@ -69952,6 +69952,1007 @@
         "saas-asistente": 71,
         "saas-despacho": 71
       }
+    },
+    "cuaderno_diseno": {
+      "titulo": "De la planta a la fachada",
+      "url": "/indice.html#cuaderno-diseno",
+      "edicion": "IM-01E",
+      "corte": "2026-12-21",
+      "folios": [
+        436,
+        450
+      ],
+      "procedencia": "Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas con la versión instalada el 21 de diciembre de 2026.",
+      "alcance": "Lectura documental y del código instalado. Los ejemplos son didácticos. Ninguna prueba del producto se volvió a ejecutar para esta edición.",
+      "criterio": "Se conserva la clasificación del catálogo. Las fichas parciales distinguen lo que documenta la fuente y la comprobación que falta. El contraste detallado de implementación se delimita a los temas indicados.",
+      "temas": [
+        {
+          "id": "croquis",
+          "titulo": "Del croquis a una condición de planta",
+          "etiqueta": "Croquis",
+          "folio": 437,
+          "url": "/indice.html#croquis",
+          "definicion": "Un croquis registra una intención espacial. Un trazo puede sugerir que dos recintos se tocan sin demostrar el ancho del paso, la existencia de una puerta o la escala del dibujo.",
+          "pregunta": "¿Qué quiso conservar el cliente?",
+          "lectura": "Separar lo observado, lo inferido y lo propuesto. Una línea observada puede ser el borde de un patio. Interpretarla como vidrio es una hipótesis. Abrir una puerta es una propuesta. Solo una instrucción expresa fija qué conservar.",
+          "ejemplo": "Si se pide ver el jardín desde el comedor, una ventana puede resolverlo. Si además se pide salir al jardín, hay que trazar una ruta a una puerta. La mesa y las sillas en uso deben dejarla libre.",
+          "en_cc": "Cuando hay una lectura del croquis y el paso está activo, CC registra procedencia, escala conocida o pendiente, intención y condiciones por zona. La primera ficha conserva la propuesta anterior y deja la nueva sin adoptar.",
+          "limite": "Faltaba diferenciar una condición registrada de su efecto en la geometría. El dibujo sin escala no fija metros y guardar una interpretación no demuestra que el modelo la cumpla.",
+          "comprobacion": "Comparar dos encargos con el mismo croquis. En uno se pide vista y en el otro salida directa. Reabrir la planta y comprobar vano, relación visual y recorrido en cada caso.",
+          "referencias": [
+            "croquis"
+          ],
+          "relacionados": [
+            {
+              "id": "1.9",
+              "url": "/indice.html#cap-1-9",
+              "titulo": "El proceso creativo del arquitecto virtual",
+              "folio": 83
+            },
+            {
+              "id": "1.10",
+              "url": "/indice.html#cap-1-10",
+              "titulo": "Patrones de distribución arquitectónica",
+              "folio": 86
+            },
+            {
+              "id": "E39",
+              "url": "/indice.html#apoyo-e39",
+              "titulo": "Diagramas de espacios y fragmentos",
+              "folio": 294
+            }
+          ]
+        },
+        {
+          "id": "crujias",
+          "titulo": "Crujía, eje y claro útil",
+          "etiqueta": "Crujías",
+          "folio": 438,
+          "url": "/indice.html#crujias",
+          "definicion": "En sentido constructivo, la crujía es el espacio entre dos líneas de apoyo, como muros de carga o hileras de columnas. Una franja de usos puede ocuparla completa, compartirla o cruzarla.",
+          "pregunta": "¿Qué distancia sirve para amueblar?",
+          "lectura": "El eje localiza el apoyo. La luz se mide entre sus caras. Para conocer el espacio útil se descuentan acabados y obstáculos. Dos bandas de color en un esquema no bastan para identificar dos crujías estructurales.",
+          "ejemplo": "Ejemplo de frente de 8.00 m con tres muros de 0.20 m. Entre ejes hay 3.60 y 4.20 m. Entre caras quedan 3.40 y 4.00 m. Con 1.5 cm de acabado por cara interior quedan 3.37 y 3.97 m útiles.",
+          "en_cc": "CC tiene una ruta específica que articula dos cuerpos de un nivel mediante un vestíbulo. Compara programa, lindero, calle, norte y cotas cuando recibe esa configuración. Es distinta de la búsqueda residencial por franjas.",
+          "limite": "Faltaba distinguir el reparto de actividades del sistema de apoyos. Este ejemplo de medidas no certifica una estructura ni extiende la ruta de un nivel a una vivienda de dos plantas.",
+          "comprobacion": "Acotar los mismos ejes en planta baja, planta alta y corte. Identificar los apoyos reales, la continuidad vertical y el ancho libre después de acabados antes de colocar el mobiliario.",
+          "referencias": [
+            "crujia"
+          ],
+          "relacionados": [
+            {
+              "id": "1.10",
+              "url": "/indice.html#cap-1-10",
+              "titulo": "Patrones de distribución arquitectónica",
+              "folio": 86
+            },
+            {
+              "id": "E32",
+              "url": "/indice.html#apoyo-e32",
+              "titulo": "Glosario V13 · 80 términos troncales",
+              "folio": 272
+            },
+            {
+              "id": "2.2",
+              "url": "/indice.html#cap-2-2",
+              "titulo": "Enciclopedia de elementos constructivos",
+              "folio": 97
+            }
+          ]
+        },
+        {
+          "id": "patrones-planta",
+          "titulo": "Dos franjas o un patio intermedio",
+          "etiqueta": "Patrones de planta",
+          "folio": 439,
+          "url": "/indice.html#patrones-planta",
+          "definicion": "Un patrón de planta propone un orden de relaciones que se puede adaptar al predio. Para comparar dos patrones hay que mantener los mismos habitantes, muebles, restricciones y necesidades.",
+          "pregunta": "¿Cuándo cambia la distribución?",
+          "lectura": "Dos franjas longitudinales pueden separar el acceso y los servicios de los espacios de convivencia. Un patio intermedio permite abrir un frente interior. En un predio ancho conviene contrastar también las alas alrededor de un jardín.",
+          "ejemplo": "En un lote de 8 × 18 m, comparar el paso desde la calle hasta el jardín y las ventanas de las recámaras. Un patio que interrumpe el recorrido o deja sin salida el comedor necesita otro acceso o una posición distinta.",
+          "en_cc": "Una ruta de generación ensaya dos franjas para ciertos encargos de dos niveles con un auto. Por separado, CC mide anchos, longitud de muro por m² y el menor desfase entre divisiones de ambos pisos. Ese medidor registra el resultado.",
+          "limite": "Un valor bajo de desfase puede corresponder a un solo par de divisiones. No demuestra la alineación de todas. La existencia de una alternativa tampoco demuestra su elección.",
+          "comprobacion": "Comparar las plantas con los mismos muebles, alinear apoyos y revisar privacidad, recorridos y contacto con el exterior. Señalar qué condición cambió la selección o por qué no hubo ganadora.",
+          "referencias": [
+            "crujia"
+          ],
+          "relacionados": [
+            {
+              "id": "1.10",
+              "url": "/indice.html#cap-1-10",
+              "titulo": "Patrones de distribución arquitectónica",
+              "folio": 86
+            },
+            {
+              "id": "E23",
+              "url": "/indice.html#apoyo-e23",
+              "titulo": "Patrones, precedentes y estilos",
+              "folio": 247
+            },
+            {
+              "id": "E38",
+              "url": "/indice.html#apoyo-e38",
+              "titulo": "Qué se puede aprender de las plantas",
+              "folio": 293
+            },
+            {
+              "id": "COMP-PATIO",
+              "url": "/elementos.html#COMP-PATIO",
+              "titulo": "Patio de luz"
+            }
+          ]
+        },
+        {
+          "id": "volumetria",
+          "titulo": "Cómo la planta cambia la fachada",
+          "etiqueta": "Volumetría",
+          "folio": 440,
+          "url": "/indice.html#volumetria",
+          "definicion": "La volumetría relaciona cuerpos, vacíos y alturas. Un cambio de plano puede resultar de adelantar la planta alta, retirar la baja o abrir un patio. El alzado frontal por sí solo puede ocultar la diferencia.",
+          "pregunta": "¿Sale la losa o se retira el acceso?",
+          "lectura": "Comparar el borde de cada losa con el paño de fachada y con los apoyos. Un hueco recortado en un cuerpo modifica la luz y la profundidad. Un marco sobrepuesto puede producir una sombra parecida sin ampliar la habitación.",
+          "ejemplo": "Dos alzados muestran un retranqueo de 0.90 m. En A se prolonga una losa fuera del paño. En B la losa termina en la misma alineación de siempre y la puerta retrocede. El corte aclara qué cambió en la superficie interior.",
+          "en_cc": "Cuando dispone de un frente medible y de cuerpos identificables, CC puede leer masas, jerarquía y quiebres, y utilizar esas mediciones en la evaluación de fachada. Una entrada ausente puede dejar una verificación pendiente.",
+          "limite": "Faltaba mostrar qué decisión de planta explica cada saliente. Una lectura de composición no comprueba por sí misma el apoyo, el drenaje, la iluminación real o la adopción del diseño.",
+          "comprobacion": "Superponer las huellas, cortar por el acceso y comparar la misma abertura en alzado y modelo. Si cambió la profundidad, volver a revisar paso, sombra y superficie cubierta.",
+          "referencias": [
+            "volado"
+          ],
+          "relacionados": [
+            {
+              "id": "1.12",
+              "url": "/indice.html#cap-1-12",
+              "titulo": "Diseño de fachadas y volumetrías",
+              "folio": 88
+            },
+            {
+              "id": "2.2",
+              "url": "/indice.html#cap-2-2",
+              "titulo": "Enciclopedia de elementos constructivos",
+              "folio": 97
+            },
+            {
+              "id": "FAC-REMETIDO",
+              "url": "/elementos.html#FAC-REMETIDO",
+              "titulo": "Remetimiento de planta baja"
+            },
+            {
+              "id": "COMP-MASA",
+              "url": "/elementos.html#COMP-MASA",
+              "titulo": "Masa conceptual"
+            }
+          ]
+        },
+        {
+          "id": "ornamentos",
+          "titulo": "Ornamento, remate y función",
+          "etiqueta": "Ornamentación",
+          "folio": 441,
+          "url": "/indice.html#ornamentos",
+          "definicion": "Un ornamento expresa una intención. Por su forma puede ser un perfil, relieve, calado o trama. Por su motivo puede ser geométrico, vegetal o figurativo. En cada caso interesa dónde se coloca y qué aporta.",
+          "pregunta": "¿Qué aporta cada pieza?",
+          "lectura": "Una moldura tiene un perfil. Una cornisa corona y sobresale. Una imposta puede marcar el arranque de un arco o separar pisos. Un gotero corta el retorno del agua. Una lacería enlaza líneas en un motivo geométrico.",
+          "ejemplo": "En una muestra didáctica, una cornisa por sombra y un zoclo por golpes tienen lugar y razón reconocibles. Una tercera pieza sin razón deja 2 de 3, o 66.7 %. Sin piezas el indicador queda sin dato.",
+          "en_cc": "CC relaciona el ornamento con bordes y encuentros. Para cada pieza declarada comprueba si reconoce tanto el lugar como el motivo. Distingue agua, golpe, sombra y lenguaje. El resultado describe cuántas cumplen ambos campos.",
+          "limite": "Faltaba separar nombres de búsqueda, funciones y piezas generadas. Esa proporción mide datos declarados. No califica la belleza, la eficacia contra el agua ni la calidad constructiva.",
+          "comprobacion": "Conservar la abertura y comparar la fachada con y sin el remate. Identificar la pieza en corte, comprobar el efecto declarado y evitar sumar un adorno sin función o intención justificada.",
+          "referencias": [
+            "ornamento",
+            "moldura",
+            "cornisa",
+            "imposta"
+          ],
+          "relacionados": [
+            {
+              "id": "E5",
+              "url": "/indice.html#apoyo-e5",
+              "titulo": "Glosario de arquitectura",
+              "folio": 206
+            },
+            {
+              "id": "E24",
+              "url": "/indice.html#apoyo-e24",
+              "titulo": "Lenguajes de fachada y familias regionales",
+              "folio": 248
+            },
+            {
+              "id": "FAC-CORNISA",
+              "url": "/elementos.html#FAC-CORNISA",
+              "titulo": "Cornisa o moldura"
+            },
+            {
+              "id": "FAC-GOTERO",
+              "url": "/elementos.html#FAC-GOTERO",
+              "titulo": "Gotero"
+            }
+          ]
+        },
+        {
+          "id": "piezas-fachada",
+          "titulo": "Las 21 fichas de fachada",
+          "etiqueta": "Elementos de fachada",
+          "folio": 442,
+          "url": "/indice.html#piezas-fachada",
+          "definicion": "La familia de fachada reúne piezas, tratamientos y una ficha de propuesta. El catálogo agrupa temas de trabajo. Su clasificación no convierte cada entrada en un objeto tridimensional disponible.",
+          "pregunta": "¿Cómo se distingue una familia de una pieza?",
+          "lectura": "Por su forma pueden leerse perfiles, planos, tramas, relieves y cuerpos. Por su cometido se distinguen protección, control solar, soporte, privacidad, acabado o expresión. Una celosía puede cumplir más de una función sin duplicarse.",
+          "ejemplo": "Una cornisa puede incorporar un gotero. Si la sección contiene ambos, se describen las dos funciones y se comprueba si se ejecutan en la misma pieza. Una ranura en el borde no demuestra una moldura añadida.",
+          "en_cc": "La familia reúne 5 entradas disponibles, 8 en desarrollo, 6 pendientes y 2 parciales. Las dos últimas corresponden al volado y al balcón francés. Cada enlace conserva el estado del catálogo.",
+          "limite": "El catálogo BI-R02 es anterior al código revisado. Sus etiquetas indican el alcance declarado en esa fuente. Para conocer la capacidad actual hay que revisar además la operación concreta y quién recibe el resultado.",
+          "comprobacion": "Seguir un mismo identificador desde la planta al corte, el modelo y su cuantificación. Comprobar en cada vista la pieza, su nivel, apoyo, material y función, sin contar dos veces un componente.",
+          "referencias": [
+            "ornamento",
+            "cornisa"
+          ],
+          "relacionados": [
+            {
+              "id": "H4",
+              "url": "/indice.html#apoyo-h4",
+              "titulo": "Catálogo de 391 tipos de elemento",
+              "folio": 355
+            },
+            {
+              "id": "E24",
+              "url": "/indice.html#apoyo-e24",
+              "titulo": "Lenguajes de fachada y familias regionales",
+              "folio": 248
+            },
+            {
+              "id": "1.12",
+              "url": "/indice.html#cap-1-12",
+              "titulo": "Diseño de fachadas y volumetrías",
+              "folio": 88
+            }
+          ]
+        },
+        {
+          "id": "volado",
+          "titulo": "Volado perimetral o por tramo",
+          "etiqueta": "Volado",
+          "folio": 443,
+          "url": "/indice.html#volado",
+          "definicion": "Un volado se prolonga más allá de su apoyo. La distancia que sobresale del paño se mide en perpendicular. La posición del último apoyo se confirma en corte y puede ser distinta del plano de fachada.",
+          "pregunta": "¿Hacia dónde debe crecer la losa?",
+          "lectura": "Una extensión perimetral afecta el contorno completo. Un vuelo por tramo se limita a una fachada entre dos extremos. Hay que reconocer el paño de partida, el nivel, el borde final y los demás lados que deben permanecer iguales.",
+          "ejemplo": "Para dar sombra a una puerta posterior, un tramo de 3.00 m que se prolonga 0.90 m añade 2.70 m² de proyección si parte de un borde recto sin vuelo previo. La sombra depende también del sol. El área interior puede permanecer igual.",
+          "en_cc": "La ficha de octubre menciona la extensión perimetral. En la versión revisada también existe una orden por lado y tramo que modifica el contorno de la losa y admite canto, acabado inferior y gotero. Encontramos una prueba escrita para el fondo.",
+          "limite": "El catálogo quedó rezagado en este punto. La prueba escrita conserva el frente y los laterales como control. Falta acreditar que el ciclo elija el tramo correcto y lo mantenga al reabrir la misma revisión.",
+          "comprobacion": "Pedir sombra solo al fondo. Comparar el borde anterior y el nuevo en planta, cortar por el tramo y fuera de él, revisar la cara inferior y cotejar el modelo y la cantidad resultante.",
+          "referencias": [
+            "volado"
+          ],
+          "relacionados": [
+            {
+              "id": "FAC-VOLADO",
+              "url": "/elementos.html#FAC-VOLADO",
+              "titulo": "Volado (losa en cantiléver)"
+            },
+            {
+              "id": "FAC-GOTERO",
+              "url": "/elementos.html#FAC-GOTERO",
+              "titulo": "Gotero"
+            },
+            {
+              "id": "CUB-ALERO",
+              "url": "/elementos.html#CUB-ALERO",
+              "titulo": "Alero"
+            },
+            {
+              "id": "1.12",
+              "url": "/indice.html#cap-1-12",
+              "titulo": "Diseño de fachadas y volumetrías",
+              "folio": 88
+            }
+          ]
+        },
+        {
+          "id": "balcon-frances",
+          "titulo": "Balcón francés o balcón transitable",
+          "etiqueta": "Balcón francés",
+          "folio": 444,
+          "url": "/indice.html#balcon-frances",
+          "definicion": "El balcón francés protege una abertura de altura completa sin ofrecer una plataforma exterior para salir. Un balcón transitable necesita piso exterior utilizable, acceso y protección en el borde.",
+          "pregunta": "¿Se puede salir o solo abrir el vano?",
+          "lectura": "La vista frontal de ambos puede parecer igual. En sección se reconoce si hay una superficie exterior pisable detrás de la protección. El espesor de un umbral, una cornisa o una jardinera no basta para afirmar que existe balcón transitable.",
+          "ejemplo": "En una recámara se pide abrir dos hojas hacia dentro y mantener una vista despejada. Si solo hay una protección junto al vano, no se suma terraza ni superficie de estancia. Si se quiere salir, cambia el programa.",
+          "en_cc": "La ficha de balcón francés utiliza un barandal genérico. La orden identifica extremos, nivel, altura, sección y material. El catálogo señala que falta el herraje propio de este tipo. El balcón con piso tiene otra ficha.",
+          "limite": "Faltaba distinguir la pieza de protección del conjunto vano, herraje y soporte. El dibujo de un barandal aislado no acredita que siga al vano al editarlo ni certifica sus fijaciones.",
+          "comprobacion": "Cambiar el ancho y la posición del vano. Comprobar si la protección lo sigue, si las hojas abren y si la sección conserva la ausencia de plataforma. Revisar los anclajes con el especialista.",
+          "referencias": [
+            "frances",
+            "balcon"
+          ],
+          "relacionados": [
+            {
+              "id": "FAC-BALCON-FRANCES",
+              "url": "/elementos.html#FAC-BALCON-FRANCES",
+              "titulo": "Balcón francés"
+            },
+            {
+              "id": "COMP-BALC",
+              "url": "/elementos.html#COMP-BALC",
+              "titulo": "Balcón"
+            },
+            {
+              "id": "1.12",
+              "url": "/indice.html#cap-1-12",
+              "titulo": "Diseño de fachadas y volumetrías",
+              "folio": 88
+            }
+          ]
+        }
+      ],
+      "estados": {
+        "en_desarrollo": "En desarrollo",
+        "parcial": "Parcial",
+        "disponible": "Disponible",
+        "pendiente": "Pendiente"
+      },
+      "fachada": [
+        {
+          "id": "FAC-VOLADO",
+          "nombre": "Volado (losa en cantiléver)",
+          "estado": "parcial",
+          "url": "/elementos.html#FAC-VOLADO"
+        },
+        {
+          "id": "FAC-MARCO-L",
+          "nombre": "Marco arquitectónico en L invertida",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-MARCO-L"
+        },
+        {
+          "id": "FAC-MARCO-U",
+          "nombre": "Marco envolvente en U",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-MARCO-U"
+        },
+        {
+          "id": "FAC-CARTELA",
+          "nombre": "Cartela o pantalla vertical",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-CARTELA"
+        },
+        {
+          "id": "FAC-CEL",
+          "nombre": "Celosía de fachada (segunda piel)",
+          "estado": "disponible",
+          "url": "/elementos.html#FAC-CEL"
+        },
+        {
+          "id": "FAC-QUIEBRA",
+          "nombre": "Quiebrasol",
+          "estado": "disponible",
+          "url": "/elementos.html#FAC-QUIEBRA"
+        },
+        {
+          "id": "FAC-JARD",
+          "nombre": "Jardinera arquitectónica",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-JARD"
+        },
+        {
+          "id": "FAC-PERG",
+          "nombre": "Pérgola",
+          "estado": "disponible",
+          "url": "/elementos.html#FAC-PERG"
+        },
+        {
+          "id": "FAC-REMETIDO",
+          "nombre": "Remetimiento de planta baja",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-REMETIDO"
+        },
+        {
+          "id": "FAC-ZOC",
+          "nombre": "Zoclo o rodapié de fachada",
+          "estado": "pendiente",
+          "url": "/elementos.html#FAC-ZOC"
+        },
+        {
+          "id": "FAC-CORNISA",
+          "nombre": "Cornisa o moldura",
+          "estado": "pendiente",
+          "url": "/elementos.html#FAC-CORNISA"
+        },
+        {
+          "id": "FAC-GOTERO",
+          "nombre": "Gotero",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-GOTERO"
+        },
+        {
+          "id": "FAC-REJA",
+          "nombre": "Reja o protección de ventana",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-REJA"
+        },
+        {
+          "id": "FAC-TOLDO",
+          "nombre": "Toldo o marquesina",
+          "estado": "pendiente",
+          "url": "/elementos.html#FAC-TOLDO"
+        },
+        {
+          "id": "FAC-CHIMENEA",
+          "nombre": "Chimenea",
+          "estado": "pendiente",
+          "url": "/elementos.html#FAC-CHIMENEA"
+        },
+        {
+          "id": "FAC-PROPUESTA",
+          "nombre": "Propuesta de fachadas",
+          "estado": "disponible",
+          "url": "/elementos.html#FAC-PROPUESTA"
+        },
+        {
+          "id": "FAC-PIEL-METAL",
+          "nombre": "Piel metálica",
+          "estado": "disponible",
+          "url": "/elementos.html#FAC-PIEL-METAL"
+        },
+        {
+          "id": "FAC-REVESTIMIENTO",
+          "nombre": "Revestimiento ventilado",
+          "estado": "pendiente",
+          "url": "/elementos.html#FAC-REVESTIMIENTO"
+        },
+        {
+          "id": "FAC-BALCON-FRANCES",
+          "nombre": "Balcón francés",
+          "estado": "parcial",
+          "url": "/elementos.html#FAC-BALCON-FRANCES"
+        },
+        {
+          "id": "FAC-ENREDADERA",
+          "nombre": "Enredadera o muro trepador",
+          "estado": "en_desarrollo",
+          "url": "/elementos.html#FAC-ENREDADERA"
+        },
+        {
+          "id": "FAC-ROTULO",
+          "nombre": "Número oficial y rótulo",
+          "estado": "pendiente",
+          "url": "/elementos.html#FAC-ROTULO"
+        }
+      ],
+      "referencias": [
+        {
+          "id": "crujia",
+          "titulo": "Crujía",
+          "fuente": "Ministerio de Cultura de España",
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1009889.html",
+          "uso": "Muros de carga e hileras de pilares."
+        },
+        {
+          "id": "croquis",
+          "titulo": "El croquis técnico",
+          "fuente": "Universidad Nacional de Rosario",
+          "url": "https://www.fceia.unr.edu.ar/~gverger/descargas/El-Croquis-Tecnico-2011.pdf#page=3",
+          "uso": "Dibujo preliminar e información de proyecto."
+        },
+        {
+          "id": "ornamento",
+          "titulo": "Lacería",
+          "fuente": "Ministerio de Cultura de España",
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1195551.html",
+          "uso": "Ejemplo de ornamento geométrico."
+        },
+        {
+          "id": "moldura",
+          "titulo": "Moldura",
+          "fuente": "Ministerio de Cultura de España",
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1007537.html",
+          "uso": "Clasificación según el perfil."
+        },
+        {
+          "id": "cornisa",
+          "titulo": "Cornisa",
+          "fuente": "Fundación Musaat",
+          "url": "https://fundacionmusaat.musaat.es/diccionario/cornisa/106/",
+          "uso": "Coronación saliente de un edificio."
+        },
+        {
+          "id": "imposta",
+          "titulo": "Imposta",
+          "fuente": "Ministerio de Cultura de España",
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1007562.html",
+          "uso": "Arranque de arco y lectura de pisos."
+        },
+        {
+          "id": "volado",
+          "titulo": "Voladizo",
+          "fuente": "Fundación Musaat",
+          "url": "https://fundacionmusaat.musaat.es/diccionario/voladizo/269/",
+          "uso": "Relación con el apoyo y el borde libre."
+        },
+        {
+          "id": "balcon",
+          "titulo": "Balcón",
+          "fuente": "Ministerio de Cultura de España",
+          "url": "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1009608.html",
+          "uso": "Relación entre hueco, plataforma y fachada."
+        },
+        {
+          "id": "frances",
+          "titulo": "Balcón francés",
+          "fuente": "Hastings Borough Council",
+          "url": "https://www.hastings.gov.uk/planning/need/balcony_decking/",
+          "uso": "Término Juliet balcony, sin plataforma exterior. Solo tipología."
+        }
+      ],
+      "elementos_parciales": [
+        {
+          "id": "COMP-RECT",
+          "nombre": "Volumen rectangular (caja)",
+          "titulo": "Planta rectangular",
+          "alcance": "El caso descrito tiene un nivel y un corredor que divide el rectángulo.",
+          "comprobacion": "Comparar otro reparto sin corredor y comprobar los accesos.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-RECT",
+          "ficha": "/elementos.html#COMP-RECT"
+        },
+        {
+          "id": "COMP-PATIO",
+          "nombre": "Patio de luz",
+          "titulo": "Patio",
+          "alcance": "El patio figura como exterior. Declararlo no acredita el hueco en una losa superior.",
+          "comprobacion": "Superponer plantas y cortar el vacío hasta el cielo.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-PATIO",
+          "ficha": "/elementos.html#COMP-PATIO"
+        },
+        {
+          "id": "COMP-ZAG",
+          "nombre": "Zaguán",
+          "titulo": "Zaguán",
+          "alcance": "El catálogo reconoce un local de transición sin resolver su cubierta propia.",
+          "comprobacion": "Distinguir acceso directo, paso al aire libre y zaguán cubierto.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-ZAG",
+          "ficha": "/elementos.html#COMP-ZAG"
+        },
+        {
+          "id": "COMP-TERR",
+          "nombre": "Terraza",
+          "titulo": "Terraza",
+          "alcance": "Queda por resolver el caso elevado y descubierto sin muro inferior en el borde.",
+          "comprobacion": "Revisar soporte, desnivel y salida en una sección.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-TERR",
+          "ficha": "/elementos.html#COMP-TERR"
+        },
+        {
+          "id": "COMP-BALC",
+          "nombre": "Balcón",
+          "titulo": "Balcón transitable",
+          "alcance": "La ficha combina losa y barandal. Otra orden permite un vuelo puntual.",
+          "comprobacion": "Cotejar puerta, piso exterior y protección del mismo balcón.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-BALC",
+          "ficha": "/elementos.html#COMP-BALC"
+        },
+        {
+          "id": "COMP-MASA",
+          "nombre": "Masa conceptual",
+          "titulo": "Masa del edificio",
+          "alcance": "La ficha parte de un rectángulo. Una masa libre requiere más información.",
+          "comprobacion": "Comparar dos huellas y comprobar entrantes en la envolvente.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-MASA",
+          "ficha": "/elementos.html#COMP-MASA"
+        },
+        {
+          "id": "COMP-ATRIO",
+          "nombre": "Atrio",
+          "titulo": "Atrio",
+          "alcance": "El caso descrito abarca doble altura. Falta contrastar tres niveles.",
+          "comprobacion": "Seguir el hueco y las protecciones en las tres plantas.",
+          "folio": 445,
+          "url": "/indice.html#limite-COMP-ATRIO",
+          "ficha": "/elementos.html#COMP-ATRIO"
+        },
+        {
+          "id": "ESP-CAJON",
+          "nombre": "Cajón de estacionamiento",
+          "titulo": "Cajón de estacionamiento",
+          "alcance": "El vehículo es mobiliario. Su huella por sí sola no define el cajón exigible.",
+          "comprobacion": "Medir espacio de apertura, maniobra y acceso con el vehículo.",
+          "folio": 445,
+          "url": "/indice.html#limite-ESP-CAJON",
+          "ficha": "/elementos.html#ESP-CAJON"
+        },
+        {
+          "id": "MUR-BARDA",
+          "nombre": "Barda perimetral o colindancia",
+          "titulo": "Barda",
+          "alcance": "Se representa mediante un muro. El remate y la cimentación requieren detalle.",
+          "comprobacion": "Cotejar límite, encuentros y arranque en corte.",
+          "folio": 446,
+          "url": "/indice.html#limite-MUR-BARDA",
+          "ficha": "/elementos.html#MUR-BARDA"
+        },
+        {
+          "id": "EST-CTRABE",
+          "nombre": "Contratrabe",
+          "titulo": "Contratrabe",
+          "alcance": "La propuesta estructural puede producirla. La ficha no acredita una orden directa.",
+          "comprobacion": "Rastrear su origen, sección y cantidad al editar la propuesta.",
+          "folio": 446,
+          "url": "/indice.html#limite-EST-CTRABE",
+          "ficha": "/elementos.html#EST-CTRABE"
+        },
+        {
+          "id": "EST-IPR",
+          "nombre": "Viga de acero IPR",
+          "titulo": "Trabe de perfil IPR",
+          "alcance": "Se reconoce el perfil de la trabe. Queda por demostrar el dibujo de uniones.",
+          "comprobacion": "Revisar encuentro, conexión y despiece en el mismo eje.",
+          "folio": 446,
+          "url": "/indice.html#limite-EST-IPR",
+          "ficha": "/elementos.html#EST-IPR"
+        },
+        {
+          "id": "EST-ARMADO",
+          "nombre": "Armado de refuerzo",
+          "titulo": "Acero de refuerzo",
+          "alcance": "Los cuadros y la memoria describen el armado. Queda pendiente su modelado individual.",
+          "comprobacion": "Conciliar marcas y cantidades con una pieza tridimensional.",
+          "folio": 446,
+          "url": "/indice.html#limite-EST-ARMADO",
+          "ficha": "/elementos.html#EST-ARMADO"
+        },
+        {
+          "id": "EST-LOSA-INCL",
+          "nombre": "Losa inclinada",
+          "titulo": "Losa inclinada",
+          "alcance": "Se documenta una cubierta inclinada. El entrepiso inclinado es otro caso.",
+          "comprobacion": "Comprobar cotas y apoyos de una losa entre dos niveles.",
+          "folio": 446,
+          "url": "/indice.html#limite-EST-LOSA-INCL",
+          "ficha": "/elementos.html#EST-LOSA-INCL"
+        },
+        {
+          "id": "VAN-PTA-DOB",
+          "nombre": "Puerta doble",
+          "titulo": "Puerta de dos hojas",
+          "alcance": "Se registra el ancho del vano. La segunda hoja requiere representación propia.",
+          "comprobacion": "Abrir cada hoja y cotejar los dos barridos y el paso libre.",
+          "folio": 446,
+          "url": "/indice.html#limite-VAN-PTA-DOB",
+          "ficha": "/elementos.html#VAN-PTA-DOB"
+        },
+        {
+          "id": "VAN-PORTON",
+          "nombre": "Portón o puerta de cochera",
+          "titulo": "Portón",
+          "alcance": "La ficha usa una puerta. Quedan por detallar motor, guías y herrería.",
+          "comprobacion": "Probar apertura, espacio de guardado y paso peatonal.",
+          "folio": 446,
+          "url": "/indice.html#limite-VAN-PORTON",
+          "ficha": "/elementos.html#VAN-PORTON"
+        },
+        {
+          "id": "VAN-VEN-FIJA",
+          "nombre": "Ventana fija",
+          "titulo": "Ventana fija",
+          "alcance": "La operación se informa en la ficha de cancelería.",
+          "comprobacion": "Comprobar vidrio fijo en plano, cuadro y cálculo de apertura.",
+          "folio": 446,
+          "url": "/indice.html#limite-VAN-VEN-FIJA",
+          "ficha": "/elementos.html#VAN-VEN-FIJA"
+        },
+        {
+          "id": "VAN-VEN-PROY",
+          "nombre": "Ventana proyectante",
+          "titulo": "Ventana proyectante",
+          "alcance": "La ficha declara el tipo. Queda por verificar el movimiento dibujado.",
+          "comprobacion": "Revisar pivote, proyección y choque con elementos exteriores.",
+          "folio": 447,
+          "url": "/indice.html#limite-VAN-VEN-PROY",
+          "ficha": "/elementos.html#VAN-VEN-PROY"
+        },
+        {
+          "id": "VAN-HUECO",
+          "nombre": "Hueco en muro o losa",
+          "titulo": "Hueco",
+          "alcance": "El catálogo distingue huecos rectangulares en losa y vanos en muro.",
+          "comprobacion": "Contrastar un contorno irregular en planta y sección.",
+          "folio": 447,
+          "url": "/indice.html#limite-VAN-HUECO",
+          "ficha": "/elementos.html#VAN-HUECO"
+        },
+        {
+          "id": "VAN-DUCTO",
+          "nombre": "Ducto vertical",
+          "titulo": "Ducto vertical",
+          "alcance": "Existe el hueco de losa. La continuidad del ducto requiere cotejo entre pisos.",
+          "comprobacion": "Alinear pasos y sección libre en cada nivel.",
+          "folio": 447,
+          "url": "/indice.html#limite-VAN-DUCTO",
+          "ficha": "/elementos.html#VAN-DUCTO"
+        },
+        {
+          "id": "VAN-PORTICO-VID",
+          "nombre": "Puerta de cristal templado",
+          "titulo": "Puerta de vidrio",
+          "alcance": "La ficha parte de una puerta común y remite el detalle a cancelería.",
+          "comprobacion": "Vincular herraje de piso, hoja de vidrio y arco de giro.",
+          "folio": 447,
+          "url": "/indice.html#limite-VAN-PORTICO-VID",
+          "ficha": "/elementos.html#VAN-PORTICO-VID"
+        },
+        {
+          "id": "VAN-GUILLOTINA",
+          "nombre": "Ventana de guillotina",
+          "titulo": "Ventana de guillotina",
+          "alcance": "El tipo consta en cancelería. El claro útil al deslizar requiere comprobación.",
+          "comprobacion": "Medir apertura vertical y reconocer las hojas superpuestas.",
+          "folio": 447,
+          "url": "/indice.html#limite-VAN-GUILLOTINA",
+          "ficha": "/elementos.html#VAN-GUILLOTINA"
+        },
+        {
+          "id": "CUB-ALERO",
+          "nombre": "Alero",
+          "titulo": "Alero",
+          "alcance": "La ficha contempla cubierta inclinada y vuelo perimetral en losa plana.",
+          "comprobacion": "Contrastar un solo borde, desagüe y cara inferior en corte.",
+          "folio": 447,
+          "url": "/indice.html#limite-CUB-ALERO",
+          "ficha": "/elementos.html#CUB-ALERO"
+        },
+        {
+          "id": "CUB-IMPER",
+          "nombre": "Impermeabilización",
+          "titulo": "Impermeabilización",
+          "alcance": "El presupuesto reconoce el concepto. Falta cotejar la capa física.",
+          "comprobacion": "Conciliar superficie, encuentros y retornos con el detalle.",
+          "folio": 447,
+          "url": "/indice.html#limite-CUB-IMPER",
+          "ficha": "/elementos.html#CUB-IMPER"
+        },
+        {
+          "id": "CUB-PENDIENTE",
+          "nombre": "Pendiente de azotea y relleno",
+          "titulo": "Pendiente pluvial",
+          "alcance": "Se dibuja la pendiente. El relleno no figura separado en esa ficha.",
+          "comprobacion": "Comparar cotas de desagüe y volumen de relleno.",
+          "folio": 447,
+          "url": "/indice.html#limite-CUB-PENDIENTE",
+          "ficha": "/elementos.html#CUB-PENDIENTE"
+        },
+        {
+          "id": "CUB-IMPOSTA",
+          "nombre": "Imposta o faldón",
+          "titulo": "Imposta de cubierta",
+          "alcance": "El catálogo la trata como parte del alero.",
+          "comprobacion": "Delimitar su perfil y distinguirlo de una franja entre pisos.",
+          "folio": 448,
+          "url": "/indice.html#limite-CUB-IMPOSTA",
+          "ficha": "/elementos.html#CUB-IMPOSTA"
+        },
+        {
+          "id": "FAC-VOLADO",
+          "nombre": "Volado (losa en cantiléver)",
+          "titulo": "Volado",
+          "alcance": "El catálogo describe una salida perimetral. Existe además una orden por lado y tramo.",
+          "comprobacion": "Verificar el tramo elegido en planta, corte y modelo reabierto.",
+          "folio": 448,
+          "url": "/indice.html#limite-FAC-VOLADO",
+          "ficha": "/elementos.html#FAC-VOLADO"
+        },
+        {
+          "id": "FAC-BALCON-FRANCES",
+          "nombre": "Balcón francés",
+          "titulo": "Balcón francés",
+          "alcance": "El barandal es genérico. La ficha deja sin definir el herraje específico del vano.",
+          "comprobacion": "Mover el vano y verificar la protección sin añadir plataforma.",
+          "folio": 448,
+          "url": "/indice.html#limite-FAC-BALCON-FRANCES",
+          "ficha": "/elementos.html#FAC-BALCON-FRANCES"
+        },
+        {
+          "id": "ESC-VOLADA",
+          "nombre": "Escalera de huellas voladas",
+          "titulo": "Escalera volada",
+          "alcance": "Hay peldaños en disposiciones I, L y U. El empotramiento requiere detalle.",
+          "comprobacion": "Coordinar muro, peldaño y apoyo mediante sección.",
+          "folio": 448,
+          "url": "/indice.html#limite-ESC-VOLADA",
+          "ficha": "/elementos.html#ESC-VOLADA"
+        },
+        {
+          "id": "BAR-PASAM",
+          "nombre": "Pasamanos",
+          "titulo": "Pasamanos",
+          "alcance": "Queda por verificar el pasamanos adosado al muro sin postes.",
+          "comprobacion": "Diferenciar línea de apoyo manual y protección del borde.",
+          "folio": 448,
+          "url": "/indice.html#limite-BAR-PASAM",
+          "ficha": "/elementos.html#BAR-PASAM"
+        },
+        {
+          "id": "PAI-ASADOR",
+          "nombre": "Terraza gourmet con asador",
+          "titulo": "Asador",
+          "alcance": "Se contempla como mueble. Una barra equipada abre tareas adicionales.",
+          "comprobacion": "Resolver tarja, acometidas, área de trabajo y paso exterior.",
+          "folio": 448,
+          "url": "/indice.html#limite-PAI-ASADOR",
+          "ficha": "/elementos.html#PAI-ASADOR"
+        },
+        {
+          "id": "PAI-ANDADOR",
+          "nombre": "Andador",
+          "titulo": "Andador",
+          "alcance": "La ficha describe una superficie gráfica de jardín.",
+          "comprobacion": "Seguir ancho, cotas y continuidad del recorrido en el modelo.",
+          "folio": 448,
+          "url": "/indice.html#limite-PAI-ANDADOR",
+          "ficha": "/elementos.html#PAI-ANDADOR"
+        },
+        {
+          "id": "PAI-JARDINERA",
+          "nombre": "Jardinera de piso",
+          "titulo": "Jardinera de paisaje",
+          "alcance": "La representación de jardín cubre una superficie. Falta contrastar su volumen.",
+          "comprobacion": "Medir contención, profundidad y salida de agua en corte.",
+          "folio": 448,
+          "url": "/indice.html#limite-PAI-JARDINERA",
+          "ficha": "/elementos.html#PAI-JARDINERA"
+        },
+        {
+          "id": "PAI-PAV",
+          "nombre": "Pavimento exterior",
+          "titulo": "Pavimento exterior",
+          "alcance": "Existe un acabado de piso. Se requiere el despiece del pavimento.",
+          "comprobacion": "Confrontar módulo, juntas y recortes con el área colocada.",
+          "folio": 449,
+          "url": "/indice.html#limite-PAI-PAV",
+          "ficha": "/elementos.html#PAI-PAV"
+        },
+        {
+          "id": "PAI-TERRENO",
+          "nombre": "Terreno y topografía",
+          "titulo": "Superficie del terreno",
+          "alcance": "El expediente contiene datos del sitio. Plataformas y taludes requieren contraste.",
+          "comprobacion": "Comparar perfil natural y propuesto en la misma sección.",
+          "folio": 449,
+          "url": "/indice.html#limite-PAI-TERRENO",
+          "ficha": "/elementos.html#PAI-TERRENO"
+        },
+        {
+          "id": "PAI-BOLARDO",
+          "nombre": "Bolardo y mobiliario urbano",
+          "titulo": "Bolardo",
+          "alcance": "La referencia de mobiliario urbano describe una banca. No acredita un bolardo.",
+          "comprobacion": "Identificar la pieza por su función y medir el paso libre.",
+          "folio": 449,
+          "url": "/indice.html#limite-PAI-BOLARDO",
+          "ficha": "/elementos.html#PAI-BOLARDO"
+        },
+        {
+          "id": "ILU-CIRCUITO",
+          "nombre": "Circuito y apagador de escena",
+          "titulo": "Circuito de iluminación",
+          "alcance": "Hay control por capa. Una escena programable exige identificar sus circuitos.",
+          "comprobacion": "Cambiar de escena y comprobar qué luminarias responden.",
+          "folio": 449,
+          "url": "/indice.html#limite-ILU-CIRCUITO",
+          "ficha": "/elementos.html#ILU-CIRCUITO"
+        },
+        {
+          "id": "CAR-COCINA",
+          "nombre": "Cocina integral",
+          "titulo": "Carpintería de cocina",
+          "alcance": "La ficha deja pendiente el plano de modulación de la carpintería.",
+          "comprobacion": "Revisar frentes, módulos y equipos contra el alzado.",
+          "folio": 449,
+          "url": "/indice.html#limite-CAR-COCINA",
+          "ficha": "/elementos.html#CAR-COCINA"
+        },
+        {
+          "id": "CAR-PUERTA-CLOSET",
+          "nombre": "Puerta de clóset",
+          "titulo": "Puerta de clóset",
+          "alcance": "Se considera el clóset como mueble. Sus frentes requieren detalle separado.",
+          "comprobacion": "Comprobar apertura de puertas y cajones con la cama en uso.",
+          "folio": 449,
+          "url": "/indice.html#limite-CAR-PUERTA-CLOSET",
+          "ficha": "/elementos.html#CAR-PUERTA-CLOSET"
+        },
+        {
+          "id": "ALU-PERSIANA",
+          "nombre": "Persiana o cortina",
+          "titulo": "Persiana",
+          "alcance": "Existe un criterio de interiorismo. La pieza dibujada requiere verificación.",
+          "comprobacion": "Cotejar hueco, cajón, guías y recorrido en el modelo.",
+          "folio": 449,
+          "url": "/indice.html#limite-ALU-PERSIANA",
+          "ficha": "/elementos.html#ALU-PERSIANA"
+        },
+        {
+          "id": "ALU-VIDRIO",
+          "nombre": "Vidrio especial",
+          "titulo": "Vidrio",
+          "alcance": "Se distinguen tipos de vidrio. Doble acristalamiento y laminado requieren detalle.",
+          "comprobacion": "Identificar capas, composición y encuentro con el marco.",
+          "folio": 449,
+          "url": "/indice.html#limite-ALU-VIDRIO",
+          "ficha": "/elementos.html#ALU-VIDRIO"
+        },
+        {
+          "id": "DOC-DETALLE",
+          "nombre": "Detalle constructivo",
+          "titulo": "Detalle constructivo",
+          "alcance": "Se contemplan detalles tipo. Falta comprobar un detalle libre del proyecto.",
+          "comprobacion": "Vincular un corte propio con su llamada y la revisión de origen.",
+          "folio": 450,
+          "url": "/indice.html#limite-DOC-DETALLE",
+          "ficha": "/elementos.html#DOC-DETALLE"
+        },
+        {
+          "id": "DOC-TEXTO",
+          "nombre": "Texto o nota",
+          "titulo": "Texto en lámina",
+          "alcance": "Existen notas de instalaciones. El texto libre es un caso distinto.",
+          "comprobacion": "Reabrir la lámina y verificar contenido, posición y escala.",
+          "folio": 450,
+          "url": "/indice.html#limite-DOC-TEXTO",
+          "ficha": "/elementos.html#DOC-TEXTO"
+        },
+        {
+          "id": "ORG-CONJUNTO",
+          "nombre": "Conjunto o grupo",
+          "titulo": "Conjunto",
+          "alcance": "Se admiten espejo y duplicación. La identidad de un grupo nombrado queda abierta.",
+          "comprobacion": "Guardar, reabrir y seleccionar el grupo sin perder miembros.",
+          "folio": 450,
+          "url": "/indice.html#limite-ORG-CONJUNTO",
+          "ficha": "/elementos.html#ORG-CONJUNTO"
+        },
+        {
+          "id": "ORG-MODULO",
+          "nombre": "Módulo repetido",
+          "titulo": "Módulo vinculado",
+          "alcance": "Duplicar un nivel produce una copia. Falta confirmar cambios vinculados.",
+          "comprobacion": "Editar el original y distinguir copias de instancias vinculadas.",
+          "folio": 450,
+          "url": "/indice.html#limite-ORG-MODULO",
+          "ficha": "/elementos.html#ORG-MODULO"
+        },
+        {
+          "id": "ORG-VARIANTE",
+          "nombre": "Opción de diseño o variante",
+          "titulo": "Variante",
+          "alcance": "Hay propuestas alternativas. La ficha deja abierta su conservación simultánea.",
+          "comprobacion": "Reabrir dos versiones y reconocer cuál fue adoptada.",
+          "folio": 450,
+          "url": "/indice.html#limite-ORG-VARIANTE",
+          "ficha": "/elementos.html#ORG-VARIANTE"
+        },
+        {
+          "id": "ORG-CLASIF",
+          "nombre": "Clasificación del elemento",
+          "titulo": "Clasificación",
+          "alcance": "Se asignan familia y clase IFC. La clasificación externa es un alcance adicional.",
+          "comprobacion": "Comprobar código, esquema y versión después de exportar.",
+          "folio": 450,
+          "url": "/indice.html#limite-ORG-CLASIF",
+          "ficha": "/elementos.html#ORG-CLASIF"
+        },
+        {
+          "id": "ORG-PROPIEDAD",
+          "nombre": "Propiedad personalizada",
+          "titulo": "Propiedad",
+          "alcance": "Se copian propiedades existentes. Falta confirmar la creación libre de una nueva.",
+          "comprobacion": "Añadir un campo con unidad y cotejarlo después de reabrir.",
+          "folio": 450,
+          "url": "/indice.html#limite-ORG-PROPIEDAD",
+          "ficha": "/elementos.html#ORG-PROPIEDAD"
+        }
+      ]
     }
   },
   "atribucion_cc": {

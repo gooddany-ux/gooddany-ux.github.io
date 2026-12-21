@@ -22,6 +22,7 @@
     }
     home.hidden=company;
     $('verificacion').hidden=company;
+    if($('cuaderno-diseno'))$('cuaderno-diseno').hidden=company;
     business.hidden=!company;
     $('atajos').hidden=company;
     $('ejemplo').hidden=company;
@@ -226,6 +227,82 @@
     };
   })();
 
+  // Cuaderno de diseño. Las fichas y figuras existen sin JavaScript.
+  const mostrarCuaderno = (function(){
+    const root = $('cuaderno-diseno');
+    if (!root) return ()=>{};
+    const box = $('cd-q'), rows=[...root.querySelectorAll('.cd-ficha')];
+    const data=rows.map(el=>plain(el.textContent+' '+el.id.replaceAll('-',' ')));
+    const filtrar = () => {
+      const terms=words(box.value);
+      let visibles=0;
+      rows.forEach((row,i)=>{
+        row.hidden=!terms.every(k=>data[i].includes(k));
+        if(!row.hidden)visibles++;
+      });
+      $('cd-total').textContent=visibles+' de '+rows.length;
+      $('cd-sin').hidden=!!visibles;
+    };
+    box.addEventListener('input',filtrar);
+    $('cd-clear').addEventListener('click',()=>{box.value='';filtrar();box.focus();});
+    root.querySelector('.cd-buscar').hidden=false;
+    const col=$('cd-eje'),med=$('cd-medida'),metros=x=>(x/100).toFixed(2)+' m';
+    if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+      const dialog = document.createElement('dialog');
+      dialog.className='cd-zoom'; dialog.setAttribute('aria-labelledby','cd-zoom-title');
+      dialog.innerHTML='<div><h3 id="cd-zoom-title"></h3><button type="button">Cerrar ×</button></div><section tabindex="0" aria-label="Esquema desplazable"></section><p></p>';
+      root.append(dialog);
+      const close=dialog.querySelector('button'),zone=dialog.querySelector('section'),hint=dialog.querySelector('p');
+      close.addEventListener('click',()=>dialog.close());
+      dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+      root.querySelectorAll('figure').forEach(f=>{
+        const btn=document.createElement('button');btn.type='button';btn.className='cd-abrir';btn.textContent='Ampliar esquema';
+        f.append(btn);btn.addEventListener('click',()=>{
+          $('cd-zoom-title').textContent=f.closest('.cd-tema').querySelector('summary strong').textContent;
+          zone.replaceChildren(f.querySelector('svg').cloneNode(true));
+          dialog.showModal();
+          zone.scrollLeft=0;
+          hint.textContent=(zone.scrollWidth>zone.clientWidth?'Desliza el esquema a los lados. ':'')+f.querySelector('figcaption').textContent;
+          close.focus();
+        });
+      });
+    }
+    const trama=$('crujias').querySelector('.cd-dibujo');
+    const xy=clave=>trama.querySelector('[data-cota="'+clave+'"]');
+    function acotar(){
+      const eje=Number(col.value),a=eje-33,b=800-eje-33;
+      $('cd-pos').textContent=metros(eje);
+      col.setAttribute('aria-valuetext',metros(eje)+' desde la izquierda');
+      $('cd-util').children[0].textContent=metros(a)+' útiles';
+      $('cd-util').children[1].textContent=metros(b)+' útiles';
+      med.querySelector('.cd-bar').style.gridTemplateColumns='2.5% '+(eje-30)+'fr 2.5% '+(770-eje)+'fr 2.5%';
+      const ejePx=35+.55*eje, dif=ejePx-238.5;
+      xy('a').setAttribute('width',(eje-30)*.55);
+      xy('b').setAttribute('x',ejePx+5.5);
+      xy('b').setAttribute('width',(770-eje)*.55);
+      for(const q of trama.querySelectorAll('[data-cota="centro"]'))q.setAttribute('transform','translate('+dif+' 0)');
+      xy('izq').setAttribute('d','M40.5 40L'+ejePx+' 40');
+      xy('der').setAttribute('d','M'+ejePx+' 40L469.5 40');
+      for(const q of trama.querySelectorAll('text[data-cota]'))q.setAttribute('transform','translate('+(dif/2)+' 0)');
+      xy('eje-a').textContent=metros(eje-10);xy('eje-b').textContent=metros(790-eje);
+      xy('claro-a').textContent=metros(eje-30);xy('claro-b').textContent=metros(770-eje);
+      trama.setAttribute('aria-label','Entre caras, '+metros(eje-30)+' y '+metros(770-eje)+'. Con acabado, '+metros(a)+' y '+metros(b)+'.');
+    }
+    med.querySelector('button').addEventListener('click',()=>{col.value='370';acotar();col.focus()});
+    col.addEventListener('input',acotar);acotar();med.hidden=false;
+    const demo=$('cd-motivo');
+    function indicador(){
+      const n=demo.querySelectorAll('input:checked').length;
+      $('cd-score').textContent=n+' de 3 · '+(100*n/3).toFixed(1)+' %';
+    }
+    demo.addEventListener('change',indicador);indicador();demo.hidden=false;
+    return el=>{
+      if(el.closest('#limites-elementos') && box.value && (el.hidden || el.id==='limites-elementos')){
+        box.value='';filtrar();
+      }
+    };
+  })();
+
   let lastRestore = 0;
   function restore(){
     const request = ++lastRestore;
@@ -235,7 +312,8 @@
       if(f.selectedIndex===-1)f.selectedIndex=0;
     }
     const el = $(location.hash.slice(1));
-    const isCheck=!!el?.closest('#verificacion');
+    const isCheck=!!el?.closest('#verificacion,#cuaderno-diseno');
+    if(el?.closest('#cuaderno-diseno'))mostrarCuaderno(el);
     const scrollTarget=controlEdicion(el);
     const entrance=el===home || el===$('empresa');
     const section=el?.closest('.im-section');
