@@ -20,7 +20,7 @@
       const words=lower(search.value).split(/\s+/).filter(Boolean);
       visible=[];
       for(const [node,haystack] of matches) {
-        const keep=filters.every(select=>!select.value||node.dataset[select.dataset.field]===select.value)
+        const keep=filters.every(select=>!select.value||(select.dataset.field==='oc' ? (node.dataset.oc||'').split(' ').includes(select.value) : node.dataset[select.dataset.field]===select.value))
               && words.every(w=>haystack.includes(w));
         node.hidden=!keep;
         if(keep)visible.push(node);

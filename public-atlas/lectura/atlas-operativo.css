@@ -92,7 +92,7 @@ main{max-width:1160px;padding:22px 24px 52px;box-sizing:content-box}
 .op .s-prueba,.op .s-aclarada,.op .s-ruta{background:#dfefe3;color:#19513d}
 .op .s-visor,.op .s-proceso{background:#dbefec;color:#16544b}
 .op .s-copia,.op .s-parcial,.op .s-opcional,.op .s-aislada{background:#faf0d5;color:#704800}
-.op .s-resultado,.op .s-llamada,.op .s-pendiente{background:#fbe6e1;color:#8c331c}
+.op .s-resultado,.op .s-anotada,.op .s-pendiente{background:#fbe6e1;color:#8c331c}
 .op .s-retirada,.op .s-herramienta{background:#f1eeea;color:#5f5348}
 .op .op-card h3{font-size:1.32rem}
 .op .op-when{font-weight:650;font-size:.88rem;color:#38604e}

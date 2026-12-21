@@ -2,6 +2,16 @@
 
 > Edición documental del 20 de diciembre de 2026. El estado de una capacidad depende de la prueba y del recorrido que la utilizó. El séptimo hito del Plan Único sigue por comprobar.
 
+## Recorrido de CC Arquitectura
+
+[Ciclo completo](https://gooddany-ux.github.io/ciclo.html) · [Diseño](https://gooddany-ux.github.io/diseno.html) · [Construcción](https://gooddany-ux.github.io/construccion.html) · [Desarrollo](https://gooddany-ux.github.io/desarrollo.html)
+
+Las cuatro guías contienen 39 capítulos. En el ciclo, 8 bloques agrupan 21 etapas. La interfaz presenta 10 pasos en 6 fases. La coordinación técnica usa 12 referencias y el diseño distingue 8 hitos creativos. El tablero de siete hitos mide el desarrollo del software. Leer cada registro con su fecha y su alcance.
+
+Corte de IMPVC · 20 de diciembre de 2026 a las 18:31, centro de México. Se contrastaron el código instalado, el recibo y las sesiones consultadas. La prueba de un componente no demuestra que el ciclo completo se haya ejecutado. El caso de 8 × 18 m permanece en 6 de 7 hasta acreditar una planta adoptada y comprobar el encargo en planta y corte.
+
+El bloque ciclo_y_construccion del JSON vincula las etapas, el organigrama, el ensayo, las áreas, los estilos, el dibujo y la obra. Incluye el desarrollo de cada capítulo y 88 aplicaciones con referencias de página. Las direcciones que empiezan con / se resuelven desde [la portada](https://gooddany-ux.github.io/).
+
 ## Sistema y empresa
 
 **Acceso por tarea** [Sistema](https://gooddany-ux.github.io/sistema.html) · [Procesos](https://gooddany-ux.github.io/funcionamiento.html) · [Elementos](https://gooddany-ux.github.io/elementos.html) · [Auditoría](https://gooddany-ux.github.io/auditoria.html) · [Empresa](https://gooddany-ux.github.io/empresa.html) · [13 tomos](https://gooddany-ux.github.io/coleccion.html)

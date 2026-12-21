@@ -60,8 +60,12 @@ jobs:
           atlas-vivienda.js
           auditoria.html
           cc-arquitectura-publico.md
+          ciclo.html
           coleccion-r26.json
           coleccion.html
+          construccion.html
+          desarrollo.html
+          diseno.html
           elementos.html
           empresa.html
           funcionamiento.html
@@ -85,6 +89,8 @@ jobs:
           lectura/atlas-portada.js
           lectura/atlas-puentes.css
           lectura/atlas-puentes.js
+          lectura/atlas-recorrido.css
+          lectura/atlas-recorrido.js
           lectura/atlas-recursos/capas.svg
           lectura/atlas-recursos/dm-sans-LICENSE.txt
           lectura/atlas-recursos/dm-sans-latin-wght-normal.woff2
@@ -195,9 +201,12 @@ jobs:
           vivienda-isometrica.webp
           ATLAS
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 155
+          test "$(find _pages -type f | wc -l)" -eq 161
       - uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: _pages
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

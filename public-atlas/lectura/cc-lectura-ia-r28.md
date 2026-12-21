@@ -8,6 +8,1681 @@ CC Arquitectura es un prototipo de asistente para diseñar y coordinar proyectos
 
 **Auditoría** [Estado por función](https://gooddany-ux.github.io/auditoria.html#funciones) · [Errores y hallazgos](https://gooddany-ux.github.io/auditoria.html#errores) · [Archivos y peso](https://gooddany-ux.github.io/auditoria.html#volumen) · [Datos del terreno](https://gooddany-ux.github.io/funcionamiento.html#geografia) · [Base de precios](https://gooddany-ux.github.io/funcionamiento.html#base-precios)
 
+## Recorrido de CC Arquitectura
+
+[Ciclo completo](https://gooddany-ux.github.io/ciclo.html) · [Diseño](https://gooddany-ux.github.io/diseno.html) · [Construcción](https://gooddany-ux.github.io/construccion.html) · [Desarrollo](https://gooddany-ux.github.io/desarrollo.html)
+
+Las cuatro guías contienen 39 capítulos. En el ciclo, 8 bloques agrupan 21 etapas. La interfaz presenta 10 pasos en 6 fases. La coordinación técnica usa 12 referencias y el diseño distingue 8 hitos creativos. El tablero de siete hitos mide el desarrollo del software. Leer cada registro con su fecha y su alcance.
+
+Corte de IMPVC · 20 de diciembre de 2026 a las 18:31, centro de México. Se contrastaron el código instalado, el recibo y las sesiones consultadas. La prueba de un componente no demuestra que el ciclo completo se haya ejecutado. El caso de 8 × 18 m permanece en 6 de 7 hasta acreditar una planta adoptada y comprobar el encargo en planta y corte.
+
+El bloque ciclo_y_construccion del JSON vincula las etapas, el organigrama, el ensayo, las áreas, los estilos, el dibujo y la obra. Incluye el desarrollo de cada capítulo y 88 aplicaciones con referencias de página. Las direcciones que empiezan con / se resuelven desde [la portada](https://gooddany-ux.github.io/).
+
+## [Del encargo a la operación](https://gooddany-ux.github.io/ciclo.html)
+
+### [Cómo leer los recorridos](https://gooddany-ux.github.io/ciclo.html#escalas)
+
+Para entender una casa, sigue las 21 etapas. Para saber qué hace el programa en una pantalla, usa la secuencia de tareas. Los números cambian porque cada lista responde una pregunta distinta.
+
+- 8 bloques · 21 etapas · El proyecto completo, los trabajos de obra y la operación del inmueble. · Seguir un encargo
+- 10 pasos · 6 fases · Las tareas que se pueden recorrer en la interfaz, desde el encargo hasta la entrega. · Ver lo que elige el usuario
+- 12 etapas de referencia · La secuencia que asocia responsables, revisiones y documentos. Empieza en el número 0. · Consultar la coordinación
+- 8 hitos creativos · El recorrido específico que propone, compara, corrige y adopta una alternativa. · Entender el diseño
+- 5 momentos de seguimiento · La lectura de los eventos de un encargo de vivienda. Su detalle depende de lo efectivamente registrado. · Leer el seguimiento
+- 7 hitos del plan de diseño · Los compromisos de mejora del software. El tablero conserva fecha, prueba y siguiente comprobación. · Abrir el plan
+- El ciclo integral reúne los alcances de los tomos 01, 03, 04 y 05 y de las guías de ciclo y entregables. Las relaciones entre escalas facilitan la lectura. Cada encargo conserva su alcance.
+
+### [El recorrido en ocho bloques](https://gooddany-ux.github.io/ciclo.html#mapa)
+
+Cada etapa explica qué recibe, qué transforma, qué entrega y qué revisar. Entra en la evidencia de la función para distinguir análisis del código, prueba acotada y uso observado. Un encargo puede terminar al entregar el proyecto.
+
+- 01 · Encargo Etapa 01
+- 02 · Predio y programa Etapas 02–04
+- 03 · Diseño y alternativas Etapas 05–06
+- 04 · Ingeniería coordinada Etapas 07–08
+- 05 · Archivos y entrega Etapas 09–16
+- 06 · Ejecución de obra Etapas 17–18
+- 07 · Cierre y recepción Etapas 19–20
+- 08 · Operación y retorno Etapa 21
+- H1 · 01–16
+- Proyecto y entregas
+- Una revisión, sus planos y los archivos contratados.
+- H2 · 17–20
+- Obra y recepción
+- La evidencia de campo y los actos de las personas responsables.
+- H3 · 21
+- Operación
+- El historial del inmueble y las lecciones que se vuelven a comprobar.
+- Bloque 01 · Encargo · H1
+- ¿Qué se pide, quién lo decide y qué documentos ya existen?
+- 01 · Entender y registrar el encargo ¿Qué sería una entrega correcta para este cliente?
+- Entrada · Mensaje, correcciones, archivos, usos, terreno si existe y decisiones que deben respetarse.
+- Qué sucede · La entrada identifica el encargo y conserva la fuente de cada condición. Separa una ampliación de la solicitud de un reintento del mismo mensaje. El Director puede recuperar el último estado y pedir sólo lo que falta.
+- Qué queda · Una ficha de encargo con sus referencias y una lista de condiciones por confirmar.
+- Formatos y soportes · Registro del expediente y originales adjuntos. El profesional conserva el origen de cada dato.
+- Cómo verificarlo · Reabrir por identidad, verificar la última corrección y comprobar que una repetición no creó otro proyecto. Una solicitud aceptada aún necesita evidencia del arranque.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- Bloque 02 · Predio y programa · H1
+- ¿Qué admite el terreno y qué necesita quien lo va a habitar?
+- 02 · Leer el predio y lo existente ¿Dónde está el terreno y cuál es su forma real?
+- Entrada · Ubicación orientativa, polígono, calle, orientación, niveles, levantamiento y elementos que se conservan.
+- Qué sucede · Se contrastan linderos, lados de acceso, desniveles y el sistema de coordenadas. Una ubicación GPS ayuda a situar el proyecto. Para decidir el desplante hace falta geometría con unidades, origen y procedencia comprobables.
+- Qué queda · Un conjunto de geometría y contexto, con las fuentes asociadas y su incertidumbre.
+- Formatos y soportes · Base de sitio en el expediente. Levantamiento, plano, nube de puntos, fotos o documentos según la entrada.
+- Cómo verificarlo · Comparar la huella usada para diseñar con la que se recibió. Seguir un punto desde su cota hasta el perfil que aparece en el corte.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- 03 · Determinar factibilidad y restricciones ¿Qué parte puede ocuparse y con qué condiciones?
+- Entrada · Predio, uso solicitado, jurisdicción, fuente y fecha de las reglas, riesgos y afectaciones pendientes.
+- Qué sucede · Se cruzan la superficie, retiros, ocupación, intensidad y permeabilidad con el uso y la fuente que corresponda. Se distinguen una referencia regional, un aviso de zona y una afectación comprobada en el lote.
+- Qué queda · Una evaluación por predio y jurisdicción. Cada restricción queda asociada a su fuente o a una consulta pendiente.
+- Formatos y soportes · Registro de criterios y resumen legible. Informe en PDF cuando lo requiera el alcance.
+- Cómo verificarlo · Verificar si el generador utilizó el polígono admisible. Si se desconoce la zona aplicable, la capacidad máxima sigue por confirmar.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- 04 · Formalizar programa y entregas ¿A qué personas y actividades debe responder la casa?
+- Entrada · Habitantes, capacidades, accesibilidad, presupuesto objetivo, prioridades, géneros y piezas solicitadas.
+- Qué sucede · El programa transforma palabras en espacios, cantidades, relaciones y restricciones. Distingue dos recámaras del mismo tipo de dos maneras de llamar a una sola sala. Una función compartida conserva las actividades que deben caber.
+- Qué queda · Un programa de uso y una lista de entregables requeridos, con una identidad por recinto o actividad cuando corresponda.
+- Formatos y soportes · Ficha nativa, tabla o resumen del programa. El cliente puede revisar prioridades y el profesional puede comprobar dimensiones.
+- Cómo verificarlo · Cotejar número de usuarios, piezas, niveles y relaciones. Un medio baño y un baño completo requieren equipamiento distinto. Un jardín visible puede carecer de acceso.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- Bloque 03 · Diseño y alternativas · H1
+- ¿Qué opción se puede habitar y cuál quedó guardada?
+- 05 · Buscar y comparar alternativas ¿Qué organizaciones diferentes cumplen el mismo encargo?
+- Entrada · Programa, huella admisible, pisos, orientaciones, acceso, límites de la búsqueda y prioridades.
+- Qué sucede · El área creativa puede variar trazado, posición del núcleo, patios, relaciones entre niveles y exposición. Se revisan usos, recorridos y conflictos antes de ordenar las propuestas. Una ronda puede terminar sin alternativa elegible.
+- Qué queda · Las alternativas realmente producidas, sus motivos de descarte y una comparación cuando procede.
+- Formatos y soportes · Datos y vistas de estudio. Las vistas exportadas pueden pasar a PDF o SVG. El número de opciones depende de la búsqueda.
+- Cómo verificarlo · Comprobar que cambió la distribución y que la comparación usó las mismas condiciones. Identificar por separado la favorita, la elegible y la guardada.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- 06 · Desarrollar y adoptar arquitectura ¿Qué opción quedó en el modelo y qué se permite desarrollar sobre ella?
+- Entrada · Una opción apta, correcciones de distribución, niveles, vanos, mobiliario, envolvente y decisiones del arquitecto.
+- Qué sucede · La selección debe corresponder a la alternativa que queda en el expediente. Se reabre la revisión y se cotejan plantas, llegada de escalera, huecos y fachada. El paso a técnica se rige por las condiciones de continuidad del encargo.
+- Qué queda · Un modelo vigente y el registro de la decisión. Una casa de referencia usada como recurso alterno debe quedar identificada.
+- Formatos y soportes · Revisión nativa y trazabilidad de la adopción. La misma revisión alimenta las vistas y los cálculos posteriores.
+- Cómo verificarlo · Comparar el identificador adoptado con la revisión reabierta. Si ninguna propuesta cumple, explicar el bloqueo y conservar las opciones como estudio.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- Bloque 04 · Ingeniería coordinada · H1
+- ¿Encajan la estructura, las redes y los materiales en esa misma geometría?
+- 07 · Calcular ingenierías pertinentes ¿Qué sistemas exige el encargo y qué información permite calcularlos?
+- Entrada · Geometría liberada, apoyos, materiales, cargas, suelo, equipos, demandas y condiciones de conexión disponibles.
+- Qué sucede · Cada especialidad identifica datos faltantes y deriva un esquema, cálculo o revisión según su capacidad. Hay que identificar si el resultado proviene de una hipótesis, de un cálculo ejecutado o de un archivo aportado por un especialista.
+- Qué queda · Resultado y memoria por cada sistema que requiera cálculo, con hipótesis, unidades, alcance y pendientes.
+- Formatos y soportes · Datos de cálculo y memorias en los formatos pactados. El juego puede incluir memoria PDF y anexos del especialista.
+- Cómo verificarlo · Seguir una carga a su apoyo y una descarga a su destino. Verificar entradas, método, revisión, responsable y límites de cada sistema.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- 08 · Coordinar, evaluar y corregir ¿Se pueden construir juntos los sistemas propuestos?
+- Entrada · Modelo, redes, estructura, pasos, reservas, alturas libres y restricciones de mantenimiento.
+- Qué sucede · Se examinan encuentros y cruces. Una bajante puede exigir mover un registro, dejar una reserva o revisar una trabe con el especialista. El cambio se devuelve a la fuente y se identifican las vistas, cálculos y cantidades que pierden vigencia.
+- Qué queda · Una revisión coordinada con incidencias, responsable y solución o pendiente por interferencia.
+- Formatos y soportes · Registro de coordinación. Informe o intercambio de incidencias según la entrega.
+- Cómo verificarlo · Reabrir la corrección y comprobar que resolvió el conflicto original sin trasladarlo a otra planta o especialidad.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16
+- Bloque 05 · Archivos y entrega · H1
+- ¿Qué piezas debe recibir cada persona y cómo se vuelven a abrir?
+- 09 · Publicar planos técnicos y de oficio ¿Qué necesita leer el cliente, la autoridad o la cuadrilla?
+- Entrada · Revisión coordinada, propósito del juego, papel, orientación, escala y perfil gráfico.
+- Qué sucede · Se derivan plantas por nivel, cortes, fachadas, instalaciones, detalles y cuadros que correspondan. El acomodo de hojas reúne vistas, cotas, ejes, leyendas, notas y cajetín. La lectura cambia con la finalidad de cada juego.
+- Qué queda · Juegos de láminas identificados por destino y especialidad. Se cuentan por separado vistas, láminas y archivos.
+- Formatos y soportes · PDF para impresión y DXF cuando corresponda. El DWG exige conversión disponible y comprobación del resultado.
+- Cómo verificarlo · Abrir el PDF final y revisar escala, textos, ejes, márgenes y coincidencia entre planta y corte. Verificar que el editable sea de la misma revisión.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 10 · Exportar y validar intercambio BIM ¿Qué conserva el modelo cuando otra herramienta lo abre?
+- Entrada · Modelo con identidades, niveles, unidades, clasificación y alcance de intercambio.
+- Qué sucede · Se eligen las disciplinas y piezas que corresponden a la emisión. Se comprueban la estructura del archivo, los espacios y las propiedades transferidas. Una representación simplificada debe conservar el aviso de su alcance.
+- Qué queda · Un modelo por emisión o por disciplina acordada, con su validación e incidencias pendientes.
+- Formatos y soportes · IFC para intercambio, registro de validación y BCF para incidencias cuando se haya previsto.
+- Cómo verificarlo · Volver a abrir el archivo y muestrear un muro, su vano y un tramo de red. Contar omisiones y distinguir geometría real de representación esquemática.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 11 · Preparar 3D, renders y presentación ¿Las vistas muestran el modelo aceptado con el material que se eligió?
+- Entrada · Geometría, huecos, interiores, entorno, referencias de material, cámaras y condiciones de luz.
+- Qué sucede · La escena traduce piezas y acabados a geometría y materiales. El ensayo ligero ayuda a comparar opciones con una cámara común. Preparar la cola, terminar una imagen y aprobarla son hechos diferentes.
+- Qué queda · Escena y recursos, vistas requeridas y presentación. Si hay posproducción se conserva el original para contrastar.
+- Formatos y soportes · BLEND con recursos, GLB si procede, PNG o JPG y presentación PDF según el alcance.
+- Cómo verificarlo · Reabrir escena y comparar la misma cámara con el alzado y el corte. Revisar textura, escala, luz, relieve y ausencia de piezas inventadas en el retoque.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 12 · Medir y presupuestar ¿De qué elementos y precios sale el importe?
+- Entrada · Modelo, unidades, criterios de medición, conceptos, precios fechados y rendimientos disponibles.
+- Qué sucede · La cuantificación relaciona cada partida con geometría o cantidades declaradas. El análisis de precio unitario distingue insumos, trabajo y equipos. Un concepto medido puede quedar por cotizar.
+- Qué queda · Una cuantificación y un presupuesto vigente, con desglose, cobertura y precios pendientes.
+- Formatos y soportes · Registros y tablas. CSV, XLSX o PDF según el productor y lo contratado.
+- Cómo verificarlo · Elegir una partida y rehacer cantidad, unidad, precio y subtotal desde su fuente. Separar lo medido, lo valuado y lo que todavía falta.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 13 · Vincular compras y fabricación ¿Qué se compra por pieza, qué se fabrica y qué se instala?
+- Entrada · Conceptos, medidas útiles, materiales, presentaciones comerciales, proveedores y acuerdos de suministro.
+- Qué sucede · Se distingue un insumo para transformar en obra de una pieza terminada. Se concilian unidades, paquetes, desperdicio previsto, taller y colocación. Un material del propietario puede conservar mano de obra de instalación.
+- Qué queda · Lista de compra y, por oficio aplicable, despiece o juego de fabricación. Se identifica quién aporta y quién instala.
+- Formatos y soportes · Tablas o listas digitales. Planos de taller, DXF o modelo si existen y se requieren.
+- Cómo verificarlo · Contrastar el área neta de piso con cajas, reserva y piezas sobrantes. Evitar cobrar por segunda vez un suministro externo.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 14 · Programar obra y suministros ¿Qué debe estar resuelto antes de que entre cada oficio?
+- Entrada · Cantidades, cuadrillas, dependencias, disponibilidad de materiales, días de trabajo y rendimientos.
+- Qué sucede · Las actividades se vinculan con partidas, nivel y precedencias. La duración se estima con cantidades y productividad. La ruta crítica y los suministros se revisan ante retrasos o datos provisionales.
+- Qué queda · Un programa vigente con fechas y dependencias. La simulación temporal es una salida adicional cuando se incluye.
+- Formatos y soportes · Calendario, tabla y programa por semanas. Modelo 4D o vista temporal cuando proceda.
+- Cómo verificarlo · Comprobar la fecha de una preparación antes de ocultarla. Una actividad programada con rendimiento provisional necesita revisión antes de comprometer una fecha.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 15 · Consolidar expediente y documentos ¿Qué falta para que cada destinatario tenga su paquete?
+- Entrada · Piezas requeridas, archivos emitidos, revisión, información del trámite y documentación aportada.
+- Qué sucede · Se separan la carpeta de licencia y revisión profesional, la comunicación al cliente y la documentación de ejecución. El índice debe indicar si la pieza existe, pertenece a la revisión y se puede abrir.
+- Qué queda · Índice, manifiesto de entrega y anexos exigibles por destino. Las ausencias quedan visibles.
+- Formatos y soportes · Índice HTML, registro JSON, anexos en sus formatos y ZIP por destino si se prepara.
+- Cómo verificarlo · Cruzar cada obligación con un archivo actual. Distinguir directorio de responsables, elección de profesional, revisión, firma y acto de presentación.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- 16 · Comprobar y entregar el proyecto ¿Puede el destinatario usar y revisar lo recibido?
+- Entrada · Manifiesto, juegos de planos, modelos, documentos y límites de uso de la emisión.
+- Qué sucede · La revisión final contrasta piezas, identidad, escala y legibilidad. Un archivo legible puede corresponder a una revisión vieja. La entrega registra qué queda por completar, quién debe decidir y qué debe reemitirse.
+- Qué queda · Resumen del cumplimiento y los paquetes seleccionados. Aquí termina el alcance de proyecto H1 si sus piezas se comprobaron.
+- Formatos y soportes · Carpetas y resumen legible. ZIP si se preparó. La recepción y la firma se documentan por separado.
+- Cómo verificarlo · Abrir muestras desde la carpeta entregada. Si falta una pieza obligatoria, conservar el estado parcial y el motivo aun cuando el proceso haya terminado.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17
+- Bloque 06 · Ejecución de obra · H2
+- ¿Qué se construyó de verdad y qué cambió durante la obra?
+- 17 · Preparar ejecución de obra ¿Con qué base entra cada oficio al sitio?
+- Entrada · Emisión liberada para ejecución, responsables, calendario, suministros, condiciones de sitio y medidas de seguridad.
+- Qué sucede · Se organizan trazo, frentes, niveles y preparaciones que otro trabajo va a cubrir. La cuadrilla debe reconocer el plano vigente, el lugar exacto, los recursos y el control previo a ejecutar.
+- Qué queda · Emisión base y fichas por oficio, con dependencias, medidas, materiales y revisiones requeridas.
+- Formatos y soportes · Planos y detalles de trabajo, tablas y modelo de referencia. La obra conserva las revisiones sustituidas identificadas.
+- Cómo verificarlo · Confirmar que el plano disponible en campo sea la última emisión aprobada para ese uso. Una presentación al cliente no autoriza la ejecución.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18
+- 18 · Ejecutar, medir y controlar obra ¿Qué cantidad se ejecutó y quién la confirma?
+- Entrada · Actividad, posición o elemento, fecha, unidad, cantidad observada, fotografías y observaciones personales.
+- Qué sucede · Se contrasta el plan con capturas de campo. La consulta de un elemento en móvil o realidad mixta puede orientar la inspección. Registrar avance requiere un evento atribuible y una medida de la actividad.
+- Qué queda · Registros de campo por evento, informes del periodo y pendientes. El cambio de proyecto se trata por separado.
+- Formatos y soportes · Evidencia y registros nativos, resúmenes de avance y tablas si están disponibles. El cliente recibe lo acordado.
+- Cómo verificarlo · Cambiar la fecha en una simulación y compararla con la evidencia del sitio. Detectar una captura ya registrada antes de volver a sumarla.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18
+- Bloque 07 · Cierre y recepción · H2
+- ¿Coinciden el edificio, las cuentas y lo recibido?
+- 19 · Conciliar modelo y cierre económico ¿Qué diferencias quedan entre lo diseñado, lo construido y lo pagado?
+- Entrada · Cambios autorizados, mediciones, estimaciones, contratos y evidencias del estado final.
+- Qué sucede · Se cotejan modelo y realidad por partidas y elementos. Un ajuste de cantidad, una modificación de diseño y un pago requieren registros distintos. Se identifican saldos, defectos y cambios de documentación.
+- Qué queda · Una revisión conforme a obra y un cierre económico del alcance con pendientes explícitos.
+- Formatos y soportes · Modelo y planos actualizados, relación de cambios, tablas o informe de cierre. IFC cuando se acuerde.
+- Cómo verificarlo · Seguir una modificación desde su autorización hasta el plano final y la cuenta correspondiente. Cerrar la cuenta no resuelve por sí mismo los defectos físicos.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18
+- 20 · Entregar el inmueble con evidencia ¿Qué recibió el propietario y qué sigue pendiente?
+- Entrada · Resultados de pruebas, listas de revisión, documentos conforme a obra, manuales, garantías, llaves y evidencia de recepción.
+- Qué sucede · Se distinguen el cierre administrativo y la entrega material. La revisión humana registra observaciones, correcciones, responsables y fechas. Un documento preparado aún requiere la evidencia del acto cuando corresponda.
+- Qué queda · Registro de recepción, manual y fichas de equipos y garantías aplicables. Se preservan las reservas del cliente.
+- Formatos y soportes · Acta o evidencia aportada, manual, fichas, registros y tablas de activos cuando se hayan contratado.
+- Cómo verificarlo · Comprobar responsable, fecha real, pendientes y vínculo con el estado entregado antes de iniciar garantías o mantenimiento.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18
+- Bloque 08 · Operación y retorno · H3
+- ¿Quién mantiene el edificio y qué se aprende de su uso?
+- 21 · Operar, mantener y retroalimentar ¿Qué necesita atención y qué información puede volver al diseño?
+- Entrada · Activos recibidos, fecha real de entrega, plan de mantenimiento, reportes y mediciones de uso.
+- Qué sucede · Se vinculan equipos y tareas a su ubicación. Una incidencia puede motivar una reparación o una hipótesis de mejora. Adoptar una regla de diseño exige contrastarla con otros casos y registrar la decisión.
+- Qué queda · Plan de operación y registros de intervenciones, incidencias, responsables y próximos vencimientos.
+- Formatos y soportes · Fichas, tablas y reportes de mantenimiento, con anexos o manuales según el servicio.
+- Cómo verificarlo · Reabrir la ficha del activo desde su ubicación y contrastar la última visita. Un reporte guardado no demuestra que haya cambiado el algoritmo.
+- R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18
+
+#### Comprobaciones y referencias por etapa
+
+- [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Director, Juez y especialistas](https://gooddany-ux.github.io/ciclo.html#organigrama) · [F01 · Entender una corrección del cliente](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F02 · Retomar o repetir un encargo](https://gooddany-ux.github.io/auditoria.html#estado-F02) · [F06 · Cómo leer el avance de un encargo](https://gooddany-ux.github.io/auditoria.html#estado-F06)
+- [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Topografía y terreno](https://gooddany-ux.github.io/diseno.html#terreno) · [F03 · El nivel del terreno en cortes y alzados](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F16 · Una franja de acceso entre la calle y la casa](https://gooddany-ux.github.io/auditoria.html#estado-F16)
+- [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Topografía y terreno](https://gooddany-ux.github.io/diseno.html#terreno) · [F33 · Cuánto terreno se permite ocupar](https://gooddany-ux.github.io/auditoria.html#estado-F33)
+- [04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Diez grupos y 34 tipos de espacio](https://gooddany-ux.github.io/diseno.html#areas) · [Piezas, maniobras y holguras](https://gooddany-ux.github.io/diseno.html#mobiliario) · [F01 · Entender una corrección del cliente](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F04 · Recámara en planta baja](https://gooddany-ux.github.io/auditoria.html#estado-F04) · [F12 · Ver el patio y poder salir al patio](https://gooddany-ux.github.io/auditoria.html#estado-F12) · [F19 · Cuántas personas pueden usar la mesa](https://gooddany-ux.github.io/auditoria.html#estado-F19)
+- [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Los ocho hitos creativos](https://gooddany-ux.github.io/diseno.html#creatividad) · [Ensayo, corrección y adopción](https://gooddany-ux.github.io/diseno.html#ensayo) · [F05 · Preferencias entre plantas aptas](https://gooddany-ux.github.io/auditoria.html#estado-F05) · [F07 · Del boceto a la comparación por nivel](https://gooddany-ux.github.io/auditoria.html#estado-F07) · [F08 · Preferida, adoptada o casa tipo](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10 · Resultado de la vivienda de 8 × 18 m](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F11 · Cómo intervienen las plantas de referencia](https://gooddany-ux.github.io/auditoria.html#estado-F11)
+- [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [La planta alta y el corte](https://gooddany-ux.github.io/diseno.html#niveles) · [De la planta a la fachada](https://gooddany-ux.github.io/diseno.html#fachadas) · [F08 · Preferida, adoptada o casa tipo](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10 · Resultado de la vivienda de 8 × 18 m](https://gooddany-ux.github.io/auditoria.html#estado-F10) · [F21 · Una vivienda de dos niveles necesita escalera](https://gooddany-ux.github.io/auditoria.html#estado-F21) · [F22 · Arranque, hueco de losa y desembarco](https://gooddany-ux.github.io/auditoria.html#estado-F22) · [F26 · El frente que propone la planta](https://gooddany-ux.github.io/auditoria.html#estado-F26)
+- [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Estructura y nueve instalaciones](https://gooddany-ux.github.io/construccion.html#ingenierias) · [F24 · Altura libre bajo la trabe de la cochera](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F28 · Alinear baños y bajantes entre niveles](https://gooddany-ux.github.io/auditoria.html#estado-F28) · [F29 · Del modelo a las fuerzas en la estructura](https://gooddany-ux.github.io/auditoria.html#estado-F29) · [F31 · Baño sin ventana ni domo](https://gooddany-ux.github.io/auditoria.html#estado-F31)
+- [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · R28 · T04 p. 9 · Guía de ciclo R06 p. 12 · Guía de entregables R06 p. 16 · [Del proyecto a la obra](https://gooddany-ux.github.io/construccion.html#cruces) · [Estructura y nueve instalaciones](https://gooddany-ux.github.io/construccion.html#ingenierias) · [F22 · Arranque, hueco de losa y desembarco](https://gooddany-ux.github.io/auditoria.html#estado-F22) · [F24 · Altura libre bajo la trabe de la cochera](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F28 · Alinear baños y bajantes entre niveles](https://gooddany-ux.github.io/auditoria.html#estado-F28)
+- [09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Cómo se dibuja una misma pieza](https://gooddany-ux.github.io/construccion.html#vistas) · [F03 · El nivel del terreno en cortes y alzados](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F34 · Acomodar las vistas en doble carta o 90 × 60 cm](https://gooddany-ux.github.io/auditoria.html#estado-F34) · [F35 · Revisar el PDF que se acaba de generar](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36 · PDF, DXF y conversión a DWG](https://gooddany-ux.github.io/auditoria.html#estado-F36)
+- [10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Qué viaja en el modelo IFC](https://gooddany-ux.github.io/construccion.html#intercambio) · [Las once dimensiones de CC](https://gooddany-ux.github.io/desarrollo.html#bim) · [F29 · Del modelo a las fuerzas en la estructura](https://gooddany-ux.github.io/auditoria.html#estado-F29) · [F37 · Qué archivos se pueden entregar a cada persona](https://gooddany-ux.github.io/auditoria.html#estado-F37)
+- [11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Ensayo, corrección y adopción](https://gooddany-ux.github.io/diseno.html#ensayo) · [De la planta a la fachada](https://gooddany-ux.github.io/diseno.html#fachadas) · [F09 · Qué muestra el seguimiento del render](https://gooddany-ux.github.io/auditoria.html#estado-F09) · [F26 · El frente que propone la planta](https://gooddany-ux.github.io/auditoria.html#estado-F26) · [F27 · Profundidad de marcos y abocinados](https://gooddany-ux.github.io/auditoria.html#estado-F27)
+- [12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Medición interactiva](https://gooddany-ux.github.io/construccion.html#medicion) · [Firme, piso y acabado](https://gooddany-ux.github.io/construccion.html#pisos) · [F39 · Un presupuesto con partidas por cotizar](https://gooddany-ux.github.io/auditoria.html#estado-F39) · [F40 · Materiales, prefabricados y suministros del cliente](https://gooddany-ux.github.io/auditoria.html#estado-F40)
+- [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [De los conceptos a las compras](https://gooddany-ux.github.io/construccion.html#compras) · [F40 · Materiales, prefabricados y suministros del cliente](https://gooddany-ux.github.io/auditoria.html#estado-F40)
+- [14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Presupuesto y programa de obra](https://gooddany-ux.github.io/construccion.html#programa) · [F41 · Del programa de obra al avance registrado](https://gooddany-ux.github.io/auditoria.html#estado-F41)
+- [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Tres destinos de una entrega](https://gooddany-ux.github.io/ciclo.html#destinos) · [F37 · Qué archivos se pueden entregar a cada persona](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38 · Carpeta del cliente y revisión del DRO](https://gooddany-ux.github.io/auditoria.html#estado-F38)
+- [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16) · R28 · T04 p. 9 · Guía de ciclo R06 p. 13 · Guía de entregables R06 p. 17 · [Tres destinos de una entrega](https://gooddany-ux.github.io/ciclo.html#destinos) · [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia) · [F35 · Revisar el PDF que se acaba de generar](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36 · PDF, DXF y conversión a DWG](https://gooddany-ux.github.io/auditoria.html#estado-F36) · [F37 · Qué archivos se pueden entregar a cada persona](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38 · Carpeta del cliente y revisión del DRO](https://gooddany-ux.github.io/auditoria.html#estado-F38)
+- [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18 · [Trece fases de ejecución](https://gooddany-ux.github.io/construccion.html#secuencia) · [F40 · Materiales, prefabricados y suministros del cliente](https://gooddany-ux.github.io/auditoria.html#estado-F40) · [F41 · Del programa de obra al avance registrado](https://gooddany-ux.github.io/auditoria.html#estado-F41)
+- [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18 · [Del registro de campo a las llaves](https://gooddany-ux.github.io/construccion.html#campo) · [Director, Juez y especialistas](https://gooddany-ux.github.io/ciclo.html#organigrama) · [F41 · Del programa de obra al avance registrado](https://gooddany-ux.github.io/auditoria.html#estado-F41) · [F42 · Cambios de obra, modelo y finiquito](https://gooddany-ux.github.io/auditoria.html#estado-F42)
+- [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18 · [Del registro de campo a las llaves](https://gooddany-ux.github.io/construccion.html#campo) · [F42 · Cambios de obra, modelo y finiquito](https://gooddany-ux.github.io/auditoria.html#estado-F42)
+- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18 · [Del registro de campo a las llaves](https://gooddany-ux.github.io/construccion.html#campo) · [F42 · Cambios de obra, modelo y finiquito](https://gooddany-ux.github.io/auditoria.html#estado-F42) · [F43 · Garantías y próxima visita de mantenimiento](https://gooddany-ux.github.io/auditoria.html#estado-F43)
+- [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21) · R28 · T04 p. 9 · Guía de ciclo R06 p. 14 · Guía de entregables R06 p. 18 · [Las once dimensiones de CC](https://gooddany-ux.github.io/desarrollo.html#bim) · [Qué conserva el sistema](https://gooddany-ux.github.io/desarrollo.html#aprendizaje) · [F43 · Garantías y próxima visita de mantenimiento](https://gooddany-ux.github.io/auditoria.html#estado-F43)
+
+### [Director, Juez y especialistas](https://gooddany-ux.github.io/ciclo.html#organigrama)
+
+Siete disciplinas organizan el trabajo. Los agentes virtuales representan responsabilidades del programa. Un módulo puede ejecutar un cálculo local sin llamar a un modelo de lenguaje. La autorización profesional corresponde a una persona.
+
+- Personas
+- Cliente y profesional
+- Acuerdan los objetivos, confirman cambios y aceptan lo que corresponde a cada uno.
+- Director
+- Coordina el encargo
+- Determina lo que sigue según la intención, el estado guardado y lo que necesita el siguiente equipo.
+- Juez
+- Contrasta resultados
+- Consulta las revisiones previstas y sus hallazgos. Puede quedar trabajo por corregir o evidencia pendiente.
+- Sitio · Terreno y programa
+- Arquitectura · Distribución
+- Planos · Planos
+- Estructura · Estructura
+- Instalaciones · Instalaciones
+- Visualización · Render y 3D
+- Entrega · Presupuesto y entrega
+- Expediente · Modelo · Memoria
+- El expediente identifica el proyecto. El modelo describe la geometría de una revisión. La memoria aporta antecedentes y conserva decisiones con su alcance.
+- Una pregunta concreta
+- ¿Quién decide si la escalera funciona?
+- El motor geométrico relaciona el arranque, el hueco y el desembarco. El especialista de distribución interpreta el resultado junto con la planta. La revisión comprueba qué se midió. El Director coordina la corrección. El arquitecto valora la solución espacial antes de aprobarla.
+- 01 · Terreno y programa Responsable · Sitio
+- Apoyo · Arquitectura
+- Referencia · Relacionar el lote, los accesos, el terreno natural y los condicionantes aplicables. El programa se contrasta con la superficie que se puede utilizar.
+- Comprobar · Comprobar procedencia y vigencia. Marcar qué dato falta antes de transformar una orientación general en límite de diseño.
+- 02 · Distribución Responsable · Arquitectura
+- Especialistas · Modelo, Interiores, Paisajismo
+- Apoyo · Normativa
+- Referencia · Resolver recintos y circulaciones por nivel, mobiliario en uso, exteriores vinculados y huecos. Revisar si la planta se puede recorrer y habitar.
+- Comprobar · Examinar el trayecto de entrada, el paso al jardín, la escalera y el uso simultáneo de muebles y puertas.
+- 03 · Planos Responsable · Planos
+- Especialistas · Fachadas
+- Apoyo · Normativa
+- Referencia · Derivar alzados y volumen desde la planta y el corte. La fachada relaciona vanos, macizos, cubiertas, protección, acceso y materialidad.
+- Comprobar · Cotejar la posición del vano con el local al que sirve, las alturas y lo que realmente se puede ver desde la calle.
+- 04 · Estructura Responsable · Estructura
+- Referencia · Plantear estructura y sistemas técnicos sobre la geometría vigente. Identificar condiciones faltantes, incompatibilidades y elementos que requieren cálculo.
+- Comprobar · Revisar hipótesis, resultados y conflictos pendientes. La propuesta de una red y el cálculo de su desempeño tienen alcances distintos.
+- 05 · Instalaciones Responsable · Instalaciones
+- Referencia · Plantear estructura y sistemas técnicos sobre la geometría vigente. Identificar condiciones faltantes, incompatibilidades y elementos que requieren cálculo.
+- Comprobar · Revisar hipótesis, resultados y conflictos pendientes. La propuesta de una red y el cálculo de su desempeño tienen alcances distintos.
+- 06 · Render y 3D Responsable · Visualización
+- Apoyo · Interiores
+- Referencia · Relacionar materiales, textura, luz, cámara y propuesta interior con recintos y elementos identificables.
+- Comprobar · Comparar la imagen con su escena y la vista técnica. Separar ensayo, imagen final y autorización de uso.
+- 07 · Presupuesto y entrega Responsable · Entrega
+- Especialistas · Presupuesto, Presentación
+- Apoyo · Memoria
+- Referencia · Relacionar medición, precios, oficios, rendimientos y suministros con una fecha y una revisión.
+- Comprobar · Cuantificar partidas sin precio e identificar duraciones estimadas. Conservar unidades y origen del valor.
+- Juez y Quest son cosas distintas
+- Juez nombra la función que revisa etapas. Quest aparece como dispositivo de realidad virtual en la visualización inmersiva mediante WebXR. Que exista la opción de visor no prueba una sesión en el dispositivo.
+- Ver agentes y responsabilidades
+
+### [Las doce etapas de referencia](https://gooddany-ux.github.io/ciclo.html#secuencia)
+
+La secuencia técnica va de 0 a 11. Permite saber qué equipo interviene, qué se revisa y qué decisión de proyecto puede tener efecto en obra. Las etapas asociadas muestran correspondencias de lectura.
+
+- 00 · Encargo Director · Memoria
+- Qué resuelve · Conservar lo pedido, la fuente y lo que aún necesita aclaración. El trabajo puede empezar con un proyecto existente o con un expediente nuevo.
+- Cómo leer el resultado · Cotejar el objetivo y las condiciones con el mensaje vigente. Evitar duplicar el encargo al volver a abrirlo.
+- 01 · Sitio y normativa Sitio · Normativa
+- Qué resuelve · Relacionar el lote, los accesos, el terreno natural y los condicionantes aplicables. El programa se contrasta con la superficie que se puede utilizar.
+- Comprobaciones previstas · normativa
+- Cómo leer el resultado · Comprobar procedencia y vigencia. Marcar qué dato falta antes de transformar una orientación general en límite de diseño.
+- 02 · Programa y partido Arquitectura · Memoria
+- Qué resuelve · Traducir actividades en relaciones y comparar organizaciones de conjunto. El mismo número de locales admite partidos con distinta orientación y circulación.
+- Comprobaciones previstas · alternativas
+- Cómo leer el resultado · Conservar la capacidad solicitada, los espacios obligatorios y el motivo de cada decisión.
+- 03 · Distribución Modelo · Interiores · Paisajismo
+- Qué resuelve · Resolver recintos y circulaciones por nivel, mobiliario en uso, exteriores vinculados y huecos. Revisar si la planta se puede recorrer y habitar.
+- Comprobaciones previstas · auditoría, relaciones, conectividad espacial, superficie, evacuación, luz natural, elementos libres
+- Cómo leer el resultado · Examinar el trayecto de entrada, el paso al jardín, la escalera y el uso simultáneo de muebles y puertas.
+- 04 · Forma y envolvente Fachadas · Planos
+- Qué resuelve · Derivar alzados y volumen desde la planta y el corte. La fachada relaciona vanos, macizos, cubiertas, protección, acceso y materialidad.
+- Comprobaciones previstas · condiciones para continuar
+- Cómo leer el resultado · Cotejar la posición del vano con el local al que sirve, las alturas y lo que realmente se puede ver desde la calle.
+- 05 · Liberación del arquitectónico Director · Juez
+- Qué resuelve · Resolver si el diseño puede pasar al desarrollo técnico. Esta comprobación puede reunir revisiones de las etapas anteriores y una decisión registrada.
+- Cómo leer el resultado · Distinguir una continuidad autorizada del juicio profesional y de la firma. Registrar el motivo si hay una excepción.
+- 06 · Ingeniería Estructura · Instalaciones
+- Qué resuelve · Plantear estructura y sistemas técnicos sobre la geometría vigente. Identificar condiciones faltantes, incompatibilidades y elementos que requieren cálculo.
+- Comprobaciones previstas · colisiones
+- Cómo leer el resultado · Revisar hipótesis, resultados y conflictos pendientes. La propuesta de una red y el cálculo de su desempeño tienen alcances distintos.
+- 07 · Planos y documentos Planos · Entrega
+- Qué resuelve · Convertir el modelo en vistas, hojas, cuadros, memorias y paquetes para la finalidad elegida.
+- Comprobaciones previstas · planos
+- Cómo leer el resultado · Verificar visibilidad, ejes, escala, rotulación y correspondencia entre la revisión y lo que se abre fuera del editor.
+- 08 · Imagen e interiorismo Interiores · Visualización · Presentación
+- Qué resuelve · Relacionar materiales, textura, luz, cámara y propuesta interior con recintos y elementos identificables.
+- Comprobaciones previstas · imagen
+- Cómo leer el resultado · Comparar la imagen con su escena y la vista técnica. Separar ensayo, imagen final y autorización de uso.
+- 09 · Costo y tiempo Presupuesto
+- Qué resuelve · Relacionar medición, precios, oficios, rendimientos y suministros con una fecha y una revisión.
+- Comprobaciones previstas · costo
+- Cómo leer el resultado · Cuantificar partidas sin precio e identificar duraciones estimadas. Conservar unidades y origen del valor.
+- 10 · Obra Presupuesto
+- Qué resuelve · Llevar documentos, partidas y actividades al sitio. Un registro de campo permite contrastar avance observado con el programado.
+- Comprobaciones previstas · oficios
+- Cómo leer el resultado · Comprobar responsable, fecha, lugar, cantidad y evidencia. Las diferencias pueden exigir una revisión del modelo.
+- 11 · Entrega y operación Entrega
+- Qué resuelve · Relacionar lo recibido con los documentos finales, responsables, equipos y próximos servicios.
+- Cómo leer el resultado · Una apertura del archivo permite leerlo. La recepción del inmueble requiere evidencia propia, y cada intervención posterior deja otro registro.
+- Dónde actuar si cambia un dato
+- Una ventana que se mueve en planta cambia la vista de la habitación, la fachada y las cantidades. Hay que comprobar la revisión que volvió a producir cada archivo. El mapa de dependencias sólo identifica dónde mirar.
+- Explorar un cambio
+
+### [Diez pasos en seis fases](https://gooddany-ux.github.io/ciclo.html#interfaz)
+
+La guía de tareas agrupa nueve modos de trabajo y un paso fijo de entrega. Permite entrar en una tarea concreta según el encargo. El orden de la lista ayuda a navegar y puede requerir volver a un paso anterior.
+
+- Fase 1
+- Encargo
+- 01 · Encargo
+- Validar la intención, las personas que deciden y el alcance.
+- Fase 2
+- Terreno
+- 02 · Sitio y normativa
+- Reconocer el lote, el acceso y la procedencia de las restricciones.
+- Fase 3
+- Diseño
+- 03 · Partido y distribución
+- Resolver relaciones, espacios, recorridos y niveles.
+- 04 · Volumetría y fachadas
+- Comprobar vacíos, huecos y profundidad con la planta.
+- Fase 4
+- Ejecutivo
+- 05 · Interiores y acabados
+- Contrastar piezas, uso, acabados y ambientes.
+- 06 · Planos y licencia
+- Revisar láminas por destino y separar los requisitos oficiales.
+- 07 · Ingenierías
+- Coordinar geometría, estructura y recorridos de instalaciones.
+- 08 · Imagen y render
+- Fijar cámara, revisión, iluminación y materiales antes del render final.
+- Fase 5
+- Costo y obra
+- 09 · Costo y obra
+- Relacionar conceptos, suministro, tiempo y registros de ejecución.
+- Fase 6
+- Entrega
+- 10 · Entregar
+- Cotejar manifiesto, revisión, archivos y actos pendientes.
+- Si modifico una tarea, ¿qué vuelve a revisión?
+- Elige una tarea para ver los avisos directos del mapa de cambios. Cada aviso señala un trabajo que puede haber quedado desactualizado. Comprueba si en efecto se regeneró antes de entregar.
+- Si cambia «Sitio y normativa» revisar Partido y distribución, Volumetría y fachadas, Planos y licencia.
+- Si cambia «Partido y distribución» revisar Volumetría y fachadas, Interiores y acabados, Planos y licencia, Ingenierías, Costo y obra.
+- Si cambia «Volumetría y fachadas» revisar Interiores y acabados, Planos y licencia, Ingenierías, Imagen y render, Costo y obra.
+- Si cambia «Interiores y acabados» revisar Planos y licencia, Imagen y render, Costo y obra.
+- Si cambia «Planos y licencia» revisar Ingenierías, Costo y obra, Entregar.
+- Si cambia «Ingenierías» revisar Planos y licencia, Costo y obra.
+- Si cambia «Imagen y render» revisar Entregar.
+- Si cambia «Costo y obra» revisar Entregar.
+
+### [Qué muestra el seguimiento](https://gooddany-ux.github.io/ciclo.html#seguimiento)
+
+La ruta de vivienda con Jarvis resume cinco momentos. El monitor reconstruye la actividad a partir de eventos, identidad del encargo y objetivo. Una etapa sin dibujo ni resultado registrado queda por comprobar. Esta página documenta el proceso y su evidencia al corte.
+
+- 1 · Diseño Sigue las propuestas, las rondas y el motivo de elección o descarte. El detalle depende de los eventos que produjo ese encargo.
+- Qué revisar · Contrastar la preferida con el registro de adopción. Si sólo hay estudio, mantenerlo identificado.
+- 2 · Proyecto arquitectónico Agrupa el desarrollo de la arquitectura y sus resultados gráficos. Puede incluir una etapa de ensayo y esperas en trabajos de imagen.
+- Qué revisar · Identificar el archivo, la revisión y el último evento que aporta evidencia del resultado.
+- 3 · Puerta de continuidad Separa el proyecto del trabajo técnico. Según el objetivo puede haber espera, autorización previa, decisión posterior o temporizador habilitado.
+- Qué revisar · Leer por qué avanzó. El vencimiento de una espera habilitada para continuar no es aprobación profesional.
+- 4 · Técnica y documentos Reúne las especialidades y publicaciones incluidas en el alcance. La pantalla puede abreviarla como Técnica.
+- Qué revisar · Revisar cada resultado y su condición de cierre. Una fase general puede ocultar un cálculo o una pieza pendiente.
+- 5 · Entrega Reúne el índice, el estado de las piezas esperadas y las próximas acciones.
+- Qué revisar · Reabrir el paquete de la misma revisión e identificar qué aceptó cada persona y qué sigue pendiente.
+- Qué acreditar en cada caso
+- Una opción preferida puede seguir en estudio. Una opción adoptada exige decisión y geometría persistida. Si se usó una vivienda de catálogo, hay que identificar ese origen. Un porcentaje de ejecución por sí solo no describe la calidad del diseño.
+- Consultar el caso de 8 × 18 m
+
+### [Tres destinos de una entrega](https://gooddany-ux.github.io/ciclo.html#destinos)
+
+Una revisión puede alimentar tres paquetes. Los archivos comunes conservan su identidad. La cantidad depende de los niveles, disciplinas, escalas y obligaciones del encargo.
+
+- A · Licencia
+- Profesional responsable y autoridad
+- El juego municipal se compone según jurisdicción y trámite. Puede reunir planos, memorias, cálculos, formatos y pendientes. El directorio orienta la búsqueda del responsable. Se deben verificar su habilitación, aceptación y firma, así como el acuse oficial. Un PDF preparado para revisión todavía no acredita licencia.
+- B · Cliente
+- Entender y decidir
+- Plantas por nivel, alzados, cortes, imágenes, cuadro de áreas, alcances y estimación con sus supuestos. Los editables y modelos se entregan cuando forman parte del contrato. La hoja de revisión debe indicar qué se aprobó y qué cambió.
+- C · Obra y operación
+- Construir, comprobar y conservar
+- Planos de ejecución y de oficio, detalles, redes, cantidades, compras, programa, incidencias y cambios. Al cierre se cotejan lo construido, las pruebas, los equipos, las garantías y el acto de recepción. El mantenimiento continúa ligado al activo.
+
+## [Cómo toma forma una casa](https://gooddany-ux.github.io/diseno.html)
+
+### [Topografía y terreno](https://gooddany-ux.github.io/diseno.html#terreno)
+
+El sitio interviene al recibir el encargo, antes de distribuir y al volver a comprobar la propuesta. Para cada dato interesa cuándo se obtuvo, con qué precisión y qué decisión cambia.
+
+- Antes de dibujar
+- Dónde está realmente el predio
+- El punto del GPS incluye una precisión y una hora. El sistema puede sugerir el municipio. Para construir el contorno necesita linderos y frente identificados en un mismo marco. Un punto, una foto o una dirección no fijan por sí solos los cuatro vértices.
+- Al recibir medidas
+- De las coordenadas al terreno natural
+- Una tabla XYZ de estación total permite conservar fuente, unidades y origen. Se verifica el marco y la transformación. Un relieve regional o una interpretación de foto quedan como referencia. Para aprovechar un video se necesita una nube de puntos alineada y contrastada con medidas conocidas.
+- Antes de fijar los niveles
+- De la banqueta a las plataformas
+- Se leen el desnivel, los accesos, los desagües y los pisos terminados. Con datos de elevación disponibles puede compararse una plataforma con varias escalonadas. En sección se distingue suelo natural de terreno propuesto. El corte y relleno se justifican con los dos perfiles y su alcance.
+- Al definir la cabida
+- Qué limita la huella edificable
+- Cruza uso, restricciones, retiros, linderos, niveles y el origen de cada dato. Un aviso por zona, una cercanía a un cauce o una referencia histórica abre una comprobación. Para afirmar una afectación en este lote hace falta la delimitación aplicable y la fuente correspondiente.
+- Antes de elegir la planta
+- Qué pasa si cambia la referencia
+- Si el levantamiento corrige la cota de banqueta, vuelve a comprobar ingreso peatonal y vehicular, umbrales, pendiente de redes, nivel de la sala, altura aparente de la fachada y cantidades de movimiento de tierra.
+
+### [Los ocho hitos creativos](https://gooddany-ux.github.io/diseno.html#creatividad)
+
+La idea se convierte en una hipótesis de distribución. La geometría, el programa y el uso permiten corregirla o descartarla. Estos ocho hitos documentan el recorrido creativo. El resultado se comprueba por candidato y por revisión.
+
+- Una necesidad no equivale a otro cuarto
+- Dormitorio y recámara pueden referirse a la misma necesidad. Dos recámaras del mismo tipo sí cuentan dos veces. Si una cochera ocupa una franja descubierta y otra cubierta, se conserva una función y se registra la cobertura de cada tramo.
+- Del lenguaje al programa
+- E0 · Leer la entrada Leer el pedido, detectar las fuentes disponibles y precisar el objetivo. Si se actualiza un encargo se conservan su identidad y los datos que siguen siendo válidos.
+- Prueba de criterio · En «dos recámaras arriba y una abajo» contar tres estancias para dormir y conservar esa distribución por nivel.
+- E1 · Concebir Se combinan referencias y condicionantes del sitio para formular una organización espacial. La idea puede reservar el acceso, el vacío y un eje de circulación, aun sin cerrar todos los muros.
+- Prueba de criterio · Contrastar dos partidos realmente diferentes. Registrar qué decisión procede del programa y qué cambió por la forma del lote.
+- E2 · Armar y corregir Se intenta convertir el partido en recintos por nivel. Se contrastan huellas, mobiliario, conexiones, escaleras y obstáculos. Las correcciones disponibles dependen del recorrido activo.
+- Prueba de criterio · Comprobar si una silla impide pasar o si el descanso queda frente a una pared. Repetir la comprobación sobre el vecino afectado.
+- E3 · Juicio integral Reunir las medidas disponibles y las restricciones. Una condición obligatoria que falla puede hacer inelegible una alternativa. Las preferencias ayudan a ordenar las que pueden compararse.
+- Prueba de criterio · Aclarar qué se midió, qué faltó y qué no correspondía. Una fuente ausente no acredita cumplimiento. Revisar por separado las condiciones legales y físicas.
+- E4 · Rondas Cada ronda explora variantes dentro del alcance y el tiempo disponible. Se conserva la identidad de cada candidata y la relación entre sus niveles para poder comparar una mejora con el estado anterior.
+- Prueba de criterio · Registrar intentos y motivo de parada. Un límite de tiempo puede dejar propuestas dibujadas sin producir una elegible.
+- E5 · Adoptar la mejor El flujo automático puede adoptar una candidata elegible siguiendo el orden del juicio. En el recorrido asistido se espera la decisión prevista. Una solución de referencia debe quedar distinguida de una elegida en el estudio.
+- Prueba de criterio · Contrastar la decisión del evento de adopción con la alternativa de la revisión guardada. Si no concuerdan, la adopción queda por comprobar.
+- E6 · Desarrollar la opción Puertas, superficies, fachada, paleta y mobiliario se desarrollan sobre la alternativa de trabajo. Cuando cambia un vano se vuelven a revisar la circulación, el amueblado y su efecto en la fachada.
+- Prueba de criterio · Comprobar planta baja, planta alta y sección de la misma revisión. Verificar que sigue existiendo espacio de uso para cada actividad.
+- E7 · Preparar las vistas Se preparan las plantas, los cortes, las fachadas, el modelo 3D y las láminas que corresponden al encargo. Las publicaciones pueden tener dependencias y alcances distintos.
+- Prueba de criterio · Abrir cada salida y cotejar nivel, hueco, eje, material, escala y revisión del elemento. Un render pendiente mantiene su propio estado.
+
+### [Cuatro formas de organizar la planta](https://gooddany-ux.github.io/diseno.html#partidos)
+
+Prueba organizaciones distintas con las mismas necesidades. La proporción del lote sugiere alternativas. La decisión se comprueba con el acceso, la orientación, las conexiones y el costo de construirlas.
+
+- Lote más profundo que ancho
+- Dos franjas
+- Una franja puede enlazar acceso y apoyo. La otra relaciona sala, comedor y exterior. Conviene comprobar si la profundidad deja un local interior sin luz.
+- Cómo ponerlo a prueba · Simula la entrada a pie con el vehículo estacionado. Conserva un camino continuo hasta la puerta.
+- Cuando falta una segunda fachada
+- Patio intermedio
+- Un vacío entre cuerpos puede llevar luz a la sala y al comedor. También resta huella cubierta y puede alargar los recorridos.
+- Cómo ponerlo a prueba · Mira hacia arriba. Si la planta alta lo tapa, cambia su aportación de luz. Comprueba dónde drena y qué estancia puede usarlo.
+- Frente ancho o fondo corto
+- Organización por alas
+- Una parte social puede servir a dos alas de funciones distintas. Disponer los locales a ambos lados deja al jardín como referencia común.
+- Cómo ponerlo a prueba · Compara recorridos reales desde calle, cocina y recámaras. Evita que el centro de reunión sea el único paso del servicio.
+- Cuando la cota cambia dentro del lote
+- Plataformas
+- Separar cotas puede reducir el movimiento de tierra. Cada cambio de nivel exige comprobar acceso, contención, continuidad y evacuación del agua.
+- Cómo ponerlo a prueba · Dibuja el perfil de la calle al fondo y compara una solución escalonada con otra continua. Vuelve a comprobar las rutas accesibles.
+- Esquemas sin escala para comparar estrategias. Verde indica exterior, arena indica convivencia y la línea punteada sugiere un recorrido. Se omiten locales, espesores y puertas. Ninguno representa una alternativa adoptada.
+- La relación entre geometría de predio y partido es una hipótesis a comparar.
+
+### [Diez grupos y 34 tipos de espacio](https://gooddany-ux.github.io/diseno.html#areas)
+
+Los grupos ordenan necesidades. Que un local figure aquí no obliga a incluirlo en cada vivienda. Selecciona un grupo o una ubicación para ver qué piezas recibe un espacio, con qué comunica y qué revisar en otro nivel.
+
+- 01 · Áreas primarias (dormir y retiro)
+- La puerta de una recámara organiza la intimidad. En una suite, el baño y el vestidor tienen una relación distinta de la que tendría un baño familiar abierto al distribuidor.
+- Recorrido de prueba · Recorre la casa desde la sala y desde la escalera. Comprueba a qué recámara pertenece cada baño y quién puede llegar a él.
+- Recámara Dormir y vestirse · Interior
+- Piezas o uso · Cama, buró y guardado
+- Relación espacial · De distribuidor a recámara. En suite, hacia vestidor o baño propio.
+- Nivel y posición · Planta baja si se pide. En planta alta, salida al distribuidor.
+- Vigilar · Paso ajeno y vista directa desde acceso o sala.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Baño principal Aseo de la suite · Interior
+- Piezas o uso · Lavabo, WC y regadera. Doble lavabo según encargo.
+- Relación espacial · Desde la recámara principal o su vestidor. Garantizar privacidad.
+- Nivel y posición · Junto a bajante, sobre otro húmedo si se puede.
+- Vigilar · Acceso desde comedor o dependencia de otra recámara.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Baño completo Aseo compartido o de suite · Interior
+- Piezas o uso · Lavabo, WC y regadera
+- Relación espacial · Si es común, entrar desde distribuidor. Si es propio, desde la suite.
+- Nivel y posición · Próximo al núcleo de instalaciones de ese nivel.
+- Vigilar · Usar una recámara ajena como acceso al baño común.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Vestidor Guardar y cambiarse · Interior
+- Piezas o uso · Roperos, cajones y espejo
+- Relación espacial · A un lado del dormitorio. Puede mediar con el baño propio.
+- Nivel y posición · En el mismo nivel de la recámara que sirve.
+- Vigilar · Puertas y cajones que invadan el paso útil.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Blancos Guardar ropa limpia · Interior
+- Piezas o uso · Estantes y puertas de clóset
+- Relación espacial · Junto al reparto de cuartos o baño común.
+- Nivel y posición · Cerca de los dormitorios atendidos.
+- Vigilar · Reducir la llegada de la escalera al abrirlo.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- 02 · Áreas de convivencia (social)
+- Sala y comedor pueden compartir una estancia. Cada uso conserva su mobiliario y necesita un paso compatible con el otro, aun si se registra una sola superficie.
+- Recorrido de prueba · Compara el recorrido al jardín con todas las sillas retiradas y con la mesa en su posición normal.
+- Sala Recibir y conversar · Interior
+- Piezas o uso · Sofá, mesa y foco visual
+- Relación espacial · Desde el recibidor, al lado del comedor y orientada al jardín.
+- Nivel y posición · Preferir nivel de acceso si el sitio lo permite.
+- Vigilar · Partir el grupo de asientos con el paso a terraza.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Comedor Comer y servir · Interior
+- Piezas o uso · Mesa y sillas retiradas al usarse
+- Relación espacial · Entre sala y cocina cuando convenga. Llevar el paso por un costado.
+- Nivel y posición · Mismo nivel de preparación y servicio.
+- Vigilar · Cruzar entre sillas en uso o abrir un baño a la mesa.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Sala y comedor Convivir y comer en un ambiente · Interior
+- Piezas o uso · Asientos, mesa y sillas
+- Relación espacial · Un solo recinto, dos usos. Conectar cocina, entrada y terraza.
+- Nivel y posición · Preferir continuidad sin escalones.
+- Vigilar · Contar el área dos veces o perder plazas al circular.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Medio baño Atender a la visita · Interior
+- Piezas o uso · WC y lavabo
+- Relación espacial · En ramal discreto de recibidor o distribuidor. Cerca de sala.
+- Nivel y posición · En la planta donde se recibe. Buscar bajante próxima.
+- Vigilar · Puerta a cocina o comedor y cruzar la zona privada.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- 03 · Áreas secundarias (apoyo habitable)
+- El grado de intimidad depende del usuario. Un estudio con clientes y un rincón de trabajo familiar pueden tener el mismo escritorio y pedir accesos opuestos.
+- Recorrido de prueba · Distingue una sala de televisión independiente de un segundo nombre para la sala principal.
+- Estudio Trabajar o estudiar · Interior
+- Piezas o uso · Escritorio, silla y librero
+- Relación espacial · Cerca del acceso si recibe visitas. Si es familiar, cerca del estar.
+- Nivel y posición · Según usuario, luz y necesidad de acceso.
+- Vigilar · Ser paso obligado hacia dormitorios o lavado.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Estancia familiar Convivencia de la familia · Interior
+- Piezas o uso · Asientos y foco de lectura o TV
+- Relación espacial · Puede mediar entre la zona social y dormitorios.
+- Nivel y posición · Junto al distribuidor familiar, en planta baja o planta alta.
+- Vigilar · Usar el grupo de asientos como pasillo.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- 04 · Áreas de servicio
+- Sigue los objetos desde que entran hasta que se guardan, se preparan o se lavan. Conserva una ruta de servicio compatible con la vida familiar.
+- Recorrido de prueba · Simula abrir la nevera mientras alguien sirve la mesa y revisa la salida del lavado hacia el tendido.
+- Cocina Guardar, lavar, preparar y servir · Interior
+- Piezas o uso · Refrigerador, tarja, cubierta y estufa
+- Relación espacial · Al lado del comedor, con ramal a despensa y lavado.
+- Nivel y posición · Junto a instalaciones y extracción según proyecto.
+- Vigilar · Tránsito de visitas por la zona de trabajo.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Lavado Lavar y secar ropa · Interior
+- Piezas o uso · Lavadora, lavadero y secado previsto
+- Relación espacial · Conectar con servicio y tendido. Acceso propio cuando se solicite.
+- Nivel y posición · Alinear con bajantes cuando sea viable.
+- Vigilar · Paso único de visita o camino obligado al dormitorio.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Despensa Guardar alimentos · Interior
+- Piezas o uso · Repisas y frente de uso
+- Relación espacial · Entrada por cocina o zona de preparación.
+- Nivel y posición · En el nivel de cocina.
+- Vigilar · Convertirla en atajo o confundir gabinete con cuarto.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Limpieza Guardar útiles de aseo · Interior
+- Piezas o uso · Armario, repisas y útiles largos
+- Relación espacial · En ramal de servicio, junto al lavado.
+- Nivel y posición · En el nivel atendido, con acceso de mantenimiento.
+- Vigilar · Invadir circulaciones o mezclar con alimentos.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Bodega Guardar equipo · Interior
+- Piezas o uso · Estantes según objetos reales
+- Relación espacial · De servicio o cochera, según lo que se guarde.
+- Nivel y posición · Cerca del punto de uso y carga.
+- Vigilar · Cruzar zonas habitables para meter bultos.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Tendido Secar ropa al exterior · Interior
+- Piezas o uso · Tendedero, ropa extendida y maniobra
+- Relación espacial · Salida desde lavado a patio de servicio.
+- Nivel y posición · Si sube a azotea, verificar el trayecto con carga.
+- Vigilar · Cruce con la terraza social o una ruta sin protección.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Cuarto de servicio Dormitorio de apoyo doméstico · Interior
+- Piezas o uso · Cama y guardado
+- Relación espacial · Contiguo al cuarto de lavado o al acceso de servicio. Su baño es un local aparte y contiguo (baño completo).
+- Nivel y posición · Planta baja o nivel de servicio. en casas de varios niveles, sótano o azotea con acceso propio.
+- Vigilar · Entrar a él desde la zona privada o cruzando lo social.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- 05 · Circulación (distribución)
+- La circulación se puede integrar en otro recinto si permanece despejada y permite girar, cruzarse y usar las puertas. La escalera conecta dos plantas y ocupa un volumen.
+- Recorrido de prueba · Recorre el arranque y la salida en ambas plantas. Revisa la altura libre en el corte y la continuidad del pasillo.
+- Recibidor Recibir y orientar · Interior
+- Piezas o uso · Hoja de puerta, giro y consola opcional
+- Relación espacial · Entre acceso y sala. Separar ramas de visita, familia y servicio.
+- Nivel y posición · Planta de la entrada real.
+- Vigilar · Vista directa a cama o sanitario al abrir la puerta.
+- Cómo dimensionar · Intervalo de superficie útil orientativo
+- Distribuidor o pasillo Repartir sin invadir · Interior
+- Piezas o uso · Paso y maniobra, puertas en uso
+- Relación espacial · Entre núcleo y destinos. Dar acceso al baño común.
+- Nivel y posición · Asegurar ambos desembarcos y sus ramales.
+- Vigilar · Metros sin destino o paso obligado por otra recámara.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Escalera Cambiar de nivel · Interior
+- Piezas o uso · Tramos, descansos, barandal y hueco
+- Relación espacial · Recibir abajo desde la distribución y repartir arriba.
+- Nivel y posición · Comprobar arranque, hueco, gálibo y llegada en corte.
+- Vigilar · Llegar contra una puerta o a un paso estrangulado.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- 06 · Cochera
+- Una franja descubierta y un cajón bajo techo pueden formar una sola maniobra. Se conserva la capacidad solicitada y se mide la cubierta por separado.
+- Recorrido de prueba · Con el vehículo estacionado, prueba la apertura de puertas, el paso peatonal, el gálibo y la llegada desde la calle.
+- Cochera Estacionar y maniobrar · Umbral
+- Piezas o uso · Auto real y apertura de puertas
+- Relación espacial · Desde la calle hacia transición o servicio.
+- Nivel y posición · De acuerdo con acceso, rampa y desnivel.
+- Vigilar · Usar el cajón ocupado como ruta peatonal independiente.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- 07 · Exterior social (terraza, patio, porche)
+- Una terraza, un patio de luz y un balcón tienen relaciones distintas con el interior. La cubierta, el borde y el acceso definen cuánto se puede usar.
+- Recorrido de prueba · Comprueba si el espacio exterior se ve, se alcanza y sirve al recinto que lo necesita. Verifica el vacío en la planta superior.
+- Terraza Estar al aire libre · Exterior
+- Piezas o uso · Mesa, asientos o tumbonas según uso
+- Relación espacial · Conectar con sala, comedor o estancia correspondiente.
+- Nivel y posición · En planta baja, salida a jardín. En planta alta, revisar apoyo y borde.
+- Vigilar · Salida bloqueada por muebles o invasión de privacidad.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Patio Iluminar, ventilar o convivir · Exterior
+- Piezas o uso · Según uso. Un patio de luz puede quedar libre.
+- Relación espacial · Social hacia sala. De servicio hacia lavado. De luz junto al local servido.
+- Nivel y posición · Verificar si el hueco continúa libre en pisos superiores.
+- Vigilar · Contar el mismo hueco como patio útil y como losa.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Pórtico Proteger la llegada · Exterior
+- Piezas o uso · Puerta, espera y maniobra
+- Relación espacial · Entre acceso peatonal y recinto que recibe la entrada.
+- Nivel y posición · Nivel de banqueta o transición de acceso.
+- Vigilar · Confundir un pórtico lateral con la puerta principal.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Balcón Extender un recinto al exterior · Exterior
+- Piezas o uso · Protección y asiento si cabe
+- Relación espacial · Acceso desde el local al que pertenece.
+- Nivel y posición · Revisar vuelo, apoyo y privacidad del piso inferior.
+- Vigilar · Contarlo como acceso desde la calle en PA.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- 08 · Jardinería (jardín y vegetación)
+- Un jardín de acceso puede orientar la llegada y un jardín posterior servir a la sala. El área por sí sola no identifica el destino de cada uno.
+- Recorrido de prueba · Distingue suelo permeable, jardinera sobre losa y superficie bajo cubierta. Revisa desde dónde se disfruta o se mantiene.
+- Jardín Recreación, luz y vegetación · Exterior
+- Piezas o uso · Arbolado y zona libre según uso
+- Relación espacial · Enlazar con sala o terraza. Delimitar uso frente y fondo.
+- Nivel y posición · Preferir suelo libre. Distinguir cubierta y terreno.
+- Vigilar · Llamar jardín útil a una franja inaccesible.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Jardinera Separar, sombrear o enmarcar · Exterior
+- Piezas o uso · Plantas, sustrato y drenaje
+- Relación espacial · En el borde de patio, paso o terraza.
+- Nivel y posición · Sobre losa, revisar soporte y drenaje.
+- Vigilar · Restar paso libre o bloquear un vano.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- 09 · Caminamientos y accesos exteriores
+- El camino real empieza en la banqueta. Según el partido puede llegar a una puerta en el lindero o cruzar un espacio abierto antes de entrar a la casa.
+- Recorrido de prueba · Revisa el trayecto completo a pie, incluyendo pendientes, cambios de dirección y el cruce con la maniobra vehicular.
+- Andador Guiar el recorrido exterior · Exterior
+- Piezas o uso · Paso, giros y alumbrado
+- Relación espacial · Conectar acceso con porche y jardín.
+- Nivel y posición · Resolver cotas, pendientes y cruces.
+- Vigilar · Atravesar la huella de un auto estacionado.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Acceso peatonal Entrar desde la banqueta · Exterior
+- Piezas o uso · Portón, maniobra y aproximación
+- Relación espacial · Entre calle, andador y umbral real.
+- Nivel y posición · Iniciar en la cota de calle documentada.
+- Vigilar · Confundir acceso de vehículos con paso independiente.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Rampa exterior Salvar un desnivel · Exterior
+- Piezas o uso · Tramos, descansos y protecciones
+- Relación espacial · En continuidad con el acceso y el destino.
+- Nivel y posición · Dimensionar con cotas y uso confirmado.
+- Vigilar · Desembarcar en un obstáculo o barrido de puerta.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- 10 · Ductería y cuartos de instalaciones
+- Las canalizaciones necesitan continuidad, registro y espacio para atender o retirar equipos. Una reserva vertical tiene función aunque nadie permanezca en ella.
+- Recorrido de prueba · Sigue el conducto en cada entrepiso y reconoce qué losa cruza, qué equipo alimenta y dónde se accede.
+- Ducto Conducir instalaciones · Interior
+- Piezas o uso · Canalizaciones y registro
+- Relación espacial · Contiguo a los servicios que alimenta.
+- Nivel y posición · Alinear pisos con espacio para conexiones y registro.
+- Vigilar · Usarlo como paso humano o superficie habitable.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Cuarto de máquinas Alojar y mantener equipo · Interior
+- Piezas o uso · Equipo, registro y área de sustitución
+- Relación espacial · Acceso de mantenimiento desde servicio.
+- Nivel y posición · Según redes, soporte y ventilación.
+- Vigilar · Ruido junto al descanso o falta de acceso para sustitución.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+- Tinaco Almacenar y distribuir agua · Interior
+- Piezas o uso · Depósito, base y conexión
+- Relación espacial · Relacionar con red de agua y acceso técnico.
+- Nivel y posición · Cota según el proyecto hidráulico y el soporte verificado.
+- Vigilar · Tratarlo como una habitación o asumir presión suficiente.
+- Cómo dimensionar · Dimensión por uso, geometría o equipo
+
+### [Piezas, maniobras y holguras](https://gooddany-ux.github.io/diseno.html#mobiliario)
+
+El área útil depende de las piezas y de cómo se utilizan. A la vez, la forma del recinto modifica las posiciones posibles. Estas preguntas orientan la revisión. Cada ficha indica hasta dónde se ha puesto a prueba en CC.
+
+- 01 · Geometría
+- Pieza por pieza
+- Ancho, fondo, altura, frente, giro, posición, nivel e identidad. Una mesa y seis sillas conservan siete huellas.
+- 02 · Relación
+- Apoyo y montaje
+- Identifica el mueble que toca el muro, cuelga, se empotra o queda bajo otro. La altura importa cuando se cruzan en planta.
+- 03 · Uso
+- La persona que lo ocupa
+- Reserva posiciones para sentarse, abrir, alcanzar y trabajar. Un mueble fijo confirmado conserva sus medidas.
+- 04 · Movimiento
+- Lo que cambia al usarlo
+- Prueba sillas retiradas, cajones, puertas y personas al mismo tiempo cuando ese uso sea necesario.
+- 05 · Habitabilidad
+- El recorrido completo
+- Desde la entrada, comprueba que una visita pueda llegar al baño sin cruzar una recámara y que la cocina sirva al comedor.
+- 06 · Ajuste
+- Primero la pieza
+- Compara mover o girar antes de alterar el recinto y sus vecinos. Si cambia la planta, verifica otra vez el programa.
+- Una cuenta ilustrativa
+- ¿Cuánta superficie se necesita de verdad?
+- Se mide la unión de huellas, maniobras que se deben reservar y rutas de uso. Si dos reservas compatibles de 2,0 y 1,5 m² se superponen en 0,5 m², la unión ocupa 3,0 m². Si dos usos simultáneos chocan, hay un conflicto que la resta de áreas no resuelve.
+- Elegir una referencia
+- ¿Cuándo cambiar el tamaño del mueble?
+- Se conserva la capacidad pedida y cualquier pieza ya elegida. En los artículos abiertos se comparan alternativas reales de tamaño y montaje. Cambiar el grupo de referencia por el precio de la casa o encoger el símbolo puede ocultar un problema de distribución.
+
+### [Interior, umbral y exterior](https://gooddany-ux.github.io/diseno.html#exteriores)
+
+El programa de una casa incluye lo que ocurre fuera de sus muros. La medida del predio, la de los espacios útiles y la de la cubierta contestan preguntas diferentes.
+
+- Calle
+- La entrada al terreno y la puerta de la casa
+- Con un cerramiento frontal puede haber portón, paso peatonal, jardín y después puerta principal. Si la sala está al frente, esa puerta puede dar acceso directo a la vivienda. Compara las dos rutas con el coche estacionado.
+- Transición
+- Una cubierta no define por sí sola un recinto
+- Un porche puede estar cubierto y seguir abierto al exterior. Separa perímetro habitable, área techada, espacio abierto y función de paso. Una misma superficie puede participar en varias lecturas sin convertirse en dos locales.
+- Jardines y patios
+- A qué exterior conviene abrirse
+- La sala puede requerir vista y acceso. El comedor puede necesitar salida a una terraza. Un dormitorio necesita privacidad. Identifica la función de cada jardín y verifica la puerta o ventana que realmente lo sirve. Elegir sólo por tamaño puede confundirlos.
+- Superficie libre
+- Qué hacer con una franja sobrante
+- Si la habitación funciona con menos superficie, ensaya desplazar el límite de la vivienda hacia dentro. Compara recuperar espacio frontal, jardín de fondo o patio sin quitar lo pedido. Verifica cubierta, acceso, pendientes y continuidad de la estructura antes de descontar construcción.
+
+### [La planta alta y el corte](https://gooddany-ux.github.io/diseno.html#niveles)
+
+La escalera se decide entre dos plantas. Se comprueba en las dos y en corte. Una distribución que parece compacta puede consumir arriba el espacio que pretendía ahorrar.
+
+- Planta baja
+- Arranque
+- Comprueba desde dónde se sube y si la puerta o un mueble invade el primer paso. La escalera recta, en L y en U organizan de manera distinta la llegada y el espacio bajo el tramo.
+- Planta alta
+- Desembarco
+- La llegada debe distribuir hacia los locales solicitados. Compara sentido de subida, posición del último peldaño, apertura de puertas, borde del vacío, privacidad y recorrido libre.
+- Sección
+- Lo que falla aunque quepa en planta
+- Ubica niveles terminados, tramos, descansos, trabe y hueco de losa. Lee la altura libre a lo largo del recorrido y el borde que requiere protección. La existencia de un muro lateral no acredita su función estructural.
+- Arriba y abajo
+- Qué conviene superponer
+- Compara apoyos, baños y bajantes verticalmente. Un patio debe mantener el hueco que requiere su función. Un desfase necesita resolver qué lo sostiene, qué cubre, qué oculta y a qué local da sombra.
+
+### [De la planta a la fachada](https://gooddany-ux.github.io/diseno.html#fachadas)
+
+La fachada nace de la distribución y también puede obligar a revisarla. Para demostrar esa influencia hay que identificar la alternativa que cambió, la razón y la revisión que la incorporó.
+
+- 01 · Desde dentro
+- Local, vano y altura
+- Identifica qué espacio abre hacia la calle, qué necesita ver y qué debe quedar protegido. Traslada el mismo vano, antepecho, dintel y nivel al alzado. Una ventana alta y una salida al jardín tienen efectos distintos.
+- 02 · Volumen
+- Adelantar, remeter o vaciar
+- Compara el frente al ras con un marco retranqueado o un cuerpo adelantado. Mira en sección la sombra, la altura bajo cubierta, la continuidad del apoyo, el escurrimiento y la superficie que gana o pierde la habitación.
+- 03 · Composición
+- Ritmo, jerarquía y material
+- Relaciona la puerta con el recorrido peatonal, el acceso vehicular con la cochera y los macizos con la privacidad. Alinea ejes donde ayuden. Contrasta el resultado a nivel de calle y en alzado antes de decidir un material.
+- 04 · Regreso a planta
+- Corregir la causa
+- Si la fachada pide un paño ciego justo donde un dormitorio necesita luz, revisa posición y forma del cuarto, el patio o el vano. Comprueba la geometría adoptada en planta, sección, alzado y cámara. Un elemento sin respaldo en el modelo se investiga antes de retocar el render.
+
+### [Trece estilos, distintas señales](https://gooddany-ux.github.io/diseno.html#lenguajes)
+
+Separa la intención arquitectónica de lo que el sistema puede reconocer. Una señal geométrica o un material son indicios parciales. El estado del catálogo y la valoración de una casa concreta se comprueban por separado.
+
+- Ejemplo · Minimalista
+- Un vano ancho puede aportar un indicio. Falta ver si la fachada resuelve la continuidad de los paños, las juntas y la transición a la calle. El registro de un estilo en un catálogo no certifica el resultado de un render.
+- 01 · Brutalismo contemporáneo Concreto aparente y masas profundas.
+- Criterio de diseño · El espesor aparente, la profundidad de los huecos y el contacto con el suelo importan tanto como el acabado.
+- Señales observables · Material o canto con indicio de concreto · Volado registrado en losa · Volado y espacio abierto
+- Rasgos sin medida directa · Plano liso
+- Pregunta de revisión · Leer juntos canto, sombra y apoyo. Una textura de concreto en una superficie delgada puede dar una señal positiva engañosa.
+- Antecedente · Figura como verificado en el catálogo
+- 02 · Moderno Planos delgados y modulación regular.
+- Criterio de diseño · Contrastar los planos horizontales, el ritmo de apoyos y la continuidad de los huecos con la modulación interior.
+- Señales observables · Vano de ventana ancho · Volado registrado en losa
+- Rasgos sin medida directa · Plano liso
+- Pregunta de revisión · Una ventana ancha aislada puede activar un indicio sin que la fachada tenga una secuencia horizontal coherente.
+- Antecedente · Figura como verificado en el catálogo
+- 03 · Minimalista Planos continuos y una paleta reducida.
+- Criterio de diseño · Reducir elementos visibles exige resolver juntas, drenaje, marcos y proporción del acceso.
+- Señales observables · Vano de ventana ancho
+- Rasgos sin medida directa · Plano liso
+- Pregunta de revisión · Comprobar qué se simplificó y qué se ocultó. La limpieza de un paño sigue necesitando lectura de alzado y detalle.
+- Antecedente · Referencia por comprobar
+- 04 · Mexicano de muro y luz Patios contenidos por muros y luz indirecta.
+- Criterio de diseño · Una sucesión de muros puede dirigir la mirada hacia un patio iluminado y resguardar el interior desde la calle.
+- Señales observables · Indicio de madera · Vegetación registrada
+- Rasgos sin medida directa · Patio · Color del muro
+- Pregunta de revisión · Verificar en planta la transición y en corte el ingreso de luz. El registro de madera o vegetación aporta sólo una parte de la lectura.
+- Antecedente · Figura como verificado en el catálogo
+- 05 · Contemporáneo mexicano Cuerpo alto, filtros de sol y base permeable.
+- Criterio de diseño · Combinar un volumen alto con una planta de acceso, filtros de luz y un espacio exterior relacionado con la vida interior.
+- Señales observables · Volado registrado en losa · Celosía identificada · Indicio de madera · Vegetación registrada · Elemento de forma libre
+- Pregunta de revisión · Revisar que la celosía filtre una vista o dé sombra donde se necesita. Comprobar qué apoya el volumen superior.
+- Antecedente · Referencia por comprobar
+- 06 · Vernáculo michoacano Portal, aleros y cubierta inclinada.
+- Criterio de diseño · Leer la relación entre portal, estructura de madera, cubierta y patio. Una referencia regional depende de técnica y sitio.
+- Señales observables · Indicio de madera
+- Rasgos sin medida directa · Patio
+- Pregunta de revisión · Contrastar pendiente y profundidad del portal con escurrimiento, acceso y cubierta. Evitar decidir el tipo por la sola presencia de madera.
+- Antecedente · Referencia por comprobar
+- 07 · Colonial californiano Arcadas, balcones y rejería.
+- Criterio de diseño · Relacionar arcadas y vanos con pórticos o balcones, sus recorridos y sus remates de cubierta.
+- Señales observables · Celosía identificada · Indicio de madera
+- Rasgos sin medida directa · Patio
+- Pregunta de revisión · Seguir el paso al balcón desde el recinto. Ubicar en el corte los arcos y la protección del borde.
+- Antecedente · Figura como verificado en el catálogo
+- 08 · Hacienda mexicana Patio central, crujías y pórticos.
+- Criterio de diseño · El patio organiza los cuerpos y los recorridos bajo cubierta. Las crujías responden a profundidad, uso y luz.
+- Señales observables · Indicio de madera
+- Rasgos sin medida directa · Patio · Ladrillo aparente
+- Pregunta de revisión · Comprobar si el patio articula rutas y si los espacios que lo rodean se iluminan y ventilan según lo previsto.
+- Antecedente · Figura como verificado en el catálogo
+- 09 · Regionalismo tapatío Color sobre superficies lisas, patio y arcos.
+- Criterio de diseño · Contrastar planos de color, aperturas, sombras y transición entre calle y patio.
+- Señales observables · Sin señal directa registrada
+- Rasgos sin medida directa · Color del muro · Patio · Plano liso
+- Pregunta de revisión · El lector automático deja los tres rasgos de referencia pendientes de medida directa. El juicio debe volver a la planta, el alzado y el material.
+- Antecedente · Figura como verificado en el catálogo
+- 10 · Ladrillo aparente latinoamericano Tabique visible, superficies curvas y filtros de luz.
+- Criterio de diseño · El aparejo, las celosías y el espesor del paño cambian la luz y la escala de la fachada.
+- Señales observables · Celosía identificada
+- Rasgos sin medida directa · Ladrillo aparente
+- Pregunta de revisión · Contrastar despiece, junta y profundidad. La detección de un filtro no comprueba por sí misma el ladrillo ni su colocación.
+- Antecedente · Figura como verificado en el catálogo
+- 11 · Neoclásico mexicano Pilastras y arcos de medio punto.
+- Criterio de diseño · La composición puede ordenar planta baja, cuerpo y remate con ejes y proporciones relacionadas.
+- Señales observables · Sin señal directa registrada
+- Rasgos sin medida directa · Ornamento clásico
+- Pregunta de revisión · Revisar arranques, correspondencia con la modulación interior y continuidad de los elementos en esquina.
+- Antecedente · Figura como verificado en el catálogo
+- 12 · Porfiriano ecléctico Frentes de composición mixta y remates de cubierta.
+- Criterio de diseño · Comparar la jerarquía del acceso, el ritmo de vanos y la relación entre el cuerpo del edificio y su cubierta.
+- Señales observables · Sin señal directa registrada
+- Rasgos sin medida directa · Mansarda · Ornamento clásico
+- Pregunta de revisión · La mansarda o el ornamento necesitan una vista comprobable. Revisar su espesor, material y correspondencia con la sección.
+- Antecedente · Figura como verificado en el catálogo
+- 13 · Art déco mexicano Énfasis vertical, ritmo geométrico y relieve.
+- Criterio de diseño · La lectura se apoya en relieves geométricos, escalonamientos y una jerarquía vertical clara.
+- Señales observables · Sin señal directa registrada
+- Rasgos sin medida directa · Ornamento geométrico
+- Pregunta de revisión · Comprobar en una sección o detalle que los relieves dibujados tengan espesor y continuidad en el modelo.
+- Antecedente · Figura como verificado en el catálogo
+
+### [Once familias regionales](https://gooddany-ux.github.io/diseno.html#regiones)
+
+El origen, el número de niveles y el tipo de relación con la calle acotan una segunda búsqueda. Una referencia regional puede orientar la forma sin convertirla en una obligación para ese lugar.
+
+- Qué cambió en el catálogo
+- El cambio FREG1 incorpora por defecto las propuestas regionales a las bibliotecas de patrones y composiciones. Se pueden conservar sólo las bases. El filtro por familia, procedencia y niveles sirve para acotar referencias. La consulta del catálogo no demuestra qué referencia llegó a un proyecto.
+- 01 · Troje purépecha México · Niveles de referencia 1, 2
+- Qué observar · El volumen ligero, el portal y la cubierta inclinada forman conjunto. Distinguir el cuerpo de madera de un acabado añadido a otro sistema.
+- Alcance · Referencia disponible
+- 02 · Casa de adobe de la Cañada México · Niveles de referencia 1
+- Qué observar · El paso bajo cubierta conduce al patio. El zaguán se justifica por el trazado y el acceso, sin imponerlo a una vivienda con entrada directa.
+- Alcance · Referencia disponible
+- 03 · Casona de cantera de Morelia México · Niveles de referencia 1, 2
+- Qué observar · Leer profundidad de vanos, proporción de la base y correspondencia entre los cuerpos y el patio.
+- Alcance · Referencia disponible
+- 04 · Casa lacustre con alero y balcón México · Niveles de referencia 1, 2
+- Qué observar · El balcón se relaciona con una estancia alta y el alero con la protección del paso. Comprobar apoyo y desagüe.
+- Alcance · Referencia disponible
+- 05 · Portal con comercio y vivienda México · Niveles de referencia 2, 3
+- Qué observar · Coordinar el ritmo de apoyos de la planta baja con la vivienda del nivel superior y separar los recorridos cuando se requiera.
+- Alcance · Referencia disponible
+- 06 · Regionalismo de muros y color México · Niveles de referencia 1, 2, 3
+- Qué observar · Alternar paños y aperturas según vistas, sol y privacidad. El color se lee en relación con el vacío y la luz.
+- Alcance · Referencia disponible
+- 07 · Casa de remesas con ornamento México · Niveles de referencia 2, 3
+- Qué observar · Referencia de reconocimiento. Un frontón o una columna permiten describir un antecedente sin convertirlo en propuesta obligatoria.
+- Alcance · Sólo reconocimiento
+- 08 · Vivienda progresiva México · Niveles de referencia 1, 2
+- Qué observar · Comprobar que la planta ejecutada funciona por sí misma. Una preparación para crecer requiere prever estructura, escalera, redes y nueva revisión.
+- Alcance · Referencia disponible
+- 09 · Bungalow con porche Estados Unidos · Niveles de referencia 1, 2
+- Qué observar · El porche y los apoyos articulan la transición desde el acceso. Revisar si su profundidad corresponde al espacio disponible.
+- Alcance · Referencia disponible
+- 10 · Casa rancho Estados Unidos · Niveles de referencia 1
+- Qué observar · La distribución baja y extendida depende de un frente suficiente. Revisar longitud de recorridos y relación con el exterior.
+- Alcance · Referencia disponible
+- 11 · Escuela de la pradera Estados Unidos · Niveles de referencia 1, 2
+- Qué observar · Las líneas horizontales y el alero ancho exigen revisar la sección y el apoyo. Comparar la profundidad de sombra con las ventanas servidas.
+- Alcance · Referencia disponible
+- 05 · Patrones de fachada Un recurso que se puede reconocer o poner a prueba.
+- Portal o corredor de madera al frente
+- Alero de cubierta inclinada sobre el muro
+- Muro grueso con vanos hundidos
+- Celosía de barro o madera como filtro
+- Balcón o corredor alto techado
+- 12 · Composiciones volumétricas Combinaciones de referencia para el frente y los niveles.
+- Portal de una planta a la calle
+- Alero inclinado de una planta
+- Muro grueso casi ciego
+- Balcón techado en planta alta
+- Paramento de cantera de dos plantas
+- Celosía al frente de dos plantas
+- Alero hacia el jardín
+- Corredor al jardín
+- Pórtico al patio
+- Celosía al patio
+- Balcón corrido de tres plantas
+- Alero de remate de tres plantas
+- Familias comprobadas en FREG1 y conservadas en IMPVC. La familia de casa de remesas figura sólo para reconocimiento. Los demás antecedentes disponibles requieren contraste con el caso real.
+
+### [Ensayo, corrección y adopción](https://gooddany-ux.github.io/diseno.html#ensayo)
+
+Comparar plantas, comparar materiales y aceptar una solución son tres actos distintos. Para saber cuál ocurrió, busca el registro de esa decisión y la geometría que se pudo volver a abrir.
+
+- Privacidad de acceso · IMPVC
+- ¿Se ve una recámara desde la calle?
+- Al armar una candidata, CC mide por defecto hacia dónde se dirige la mirada al entrar y lo anota. Esta comprobación puede desactivarse. La anotación no suma puntos ni elimina alternativas. Para evaluar el diseño, compara dos entradas y revisa la vista desde cada una en la planta que se guardó.
+- Si ninguna opción se adopta
+- ¿Qué detuvo la selección?
+- Ante impedimentos de uso o encargo, o de ley o física, el diagnóstico distingue entre completar datos, replantear la distribución y revisar una medición que falló. Hay dos casos de prueba de este diagnóstico. La confirmación exige corregir la causa y reabrir la planta elegida junto con su corte.
+- Ensayo de distribución
+- ¿Qué cambió de una ronda a otra?
+- Conserva el encargo e identifica la alternativa, la geometría y el motivo de corrección. Si se mueve la escalera, comprueba las llegadas y los recintos afectados. Si una opción es inelegible por una restricción, su apariencia no basta para adoptarla.
+- Ensayo de imagen
+- ¿Qué produce el cambio de material?
+- Con una revisión y una cámara fijas se prepara una alternativa por avance de la cola de render. Se controla la procedencia de los recursos. El contraste cromático ayuda a preseleccionar. Iluminación, escala de textura, reflejos y coherencia espacial necesitan revisión aparte.
+- Prueba de continuidad
+- ¿Qué se guardó al final?
+- La opción preferida necesita un acto de adopción. Hay que reabrir la geometría por revisión y cotejar los locales, puertas, patios, corte de escalera y fachada contra el encargo. Si el proceso quedó en estudio o usó otra base, los archivos deben identificarlo.
+- T04 · Un ejemplo de ensayo por pasos Casa Umbral · diez estados de una receta de estudio
+- S0 · Sin expediente
+- S1 · Crear expediente
+- S2 · Puerta R1
+- S3 · Puerta R2
+- S4 · Nivel N2
+- S5 · Vanos N2
+- S6 · Fachada
+- S7 · Lindero
+- S8 · Banqueta
+- S9 · Volumetría
+- La referencia de T04, página 8, documenta el arranque S1 con advertencias. La lista de S0 a S9 describe el itinerario previsto. Para acreditar cada paso falta su resultado correspondiente.
+
+## [Del elemento a la obra](https://gooddany-ux.github.io/construccion.html)
+
+### [Cómo se dibuja una misma pieza](https://gooddany-ux.github.io/construccion.html#vistas)
+
+El dibujo comienza por decidir qué se corta, qué es visible, qué se proyecta y qué queda oculto. Después se aplica la gráfica de cada vista. Sigue el mismo muro M-01 y su ventana V-01 en tres representaciones.
+
+- Planta
+- La línea del plano pasa por el muro
+- Si la altura de corte atraviesa el vano, se interrumpe la franja de muro y aparece la carpintería. Un hueco por encima puede mostrarse proyectado. Una losa opaca limita lo que se ve del nivel inferior a través de un vacío real.
+- Corte
+- Una sección vertical atraviesa ventana y losa
+- Se leen antepecho, hueco, dintel, pisos y apoyos. Las piezas cortadas dominan sobre el fondo visible. El perfil de terreno se comprueba con las cotas del modelo y con el levantamiento.
+- Alzado
+- La mirada se coloca fuera del edificio
+- La dirección, la profundidad y la oclusión deciden qué caras aparecen. Una vista exterior puede ocultar otra pieza. Las simplificaciones por contorno y el tratamiento de vidrio requieren cotejo con la escena de la misma cámara.
+- M-01 y V-01 son identificadores del ejemplo. Las tres vistas representan un muro de 4,00 × 2,80 m, con ventana de 1,50 × 1,20 m y antepecho de 0,90 m. Esquemas sin escala de impresión.
+- Del dato al dibujo
+- En el expediente se identifica la revisión. En el modelo se localiza el muro y en el vano se conserva la relación con su anfitrión. El dibujo recorta y proyecta esa geometría. Un archivo exportado necesita una verificación adicional para saber qué identidad conservó.
+- Cambiar el vano
+
+### [Muros, vanos y anfitriones](https://gooddany-ux.github.io/construccion.html#muros)
+
+Para entender una ventana hay que saber a qué muro pertenece. Para medir el muro hay que localizar sus aberturas. Ese vínculo conecta planta, corte, alzado, representación tridimensional y cantidades.
+
+- Geometría
+- De la línea al cuerpo de muro
+- El trazo fija la dirección. Espesor, cara de referencia, nivel y altura dan al muro un volumen. Al estudiar un encuentro revisa el paño terminado y el eje de construcción. La agrupación gráfica de dos cuerpos contiguos puede conservar más de una identidad de origen.
+- Vínculo
+- Cómo se aloja un vano
+- El hueco conserva su identidad, el muro anfitrión, una posición a lo largo del muro, ancho, altura y antepecho. Cambiar el eje o invertir su sentido exige comprobar qué extremo se utilizó para medir la posición. Una puerta también necesita sentido de apertura y espacio de giro.
+- Cantidad
+- De longitud a albañilería
+- Una ruta de cuantificación obtiene el paño bruto con longitud de eje por altura. Descuenta ancho por alto de cada hueco asociado. El pretil tiene su propio concepto. Dos huecos que se solapan o salen del paño requieren comprobar la geometría antes de aceptar esa suma.
+
+### [Losas, huecos y apoyos](https://gooddany-ux.github.io/construccion.html#losas)
+
+La losa delimita espacio, puede ocultar otro nivel y participa en el análisis y en el presupuesto. Los dibujos, el cálculo y la medición consultan aspectos diferentes de esa misma pieza.
+
+- Contorno
+- Qué parte de la superficie existe
+- Se necesita el polígono del paño, el nivel, su espesor y los vacíos incluidos. Un hueco de escalera debe interrumpir la superficie en planta, sección y 3D. Si se tapa en la vista superior, comprueba primero si se guardó el vacío.
+- Apoyo
+- Qué sostiene cada cuerpo
+- Relaciona bordes, muros, columnas, trabes y zonas de carga. Identifica peraltes y diferencias de nivel. Un contacto visual o una coincidencia de líneas no demuestran que se haya comprobado la transmisión de las cargas.
+- Medición
+- Tres unidades que conviene separar
+- Para el caso de losa maciza, al área neta se le aplica el espesor para obtener volumen. El fondo de cimbra usa superficie. Los cantos, los huecos, los refuerzos y otros sistemas constructivos necesitan conceptos y comprobaciones propios.
+
+### [Firme, piso y acabado](https://gooddany-ux.github.io/construccion.html#pisos)
+
+La palabra piso puede indicar un nivel, la base que recibe un acabado o el recubrimiento. Para seguir el proyecto se conservan por separado el soporte, el local y la superficie terminada.
+
+- Soporte
+- Firme
+- Capa de apoyo sobre el terreno o una base preparada. Su espesor y desplante se comprueban en sección.
+- Separación
+- Losa
+- Paño estructural con contorno, posibles vacíos y relación con los apoyos de su nivel.
+- Uso
+- Superficie del local
+- El recinto delimita el área que se usa y orienta el reparto del acabado. Dos habitaciones pueden compartir una losa.
+- Terminación
+- Acabado
+- Material visible, formato y encuentros. La compra puede redondearse a cajas o piezas según el producto.
+- Comprobación
+- Una terraza sobre un sótano
+- Una superficie exterior puede ser cubierta de un espacio inferior. La lectura espacial considera el soporte y lo que hay debajo. Parte de la cuantificación usa una cota para distinguir el firme. Al cambiar de nivel de referencia, coteja la sección, la clasificación y el concepto resultante.
+- Un mismo local
+- Acabado, zoclo y huecos
+- La medición de acabado toma la superficie del recinto y considera las interrupciones que se resolvieron. En el zoclo interesa la longitud de borde realmente expuesta. Un clóset empotrado y el vano de una puerta cambian ese recorrido de maneras distintas.
+
+### [Medición interactiva](https://gooddany-ux.github.io/construccion.html#medicion)
+
+Cambia una variable y observa qué cantidad depende de ella. En el primer ejemplo se resta la ventana a la superficie del paño. En el segundo se descuenta el hueco antes de multiplicar por el espesor.
+
+- Ejemplo didáctico de la ventana. 4,00 × 2,80 m de muro menos un vano de 1,50 × 1,20 m. Resultado de 9,40 m² netos. Cambiar sólo el antepecho modifica si la vista corta el hueco. Si se sale del paño, la demostración pide revisar el dato.
+- Ejemplo didáctico de losa de 12 m² con un hueco de 2,4 m² y un espesor de 0,15 m. Resultan 9,60 m² de losa y 1,44 m³ de volumen. El cálculo excluye desperdicios, refuerzos y precios.
+
+### [Del trazo a la lámina](https://gooddany-ux.github.io/construccion.html#grafica)
+
+La hoja reúne vistas del modelo, símbolos, textos y referencias. Comprueba la construcción de cada vista antes del acomodo y después de la publicación.
+
+- 01 · Representación
+- Grosor, trazo y profundidad
+- El corte debe leerse por encima del fondo. La proyección superior se puede distinguir con línea discontinua. Se comprueba que la dirección de vista, la altura de corte, los filtros y la escala correspondan al mismo nivel.
+- 02 · Referencias
+- Ejes, niveles y anotaciones
+- Coteja el mismo eje y su nombre en planta, corte y alzado. Verifica niveles terminados, cotas parciales y totales, giros y llamadas. Que el eje figure en una vista deja pendiente su presencia y legibilidad en las demás.
+- 03 · Composición
+- Del formato a la escala
+- La composición usa área útil, cajetín, escalas, vistas, notas y leyendas. Revisa el índice de hojas y la coherencia de la revisión. Doble carta y 90 × 60 cm son formatos distintos. La escala se comprueba en una impresión al tamaño indicado.
+- 04 · Reapertura
+- Del archivo a la entrega
+- Coteja hojas esperadas y reales, contenido visible, bordes, cotas y revisión del PDF. Verifica por separado geometría y unidades del DXF. Para ofrecer DWG confirma que la conversión ocurrió y que el archivo se puede abrir.
+
+### [Estructura y nueve instalaciones](https://gooddany-ux.github.io/construccion.html#ingenierias)
+
+La arquitectura aporta niveles, espacios, apoyos y geometría. Cada disciplina necesita además sus datos de cálculo. El encargo determina cuáles corresponden. Las fichas explican el alcance y lo que el ingeniero debe poder comprobar.
+
+- EST · Estructura y cimentación Relaciona muros y tableros con castillos, dalas, columnas, trabes, losas y cimentación. Cuando se dispone del motor y procede el análisis, el modelo analítico puede pasar a OpenSees.
+- Qué necesita · Muros, niveles, apoyos, claros, materiales, cargas y datos de suelo.
+- Qué puede producir · Plantas, detalles de armado y una memoria estructural con salida propia. El informe debe identificar el método que se utilizó.
+- Qué comprobar · Confirmar si hubo análisis ejecutado y qué supuestos permanecen. Un aviso para refinar después no acredita ese refinamiento.
+- IH · Agua fría y caliente La propuesta relaciona alimentación, cisterna, tinaco y aparatos. Según los datos, el cálculo estima gasto probable y contrasta presión y pérdidas por tramo.
+- Qué necesita · Aparatos, demanda, niveles, material, suministro y recorridos.
+- Qué puede producir · Plantas, isométrico, cuadros y cálculo de la red cuando está resuelta.
+- Qué comprobar · Cotejar presión de entrada, desniveles y fichas de equipos. Una conexión dibujada puede seguir pendiente de datos.
+- IS · Drenaje sanitario Traza ramales, bajadas, registros y perfil del albañal. La revisión puede contrastar gasto, pendiente y capacidad de conducción.
+- Qué necesita · Muebles húmedos, niveles, ventilaciones y punto de descarga.
+- Qué puede producir · Red sanitaria, detalles y revisión del trayecto hasta la salida propuesta.
+- Qué comprobar · Confirmar cota, factibilidad y condiciones del receptor. Distinguir descarga propuesta de conexión aceptada.
+- IP · Agua de lluvia Relaciona coladeras, reboses, bajadas y registros pluviales. El reúso necesita otro balance que incluya lluvia, demanda y almacenamiento.
+- Qué necesita · Cubiertas, pendientes, zonas de captación y lluvia disponible.
+- Qué puede producir · Planta de desalojo y comprobación de las rutas y capacidades que se pudieron evaluar.
+- Qué comprobar · Verificar el receptor y la separación respecto de la red sanitaria. Dibujar una bajada no acredita el balance de captación.
+- IE · Energía eléctrica Propone puntos, circuitos, tableros y protecciones. El cálculo alimenta el cuadro de cargas y el diagrama unifilar que usa la lámina.
+- Qué necesita · Locales, equipos, demanda, acometida y datos de alimentación.
+- Qué puede producir · Planta, unifilar, cuadros y verificaciones disponibles para la red.
+- Qué comprobar · Contrastar fichas y estudio de la misma red antes de afirmar que se revisaron cortocircuito y coordinación de protecciones.
+- IG · Gas Relaciona tramos y equipos. Cuando hay datos, calcula diámetro y caída de presión según el método de la especialidad.
+- Qué necesita · Tipo de suministro, aparatos, consumos, trayectos y especificaciones.
+- Qué puede producir · Trazo, cálculo y cédula de materiales según la emisión.
+- Qué comprobar · Verificar consumos, fichas, condiciones de suministro y revisión en sitio. Una propuesta de cálculo deja pendientes las pruebas físicas.
+- AA · Climatización y ventilación Estima equipos y extracción a partir del recinto y el catálogo. Relaciona posición, alimentación y salida de condensados con otras especialidades.
+- Qué necesita · Área, uso, clima, envolvente y requerimiento de ventilación del recinto.
+- Qué puede producir · Ubicación, cuadro de equipos y propuesta preliminar de capacidad.
+- Qué comprobar · Distinguir estimación por área de cálculo térmico detallado. Comprobar servicio, ductos si aplican y desempeño real.
+- IEP · Voz y datos Integra módem, repetidores, salidas y recorridos de datos con la propuesta de puntos eléctricos.
+- Qué necesita · Acometida, salidas previstas, puntos de conexión y subsistemas requeridos.
+- Qué puede producir · Planta de red, cuadro y diagrama para los subsistemas seleccionados.
+- Qué comprobar · Confirmar proveedor, alcance de cobertura y mediciones del enlace instalado.
+- DOM · Domótica y control Relaciona dispositivos y escenas compatibles con sus solicitudes a otras láminas. Una escena de llegada puede necesitar contactos, datos e iluminación.
+- Qué necesita · Uso del recinto, dispositivos solicitados y comportamiento deseado.
+- Qué puede producir · Cuadro, diagrama, ubicación y descripción de escenas si se incluyen.
+- Qué comprobar · El integrador debe programar y comprobar la escena con el usuario. La lámina describe la intención.
+- PCI · Protección contra incendio Según el alcance, estudia clasificación, detección, alarma, rutas y equipos. Puede identificar reservas o sistemas adicionales por resolver.
+- Qué necesita · Uso, características del edificio, altura, inventarios, condiciones de gas y datos de riesgo.
+- Qué puede producir · Marcas, cuadros y observaciones de la especialidad. Los rociadores requeridos pueden quedar por diseñar.
+- Qué comprobar · Identificar datos ausentes, dictamen pendiente y cálculos faltantes. Una marca en la planta no equivale a una red diseñada, instalada o aprobada.
+- Coordinación entre especialidades
+- Una bajante puede cruzar una trabe aunque ambos sistemas quepan en planta. Coteja alturas, diámetros y reservas. Las correcciones automáticas de choques tienen alcance acotado. Verifica la misma red en los niveles afectados y compara el resultado después del ajuste.
+- Ir a la coordinación técnica
+
+### [Qué viaja en el modelo IFC](https://gooddany-ux.github.io/construccion.html#intercambio)
+
+Un archivo creado, una disciplina calculada y una coordinación revisada acreditan cosas diferentes. El modelo abierto debe permitir identificar qué se exportó con datos completos y qué permanece esquemático.
+
+- Modelo
+- De la geometría a los objetos
+- En el intercambio IFC interesa recuperar las plantas del edificio, las entidades y las relaciones que el exportador haya escrito. Compara escala, orientación, geometría, huecos y asignación a nivel con el modelo de partida.
+- Redes
+- Representado, dimensionado y coordinado
+- Una red puede usar diámetros si hay resultados disponibles o quedar como representación esquemática con aviso. El estado del archivo puede indicar «terminado» y la coordinación técnica seguir pendiente.
+- Reapertura
+- Comprobación por disciplina
+- Reabre el modelo de intercambio. Identifica una pieza por red, revisa forma y dimensiones y coteja sus valores con las memorias. Registra las simplificaciones y la revisión de origen. Un visualizador puede mostrar un tubo sin acreditar el diseño hidráulico.
+
+### [Del proyecto a la obra](https://gooddany-ux.github.io/construccion.html#cruces)
+
+Abre una de las nueve decisiones de proyecto para ver qué llega a la obra. También puedes empezar por una fase constructiva y volver a la decisión de origen. El mapa contiene 30 vínculos. Cada vínculo indica qué comprobar.
+
+- Decide
+- Define la solución
+- La cota del acceso define el arranque de un trazo.
+- Prepara
+- Deja una previsión
+- Una tubería necesita reservar su paso antes de cerrar el elemento.
+- Verifica
+- Comprueba el encuentro
+- El corte ayuda a comprobar la altura útil y las interferencias.
+- DP-01 · Lectura del sitio y entorno Delimitar frente, banqueta, orientación, linderos, colindancias y pendiente con procedencia.
+- Comprobación · Contrastar polígono y acceso con el trazo a escala.
+- DP-02 · Plataformas, NPT y desagüe Comparar niveles de piso terminado con el terreno, los accesos y la posibilidad de descargar por gravedad.
+- Comprobación · Seguir el perfil desde el punto más desfavorable hasta la descarga propuesta.
+- DP-03 · Programa, zonificación y partido Relacionar zonas, número de niveles, huella y vacíos de luz o ventilación.
+- Comprobación · Comparar la capacidad y la posición de los patios antes de decidir la forma.
+- DP-04 · Trama, ejes y núcleos húmedos Coordinar apoyos, luces, bajantes y ejes entre plantas.
+- Comprobación · Superponer niveles y señalar discontinuidades que exigen resolución.
+- DP-05 · Distribución y amueblado Dimensionar locales, puertas y circulaciones con la dotación y la maniobra reales.
+- Comprobación · Reabrir la distribución con las piezas en uso y revisar los recorridos.
+- DP-06 · Envolvente y fachadas Relacionar cuerpo superior, vanos, protección solar, cubiertas y material exterior.
+- Comprobación · Cotejar cada retranqueo con su espacio, estructura y sección.
+- DP-07 · Cortes y alturas Verificar niveles, escaleras, alturas libres y el espesor conjunto de entrepiso y acabados.
+- Comprobación · Examinar el hueco, el descanso y aquello que queda bajo losa o trabe.
+- DP-08 · Revisión y liberación del arquitectónico Identificar la opción de trabajo y las condiciones para continuar a desarrollo técnico.
+- Comprobación · Comprobar el origen de la autorización o excepción y separar lo que requiere firma.
+- DP-09 · Proyecto ejecutivo por especialidad Desarrollar estructura, redes, albañilería, acabados y detalles de oficios del mismo proyecto.
+- Comprobación · Cotejar revisión, localizadores, preparaciones y resultado de cada especialidad.
+
+#### Las 30 relaciones entre proyecto y ejecución
+
+- [DP-01 · Lectura del sitio y entorno](https://gooddany-ux.github.io/construccion.html#dp-01) → [OC-01 · Preliminares, trazo y nivelación](https://gooddany-ux.github.io/construccion.html#oc-01) · Decide · La calle y el lindero ubican los ejes de replanteo.
+- [DP-01 · Lectura del sitio y entorno](https://gooddany-ux.github.io/construccion.html#dp-01) → [OC-02 · Terracerías, plataformas y contención](https://gooddany-ux.github.io/construccion.html#oc-02) · Decide · La pendiente orienta dónde comparar corte, relleno o contención.
+- [DP-02 · Plataformas, NPT y desagüe](https://gooddany-ux.github.io/construccion.html#dp-02) → [OC-02 · Terracerías, plataformas y contención](https://gooddany-ux.github.io/construccion.html#oc-02) · Decide · El nivel de piso terminado cambia los volúmenes de tierra de cada plataforma.
+- [DP-02 · Plataformas, NPT y desagüe](https://gooddany-ux.github.io/construccion.html#dp-02) → [OC-03 · Cimentación](https://gooddany-ux.github.io/construccion.html#oc-03) · Decide · La referencia de nivel condiciona la profundidad de desplante.
+- [DP-02 · Plataformas, NPT y desagüe](https://gooddany-ux.github.io/construccion.html#dp-02) → [OC-04 · Drenaje bajo firme, registros y cisterna](https://gooddany-ux.github.io/construccion.html#oc-04) · Decide · La diferencia de cotas y la distancia al colector condicionan la descarga por gravedad.
+- [DP-02 · Plataformas, NPT y desagüe](https://gooddany-ux.github.io/construccion.html#dp-02) → [OC-05 · Rellenos y firmes](https://gooddany-ux.github.io/construccion.html#oc-05) · Decide · La distancia al terreno natural cambia el relleno bajo el firme.
+- [DP-03 · Programa, zonificación y partido](https://gooddany-ux.github.io/construccion.html#dp-03) → [OC-03 · Cimentación](https://gooddany-ux.github.io/construccion.html#oc-03) · Decide · Los niveles y la huella son datos para estudiar la cimentación junto con el suelo y las cargas.
+- [DP-03 · Programa, zonificación y partido](https://gooddany-ux.github.io/construccion.html#dp-03) → [OC-07 · Columnas, trabes y losas](https://gooddany-ux.github.io/construccion.html#oc-07) · Decide · Los claros del partido intervienen en la comparación de sistemas de losa.
+- [DP-04 · Trama, ejes y núcleos húmedos](https://gooddany-ux.github.io/construccion.html#dp-04) → [OC-03 · Cimentación](https://gooddany-ux.github.io/construccion.html#oc-03) · Decide · El replanteo de la cimentación usa la trama de ejes.
+- [DP-04 · Trama, ejes y núcleos húmedos](https://gooddany-ux.github.io/construccion.html#dp-04) → [OC-04 · Drenaje bajo firme, registros y cisterna](https://gooddany-ux.github.io/construccion.html#oc-04) · Prepara · Los núcleos húmedos altos necesitan una ruta hasta los registros de planta baja.
+- [DP-04 · Trama, ejes y núcleos húmedos](https://gooddany-ux.github.io/construccion.html#dp-04) → [OC-06 · Muros, castillos y cerramientos](https://gooddany-ux.github.io/construccion.html#oc-06) · Decide · Una discontinuidad entre muros superpuestos requiere resolver la transferencia de cargas.
+- [DP-04 · Trama, ejes y núcleos húmedos](https://gooddany-ux.github.io/construccion.html#dp-04) → [OC-07 · Columnas, trabes y losas](https://gooddany-ux.github.io/construccion.html#oc-07) · Prepara · Los pasos verticales de instalaciones deben coordinarse con los huecos y refuerzos previstos en la losa.
+- [DP-05 · Distribución y amueblado](https://gooddany-ux.github.io/construccion.html#dp-05) → [OC-04 · Drenaje bajo firme, registros y cisterna](https://gooddany-ux.github.io/construccion.html#oc-04) · Prepara · La posición de los aparatos determina el lugar de los ramales bajo el piso.
+- [DP-05 · Distribución y amueblado](https://gooddany-ux.github.io/construccion.html#dp-05) → [OC-06 · Muros, castillos y cerramientos](https://gooddany-ux.github.io/construccion.html#oc-06) · Decide · Las puertas y ventanas fijan huecos, mochetas y remates de albañilería.
+- [DP-05 · Distribución y amueblado](https://gooddany-ux.github.io/construccion.html#dp-05) → [OC-12 · Instalaciones, equipos y salidas](https://gooddany-ux.github.io/construccion.html#oc-12) · Prepara · La posición de uso de cada equipo ayuda a ubicar llaves, contactos y salidas.
+- [DP-06 · Envolvente y fachadas](https://gooddany-ux.github.io/construccion.html#dp-06) → [OC-08 · Azotea y cubiertas](https://gooddany-ux.github.io/construccion.html#oc-08) · Decide · La envolvente define encuentros de cubierta, pretiles y vuelos.
+- [DP-06 · Envolvente y fachadas](https://gooddany-ux.github.io/construccion.html#dp-06) → [OC-09 · Aplanados, plafones y recubrimientos](https://gooddany-ux.github.io/construccion.html#oc-09) · Decide · La cara y el material elegido condicionan la preparación exterior.
+- [DP-06 · Envolvente y fachadas](https://gooddany-ux.github.io/construccion.html#dp-06) → [OC-11 · Carpintería, cancelería y herrería](https://gooddany-ux.github.io/construccion.html#oc-11) · Decide · Las medidas de vanos pasan a la revisión de cancelería y herrería.
+- [DP-07 · Cortes y alturas](https://gooddany-ux.github.io/construccion.html#dp-07) → [OC-07 · Columnas, trabes y losas](https://gooddany-ux.github.io/construccion.html#oc-07) · Decide · Altura libre y paquete de entrepiso condicionan el espesor disponible.
+- [DP-07 · Cortes y alturas](https://gooddany-ux.github.io/construccion.html#dp-07) → [OC-08 · Azotea y cubiertas](https://gooddany-ux.github.io/construccion.html#oc-08) · Decide · El corte relaciona la pendiente de cubierta y la altura de remate.
+- [DP-08 · Revisión y liberación del arquitectónico](https://gooddany-ux.github.io/construccion.html#dp-08) → [OC-01 · Preliminares, trazo y nivelación](https://gooddany-ux.github.io/construccion.html#oc-01) · Verifica · Comprobar la liberación del arquitectónico antes de dar por vigente el juego de ejecución.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-03 · Cimentación](https://gooddany-ux.github.io/construccion.html#oc-03) · Decide · Consultar el diseño y cálculo de la cimentación del proyecto.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-04 · Drenaje bajo firme, registros y cisterna](https://gooddany-ux.github.io/construccion.html#oc-04) · Decide · Seguir la red bajo piso desde los aparatos hasta registros y puntos de descarga.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-06 · Muros, castillos y cerramientos](https://gooddany-ux.github.io/construccion.html#oc-06) · Decide · Cruzar el tipo de muro con machones, vanos y canalizaciones.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-07 · Columnas, trabes y losas](https://gooddany-ux.github.io/construccion.html#oc-07) · Decide · Confirmar la solución calculada de losas, trabes y reservas.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-09 · Aplanados, plafones y recubrimientos](https://gooddany-ux.github.io/construccion.html#oc-09) · Decide · Consultar la especificación por recinto y por cara de muro.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-10 · Pisos, zoclos y escalera](https://gooddany-ux.github.io/construccion.html#oc-10) · Decide · Coordinar pisos, límites, juntas y zoclos.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-11 · Carpintería, cancelería y herrería](https://gooddany-ux.github.io/construccion.html#oc-11) · Decide · Cotejar cédulas y medidas de taller con vanos terminados.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-12 · Instalaciones, equipos y salidas](https://gooddany-ux.github.io/construccion.html#oc-12) · Decide · Cruzar las salidas del modelo con circuitos y equipos.
+- [DP-09 · Proyecto ejecutivo por especialidad](https://gooddany-ux.github.io/construccion.html#dp-09) → [OC-13 · Obras exteriores y paisaje](https://gooddany-ux.github.io/construccion.html#oc-13) · Decide · Conservar la relación del jardín y los accesos con el proyecto de exteriores.
+
+### [Trece fases de ejecución](https://gooddany-ux.github.io/construccion.html#secuencia)
+
+Desde el trazo hasta las obras exteriores. Aquí se puede consultar qué decisión recibe el oficio y con qué dato se coteja. Varios oficios pueden compartir fase. Los solapes y el orden efectivo dependen del proyecto.
+
+- OC-01 · Preliminares, trazo y nivelación Relacionar deslinde, punto de referencia y ejes del plano con el replanteo documentado.
+- Evidencia de obra · Registro de trazo y comparación de ejes y cotas.
+- OC-02 · Terracerías, plataformas y contención Contrastar el perfil natural con el perfil de proyecto. Separar corte, relleno y contención.
+- Evidencia de obra · Perfiles, cantidades por plataforma y verificación de niveles.
+- OC-03 · Cimentación Vincular excavación, apoyos y contratrabes con el diseño estructural y las reservas previstas.
+- Preparaciones · Preparaciones en cimentación y firme
+- Evidencia de obra · Revisión del especialista, cotas y registro de pasos antes de quedar ocultos.
+- OC-04 · Drenaje bajo firme, registros y cisterna Cotejar cada ramal bajo piso con su mueble, registro de salida y nivel de descarga.
+- Preparaciones · Preparaciones en cimentación y firme
+- Evidencia de obra · Constancia de pruebas, niveles y tramos visibles antes del cierre.
+- OC-05 · Rellenos y firmes Distinguir soporte, capas de relleno, firme y espesor del acabado. Revisar las instalaciones que quedan debajo.
+- Preparaciones · Preparaciones en cimentación y firme
+- Evidencia de obra · Cotas de preparación y registros de control correspondientes al proyecto.
+- OC-06 · Muros, castillos y cerramientos Identificar material y función del muro, vanos de obra, encuentros, previsiones de instalaciones y sus cotas.
+- Preparaciones · Restricciones de albañilería
+- Evidencia de obra · Medición de huecos y registro de pasos y refuerzos conforme al detalle vigente.
+- OC-07 · Columnas, trabes y losas Relacionar apoyos, entrepisos, azotea, pasos y huecos de escalera con las redes coordinadas.
+- Preparaciones · Preparaciones en losas
+- Evidencia de obra · Planta, corte y comprobación de las reservas frente al modelo estructural.
+- OC-08 · Azotea y cubiertas Seguir pretil, cambios de pendiente, impermeabilización, bajadas y encuentros con fachada.
+- Preparaciones · Preparaciones en losas
+- Evidencia de obra · Detalle de remates, revisión de pendientes y evidencia de pruebas aplicables.
+- OC-09 · Aplanados, plafones y recubrimientos Reconocer la cara de muro o el soporte de cielo que recibe cada acabado. Separar plafón, alero y losa.
+- Evidencia de obra · Muestra seleccionada y ubicación, área y soporte cotejados por recinto.
+- OC-10 · Pisos, zoclos y escalera Relacionar el acabado con el recinto, juntas, umbrales, cambios de nivel y borde libre de cada tramo.
+- Evidencia de obra · Comprobación de cotas terminadas, superficie y longitud de zoclo por frente.
+- OC-11 · Carpintería, cancelería y herrería Contrastar medidas terminadas de huecos y muebles con las cédulas de taller. Revisar giro, fijación y encuentros.
+- Evidencia de obra · Despiece vigente, medidas verificadas y evidencia de montaje y operación.
+- OC-12 · Instalaciones, equipos y salidas Coordinar conexiones finales, tableros, muebles y equipos con las preparaciones de fases anteriores.
+- Evidencia de obra · Identificación, pruebas, acceso de mantenimiento y pendientes por sistema.
+- OC-13 · Obras exteriores y paisaje Coordinar caminamiento, accesos, jardín y drenaje exterior con el nivel del interior de la vivienda.
+- Evidencia de obra · Recorrido real, escurrimientos y registro de las áreas exteriores terminadas.
+- Cuándo se da por hecho un trabajo
+- La secuencia describe los vínculos constructivos. El programa de obra aporta tiempo previsto y el registro de campo aporta la evidencia de ejecución. Ver las partidas de limpieza o entrega previstas en una pantalla no acredita su realización.
+- Ver el cierre con evidencia
+
+### [De los conceptos a las compras](https://gooddany-ux.github.io/construccion.html#compras)
+
+Del dato físico a la cantidad que se adquiere hay varias transformaciones. Una partida puede requerir producción, montaje, suministro externo o una combinación de los tres.
+
+- 01 · Medir
+- Cantidad vinculada al modelo
+- Conserva elemento, concepto, unidad, cantidad y revisión. El paño de muro se mide en superficie. Una pieza de cancelería se pide con sus dimensiones. El revestimiento puede corresponder a una o a ambas caras.
+- 02 · Descomponer
+- Trabajo que se produce en obra
+- El análisis de precio unitario relaciona materiales, mano de obra, equipo y rendimientos con una unidad de trabajo. La cantidad por unidad se multiplica por la cantidad de obra. La ubicación y vigencia del precio se comprueban aparte.
+- 03 · Comprar
+- Piezas, cajas y prefabricados
+- Para un revestimiento se verifica formato, cobertura por caja, reserva justificada y redondeo comercial. Para un prefabricado se distingue suministro de colocación. Si lo proporciona el cliente, se conserva la necesidad de instalarlo y se evita sumar otra vez la compra.
+- Qué respalda un importe
+- La base del corte contiene 5,426 conceptos, 173 insumos y 188 registros de precio. 4 insumos carecen de registro en esa base. Un precio histórico necesita fecha y alcance. Los pendientes de cotización deben quedar visibles.
+- Ver procedencia y cobertura
+
+### [Presupuesto y programa de obra](https://gooddany-ux.github.io/construccion.html#programa)
+
+Otra agrupación ordena el presupuesto en siete capítulos, con 28 partidas comunes y otras según el género. El desglose de costo, las trece fases constructivas y las tareas calendarizadas tienen finalidades diferentes.
+
+- Cómo se obtiene una duración
+- La cantidad, el rendimiento y las cuadrillas permiten estimar el tiempo. Si falta base y se usa una duración provisional, debe aparecer como supuesto. La programación también depende de las precedencias y los suministros disponibles.
+- E0 · Preliminares Trámites, licencias y proyecto, Preliminares, Demoliciones y desmantelamientos
+- Partidas comunes · Trámites, licencias y proyecto · Preliminares · Demoliciones y desmantelamientos
+- Según género y alcance · Protección de lo existente y resanes
+- E1 · Obra negra Terracerías, excavaciones y acarreos, Cimentación, Drenaje enterrado y registros, Estructura, Muros y albañilería, Losas y escaleras
+- Partidas comunes · Terracerías, excavaciones y acarreos · Cimentación · Drenaje enterrado y registros · Estructura · Muros y albañilería · Losas y escaleras
+- Según género y alcance · Nave: estructura y cubierta metálica
+- E2 · Obra gris e instalaciones Rellenos y firmes, Azoteas e impermeabilización, Aplanados y recubrimientos de muro, Sistemas ligeros y plafones, Instalación hidráulica, Instalación sanitaria y pluvial, Instalación eléctrica e iluminación, Instalación de gas, Voz, datos y sistemas especiales, Aire acondicionado y extracción
+- Partidas comunes · Rellenos y firmes · Azoteas e impermeabilización · Aplanados y recubrimientos de muro · Sistemas ligeros y plafones · Instalación hidráulica · Instalación sanitaria y pluvial · Instalación eléctrica e iluminación · Instalación de gas · Voz, datos y sistemas especiales · Aire acondicionado y extracción
+- Según género y alcance · Protección contra incendio y seguridad · Cableado estructurado y control de acceso · Cisterna y almacenamiento de agua · Piso industrial y andenes
+- E3 · Obra blanca y acabados Pisos, zoclos y lambrines, Pintura
+- Partidas comunes · Pisos, zoclos y lambrines · Pintura
+- Según género y alcance · Piso técnico y plafón modular
+- E4 · Cancelería, carpintería y equipamiento Herrería, Aluminio y cristal, Carpintería, Muebles de baño y accesorios, Equipamiento
+- Partidas comunes · Herrería · Aluminio y cristal · Carpintería · Muebles de baño y accesorios · Equipamiento
+- Según género y alcance · Imagen corporativa y señalización · Cocina industrial, campanas y trampa de grasa · Mobiliario y montaje de equipo del cliente
+- E5 · Exteriores Obras exteriores y jardinería
+- Partidas comunes · Obras exteriores y jardinería
+- Según género y alcance · Alberca y equipo
+- E6 · Limpieza y entrega llave en mano Limpieza y entrega
+- Partidas comunes · Limpieza y entrega
+- Según género y alcance · Sin adición específica en esta agrupación.
+- Al comparar
+- Previsto, comprado, instalado y pagado
+- Compara el programa por semanas con el suministro, la cantidad ejecutada y la evidencia del periodo. El costo previsto y el pago conciliado son datos distintos. Un modelo animado sólo con fechas previstas ilustra el programa.
+
+### [Del registro de campo a las llaves](https://gooddany-ux.github.io/construccion.html#campo)
+
+La continuidad del proyecto depende de vincular la evidencia real de cada oficio con la partida y la revisión. Una fecha prevista no sustituye el registro de recepción.
+
+- Campo
+- De la foto al reporte
+- Ubica partida, nivel, elemento y fecha. Adjunta la evidencia de campo y confirma el registro que se recibió. Contrasta con la revisión del plano y la cantidad efectivamente ejecutada. Una foto sin contexto o una fecha planificada no demuestran un porcentaje de avance.
+- Comparar
+- Del reporte al cambio
+- Una diferencia con el modelo abre una revisión. Conserva el motivo, quién la autoriza, qué área afecta, sus cantidades y la revisión corregida. Una vista inmersiva ayuda a ubicar el elemento. Su alineación sobre la obra real se comprueba por separado.
+- Entrega física
+- Del último oficio a las llaves
+- Revisa limpieza, acabados, equipos, pruebas de instalaciones y pendientes de corrección. Concilia cantidades y finiquito. El paquete final acompaña planos de lo realmente construido, registros, manuales y garantías. El acto de recepción identifica participantes, fecha y reservas.
+- En uso
+- Del cierre al mantenimiento
+- Un equipo o espacio conserva su identidad para vincular una garantía, una intervención y la próxima visita. Relaciona la orden atendida con lo observado antes de usar esa experiencia como mejora de otro proyecto.
+
+## [Del código a la evidencia](https://gooddany-ux.github.io/desarrollo.html)
+
+### [Quién transforma la información](https://gooddany-ux.github.io/desarrollo.html#recorrido)
+
+Entrada, coordinación, cálculo, registro y lectura de resultados tienen responsabilidades diferentes. Para seguir una función, identifica qué información utiliza y qué decisión o archivo cambia con su salida.
+
+- Entrada
+- Visor, programa o asistente
+- Una solicitud puede partir del visor o de una herramienta compatible con MCP. La entrada común conserva el objetivo y el identificador de encargo. Las operaciones sobre un proyecto abierto requieren identificar también ese expediente. El protocolo de conexión no ejecuta por sí solo todo el diseño.
+- Núcleo
+- Una identidad para cada revisión
+- El núcleo reúne datos, geometría y cambios. La revisión conserva el estado que debe consumir el siguiente productor. Por ejemplo, al corregir una ventana conviene comprobar la puerta, el muro y el nivel del mismo modelo, además de los archivos que se volvieron a emitir.
+- Agentes virtuales
+- Quién propone y quién calcula
+- Un asistente puede interpretar una frase o proponer una relación. El especialista transforma la intención en datos utilizables por la función adecuada. Los motores producen cálculos y geometría. El Juez recoge lo que se logró medir. Una elección y una aceptación profesional dejan evidencias distintas.
+- Seis funciones que agrupan los motores
+- Estas familias explican cómo se transforma la información. Varios módulos pueden participar en una misma función.
+- 01 · Recepción e interpretación Encargo y predio → ficha y faltantes
+- Transforma la solicitud en una ficha revisable. La IA puede sugerir cómo interpretarla, pero no convierte una sugerencia en un requisito.
+- 02 · Generación nativa de alternativas Ficha válida → variantes
+- Combina programa, sitio y relaciones para proponer partidos, núcleos verticales y acomodo. Proponer no es elegir.
+- 03 · Medición y decisión Variantes → resultado comparado y elección
+- Mide rutas, giros, puertas, mobiliario y uso. Compara alternativas de igual alcance, documenta el descarte y, si corresponde, vuelve a proponer.
+- 04 · Modelo, dibujo e ingeniería Opción elegida → representación y verificaciones
+- Comparte la geometría de referencia entre vistas. Coordinación técnica y revisión profesional tienen su propio alcance.
+- 05 · Visualización, costos y entrega Modelo y fuentes → entregables y manifiesto
+- Consume una revisión identificable y produce salidas según encargo. Conserva datos pendientes. La publicación no los vuelve aprobados.
+- 06 · Memoria, visión e historia Referencias y resultados ↔ revisión o experimentación
+- La biblioteca puede sugerir precedentes. La visión ayuda en revisión. Documentar un aprendizaje no prueba que influya en una decisión actual.
+
+### [Funciones y puntos de entrada](https://gooddany-ux.github.io/desarrollo.html#inventario)
+
+Una definición de código, un comando que se puede invocar y una capacidad probada se cuentan de maneras distintas. Este inventario se obtuvo de los archivos de la edición examinada. No mide ejecuciones ni calidad.
+
+- Archivos examinados · 1,803
+- Con nombre · 39,572
+- Anónimas · 8,079
+- Inventario estático de definiciones en los archivos del manifiesto. El conteo incluye métodos y funciones internas. Las expresiones lambda de Python y funciones sin nombre identificable de la interfaz se indican aparte. Los archivos de prueba sólo entran si el manifiesto los incluye. Una definición puede reutilizarse o no ejecutarse en un encargo.
+- Definiciones por lenguaje
+- Python · Archivos 1,682 · Con definiciones 1,663 · Con nombre 35,385 · Anónimas 4,460
+- JavaScript · Archivos 94 · Con definiciones 94 · Con nombre 3,974 · Anónimas 3,373
+- JavaScript en páginas HTML · Archivos 27 · Con definiciones 11 · Con nombre 213 · Anónimas 246
+- Total · Archivos 1,803 · Con definiciones 1,768 · Con nombre 39,572 · Anónimas 8,079
+- Se leyó la sintaxis de Python, JavaScript y los bloques ejecutables de HTML. Para una plantilla se sustituyó en memoria el marcador de datos por un objeto vacío sin cambiar las líneas. Se excluyen bibliotecas distribuidas con el visor. Las áreas provienen del mapa de módulos o de su declaración y pueden compartir archivos. No se suman entre sí.
+- Ubicación por área · hay archivos compartidos
+- NUC · Núcleo · Archivos 56 · Con definiciones 56 · Con nombre 1,209 · Anónimas 129
+- ORQ · Orquestación · Archivos 110 · Con definiciones 110 · Con nombre 1,761 · Anónimas 195
+- ENT · Visor, voz y gobierno · Archivos 155 · Con definiciones 154 · Con nombre 3,707 · Anónimas 390
+- SIT · Sitio y paisaje · Archivos 234 · Con definiciones 234 · Con nombre 7,443 · Anónimas 1,127
+- NOR · Normativa · Archivos 136 · Con definiciones 135 · Con nombre 3,851 · Anónimas 557
+- CER · Cerebro · Archivos 507 · Con definiciones 501 · Con nombre 12,573 · Anónimas 1,463
+- DIS · Diseño arquitectónico · Archivos 483 · Con definiciones 475 · Con nombre 12,327 · Anónimas 1,830
+- EST · Estructura · Archivos 234 · Con definiciones 234 · Con nombre 6,933 · Anónimas 1,112
+- MEP · Instalaciones MEP · Archivos 111 · Con definiciones 109 · Con nombre 2,952 · Anónimas 503
+- CON · Constructivos y de oficio · Archivos 229 · Con definiciones 229 · Con nombre 7,915 · Anónimas 1,273
+- PLA · Planos y formatos · Archivos 225 · Con definiciones 225 · Con nombre 6,137 · Anónimas 766
+- REN · Render 3D · Archivos 248 · Con definiciones 247 · Con nombre 6,501 · Anónimas 630
+- OBR · Obra y costos · Archivos 267 · Con definiciones 266 · Con nombre 7,439 · Anónimas 844
+- Sin área asignada por este método · Archivos 263 · Con definiciones 239 · Con nombre 5,861 · Anónimas 3,795
+- Cómo interpretar las cifras
+- Se encontraron 47,651 definiciones. Hay 881 archivos compartidos entre áreas. En otro conteo, el catálogo reúne 1,456 entradas y 2,750 referencias. Las entradas describen formas de invocar funciones. Una sola de ellas puede utilizar muchos métodos internos.
+- Ver el desglose de entradas
+
+### [De la fuente al proyecto](https://gooddany-ux.github.io/desarrollo.html#bibliotecas)
+
+Una fuente puede estar catalogada, cargada o realmente utilizada. En cada familia conviene preguntar cómo se localiza, qué valor entrega y en qué parte del proyecto se puede ver su efecto.
+
+- 01 · Geografía y normativa
+- Ubicar una fuente
+- El territorio determina qué consultar. Una fuente federal, estatal o municipal debe señalar su alcance y vigencia. La relación con la parcela y las condiciones que disparan otra revisión requieren datos concretos.
+- 02 · Conocimiento
+- De la biblioteca al proyecto
+- Una referencia puede describir una fachada, un acomodo o una pieza. Para observar su efecto, identifica la consulta, la referencia recuperada, la decisión que cambió y la alternativa guardada. La existencia de un antecedente acredita disponibilidad.
+- 03 · Recursos
+- Del catálogo al modelo
+- Separa la ficha del material de su textura y del acabado que aparece en el modelo. Confirma escala física, superficie asignada y archivo disponible. Una referencia a un mueble puede servir para diseñar sin asegurar que la malla 3D ya esté en la escena.
+- 04 · Costos
+- Del insumo a una cotización
+- Comprueba descripción, unidad, región y fecha de la referencia. Separa costo unitario, rendimiento, presentación de compra y precio que confirmó un proveedor para esa obra.
+- T07 · Cómo se distribuyen los registros de la Biblioteca Maestra 38 fuentes · 2,000 bloques · 2,126 etiquetas · 2,074 relaciones
+- Fachada · 604
+- Bibliotecas adquiridas · 447
+- Prototipo espacio · 157
+- Acomodo · 99
+- Materiales PBR · 70
+- Muebles 3D · 59
+- Material · 57
+- Organización · 52
+- Criterio nativo · 49
+- Vínculos de material · 49
+- Interiorismo · 47
+- Libro · 46
+- Pieza · 44
+- Matriz · 35
+- Bibliografía · 30
+- Grupo biblioteca · 29
+- Paleta · 19
+- Preconfiguraciones · 16
+- Criterio documental · 15
+- Complemento · 14
+- Criterio internet · 14
+- Espacio funcional · 11
+- Estilo · 10
+- Esquema documental · 8
+- Color · 6
+- Patron fachada · 4
+- Diagrama · 3
+- Marco existente · 3
+- Norma documental · 3
+- Un bloque es una unidad documental. Los archivos físicos, las piezas utilizables y los antecedentes efectivamente elegidos tienen sus propios recuentos.
+
+### [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+
+Primero se formula una necesidad comprobable. Luego se identifica el dato geométrico o funcional, la unidad y el criterio que permite conservar o descartar una opción.
+
+- Una intención
+- «Que la sala dé al jardín»
+- ¿Se pide verlo, tener una puerta, compartir borde o llegar sin cruzar una zona privada? Una frase admite varias pruebas y una misma planta puede cumplir sólo algunas. Antes de comparar, conviene registrar qué persona realiza qué acción.
+- Dato
+- Origen y unidad
+- Guarda el local, el jardín de destino, el nivel y la puerta o vista que une ambos.
+- Cálculo
+- Qué se mide
+- Compara longitud del recorrido, ancho útil en la parte estrecha y visibilidad desde el asiento.
+- Condición
+- Qué puede fallar
+- Una puerta cerrada, una silla retirada o un desnivel pueden interrumpir un recorrido que parecía corto.
+- Decisión
+- Qué cambió
+- Identifica el mueble o vano que se movió y comprueba de nuevo los locales que comparten ese cambio.
+- Comparabilidad
+- Cuándo dos resultados se pueden ordenar
+- Conserva programa, terreno y alcance de las pruebas. Distingue valores medidos, pendientes e inaplicables. Para afirmar una mejora cuenta casos comparables, descartes y correcciones adicionales. Un indicador aislado no resume la habitabilidad de una casa.
+
+### [Las once dimensiones de CC](https://gooddany-ux.github.io/desarrollo.html#bim)
+
+Convención propia de CC. El libro de revisiones contempla las dimensiones 1D a 8D. La presencia de un campo permite registrar una revisión y deja pendiente comprobar qué ocurrió en el expediente. Las tres últimas tienen alcances distintos.
+
+- 1D · Idea, sitio y programa Fuente de la necesidad, terreno y programa. · En el registro de revisiones
+- Qué contrastar · Conservar qué requisito originó un recinto y cómo se identifica.
+- 2D · Documentación Vistas, anotaciones y láminas. · En el registro de revisiones
+- Qué contrastar · Comparar la última revisión con la escala y los identificadores del juego.
+- 3D · Modelo geométrico Niveles, recintos, elementos, materiales y coordenadas. · En el registro de revisiones
+- Qué contrastar · Reabrir el modelo y localizar el mismo hueco en sección y 3D.
+- 4D · Tiempo Programa de actividades, oficios y fechas. · En el registro de revisiones
+- Qué contrastar · Separar el plazo previsto de un avance registrado.
+- 5D · Costo Mediciones, precios y partidas. · En el registro de revisiones
+- Qué contrastar · Seguir una cantidad hasta su geometría y una tarifa hasta su fuente.
+- 6D · Sostenibilidad Demandas de energía y agua, desempeño y huella según estudio. · En el registro de revisiones
+- Qué contrastar · Revisar clima, supuestos, periodo y método. Un cálculo aislado tiene alcance limitado.
+- 7D · Operación Activos, mantenimiento, garantías y visitas. · En el registro de revisiones
+- Qué contrastar · Partir de la entrega real y cotejar los registros posteriores del equipo.
+- 8D · Seguridad en obra Riesgos, medidas y responsables por actividad. · En el registro de revisiones
+- Qué contrastar · Exigir la evidencia que corresponda en campo y la revisión profesional.
+- 9D · Construcción sin pérdidas La convención reserva una dimensión para mejora de flujo y reducción de pérdidas. · Pendiente en el catálogo
+- Qué contrastar · Queda por demostrar un ciclo medido de restricciones, compromisos y mejora.
+- 10D · Industrialización Agrupa la aspiración de coordinar fabricación, repetición y montaje. · Pendiente en el catálogo
+- Qué contrastar · Un despiece puntual aporta una parte. Falta verificar el circuito completo de fabricación y montaje.
+- 11D · IA y coordinación Ayuda transversal de interpretación, comparación y coordinación del trabajo. · Parcial y transversal
+- Qué contrastar · Identificar qué hizo un agente, qué calculó un motor y qué decisión tomó la persona.
+
+### [Del hallazgo a la instalación](https://gooddany-ux.github.io/desarrollo.html#versiones)
+
+Este proceso explica cómo se corrige e instala el software. Las instalaciones hidráulicas, eléctricas y demás redes del inmueble se consultan en Construcción.
+
+- 01 · Documentar el resultado inesperado · Registrar
+- Conservar el encargo mínimo que lo reproduce, el resultado esperado, el obtenido y la versión. Una observación queda abierta mientras se identifica su causa.
+- 02 · Seguir la entrada y el lector · Localizar
+- Rastrear el dato desde la interfaz hasta el cálculo, la revisión guardada y quien produce el archivo. Una búsqueda sin coincidencias puede omitir una llamada indirecta.
+- 03 · Definir la corrección y su prueba · Proponer
+- Acordar qué condición debe cambiar y qué comportamientos han de conservarse. Identificar la responsabilidad del componente y los casos de comparación.
+- 04 · Trabajar sobre la base identificada · Desarrollar
+- Aislar el cambio, conservar la posibilidad de reversa y comprobar que el defecto aparecía antes. La solución debe llegar a sus consumidores.
+- 05 · Aplicar pruebas por impacto · Comprobar
+- Revisar las áreas afectadas y sus dependencias. Conservar el alcance, el resultado y las excepciones. Una prueba en copia sólo describe esa copia.
+- 06 · Verificar el paquete que quedó en uso · Instalar
+- El instalador contrasta la base, aplica el cambio y registra la versión. Se cotejan manifiesto y procesos que atienden al usuario. Una sesión anterior puede seguir cargando otra edición.
+- 07 · Volver al encargo original · Usar
+- Repetir el caso pertinente en la edición instalada. Verificar la decisión y reabrir lo generado. Si un paso requiere intervención humana, registrar el acto antes de cerrar.
+- 08 · Actualizar lo que se puede afirmar · Documentar
+- Relacionar el resultado con la ficha, el tomo y la explicación pública. Conservar pendientes, evidencia y fecha de cada caso sin trasladar información privada al Atlas.
+
+### [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+
+El desarrollo, la instalación y el efecto observado se registran de manera independiente. Una sesión del visor y otra de MCP pueden responder desde versiones distintas. Las fechas identifican el corte que se pudo comprobar.
+
+- Desarrollado
+- Existe una implementación
+- Se identificó el componente y se leyó cómo produce un resultado.
+- Probado en copia
+- Se reprodujo un caso
+- La prueba acotada conserva las condiciones y la edición donde se observó.
+- Instalado
+- Se contrastó la edición
+- El recibo y la comprobación de archivos identifican lo incorporado.
+- Activo
+- Se conocen sus condiciones
+- Hay que comprobar si está habilitado y si el encargo entra en esa ruta.
+- Validado en el flujo real
+- Se vio el efecto
+- La entrada, la decisión y el resultado reabierto corresponden al encargo evaluado.
+- Por comprobar
+- Falta evidencia concreta
+- La prueba siguiente debe identificar el dato o acto que permitiría cambiar de estado.
+- Ejemplo · Fachadas regionales
+- La biblioteca comprobada en el corte regional FREG1 sigue presente en IMPVC. Las referencias regionales se incorporan por defecto a la biblioteca salvo ajuste expreso. Falta evidenciar qué familia cambió una alternativa adoptada en un encargo concreto.
+- Ver alcance del cotejo
+
+### [Qué conserva el sistema](https://gooddany-ux.github.io/desarrollo.html#aprendizaje)
+
+Guardar un antecedente ayuda a conservar la historia. El cambio de comportamiento requiere otra comprobación, con un proyecto distinto y una decisión observable.
+
+- Memoria del proyecto
+- Qué debe permanecer en la revisión
+- El origen de una cota, una pieza fija, una condición de privacidad o la corrección de un acceso deben poder recuperarse con la identidad del proyecto. Un cambio posterior conserva el antecedente y señala cuál decisión rige.
+- Experiencia reutilizable
+- Qué puede orientar otra propuesta
+- La biblioteca y la memoria de decisiones pueden aportar antecedentes. Para hablar de aprendizaje hay que recuperar el criterio, observar si el motor lo consultó en otro caso y medir qué decisión cambió.
+- Empresa y práctica
+- Qué se puede prometer
+- La demostración comercial debe identificar los resultados reproducibles y lo aún condicionado. El contrato separa revisión, licencia, obra y mantenimiento. Las observaciones del cliente y de obra vuelven al registro de mejora.
+
+## [Comprobaciones abiertas en medición y coordinación](https://gooddany-ux.github.io/auditoria.html#contrastes)
+
+La lectura de las fuentes motiva estas preguntas. Falta comprobar el resultado en un encargo. Se mantienen separadas de los hallazgos reproducidos.
+
+- [Descuento de vanos en un muro](https://gooddany-ux.github.io/auditoria.html#contraste-huecos) · Por comprobar · En la rutina de albañilería consultada se suma el área rectangular de cada abertura del muro. Dos huecos que coincidan en parte podrían descontar dos veces el mismo tramo si un control anterior permite conservarlos. Probar un paño con dos vanos separados, repetir con solapamiento y comprobar si se impide el segundo o se ajusta el descuento. Cotejar planta, alzado y medición.
+- [Clasificación de un firme en desnivel](https://gooddany-ux.github.io/auditoria.html#contraste-firme) · Por comprobar · La lectura espacial considera la relación con los apoyos. Una ruta de cantidades emplea la cota superior para clasificar el firme. Una cubierta baja sobre un sótano o una plataforma elevada sobre relleno podrían clasificarse de manera diferente en las dos lecturas. Mantener la geometría y variar el origen de cotas. Comparar el soporte real en corte con la clasificación del modelo y el concepto del presupuesto.
+- [Qué significa un modelo IFC terminado](https://gooddany-ux.github.io/auditoria.html#contraste-redes) · Por comprobar · La exportación admite una representación esquemática si no dispone de todas las dimensiones de una red. Un archivo exportado puede interpretarse como coordinación resuelta aunque la misma red tenga pendientes técnicos. Reabrir una red con dimensiones y otra con datos incompletos. Comparar los avisos y el resumen de entrega con la memoria técnica de la misma revisión.
+
+## [Aplicaciones de los tomos por página](https://gooddany-ux.github.io/coleccion.html)
+
+Las referencias corresponden a la paginación de la edición R28 consultada. Las explicaciones organizan la lectura y remiten al apartado correspondiente del Atlas. La consulta jurídica completa forma parte de la colección privada.
+
+### [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/tomos/01.html)
+
+- [Cómo leer el sistema](https://gooddany-ux.github.io/tomos/01.html#p1) · p. 4 · Una misma vivienda permite ubicar a quien plantea la necesidad, al responsable del modelo y a quien comprueba la salida. Cada uno responde una pregunta distinta. Sigue una solicitud hasta la vista donde debe reconocerse su efecto. [Director, Juez y especialistas](https://gooddany-ux.github.io/ciclo.html#organigrama)
+- [Directrices y alcance](https://gooddany-ux.github.io/tomos/01.html#p11) · p. 11 · El alcance empieza con un encargo acotado. La asistencia en diseño, la revisión técnica y la emisión de documentos pueden requerir grados distintos de intervención. Separa lo que el usuario pidió, lo que el sistema resolvió y lo que una persona debe aceptar. [Primera etapa del encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01)
+- [Organización, historia y coordinación](https://gooddany-ux.github.io/tomos/01.html#p25) · p. 32 · Una ficha de desarrollo preserva el problema, la reserva, la prueba y el responsable de instalar. La cadena de producción del proyecto usa otra identidad, la del expediente y su revisión. Comprueba qué se está siguiendo antes de interpretar una marca de terminado. [Del hallazgo a la instalación](https://gooddany-ux.github.io/desarrollo.html#versiones)
+- [Evaluación y respaldo](https://gooddany-ux.github.io/tomos/01.html#p34) · p. 34 · El índice de decisiones permite ubicar las fuentes de una afirmación. Una edición de referencia y un resultado medido tienen fechas y alcances propios. Relaciona la emisión consultada con su comprobante y revisa si corresponde al mismo caso. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Evolución del gobierno](https://gooddany-ux.github.io/tomos/01.html#p74) · p. 90 · Las doce etapas distribuyen responsabilidad desde la entrada hasta operación. Cuando se revisa una puerta, interesa tanto el área que la propone como el control que puede detener el avance. Compara las etapas del Director con los filtros del Juez y el estado de la pantalla. [Las doce etapas de referencia](https://gooddany-ux.github.io/ciclo.html#secuencia)
+- [Arquitectura maestra y mapa funcional](https://gooddany-ux.github.io/tomos/01.html#p159) · p. 215 · La documentación histórica ya describe recorridos autónomos de diez pasos. El número de pasos por sí solo no identifica el flujo ni el significado del último estado. Identifica el nombre de la ruta y el dato con que acreditaba su cierre antes de compararla con la interfaz reciente. [Cómo leer los recorridos](https://gooddany-ux.github.io/ciclo.html#escalas)
+- [Ediciones anteriores](https://gooddany-ux.github.io/tomos/01.html#p531) · p. 531 · Las portadas y referencias de edición ayudan a reconstruir qué significaba una decisión cuando se escribió. Los cambios posteriores se revisan en el corte operativo. Toma un componente del mapa histórico y busca su función en la clasificación vigente. [Funciones y puntos de entrada](https://gooddany-ux.github.io/desarrollo.html#inventario)
+
+### [T02 · Ingeniería de software e integraciones](https://gooddany-ux.github.io/tomos/02.html)
+
+- [Lectura de una conexión](https://gooddany-ux.github.io/tomos/02.html#p1) · p. 4 · Un elemento cambia de representación cuando pasa del proyecto al análisis, la vista o el presupuesto. Para relacionar esas salidas se necesita la identidad de origen. Identifica el muro, el vano que aloja y las salidas que usan sus dimensiones. [Muros, vanos y anfitriones](https://gooddany-ux.github.io/construccion.html#muros)
+- [Accesos, componentes y coordenadas](https://gooddany-ux.github.io/tomos/02.html#p10) · p. 10 · Una posición XYZ se interpreta respecto de un origen y un nivel. El modelo analítico añade apoyos y cargas, y el visual necesita las superficies que verá la cámara. Comprueba qué conserva cada transformación y qué información incorpora. [Cómo se dibuja una misma pieza](https://gooddany-ux.github.io/construccion.html#vistas)
+- [Dependencias y relevo](https://gooddany-ux.github.io/tomos/02.html#p15) · p. 20 · La geometría compartida separa operaciones elementales, como evaluar segmentos y coordenadas, de la decisión que usa el resultado. Un error de intersección puede afectar varios lectores. Busca productor y consumidor antes de atribuir un defecto a la pantalla. [Quién transforma la información](https://gooddany-ux.github.io/desarrollo.html#recorrido)
+- [Condiciones de ejecución](https://gooddany-ux.github.io/tomos/02.html#p24) · p. 24 · La interpretación del encargo, las acciones sobre el expediente y los cálculos del producto tienen responsabilidades separadas. El alcance de cada llamada depende de su entrada y contexto. Rastrea la diferencia entre iniciar una solicitud y obtener un resultado persistente. [Qué muestra el seguimiento](https://gooddany-ux.github.io/ciclo.html#seguimiento)
+- [Interfaces y contratos](https://gooddany-ux.github.io/tomos/02.html#p28) · p. 28 · El recorrido desde una pantalla pasa por una petición y un servicio hasta llegar al expediente. La dirección opuesta lleva una proyección del estado guardado al visor. Compara la respuesta de la interfaz con la revisión y el resultado que volvió a abrirse. [Quién transforma la información](https://gooddany-ux.github.io/desarrollo.html#recorrido)
+- [Mapa histórico de conexiones](https://gooddany-ux.github.io/tomos/02.html#p55) · p. 55 · Los mapas de conexiones anteriores dan puntos de partida para una revisión. Una ruta pudo cambiar de nombre, quedar como compatibilidad o pasar a otro dueño. Busca una lectura vigente del dato antes de considerar activa una flecha del mapa. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Referencia de edición](https://gooddany-ux.github.io/tomos/02.html#p119) · p. 119 · La referencia de edición conserva la organización que tuvo la documentación técnica. La versión cargada por una sesión se determina aparte. Contrasta el corte del mapa con la instalación y las sesiones comprobadas. [Del hallazgo a la instalación](https://gooddany-ux.github.io/desarrollo.html#versiones)
+
+### [T03 · Diseño, evaluación y aprendizaje](https://gooddany-ux.github.io/tomos/03.html)
+
+- [Leer una alternativa](https://gooddany-ux.github.io/tomos/03.html#p1) · p. 4 · Una alternativa se entiende mejor leyendo las dos plantas y una sección juntas. La relación entre una recámara, un patio y una escalera se aprecia a varias alturas. Localiza la llegada al nivel superior y el vacío que la permite. [La planta alta y el corte](https://gooddany-ux.github.io/diseno.html#niveles)
+- [De la intención al partido](https://gooddany-ux.github.io/tomos/03.html#p10) · p. 10 · El partido es la organización básica de usos, recorridos y vacíos. Puede variar aunque se conserve el número de recintos del programa. Compara un recorrido lineal con otro alrededor de un patio. Señala qué relación mejora y cuál empeora. [Los ocho hitos creativos](https://gooddany-ux.github.io/diseno.html#creatividad)
+- [Muebles, programa y comparación](https://gooddany-ux.github.io/tomos/03.html#p14) · p. 17 · La capacidad del comedor se traduce en piezas y espacio para ocuparlas. La mesa con sus sillas guardadas describe sólo una de las situaciones de uso. Abre las sillas en el estudio de circulación y comprueba la salida al jardín. [Piezas, maniobras y holguras](https://gooddany-ux.github.io/diseno.html#mobiliario)
+- [Habitantes, relaciones y niveles](https://gooddany-ux.github.io/tomos/03.html#p33) · p. 33 · El perfil de la vivienda orienta hipótesis de equipamiento y compra. La posición y el uso de las piezas se verifican en el recinto real. Contrasta la dotación supuesta con las dimensiones y el número de usuarios que fijó el encargo. [Diez grupos y 34 tipos de espacio](https://gooddany-ux.github.io/diseno.html#areas)
+- [Criterios de distintas especialidades](https://gooddany-ux.github.io/tomos/03.html#p50) · p. 50 · Una alternativa se mira desde varias disciplinas. Una buena composición puede conservar un conflicto entre estructura, circulación, luz o servicio. Separa impedimentos, preferencias y criterios para los que falta una medida. [Las doce etapas de referencia](https://gooddany-ux.github.io/ciclo.html#secuencia)
+- [Referencias y antecedentes creativos](https://gooddany-ux.github.io/tomos/03.html#p88) · p. 88 · Los antecedentes creativos sirven para proponer una organización o una relación entre volúmenes. Su pertinencia depende del frente, fondo, orientación, programa y niveles. Identifica la decisión que cambió tras considerar la referencia y vuelve a medir el resultado. [Cuatro formas de organizar la planta](https://gooddany-ux.github.io/diseno.html#partidos)
+- [Corte documental anterior](https://gooddany-ux.github.io/tomos/03.html#p156) · p. 156 · El corte anterior fija qué alternativas y formas de evaluación se describían entonces. Permite comparar cómo se presenta hoy una candidata con el procedimiento de origen. Comprueba si cambió la geometría elegida, el orden de comparación o sólo la forma de informar. [Ensayo, corrección y adopción](https://gooddany-ux.github.io/diseno.html#ensayo)
+- [Casa, jardín y cochera](https://gooddany-ux.github.io/tomos/03.html#p159) · p. 159 · En los estudios de retiro, comparar jardines implica valorar con qué espacio se relacionan. La zona elegida conserva su posición para el siguiente paso de paisaje. Comprueba que la salida de la sala llega al jardín previsto, incluso si otra zona libre es mayor. [Interior, umbral y exterior](https://gooddany-ux.github.io/diseno.html#exteriores)
+
+### [T04 · Uso, interfaz y lectura de planos](https://gooddany-ux.github.io/tomos/04.html)
+
+- [Orientación en la interfaz](https://gooddany-ux.github.io/tomos/04.html#p1) · p. 9 · Las 21 etapas muestran entregas y controles de proyecto, obra y operación. La receta de diez posiciones de la página anterior trata un caso particular. Pregunta qué se esperaba observar al final de cada recorrido y qué evidencia existe de ello. [Cómo leer los recorridos](https://gooddany-ux.github.io/ciclo.html#escalas)
+- [Entrada y recorrido del proyecto](https://gooddany-ux.github.io/tomos/04.html#p11) · p. 12 · El seguimiento de Jarvis muestra cinco etapas, entre ellas una puerta que puede detener o liberar el trabajo técnico según el encargo. Distingue la espera por decisión de una ejecución que se detuvo y de un trabajo de imagen en cola. [Qué muestra el seguimiento](https://gooddany-ux.github.io/ciclo.html#seguimiento)
+- [Seguimiento y relaciones por nivel](https://gooddany-ux.github.io/tomos/04.html#p25) · p. 42 · Relaciones permite consultar un recinto por nivel y ver mobiliario, contactos y conexiones. La huella en piso y la zona para usar una pieza responden a preguntas distintas. Busca el mismo espacio en Proyectos y Visor y comprueba que ambas lecturas correspondan a la misma revisión. [Piezas, maniobras y holguras](https://gooddany-ux.github.io/diseno.html#mobiliario)
+- [Escala, usuarios y medición](https://gooddany-ux.github.io/tomos/04.html#p44) · p. 44 · Desde una vista general se llega a superficies de trabajo distintas. Leer una medida en un gráfico exige conocer las unidades y la escala de salida prevista. Distingue ampliar en pantalla, cambiar escala de vista y preparar una hoja de impresión. [Del trazo a la lámina](https://gooddany-ux.github.io/construccion.html#grafica)
+- [Familias de planos](https://gooddany-ux.github.io/tomos/04.html#p51) · p. 51 · Cada familia de planos organiza información para una decisión. El plano amueblado comunica el uso y el de albañilería debe explicar trazo y huecos. Revisa el mismo muro en ambas emisiones y localiza qué cambió en la representación. [Cómo se dibuja una misma pieza](https://gooddany-ux.github.io/construccion.html#vistas)
+- [Historia del visor](https://gooddany-ux.github.io/tomos/04.html#p74) · p. 74 · Las versiones previas del visor muestran cómo se agruparon las acciones y el avance. La etiqueta antigua sirve para localizar una intención de uso. Comprueba qué paso y qué registro corresponden a esa acción en el flujo actual. [Diez pasos en seis fases](https://gooddany-ux.github.io/ciclo.html#interfaz)
+- [Antecedente editorial](https://gooddany-ux.github.io/tomos/04.html#p160) · p. 160 · La edición de origen conserva referencias a menús y láminas de su época. El destino actual de una función se contrasta con la navegación y su salida. Separa el nombre de la vista del documento real que abre o publica. [Tres destinos de una entrega](https://gooddany-ux.github.io/ciclo.html#destinos)
+- [Superficies y funciones compartidas](https://gooddany-ux.github.io/tomos/04.html#p163) · p. 164 · La función de cochera puede extenderse sobre una parte descubierta. Una maniobra ligada al mismo vehículo y un estacionamiento adicional son encargos diferentes. Cruza capacidad, continuidad de la maniobra, cubierta y superficie exterior sin duplicar cajones. [Interior, umbral y exterior](https://gooddany-ux.github.io/diseno.html#exteriores)
+
+### [T05 · Referencia técnica, módulos y pruebas](https://gooddany-ux.github.io/tomos/05.html)
+
+- [Lectura del mapa técnico](https://gooddany-ux.github.io/tomos/05.html#p1) · p. 4 · Un caso tridimensional ayuda a situar el propietario del dato, la operación que lo transforma y la prueba del resultado. Revisa qué lectores consumen el espesor y la cota de una losa. [Losas, huecos y apoyos](https://gooddany-ux.github.io/construccion.html#losas)
+- [Áreas y alcance de prueba](https://gooddany-ux.github.io/tomos/05.html#p11) · p. 11 · El mapa de áreas organiza la selección de pruebas según las responsabilidades afectadas. Una prueba directa puede dejar sin comprobar otro lector del dato. Identifica el área, la especialidad y los consumidores que podrían cambiar por el mismo ajuste. [Del hallazgo a la instalación](https://gooddany-ux.github.io/desarrollo.html#versiones)
+- [BIM, mobiliario y entrega de cambios](https://gooddany-ux.github.io/tomos/05.html#p15) · p. 48 · El perfil del esbozo guarda referencias de frente y profundidad para la composición. El vínculo técnico permite revisar la procedencia de la fachada. Comprueba en planta y alzado si el frente realmente cambió, y conserva las decisiones humanas. [De la planta a la fachada](https://gooddany-ux.github.io/diseno.html#fachadas)
+- [Mapas de referencia](https://gooddany-ux.github.io/tomos/05.html#p51) · p. 51 · El mapa histórico de módulos sirve para ubicar responsabilidades y sus relaciones de origen. La distribución de archivos cambia con las ediciones. Contrasta la capacidad documentada con el área y los registros presentes en el corte observado. [Funciones y puntos de entrada](https://gooddany-ux.github.io/desarrollo.html#inventario)
+- [Componentes y catálogos históricos](https://gooddany-ux.github.io/tomos/05.html#p151) · p. 151 · Una variable, una acción y una salida gráfica pueden aparecer en catálogos diferentes. El vínculo técnico se comprueba siguiendo el dato que comparte la misma revisión. Comprueba si la variable llegó a medirse, se guardó y fue leída al decidir. [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+- [Contratos y resultados](https://gooddany-ux.github.io/tomos/05.html#p285) · p. 285 · Una entrada declarada expone una operación y sus parámetros. Varias entradas pueden usar la misma función y una sola operación puede tener múltiples dependencias. Distingue el inventario de entradas del de archivos y de los casos de uso comprobados. [Funciones y puntos de entrada](https://gooddany-ux.github.io/desarrollo.html#inventario)
+- [Edición de origen](https://gooddany-ux.github.io/tomos/05.html#p422) · p. 422 · La referencia de origen permite entender una discrepancia entre dos recuentos históricos. Los módulos, las entradas y las pruebas tienen unidades distintas. Conserva la unidad de conteo, la fecha y el criterio de inclusión. [Funciones y puntos de entrada](https://gooddany-ux.github.io/desarrollo.html#inventario)
+- [Interior y exterior en el modelo](https://gooddany-ux.github.io/tomos/05.html#p425) · p. 426 · El control de programa compara lo solicitado con la planta y los niveles existentes. Una petición de estacionamiento independiente no se satisface sólo cambiando el nombre de una cochera. Coteja qué petición llevó a crear una segunda pieza y si tiene geometría propia. [Diez grupos y 34 tipos de espacio](https://gooddany-ux.github.io/diseno.html#areas)
+
+### [T06 · Evidencia, tesis y validación profesional](https://gooddany-ux.github.io/tomos/06.html)
+
+- [Cómo situar la evidencia](https://gooddany-ux.github.io/tomos/06.html#p1) · p. 4 · Un modelo de estudio sirve para mostrar un control, pero no acredita por sí mismo que una persona pueda usar el resultado o que el proceso sea repetible. Pide el caso de entrada y la condición que se quiso resolver. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Qué se pretende demostrar](https://gooddany-ux.github.io/tomos/06.html#p10) · p. 10 · La escala de evidencia va desde localizar una fuente hasta observar una prueba y comprobar utilidad con usuarios. Cada nivel responde una afirmación más concreta. Comprueba que la evidencia sea adecuada a la afirmación y al alcance de la entrega. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Resultados, mediciones y límites](https://gooddany-ux.github.io/tomos/06.html#p16) · p. 16 · Las pruebas aisladas de paso bloqueado permiten medir si una corrección cambia el espacio disponible. Ampliar la afirmación exige un caso del flujo real. Compara el ancho libre antes y después con el mismo mobiliario, sin reducir la capacidad solicitada. [Piezas, maniobras y holguras](https://gooddany-ux.github.io/diseno.html#mobiliario)
+- [Prueba con usuarios](https://gooddany-ux.github.io/tomos/06.html#p36) · p. 36 · Una validación profesional requiere una tarea definida, participantes y un criterio observable. El tiempo por sí solo no mide calidad de la solución. Registra las correcciones y el nivel de ayuda necesarios para obtener un resultado utilizable. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Método de observación](https://gooddany-ux.github.io/tomos/06.html#p52) · p. 52 · La base de observación contrasta una afirmación de diseño con el comportamiento que debería medirse. Un protocolo propuesto aún necesita observaciones. Define el dato que refutaría la hipótesis y distingue lo medido de lo esperado. [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+- [Revisiones y antecedentes](https://gooddany-ux.github.io/tomos/06.html#p73) · p. 73 · En una comparación histórica pueden variar la gráfica, el caso y la ayuda recibida. Las diferencias entre ediciones deben quedar separadas de los cambios de criterio. Reutiliza un caso comparable y revisa si mejoró la salida que se pretendía modificar. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Fuentes anteriores](https://gooddany-ux.github.io/tomos/06.html#p127) · p. 127 · Los documentos de apoyo identifican el corte y el tipo de respaldo. Una fuente citada puede justificar la regla sin demostrar que el producto la use. Vincula la referencia con una prueba o conserva la ejecución por comprobar. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Pruebas sobre vivienda y exterior](https://gooddany-ux.github.io/tomos/06.html#p130) · p. 130 · Los estudios verifican por separado la medición del retiro y el uso de la zona seleccionada por el paso de jardín. La reapertura permite comprobar la continuidad del dato. Sigue el identificador y las coordenadas de la zona desde el estudio hasta la consulta de paisaje. [Interior, umbral y exterior](https://gooddany-ux.github.io/diseno.html#exteriores)
+
+### [T07 · Bibliotecas, datos y conocimiento](https://gooddany-ux.github.io/tomos/07.html)
+
+- [Vocabulario y fuentes](https://gooddany-ux.github.io/tomos/07.html#p1) · p. 4 · La biblioteca puede aportar una referencia de distribución, una pieza utilizable o un material. Cada recurso sigue una ruta distinta hasta llegar al modelo. Señala en la escena qué se usó y de qué registro salió. [De la fuente al proyecto](https://gooddany-ux.github.io/desarrollo.html#bibliotecas)
+- [Lectores de los datos](https://gooddany-ux.github.io/tomos/07.html#p10) · p. 10 · Los índices organizan planos, casos, mobiliario y fachadas. La búsqueda devuelve opciones que después pueden pasar a diseño, dibujo o visualización. Distingue una coincidencia de búsqueda de una pieza colocada y guardada. [De la fuente al proyecto](https://gooddany-ux.github.io/desarrollo.html#bibliotecas)
+- [Recursos, referencias y soporte](https://gooddany-ux.github.io/tomos/07.html#p16) · p. 17 · Frente, fondo y otros datos del sitio sirven para filtrar antecedentes de partido. Una referencia se adapta al proyecto según las restricciones que éste conserve. Compara dos predios con el mismo programa y señala qué decisión geométrica cambió. [Cuatro formas de organizar la planta](https://gooddany-ux.github.io/diseno.html#partidos)
+- [Uso y resguardo](https://gooddany-ux.github.io/tomos/07.html#p20) · p. 20 · Los datos de acceso al sistema, el encargo del despacho y los contactos del inmueble tienen finalidades distintas. Relacionar registros no demuestra que exista una gestión comercial completa. Identifica primero el rol y evita propagar información personal a una salida pública. [De la fuente al proyecto](https://gooddany-ux.github.io/desarrollo.html#bibliotecas)
+- [Procedencia y memoria](https://gooddany-ux.github.io/tomos/07.html#p23) · p. 23 · Un paquete conserva procedencia, responsable y evidencia de su integración. La memoria de un proyecto y la de una conversación tienen ámbitos distintos. Verifica la revisión y el comprobante que enlazan una propuesta con la instalación. [Del hallazgo a la instalación](https://gooddany-ux.github.io/desarrollo.html#versiones)
+- [Inventarios anteriores](https://gooddany-ux.github.io/tomos/07.html#p42) · p. 42 · Una biblioteca cambia con la conversión y revisión de sus recursos. Varias variantes, miniaturas o archivos de la misma pieza pueden alterar el recuento. Separa referencias, archivos convertidos, piezas listas y colocaciones observadas. [De la fuente al proyecto](https://gooddany-ux.github.io/desarrollo.html#bibliotecas)
+- [Referencia editorial](https://gooddany-ux.github.io/tomos/07.html#p55) · p. 55 · Glosarios, fuentes y antecedentes permiten rastrear la procedencia de una definición. Para explicar su efecto hay que localizar al lector del dato. Busca el concepto en el catálogo de elementos y su salida en una vista. [Muros, vanos y anfitriones](https://gooddany-ux.github.io/construccion.html#muros)
+
+### [T08 · Catálogo de variables y medidores](https://gooddany-ux.github.io/tomos/08.html)
+
+- [Cómo leer una medida](https://gooddany-ux.github.io/tomos/08.html#p1) · p. 4 · Un mismo recinto puede proporcionar datos de área, paso, luz y relación con los espacios vecinos. Cada medida necesita indicar qué geometría y actividad se observaron. Elige una variable y registra su unidad, nivel, alternativa y fuente. [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+- [Mapa de ejes](https://gooddany-ux.github.io/tomos/08.html#p10) · p. 10 · La estrella de variables agrupa familias. El tamaño de un eje refleja la estructura del catálogo y no la calidad lograda por una planta. Separa la cantidad de variables definidas de las disponibles en la alternativa. [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+- [Del catálogo a la medición](https://gooddany-ux.github.io/tomos/08.html#p11) · p. 11 · Las medidas activas dependen de la fase y de lo que esté presente en cada opción. Dos candidatos pueden ofrecer cobertura diferente bajo el mismo encabezado. Antes de ordenar, identifica qué se midió en ambos, qué no aplica y qué quedó sin dato. [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+- [Profundidad y fachada](https://gooddany-ux.github.io/tomos/08.html#p13) · p. 13 · El perfil refinado registra planos de frente y profundidad. Su valor se interpreta junto con la fuente y la revisión donde se midió. Relaciona el desfase en planta con la sombra y la profundidad que aparecen en fachada. [De la planta a la fachada](https://gooddany-ux.github.io/diseno.html#fachadas)
+- [Primer tramo del catálogo](https://gooddany-ux.github.io/tomos/08.html#p14) · p. 14 · Las primeras fichas permiten reconocer el código del criterio, el dato utilizado y las condiciones de lectura. Una etiqueta normativa no establece por sí sola la regla de un predio. Comprueba la fuente vigente y la medida real antes de interpretar una condición como satisfecha. [Topografía y terreno](https://gooddany-ux.github.io/diseno.html#terreno)
+- [Segundo tramo del catálogo](https://gooddany-ux.github.io/tomos/08.html#p50) · p. 50 · En la segunda parte conviven medidores de cercanía y de forma. La longitud del trayecto y la complejidad de un relieve describen propiedades diferentes. Verifica unidad, orientación de la preferencia y disponibilidad en la fase que se está comparando. [Qué se puede medir](https://gooddany-ux.github.io/desarrollo.html#medidores)
+- [Antecedentes de los medidores](https://gooddany-ux.github.io/tomos/08.html#p86) · p. 86 · Una ficha anterior conserva su significado en el corte donde se definió. La forma de calcular o leer un valor puede haber cambiado. Contrasta el código, la medición y el efecto sobre la decisión de la versión revisada. [Qué conserva el sistema](https://gooddany-ux.github.io/desarrollo.html#aprendizaje)
+
+### [T09 · Mercado y competencia](https://gooddany-ux.github.io/tomos/09.html)
+
+- [Punto de vista del cliente](https://gooddany-ux.github.io/tomos/09.html#p1) · p. 4 · La lectura de mercado parte de una tarea que un despacho o un cliente necesita resolver. Conviene fijar la pieza que se entregaría y quién la revisaría. Compara la necesidad expresada con la salida que hoy puede enseñarse. [Clientes y mercado](https://gooddany-ux.github.io/empresa.html#tema-mercado)
+- [Segmentos y propuesta de valor](https://gooddany-ux.github.io/tomos/09.html#p10) · p. 10 · La propuesta de valor cambia si el comprador busca explorar un anteproyecto, coordinar una obra o revisar un expediente. Describe la tarea recurrente, el resultado que espera el usuario y su alternativa actual. [Oferta, servicio y suscripción](https://gooddany-ux.github.io/empresa.html#tema-oferta)
+- [Demanda y unidad de análisis](https://gooddany-ux.github.io/tomos/09.html#p14) · p. 17 · Un recuento de trámites informa sobre actividad del mercado. Para estimar cuántos clientes contratarían el servicio hacen falta entrevistas, casos y seguimiento. Evita contar varias gestiones del mismo inmueble como compradores distintos. [Clientes y mercado](https://gooddany-ux.github.io/empresa.html#tema-mercado)
+- [Directorio y alcance territorial](https://gooddany-ux.github.io/tomos/09.html#p19) · p. 19 · El directorio geográfico organiza referencias de productos y servicios por lugar. Su utilidad depende de que se entienda qué resuelve cada alternativa. Contrasta una tarea equivalente, la cobertura territorial y el resultado que se puede comprobar. [Competencia y posicionamiento](https://gooddany-ux.github.io/empresa.html#tema-competencia)
+- [Posicionamiento y alternativas](https://gooddany-ux.github.io/tomos/09.html#p42) · p. 42 · Una comparación útil pregunta si el producto puede resolver de modo repetible una parte concreta del trabajo que ya se hace. Compara el mismo encargo, la ayuda recibida, los archivos resultantes y la necesidad de corrección. [Piloto con un despacho](https://gooddany-ux.github.io/empresa.html#tema-piloto)
+- [Investigación anterior](https://gooddany-ux.github.io/tomos/09.html#p57) · p. 57 · Los estudios anteriores conservan hipótesis y referencias que cambian con el mercado. Las capacidades y condiciones comerciales deben fecharse. Distingue una referencia de mercado de una prueba directa del servicio. [Competencia y posicionamiento](https://gooddany-ux.github.io/empresa.html#tema-competencia)
+- [Referencias de edición](https://gooddany-ux.github.io/tomos/09.html#p74) · p. 74 · La referencia editorial identifica qué ámbito territorial y qué tipo de solución se estudiaban en esa edición. Antes de reutilizar un argumento, comprueba si el problema del cliente sigue siendo el mismo. [Clientes y mercado](https://gooddany-ux.github.io/empresa.html#tema-mercado)
+
+### [T10 · Modelo comercial, SaaS e inversión](https://gooddany-ux.github.io/tomos/10.html)
+
+- [Marco de lectura](https://gooddany-ux.github.io/tomos/10.html#p1) · p. 4 · La vista empresarial separa el valor de una entrega, el esfuerzo de producirla y el costo de mantener el servicio. Identifica quién atiende cambios, durante cuánto tiempo y con qué recursos. [Costos por encargo](https://gooddany-ux.github.io/empresa.html#tema-economia)
+- [Producto e ingresos](https://gooddany-ux.github.io/tomos/10.html#p10) · p. 10 · El precio supuesto, el número de clientes y el periodo activo permiten construir escenarios de ingresos. Un escenario requiere contrastarse con cobros reales. Separa los importes contratados, facturados, cobrados y previstos. [Ingresos y flujo de caja](https://gooddany-ux.github.io/empresa.html#tema-caja)
+- [Piloto y condiciones de operación](https://gooddany-ux.github.io/tomos/10.html#p21) · p. 21 · Un piloto mide la operación de un servicio acotado antes de proyectarlo a más despachos. Debe incluir soporte y trabajo humano que todavía sea necesario. Registra la dedicación por caso y la causa de cada intervención. [Piloto con un despacho](https://gooddany-ux.github.io/empresa.html#tema-piloto)
+- [Recursos y costo por expediente](https://gooddany-ux.github.io/tomos/10.html#p26) · p. 26 · La disponibilidad de caja depende del calendario de entradas y salidas. La necesidad de capital y los ingresos estimados para un año responden a preguntas diferentes. Comprueba el periodo más exigente y las hipótesis de cobro antes de presentar un escenario. [Inversión y crecimiento](https://gooddany-ux.github.io/empresa.html#tema-inversion)
+- [Evolución de la oferta](https://gooddany-ux.github.io/tomos/10.html#p34) · p. 34 · Para pasar de establecimientos posibles a clientes de pago hay que observar captación, adopción, continuidad y costo de atención. Identifica en qué paso se observó una operación y en cuál se conserva un supuesto. [De la consulta a la contratación](https://gooddany-ux.github.io/empresa.html#tema-ventas)
+- [Antecedentes y escenarios](https://gooddany-ux.github.io/tomos/10.html#p69) · p. 69 · Los escenarios anteriores muestran cómo evolucionó la oferta. Un cambio de alcance altera las horas de revisión y la capacidad de atender proyectos. Recalcula el esfuerzo para la oferta vigente y conserva el caso histórico fechado. [Oferta, servicio y suscripción](https://gooddany-ux.github.io/empresa.html#tema-oferta)
+- [Procedencia del estudio](https://gooddany-ux.github.io/tomos/10.html#p96) · p. 96 · El origen de cada escenario ayuda a distinguir una hipótesis de inversión de una observación operativa. Relaciona la estimación con un piloto, un periodo y una unidad de servicio verificables. [Inversión y crecimiento](https://gooddany-ux.github.io/empresa.html#tema-inversion)
+
+### [T11 · Marco normativo y expediente jurídico](https://gooddany-ux.github.io/tomos/11.html)
+
+
+### [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/tomos/12.html)
+
+- [Orientación para el revisor](https://gooddany-ux.github.io/tomos/12.html#p1) · p. 4 · Una demostración ante un revisor gana claridad si permite ubicar un elemento en planta, corte y modelo y conocer su procedencia. Prepara una pregunta profesional y el archivo que permite responderla. [Demostraciones, colegios y alianzas](https://gooddany-ux.github.io/empresa.html#tema-demostracion)
+- [Alcance y responsabilidad](https://gooddany-ux.github.io/tomos/12.html#p10) · p. 10 · El sistema puede preparar un expediente para revisión. La elección del profesional, sus observaciones, la corrección y los actos profesionales se documentan de forma independiente. Comprueba quién revisó qué versión y dónde quedó la respuesta a las observaciones. [Tres destinos de una entrega](https://gooddany-ux.github.io/ciclo.html#destinos)
+- [Sesión con profesionales](https://gooddany-ux.github.io/tomos/12.html#p13) · p. 13 · La sesión con un colegio busca obtener observaciones sobre el proceso y la utilidad de las salidas. Mostrar el producto no implica que la institución lo avale. Registra qué pudo comprobar la audiencia, qué pidió corregir y cómo se dará seguimiento. [Revisión técnica y responsabilidad](https://gooddany-ux.github.io/empresa.html#tema-revision)
+- [Piloto y colaboración](https://gooddany-ux.github.io/tomos/12.html#p18) · p. 18 · La colaboración profesional empieza por un caso delimitado, funciones claras y resultados que se puedan contrastar. Separa al organizador de la sesión, al revisor del expediente y al responsable del servicio. [Piloto con un despacho](https://gooddany-ux.github.io/empresa.html#tema-piloto)
+- [Documento de trabajo](https://gooddany-ux.github.io/tomos/12.html#p24) · p. 24 · Un documento de trabajo ordena alcance, responsabilidades y entregas para conversar con el participante. Su estado debe permitir distinguir borrador y acuerdo formalizado. Coteja los términos aceptados con los materiales que se pueden compartir. [Organización y continuidad](https://gooddany-ux.github.io/empresa.html#tema-acuerdos)
+- [Comprobación del beneficio](https://gooddany-ux.github.io/tomos/12.html#p27) · p. 27 · Para medir un beneficio se compara una tarea conocida antes y después de usar CC. Se registra ayuda, tiempo de revisión, correcciones y recurrencia. Incluye la intervención del equipo que preparó la demostración al estimar el ahorro. [De la prueba al uso real](https://gooddany-ux.github.io/desarrollo.html#evidencia)
+- [Fuentes del material](https://gooddany-ux.github.io/tomos/12.html#p28) · p. 28 · La referencia de origen permite reconocer para qué audiencia se preparó la demostración y qué se pretendía validar. Distingue una sesión informativa de un piloto observado y de una adopción recurrente. [Demostraciones, colegios y alianzas](https://gooddany-ux.github.io/empresa.html#tema-demostracion)
+
+### [T13 · Publicidad y ventas](https://gooddany-ux.github.io/tomos/13.html)
+
+- [Audiencia y propósito](https://gooddany-ux.github.io/tomos/13.html#p1) · p. 4 · El mensaje parte del trabajo concreto que necesita resolver la audiencia. Una imagen contextualiza el caso y el documento reabierto sostiene la afirmación. Prepara una demostración breve que permita comprobar lo que se promete. [Marca y comunicación](https://gooddany-ux.github.io/empresa.html#tema-publicidad)
+- [Captación y oferta](https://gooddany-ux.github.io/tomos/13.html#p10) · p. 10 · El primer contacto identifica una necesidad, muestra un caso pertinente y propone un piloto con un resultado acotado. Registra qué problema se acordó resolver y quién decide si el resultado fue útil. [De la consulta a la contratación](https://gooddany-ux.github.io/empresa.html#tema-ventas)
+- [Demostración y seguimiento](https://gooddany-ux.github.io/tomos/13.html#p14) · p. 14 · El seguimiento conserva el paso alcanzado desde calificar el encargo hasta demostrar, cotizar y revisar continuidad. Ubica por qué se detuvo una oportunidad antes de atribuir el resultado al producto. [Cartera y relación con clientes](https://gooddany-ux.github.io/empresa.html#tema-cartera)
+- [Qué se puede comunicar](https://gooddany-ux.github.io/tomos/13.html#p16) · p. 16 · Una comunicación verificable vincula cada afirmación con una pieza que se puede mostrar y un límite de alcance. Comprueba si el resultado requirió intervención, si fue un estudio y si está autorizado para mostrarse. [Demostraciones, colegios y alianzas](https://gooddany-ux.github.io/empresa.html#tema-demostracion)
+- [Mensajes y continuidad](https://gooddany-ux.github.io/tomos/13.html#p22) · p. 22 · Un mismo caso puede requerir una explicación breve para un cliente y una revisión técnica para un despacho. Las evidencias conservan su alcance en ambos mensajes. Distingue interés inicial, reunión, prueba, contratación y renovación. [Incorporación y soporte](https://gooddany-ux.github.io/empresa.html#tema-soporte)
+- [Guiones y materiales anteriores](https://gooddany-ux.github.io/tomos/13.html#p25) · p. 25 · Los guiones anteriores preservan ejemplos de presentación. Al reutilizarlos conviene revisar la fecha, las capacidades disponibles y los permisos de las piezas. Actualiza sólo los argumentos que tienen respaldo en la edición correspondiente. [Marca y comunicación](https://gooddany-ux.github.io/empresa.html#tema-publicidad)
+- [Referencia de origen](https://gooddany-ux.github.io/tomos/13.html#p35) · p. 35 · El cierre editorial devuelve la atención al siguiente paso comercial. Un contacto se convierte en aprendizaje cuando se registra qué hizo el destinatario tras la demostración. Relaciona cada seguimiento con una acción verificable y el resultado acordado. [De la consulta a la contratación](https://gooddany-ux.github.io/empresa.html#tema-ventas)
+
 ## Cómo leer el alcance
 
 El Plan Único de Diseño conserva la referencia **6 de 7**. En el último corte documentado, las dos pruebas en copia de la vivienda 8 × 18 generaron propuestas. Ninguna quedó adoptada. El séptimo hito requiere identificar una planta elegida y verificar el encargo en ambas plantas y en corte en la misma revisión. [Evidencia del hito 7](https://gooddany-ux.github.io/#plan-unico-diseno-hito-7).
@@ -299,7 +1974,7 @@ Para una consulta concreta, usa `actualizacion_2026_12_20.atlas_operativo` en el
 | --- | --- | --- |
 | [H01](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h01) | El estudio terminó sin planta adoptada | Resultado incompleto |
 | [H02](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h02) | Hay alternativas sin la recámara solicitada abajo | Resultado incompleto |
-| [H03](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03) | ¿Influye la privacidad de la entrada en la elección de planta? | Sin llamada localizada |
+| [H03](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03) | ¿Influye la privacidad de la entrada en la elección de planta? | Anotada sin puntuar |
 | [H04](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h04) | El estudio de fachada derivado de la planta está apagado por defecto | Apagada por defecto |
 | [H05](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h05) | El descanso de la escalera puede quedar sin salida | Solo en copia |
 | [H06](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h06) | Mover los muebles puede dejar la puerta igual de estrecha | Verificación pendiente |
@@ -941,15 +2616,15 @@ Si se pidió acceso independiente, se revisa el enlace entre calle, exteriores y
 
 ### [F18 · Qué se ve al entrar a la casa](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-privacidad)
 
-Acceso e interiores · Medición aislada · Uso en la selección por verificar.
+Acceso e interiores · Medición aislada · Anotación activa por defecto, sin peso en la selección.
 
 La medición observa hacia dónde remata la vista desde la entrada y si quedan expuestas una cama o la puerta de un baño.
 
 **Quién utiliza el resultado** · Responsable de distribución. Una posible vista directa orienta la comparación de accesos y filtros de privacidad.
 
-**Evidencia** · En pruebas distingue una llegada hacia la sala de otra hacia el baño. La falta de una entrada identificable queda como dato ausente.
+**Evidencia** · La medición distingue una llegada hacia la sala de otra hacia el baño. Si falta la entrada, indica que el dato está ausente. Al armar una candidata se anota el resultado disponible. Las pruebas separan esa anotación de la puntuación.
 
-**Por comprobar** · Falta demostrar qué parte del ciclo consulta este resultado y si cambiaría una decisión de distribución. [Lectura temática](https://gooddany-ux.github.io/lectura/fuentes-percepcion.html) · [H03](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03)
+**Por comprobar** · Comparar dos accesos en la misma vivienda. Reabrir la anotación de cada alternativa y comprobar qué se ve en la planta guardada. Una decisión de selección requeriría una regla adicional y su prueba. [Lectura temática](https://gooddany-ux.github.io/lectura/fuentes-percepcion.html) · [H03](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03)
 
 ### [F19 · Cuántas personas pueden usar la mesa](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-comedor)
 
@@ -1273,11 +2948,11 @@ El filtro detectó propuestas que no incluían la recámara de planta baja dentr
 
 ### [H03 · ¿Influye la privacidad de la entrada en la elección de planta?](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03)
 
-Sin llamada localizada · Acceso e interiores · [F18](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-privacidad) · Responsable de distribución
+Anotada sin puntuar · Acceso e interiores · [F18](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-privacidad) · Responsable de distribución
 
-La medición distingue si la entrada mira a la sala, a una cama o a la puerta de un baño. Hay una prueba aislada. El rastreo no encontró quién consulta esa medición en el diseño. No se puede afirmar que una distribución proteja la intimidad por haber pasado ese cálculo.
+Al armar una candidata, CC mide por defecto la vista de llegada y guarda el resultado disponible en la alternativa. La anotación se puede desactivar. En esta edición no modifica la puntuación ni descarta la planta. Una alternativa puede exponer una zona privada y seguir en competencia. Hay que revisar la vista en la planta elegida.
 
-**Siguiente comprobación** · Comparar dos entradas con la misma planta y dejar constancia de la medición, de quién la leyó y de si cambió el juicio o quedó como aviso.
+**Siguiente comprobación** · Contrastar dos accesos con la misma distribución. Cotejar la anotación, la vista en planta y el motivo documentado de la elección.
 
 ### [H04 · El estudio de fachada derivado de la planta está apagado por defecto](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h04)
 
@@ -1763,11 +3438,11 @@ La ruta quedó retirada por falta de fuente. Los parámetros del predio tienen o
 
 Uso por comprobar · Señalado por primera vez en este cotejo
 
-Se encontró la medición y su prueba, sin una llamada de producción localizada.
+El armado de alternativas ya llama a la medición de privacidad. La guarda como anotación si hay datos. Su influencia en la elección sigue por comprobar.
 
-**Quién puede revisarlo** · Diseño residencial. Comprueba qué se alcanza a ver desde el acceso y si la medición cambió la distribución.
+**Quién puede revisarlo** · Diseño residencial. Revisar desde qué punto se ve la zona privada y distinguir el dato anotado del criterio que decidió la elección.
 
-**Siguiente comprobación** · Comparar dos entradas y mostrar dónde se usa la lectura de privacidad en la elección. [Lectura temática](https://gooddany-ux.github.io/lectura/laberinto-recorridos.html) · [H03](https://gooddany-ux.github.io/#deuda-h03)
+**Siguiente comprobación** · Comparar dos accesos y comprobar la vista en la alternativa elegida y reabierta. Identificar por separado si la decisión usó la anotación. [Lectura temática](https://gooddany-ux.github.io/lectura/laberinto-recorridos.html) · [H03](https://gooddany-ux.github.io/#deuda-h03)
 
 ### [C39 · Comparación de zonas húmedas entre niveles](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c39)
 
@@ -3008,7 +4683,7 @@ Estas secciones amplían las 75 lecturas y los registros existentes. Para audita
 
 ### [Instalación, uso y resultados](https://gooddany-ux.github.io/auditoria.html)
 
-El 20 de diciembre de 2026, a las 17:33 del centro de México, se cotejó la edición ESTPT. Coincidieron las 4,730 referencias del manifiesto, el visor local y la sesión MCP consultada. El recibo y las pruebas por impacto coinciden con esa edición. La comprobación operativa específica sigue pendiente. Estas observaciones no acreditan el estado de otras sesiones.
+El 20 de diciembre de 2026, a las 18:31 del centro de México, se cotejó la edición IMPVC. Coincidieron las 4,730 referencias del manifiesto, el visor local y la sesión MCP consultada. El recibo y las pruebas por impacto coinciden con esa edición. La comprobación operativa específica sigue pendiente. Estas observaciones no acreditan el estado de otras sesiones.
 
 Se cotejaron 79 fuentes de las 43 fichas, 90 fuentes de las 40 conexiones y 12 recibos anteriores. Las fuentes pueden repetirse entre los dos conjuntos. No se volvieron a ejecutar los proyectos. Los resultados tienen la fecha indicada en sus fichas.
 
@@ -3048,7 +4723,7 @@ El tablero mantiene seis de siete hitos. La vivienda de 8 × 18 m llegó a alter
 
 - [F17 · De la banqueta a la puerta con el auto estacionado](https://gooddany-ux.github.io/auditoria.html#estado-F17) — Fuentes instaladas y cotejadas (3). Medición y requisito por separado. Funcional en la prueba acotada indicada. Se probaron un paso libre, un acceso compartido y un automóvil que obstruye la llegada. El segundo cálculo queda anotado para comparar. **Por comprobar** Comprobar en la planta elegida el paso con el vehículo real y la puerta abierta. La medición adicional no modifica por sí sola el orden de las opciones.
 
-- [F18 · Qué se ve al entrar a la casa](https://gooddany-ux.github.io/auditoria.html#estado-F18) — Fuentes instaladas y cotejadas (4). Uso en la selección por verificar. Medición de un control por separado. En pruebas distingue una llegada hacia la sala de otra hacia el baño. La falta de una entrada identificable queda como dato ausente. **Por comprobar** Falta demostrar qué parte del ciclo consulta este resultado y si cambiaría una decisión de distribución.
+- [F18 · Qué se ve al entrar a la casa](https://gooddany-ux.github.io/auditoria.html#estado-F18) — Fuentes instaladas y cotejadas (5). Anotación activa por defecto, sin peso en la selección. Medición de un control por separado. La llamada y la anotación tienen pruebas acotadas. La medición distingue una llegada hacia la sala de otra hacia el baño. Si falta la entrada, indica que el dato está ausente. Al armar una candidata se anota el resultado disponible. Las pruebas separan esa anotación de la puntuación. **Por comprobar** Comparar dos accesos en la misma vivienda. Reabrir la anotación de cada alternativa y comprobar qué se ve en la planta guardada. Una decisión de selección requeriría una regla adicional y su prueba.
 
 - [F19 · Cuántas personas pueden usar la mesa](https://gooddany-ux.github.io/auditoria.html#estado-F19) — Fuentes instaladas y cotejadas (2). Al evaluar el comedor. Funcional en la prueba acotada indicada. La evaluación comparte el criterio de conteo de plazas y distingue una mesa arrimada de otra accesible por ambos lados. **Por comprobar** Cotejar las sillas dibujadas y medir el paso al jardín con las sillas retiradas y ocupadas.
 
@@ -3106,7 +4781,7 @@ El tablero mantiene seis de siete hitos. La vivienda de 8 × 18 m llegó a alter
 
 - [H02 · Hay alternativas sin la recámara solicitada abajo](https://gooddany-ux.github.io/auditoria.html#hallazgo-H02) — Resultado incompleto. El filtro protege el encargo, pero por sí solo no genera una alternativa que lo cumpla. Es una de las condiciones revisadas en H01. Conservar la cantidad pedida, ubicar una abajo y comprobar accesos, iluminación y privacidad en las dos plantas antes de adoptar.
 
-- [H03 · ¿Influye la privacidad de la entrada en la elección de planta?](https://gooddany-ux.github.io/auditoria.html#hallazgo-H03) — Sin llamada localizada. No se puede afirmar que una distribución proteja la intimidad por haber pasado ese cálculo. Comparar dos entradas con la misma planta y dejar constancia de la medición, de quién la leyó y de si cambió el juicio o quedó como aviso.
+- [H03 · ¿Influye la privacidad de la entrada en la elección de planta?](https://gooddany-ux.github.io/auditoria.html#hallazgo-H03) — Anotada sin puntuar. Una alternativa puede exponer una zona privada y seguir en competencia. Hay que revisar la vista en la planta elegida. Contrastar dos accesos con la misma distribución. Cotejar la anotación, la vista en planta y el motivo documentado de la elección.
 
 - [H04 · El estudio de fachada derivado de la planta está apagado por defecto](https://gooddany-ux.github.io/auditoria.html#hallazgo-H04) — Apagada por defecto. Un render con relieves no demuestra que la forma del frente se haya decidido a partir de la distribución. Contrastar el mismo encargo con y sin esa opción. Seguir los vanos y el acceso desde la planta elegida hasta el alzado y el modelo.
 
@@ -3146,7 +4821,7 @@ Estas cuatro preguntas no se cuentan como errores confirmados.
 
 - [Del elemento de catálogo al plano](https://gooddany-ux.github.io/elementos.html#identificadores). El estado del catálogo describe la referencia. Las órdenes disponibles y las vistas publicadas requieren cotejo independiente. Crear un ejemplar en una copia, observar qué lo consume y reabrir la misma pieza en planta, modelo y cuadro.
 
-En el primer cotejo el visor conservaba la edición previa. La comprobación posterior confirmó la misma edición en el manifiesto, el visor y la sesión MCP observada. Desde la consulta de las 17:10 cambiaron dos archivos de datos sobre estilos y lenguaje de fachada. Las entradas, sus referencias y las áreas conservaron su distribución.
+En el primer cotejo el visor conservaba la edición previa. La comprobación posterior confirmó la misma edición en el manifiesto, el visor y la sesión MCP observada. Entre FREG1 e IMPVC cambiaron cuatro archivos del manifiesto. En las fichas coincidieron 76 de 79 fuentes y en las conexiones 87 de 90. Se revisaron de nuevo las tres fuentes modificadas, comunes a ambos grupos. El cuarto cambio registra la conexión. El recibo de IMPVC reúne 1,643 pruebas por impacto en 124 archivos, sin fallos registrados. Cuatro pruebas verifican la anotación de la vista de entrada, tres revisan los límites de sus dependencias y dos comprueban el diagnóstico al quedar sin planta elegida. Sigue pendiente la comprobación en un encargo real.
 
 ### [Archivos y almacenamiento](https://gooddany-ux.github.io/auditoria.html#volumen)
 
@@ -3175,9 +4850,9 @@ Se leyeron 2,154,162 archivos de la raíz de trabajo de CC (379.25 GB). Dentro d
 - Histórico, memoria y respaldo — 12,749 archivos · 874.00 MB
 - Archivos del sello en el recorrido de 16:59 a 17:01 — 4,725 archivos · 118.90 MB
 
-Los mismos 4,725 archivos sumaban 118.90 MB durante el recorrido de carpetas y 118.91 MB al cotejar la edición ESTPT a las 17:32. Entre las dos mediciones el total aumentó 6,579 bytes. Cada desglose conserva los valores de su propia hora.
+El manifiesto de IMPVC sumó 118,907,452 bytes a las 18:31. Son 8,364 bytes más que los mismos 4,725 archivos durante el recorrido de carpetas. Los demás directorios conservan la hora de su propio recorrido.
 
-En las rutas del manifiesto se contaron 1,682 archivos de código (43.27 MB) y 3,043 datos adicionales (75.64 MB). Cinco aparecen como código y como datos. El conjunto registra 4,725 rutas distintas.
+En las rutas del manifiesto se contaron 1,682 archivos de código (43.27 MB) y 3,043 datos adicionales (75.63 MB). Cinco aparecen como código y como datos. El conjunto registra 4,725 rutas distintas.
 
 ### [Áreas técnicas, especialidades y entradas](https://gooddany-ux.github.io/sistema.html)
 

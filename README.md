@@ -23,3 +23,13 @@ El índice estructurado contiene el objeto atlas_integral. Conserva el alcance d
 GitHub Pages publica exclusivamente la lista de archivos aprobados de `public-atlas/` que figura en `.github/workflows/pages.yml`. El sitio conserva el acceso anterior de `/lectura/coleccion-r26.html` como alias de la portada para mantener los enlaces compartidos. La carpeta histórica `site/` queda fuera del artefacto publicado.
 
 Mantener las claves de lecturas, tomos, funciones, hallazgos, conexiones e hitos al actualizar una entrada. Comprobar que las rutas y el contenido coincidan en la página, el texto y los datos. Conservar el corte de cada evidencia y diferenciar los ejemplos de los resultados de proyectos.
+
+## Recorrido de CC Arquitectura
+
+[Ciclo completo](https://gooddany-ux.github.io/ciclo.html) · [Diseño](https://gooddany-ux.github.io/diseno.html) · [Construcción](https://gooddany-ux.github.io/construccion.html) · [Desarrollo](https://gooddany-ux.github.io/desarrollo.html)
+
+Las cuatro guías contienen 39 capítulos. En el ciclo, 8 bloques agrupan 21 etapas. La interfaz presenta 10 pasos en 6 fases. La coordinación técnica usa 12 referencias y el diseño distingue 8 hitos creativos. El tablero de siete hitos mide el desarrollo del software. Leer cada registro con su fecha y su alcance.
+
+Corte de FREG1 · 20 de diciembre de 2026 a las 18:01, centro de México. Se contrastaron el código instalado, el recibo y las sesiones consultadas. La prueba de un componente no demuestra que el ciclo completo se haya ejecutado. El caso de 8 × 18 m permanece en 6 de 7 hasta acreditar una planta adoptada y comprobar el encargo en planta y corte.
+
+El bloque ciclo_y_construccion del JSON vincula las etapas, el organigrama, el ensayo, las áreas, los estilos, el dibujo y la obra. Incluye el desarrollo de cada capítulo y 88 aplicaciones con referencias de página. Las direcciones que empiezan con / se resuelven desde [la portada](https://gooddany-ux.github.io/).
