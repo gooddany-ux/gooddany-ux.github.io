@@ -1,18 +1,30 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
-[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.
+[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
-**Partes del índice maestro**
+**[Programa](https://gooddany-ux.github.io/indice.html#programa) · Proyecto y apoyo técnico**
 
 [1. Encargo y diseño](https://gooddany-ux.github.io/indice.html#diseno) · [2. Coordinación y entrega](https://gooddany-ux.github.io/indice.html#coordinacion) · [3. Obra y aprendizaje](https://gooddany-ux.github.io/indice.html#obra) · [4. Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales)
 
-**Consultas frecuentes**
+**[Empresa](https://gooddany-ux.github.io/indice.html#empresa) · Estudio del negocio**
+
+[K1 · Oferta](https://gooddany-ux.github.io/indice.html#apoyo-k1) · [K2 · Tres costos](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [K3 · Organización](https://gooddany-ux.github.io/indice.html#apoyo-k3) · [K4 · Dirección](https://gooddany-ux.github.io/indice.html#apoyo-k4) · [K5 · Mercado](https://gooddany-ux.github.io/indice.html#apoyo-k5) · [K6 · Servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6) · [K7 · Inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+
+[Procesos de empresa](https://gooddany-ux.github.io/empresa.html) · 18 temas de CC Arquitectura y 8 de Constructora Caballero. Las decisiones comerciales tienen su propia evidencia. Un servicio ofrecido requiere comprobar por separado la capacidad técnica que utiliza.
+
+**Cómo consultar**
+
+[Buscar en Programa](https://gooddany-ux.github.io/indice.html?ambito=programa#consulta) · [Buscar en Empresa](https://gooddany-ux.github.io/indice.html?ambito=empresa#consulta) · [Buscar en ambos](https://gooddany-ux.github.io/indice.html#consulta)
+
+En el JSON, indice_maestro.ambitos identifica las dos entradas. Cada ficha conserva su clave y su campo ambito. El prefijo histórico de la dirección web de K1 a K8 mantiene los enlaces previos. Para clasificar la ficha, usa ambito. Los enlaces_empresa de capítulos y pasos son referencias de gestión. Las comprobaciones de cada caso se leen en la ficha de la función correspondiente.
+
+**Consultas frecuentes del programa**
 
 [G26 · Seguimiento del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g26) · [G6 · Inicio y visores](https://gooddany-ux.github.io/indice.html#apoyo-g6) · [D4 · Cuatro habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d4) · [D11 · Trabajo con IA](https://gooddany-ux.github.io/indice.html#apoyo-d11) · [E31 · Diccionarios](https://gooddany-ux.github.io/indice.html#apoyo-e31) · [E45 · Bibliotecas](https://gooddany-ux.github.io/indice.html#apoyo-e45) · [E11 · Áreas y mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-e11) · [H4 · Elementos](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [I4 · Siete hitos](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [I8 · Hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i8)
 
 Los códigos de la parte IV y las referencias de evidencia se consultan por separado. Por ejemplo, F1 presenta un recorrido técnico y F01 remite a una prueba. La edición de la guía no cambia el estado probado del producto. El tomo 11 es de consulta reservada.
 
-Para citar una función, identifica la etapa, la revisión, el caso observado y el límite de la comprobación. Si falta la prueba correspondiente, indica «Por comprobar». El índice distingue 52 capítulos de proyecto y 12 temas de apoyo. Los 147 apartados dependen de esos 12 temas.
+Para citar una función, identifica la etapa, la revisión, el caso observado y el límite de la comprobación. Si falta la prueba correspondiente, indica «Por comprobar». De las 211 entradas del índice, Programa reúne 202 y Empresa reúne 9. El tema K y sus ocho apartados tienen un acceso propio.
 
 Edición integral del 20 de diciembre de 2026 · [Portada](https://gooddany-ux.github.io/) · [Índice de 75 lecturas](https://gooddany-ux.github.io/resumen.html) · [Lectura continua y antecedentes](https://gooddany-ux.github.io/resumen.md) · [Datos estructurados](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json)
 
@@ -11475,13 +11487,13 @@ Vocabulario y representación prevista por el catálogo. El estado declarado de 
 
 ## [Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html)
 
-Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.
+El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
 Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar.
 
 El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proyecto, ejecución y operación. El Plan Único mide 7 hitos de desarrollo, con 6 de 7 comprobados en el corte del Atlas. El caso de 8 × 18 m sigue sin una planta adoptada y verificada en planta y corte.
 
-### Las 21 etapas y los recursos que utilizan
+### [Programa](https://gooddany-ux.github.io/indice.html#programa) · Las 21 etapas y los recursos que utilizan
 
 [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · Encargo identificado, intención y canal de entrada.
 
@@ -11529,7 +11541,7 @@ El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proy
 
 [12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12) · Unidad, medición y origen del costo.
 
-[E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28) · [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1) · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=12#consulta)
+[E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28) · [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1) · Empresa · Empresa · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=12#consulta)
 
 [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13) · Modelo elegido, ficha del artículo y permiso de uso.
 
@@ -11537,7 +11549,7 @@ El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proy
 
 [14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14) · Actividad, alcance del suministro y programación.
 
-[H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10) · [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=14#consulta)
+[H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10) · [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · Empresa · [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=14#consulta)
 
 [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · Responsable, alcance y documentos solicitados.
 
@@ -11549,7 +11561,7 @@ El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proy
 
 [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · Apertura, responsables y juego vigente de obra.
 
-[B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4) · [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=17#consulta)
+[B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4) · [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · Empresa · Empresa · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=17#consulta)
 
 [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · Medición, incidencias, pruebas y seguimiento.
 
@@ -11557,7 +11569,7 @@ El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proy
 
 [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · Cambio autorizado, plano final y costo.
 
-[G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5) · [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=19#consulta)
+[G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5) · [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1) · Empresa · Empresa · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=19#consulta)
 
 [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · Recepción, garantías, instrucciones y pendientes.
 
@@ -11645,9 +11657,12 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 - [G26 · Cómo llegar al seguimiento del ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g26)
 - [J1 · Cuándo cambia cada versión](https://gooddany-ux.github.io/indice.html#apoyo-j1)
 - [J2 · Relevo, instalación y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-j2)
-- [K4 · Dirección y producto](https://gooddany-ux.github.io/indice.html#apoyo-k4)
 - [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
 - [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+**Relación con la empresa**
+
+- [K4 · Dirección y producto](https://gooddany-ux.github.io/indice.html#apoyo-k4)
 
 **Páginas relacionadas**
 
@@ -11723,6 +11738,9 @@ El programa debe distinguir lo que el cliente confirmó, lo que sugirió y lo qu
 - [E34 · Pruebas de significado para el encargo](https://gooddany-ux.github.io/indice.html#apoyo-e34)
 - [G1 · Canales de entrada y consulta](https://gooddany-ux.github.io/indice.html#apoyo-g1)
 - [I2 · Los 25 campos de la ficha maestra](https://gooddany-ux.github.io/indice.html#apoyo-i2)
+
+**Relación con la empresa**
+
 - [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
 - [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
 - [K5 · Mercado y ventas](https://gooddany-ux.github.io/indice.html#apoyo-k5)
@@ -11763,6 +11781,9 @@ Elegir una tipología orienta la búsqueda. El encargo confirmado decide qué fu
 
 - [E7 · Programa por género de proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e7)
 - [E8 · Ocho programas de referencia](https://gooddany-ux.github.io/indice.html#apoyo-e8)
+
+**Relación con la empresa**
+
 - [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
 
 **Páginas relacionadas**
@@ -12519,6 +12540,9 @@ La primera megaetapa termina cuando existe una propuesta arquitectónica adoptad
 - [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
 - [I3 · Estados y alcance de una capacidad](https://gooddany-ux.github.io/indice.html#apoyo-i3)
 - [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5)
+
+**Relación con la empresa**
+
 - [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6)
 
 ### 02 · [Coordinación y entrega](https://gooddany-ux.github.io/indice.html#coordinacion) · Ingeniería y proyecto ejecutivo
@@ -13104,7 +13128,6 @@ Muro, superficie bruta, descuento de vanos, cantidad neta, insumos, mano de obra
 **Apoyo transversal**
 
 - [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
-- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
 - [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
 - [E43 · De la base de trabajo al presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e43)
 
@@ -13114,6 +13137,10 @@ Muro, superficie bruta, descuento de vanos, cantidad neta, insumos, mano de obra
 - [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
 - [E45 · Qué biblioteca consultar primero](https://gooddany-ux.github.io/indice.html#apoyo-e45)
 - [G16 · Documentos, consulta técnica y costos](https://gooddany-ux.github.io/indice.html#apoyo-g16)
+
+**Relación con la empresa**
+
+- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
 - [K7 · Costos e inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7)
 
 **Páginas relacionadas**
@@ -13153,7 +13180,6 @@ Esta información debe relacionarse con las cantidades, el presupuesto, la progr
 **Apoyo transversal**
 
 - [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
 - [E41 · Muebles que pueden llegar al modelo](https://gooddany-ux.github.io/indice.html#apoyo-e41)
 
@@ -13162,6 +13188,10 @@ Esta información debe relacionarse con las cantidades, el presupuesto, la progr
 - [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
 - [E42 · Base Central Caballero y datos de origen](https://gooddany-ux.github.io/indice.html#apoyo-e42)
 - [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -13203,9 +13233,12 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 **Apoyo transversal**
 
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
 - [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 #### [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
 
@@ -13308,7 +13341,6 @@ La segunda megaetapa termina cuando el proyecto está coordinado, documentado y 
 
 **Apoyo transversal**
 
-- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
 - [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
 - [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
 
@@ -13325,11 +13357,15 @@ La segunda megaetapa termina cuando el proyecto está coordinado, documentado y 
 - [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
 - [I3 · Estados y alcance de una capacidad](https://gooddany-ux.github.io/indice.html#apoyo-i3)
 - [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5)
+- [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+**Relación con la empresa**
+
+- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
 - [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
 - [K4 · Dirección y producto](https://gooddany-ux.github.io/indice.html#apoyo-k4)
 - [K5 · Mercado y ventas](https://gooddany-ux.github.io/indice.html#apoyo-k5)
 - [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6)
-- [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
 
 **Páginas relacionadas**
 
@@ -13375,7 +13411,6 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 **Apoyo transversal**
 
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
 - [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
 
@@ -13383,6 +13418,10 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 - [B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1)
 - [F2 · Las 13 áreas técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f2)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -13484,12 +13523,15 @@ Trece referencias de control para el seguimiento. El orden de los trabajos concr
 **Apoyo transversal**
 
 - [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [H2 · Familias de construcción](https://gooddany-ux.github.io/indice.html#apoyo-h2)
 
 **Más consultas relacionadas**
 
 - [H4 · Catálogo de 391 tipos de elemento](https://gooddany-ux.github.io/indice.html#apoyo-h4)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -13539,12 +13581,15 @@ Por ejemplo, el responsable de albañilería debería poder consultar sus planos
 
 - [B3 · Las siete disciplinas y sus responsables](https://gooddany-ux.github.io/indice.html#apoyo-b3)
 - [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Más consultas relacionadas**
 
 - [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
 - [H3 · Índice de las 22 familias](https://gooddany-ux.github.io/indice.html#apoyo-h3)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -13731,6 +13776,9 @@ El avance de cada concepto se puede relacionar con la cantidad comprobada y la c
 
 - [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
 - [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+
+**Relación con la empresa**
+
 - [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 #### [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
@@ -13775,13 +13823,16 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 **Apoyo transversal**
 
-- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
 
 **Más consultas relacionadas**
 
 - [E43 · De la base de trabajo al presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e43)
+
+**Relación con la empresa**
+
+- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [K7 · Costos e inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7)
 
 **Páginas relacionadas**
@@ -13822,13 +13873,16 @@ Separar consumibles, productos terminados, equipos, prefabricados y piezas a med
 
 **Apoyo transversal**
 
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
 - [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
 
 **Más consultas relacionadas**
 
 - [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -13912,8 +13966,11 @@ Los criterios de seguridad deben estar respaldados por las disposiciones aplicab
 **Apoyo transversal**
 
 - [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -14006,8 +14063,11 @@ Cada espacio de la casa debería poder revisarse individualmente.
 **Apoyo transversal**
 
 - [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 #### [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
 
@@ -14125,9 +14185,12 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 **Apoyo transversal**
 
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Relación con la empresa**
+
 - [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
 - [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
-- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
 
 #### [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
 
@@ -14169,15 +14232,18 @@ La entrega documental, la entrega física y la aceptación del cliente deben pod
 
 - [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
 - [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Más consultas relacionadas**
 
 - [A3 · Las 75 lecturas temáticas](https://gooddany-ux.github.io/indice.html#apoyo-a3)
 - [E29 · Los trece tomos como fuentes](https://gooddany-ux.github.io/indice.html#apoyo-e29)
 - [E30 · Guía de los tomos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e30)
-- [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
 - [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
 
 **Páginas relacionadas**
 
@@ -14221,9 +14287,12 @@ La vigencia de cada garantía se determina con los documentos aplicables al prod
 
 **Apoyo transversal**
 
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
 - [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -14261,8 +14330,11 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 **Apoyo transversal**
 
 - [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
-- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
 - [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+
+**Relación con la empresa**
+
+- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
 
 #### [3.21 · Posventa, mantenimiento y vida útil](https://gooddany-ux.github.io/indice.html#cap-3-21)
 
@@ -14298,8 +14370,11 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 **Apoyo transversal**
 
 - [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
-- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 - [B5 · Memoria, aprendizaje y MOSCA](https://gooddany-ux.github.io/indice.html#apoyo-b5)
+
+**Relación con la empresa**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 **Páginas relacionadas**
 
@@ -14365,9 +14440,9 @@ La construcción termina con la entrega y recepción correspondiente. El ciclo d
 - [J3 · Ocho pasos de desarrollo del producto](https://gooddany-ux.github.io/indice.html#apoyo-j3)
 - [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
 
-### 04 · [Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales) · Lenguaje, bibliotecas, matemáticas, asistentes, interfaces, empresa y verificación.
+### 04 · [Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales) · Lenguaje, bibliotecas, matemáticas, asistentes, interfaces y verificación técnica.
 
-Los 12 temas reúnen 147 apartados. Averigua quién decide, con qué datos, qué calcula el sistema y qué evidencia queda. Empezar por el tema, localizar una etapa y contrastar su evidencia. El índice se puede consultar en ambos sentidos.
+Los 11 temas reúnen 139 apartados. Consulta quién decide, con qué datos, qué calcula el programa y qué evidencia queda. Identifica la herramienta y el paso donde se usa. Revisa la evidencia del caso antes de atribuir un resultado al sistema.
 
 #### [A · Filosofía e historia](https://gooddany-ux.github.io/indice.html#cap-a)
 
@@ -20016,6 +20091,182 @@ Esta secuencia corresponde al mantenimiento de CC. Los 21 pasos de proyecto sigu
 
 - [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
 
+#### [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+¿Quién responde por cada revisión, entrega o cambio? Identifica fuente, responsable, alcance y evidencia de cada decisión. Distingue la preparación del expediente, el acto profesional, la resolución de la autoridad y la aceptación del cliente.
+
+[Ampliar](https://gooddany-ux.github.io/empresa.html#grupo-gobierno) · [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [T12](https://gooddany-ux.github.io/tomos/12.html) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38)
+
+La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se usa
+
+- **Fuentes de autoridad** · Identificar quién acredita linderos, quién informa las restricciones y quién puede resolver una duda profesional.
+- **Puntos de decisión** · Distinguir una sugerencia de diseño, una decisión del cliente y un resultado emitido por la autoridad.
+- **Control de cambios** · Guardar la condición que cambió, su procedencia, su fecha y los documentos que quedan afectados.
+- **Acceso y custodia** · Definir qué información se comparte con cada destinatario y qué datos del expediente deben conservarse en privado.
+
+##### Uso en las tres megaetapas
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5) · Distinguir los datos del sitio, el criterio de referencia y las restricciones que faltan por confirmar.
+- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14) · Identificar quién revisa, corrige, acepta y firma cada pieza del expediente correspondiente.
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18) · Relacionar el inmueble y la revisión final con el acta, las garantías y los pendientes que se reciben.
+
+##### [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+El registro de una propuesta, la aprobación de un diseño, la revisión de especialidad y la resolución de un trámite son hechos diferentes. Anotar por separado los que realmente se produjeron.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Cliente | Confirma prioridades, alcance y cambios solicitados. Indicar la revisión de la que se habla y qué parte recibió o aceptó. |
+| Arquitectura e ingeniería | Documentan criterios, supuestos y revisión de las piezas de su ámbito. Distinguir observación, corrección, comprobación y firma cuando proceda. |
+| DRO y autoridad | Separar directorio de referencia, selección, aceptación del encargo, revisión, firma y presentación. El comprobante de recepción y la resolución tienen sus propios documentos. |
+| Ejecución y posventa | Identificar quién midió, quién recibió, quién debe corregir y qué garantía se entregó. Conservar fechas y elementos concretos. |
+
+**Ejemplo**
+
+Una carpeta titulada «Lista para tu DRO» puede facilitar la revisión. Para saber si una persona aceptó y firmó el expediente hay que localizar sus actos y las piezas correspondientes.
+
+**Qué comprobar**
+
+Nunca atribuir una autorización basándose sólo en la existencia de un archivo. Registrar persona, ámbito, fecha, documento y revisión o mantenerlo por comprobar.
+
+**Aplicación en el proyecto**
+
+- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#cap-2-4)
+- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
+- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+- [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#cap-3-12)
+- [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
+- [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#cap-3-17)
+- [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+
+**Páginas relacionadas**
+
+- [L21 · Obra, responsables y cliente](https://gooddany-ux.github.io/lectura/obra-roles-cliente.html)
+- [Gobierno, presentación y alcance comercial](https://gooddany-ux.github.io/areas/gobierno-comercial.html)
+- [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/tomos/01.html)
+- [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/tomos/12.html)
+
+**En el ciclo automático**
+
+- [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02)
+- [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03)
+- [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07)
+- [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15)
+- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
+
+##### [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
+
+**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+Cada recurso de trabajo debe conservar procedencia, finalidad, destinatario y permiso de uso. Esto incluye contenido visual, modelos, planos, fuentes de datos y documentos del cliente.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Entrada | Identificar si el documento proviene del cliente, de una medición, de una fuente pública o de una colección del despacho. Guardar autoría, fecha y restricciones conocidas. |
+| Uso interno | Separar el recurso recibido, la copia que utiliza el proyecto y el resultado derivado. Conservar las dependencias necesarias para reabrirlo. |
+| Entrega | Revisar si el destinatario necesita el original editable, una vista o un índice. Verificar por separado los permisos para distribuir modelos, fuentes, fotografías o contenido de terceros. |
+| Auditoría | Compartir sólo la evidencia necesaria. Reservar bitácoras, datos personales, contratos, costos internos y documentación sensible al entorno autorizado. |
+
+**Ejemplo**
+
+Un mueble puede figurar en un render de presentación. La posibilidad de incluir el archivo 3D original en la entrega editable requiere revisar la autorización de uso que acompaña a ese recurso.
+
+**Qué comprobar**
+
+Contrastar el listado de archivos que se pretende entregar con el alcance acordado y los permisos efectivamente documentados.
+
+**Aplicación en el proyecto**
+
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6)
+- [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#cap-3-20)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**Páginas relacionadas**
+
+- [L31 · Origen de referencias y criterios](https://gooddany-ux.github.io/lectura/fuentes-conocimiento.html)
+- [L45 · Fuentes de materiales y ejecución](https://gooddany-ux.github.io/lectura/fuentes-materiales-local.html)
+
+**En el ciclo automático**
+
+- [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13)
+
+##### [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
+
+**Caso de lectura** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+Ejemplo integrado. La familia pide salir al jardín desde el comedor sin levantar a las personas sentadas. Cada paso conserva el mismo requisito y determina qué evidencia falta.
+
+| Momento | Pregunta decisiva | Evidencia útil |
+|---|---|---|
+| I · Encargo | ¿Se pidió vista, paso o ambas cosas? | Frase original, capacidad de seis, nivel e identificadores de comedor y jardín. |
+| I · Diseño | ¿La puerta abre y la ruta funciona al retirar las sillas? | Planta con piezas individuales, recorridos y punto de estrechamiento. Corte del umbral. |
+| II · Coordinación | ¿Cómo se resuelve el hueco en el muro y el nivel exterior? | Planta, alzado, detalle y cotas del mismo vano. Revisión de la especialidad afectada. |
+| II · Compra | ¿Se midió una sola vez el cancel acordado? | Clave de cancel, medida, acabado, revisión y partida de suministro. |
+| III · Ejecución | ¿El claro construido coincide con el liberado? | Medición del vano, ubicación, evidencia de campo y corrección documentada si hubo diferencia. |
+| III · Entrega | ¿Qué recibe la familia y quién responde después? | Prueba de apertura, plano conforme a obra, ficha del elemento, mantenimiento y garantía aplicable. |
+| IV · Consulta | ¿De dónde salió cada dato y qué puede afirmarse? | E para el vocabulario, C para el cálculo, H para la identidad, I para la evidencia y L para los responsables. |
+
+**Cómo aplicarlo**
+
+Ejemplo de método. Estas filas no describen una obra realizada. En un expediente real, cada hecho se respalda con su revisión y documento.
+
+**Aplicación en el proyecto**
+
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+
+**En el ciclo automático**
+
+- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
+
+##### [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
+
+| Capa | Qué permite afirmar |
+|---|---|
+| Índice maestro | El programa reúne 52 capítulos en 21 pasos y 139 apartados de apoyo técnico. Empresa tiene ocho apartados propios. Se conservan las 211 claves del índice. |
+| Tomos | La guía recorre las 13 posiciones y remite a 88 lecturas de los doce tomos con desarrollo público. El tomo 11 permanece reservado. |
+| Código y vistas | Las funciones identificadas por lectura de fuentes deben contrastarse con su ejecución y con la revisión elegida. No se declara activo un control porque aparezca en una plantilla. |
+| Evidencia | Las fichas indican el caso comprobado y lo que falta. Los estados de una muestra no se proyectan sobre el programa completo. |
+| Ejemplo de diseño | La vivienda de 8 × 18 m generó alternativas sin acreditar una planta adoptada en el corte del plan. Se requiere la planta elegida y sus comprobaciones en planta y corte. |
+| Reserva | Los documentos y datos de clientes, las configuraciones, los registros operativos y el código interno quedan fuera de esta edición pública. |
+
+**Cómo aplicarlo**
+
+Para actualizar una afirmación, conservar el identificador, la evidencia anterior, la fuente nueva, el resultado observado y su fecha.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+### Del comedor al jardín · ejemplo de lectura
+
+[Una puerta al jardín](https://gooddany-ux.github.io/indice.html#cap-1-7) · Comprueba si el comedor necesita vista, paso directo o ambos. Traza la ruta con las sillas retiradas.
+
+[La misma puerta en los planos](https://gooddany-ux.github.io/indice.html#cap-2-7) · Coteja el vano en planta, alzado y modelo. Revisa sus medidas y la cantidad que pasó al presupuesto.
+
+[La puerta que se instaló](https://gooddany-ux.github.io/indice.html#cap-3-19) · Si cambió en obra, busca autorización, plano actualizado, prueba de apertura y garantía asociada al elemento.
+
+### [Empresa](https://gooddany-ux.github.io/indice.html#empresa) · Estudio y análisis empresarial
+
+Oferta, dirección, mercado, servicio e inversión de CC Arquitectura. La operación de Constructora Caballero se estudia por separado en K8. [Consultar los 26 procesos](https://gooddany-ux.github.io/empresa.html).
+
 #### [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
 
 ¿Qué se puede ofrecer y qué necesita una demostración adicional? Cruza el servicio, sus destinatarios, alcance, entregables y evidencia. Distingue lo incluido en una propuesta comercial de lo que ya fue aceptado por quien recibe.
@@ -20278,177 +20529,18 @@ Para cada tema, identificar a quién corresponde la decisión, qué documento de
 - [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17)
 - [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18)
 
-#### [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+### Vínculos entre Programa y Empresa
 
-¿Quién responde por cada revisión, entrega o cambio? Identifica fuente, responsable, alcance y evidencia de cada decisión. Distingue la preparación del expediente, el acto profesional, la resolución de la autoridad y la aceptación del cliente.
+- [Presupuesto de obra](https://gooddany-ux.github.io/indice.html#cap-2-11) · ¿Cuánto cuesta construir lo proyectado?
+- [Costo del servicio](https://gooddany-ux.github.io/indice.html#apoyo-k2) · ¿Qué cuesta preparar y revisar la entrega?
+- [Inversión en CC](https://gooddany-ux.github.io/indice.html#apoyo-k7) · ¿Qué recursos requiere desarrollar y mantener el producto?
 
-[Ampliar](https://gooddany-ux.github.io/empresa.html#grupo-gobierno) · [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [T12](https://gooddany-ux.github.io/tomos/12.html) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38)
-
-La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
-
-##### Cómo se usa
-
-- **Fuentes de autoridad** · Identificar quién acredita linderos, quién informa las restricciones y quién puede resolver una duda profesional.
-- **Puntos de decisión** · Distinguir una sugerencia de diseño, una decisión del cliente y un resultado emitido por la autoridad.
-- **Control de cambios** · Guardar la condición que cambió, su procedencia, su fecha y los documentos que quedan afectados.
-- **Acceso y custodia** · Definir qué información se comparte con cada destinatario y qué datos del expediente deben conservarse en privado.
-
-##### Uso en las tres megaetapas
-
-- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5) · Distinguir los datos del sitio, el criterio de referencia y las restricciones que faltan por confirmar.
-- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14) · Identificar quién revisa, corrige, acepta y firma cada pieza del expediente correspondiente.
-- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18) · Relacionar el inmueble y la revisión final con el acta, las garantías y los pendientes que se reciben.
-
-##### [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
-
-**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
-
-El registro de una propuesta, la aprobación de un diseño, la revisión de especialidad y la resolución de un trámite son hechos diferentes. Anotar por separado los que realmente se produjeron.
-
-| Aspecto | Cómo se interpreta |
-|---|---|
-| Cliente | Confirma prioridades, alcance y cambios solicitados. Indicar la revisión de la que se habla y qué parte recibió o aceptó. |
-| Arquitectura e ingeniería | Documentan criterios, supuestos y revisión de las piezas de su ámbito. Distinguir observación, corrección, comprobación y firma cuando proceda. |
-| DRO y autoridad | Separar directorio de referencia, selección, aceptación del encargo, revisión, firma y presentación. El comprobante de recepción y la resolución tienen sus propios documentos. |
-| Ejecución y posventa | Identificar quién midió, quién recibió, quién debe corregir y qué garantía se entregó. Conservar fechas y elementos concretos. |
-
-**Ejemplo**
-
-Una carpeta titulada «Lista para tu DRO» puede facilitar la revisión. Para saber si una persona aceptó y firmó el expediente hay que localizar sus actos y las piezas correspondientes.
-
-**Qué comprobar**
-
-Nunca atribuir una autorización basándose sólo en la existencia de un archivo. Registrar persona, ámbito, fecha, documento y revisión o mantenerlo por comprobar.
-
-**Aplicación en el proyecto**
-
-- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
-- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
-- [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#cap-2-4)
-- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
-- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
-- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
-- [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#cap-3-12)
-- [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
-- [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#cap-3-17)
-- [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19)
-- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
-
-**Páginas relacionadas**
-
-- [L21 · Obra, responsables y cliente](https://gooddany-ux.github.io/lectura/obra-roles-cliente.html)
-- [Gobierno, presentación y alcance comercial](https://gooddany-ux.github.io/areas/gobierno-comercial.html)
-- [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/tomos/01.html)
-- [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/tomos/12.html)
-
-**En el ciclo automático**
-
-- [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02)
-- [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03)
-- [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07)
-- [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15)
-- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
-
-##### [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
-
-**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
-
-Cada recurso de trabajo debe conservar procedencia, finalidad, destinatario y permiso de uso. Esto incluye contenido visual, modelos, planos, fuentes de datos y documentos del cliente.
-
-| Aspecto | Cómo se interpreta |
-|---|---|
-| Entrada | Identificar si el documento proviene del cliente, de una medición, de una fuente pública o de una colección del despacho. Guardar autoría, fecha y restricciones conocidas. |
-| Uso interno | Separar el recurso recibido, la copia que utiliza el proyecto y el resultado derivado. Conservar las dependencias necesarias para reabrirlo. |
-| Entrega | Revisar si el destinatario necesita el original editable, una vista o un índice. Verificar por separado los permisos para distribuir modelos, fuentes, fotografías o contenido de terceros. |
-| Auditoría | Compartir sólo la evidencia necesaria. Reservar bitácoras, datos personales, contratos, costos internos y documentación sensible al entorno autorizado. |
-
-**Ejemplo**
-
-Un mueble puede figurar en un render de presentación. La posibilidad de incluir el archivo 3D original en la entrega editable requiere revisar la autorización de uso que acompaña a ese recurso.
-
-**Qué comprobar**
-
-Contrastar el listado de archivos que se pretende entregar con el alcance acordado y los permisos efectivamente documentados.
-
-**Aplicación en el proyecto**
-
-- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
-- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6)
-- [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#cap-3-20)
-- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
-
-**Páginas relacionadas**
-
-- [L31 · Origen de referencias y criterios](https://gooddany-ux.github.io/lectura/fuentes-conocimiento.html)
-- [L45 · Fuentes de materiales y ejecución](https://gooddany-ux.github.io/lectura/fuentes-materiales-local.html)
-
-**En el ciclo automático**
-
-- [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13)
-
-##### [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
-
-**Caso de lectura** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
-
-Ejemplo integrado. La familia pide salir al jardín desde el comedor sin levantar a las personas sentadas. Cada paso conserva el mismo requisito y determina qué evidencia falta.
-
-| Momento | Pregunta decisiva | Evidencia útil |
-|---|---|---|
-| I · Encargo | ¿Se pidió vista, paso o ambas cosas? | Frase original, capacidad de seis, nivel e identificadores de comedor y jardín. |
-| I · Diseño | ¿La puerta abre y la ruta funciona al retirar las sillas? | Planta con piezas individuales, recorridos y punto de estrechamiento. Corte del umbral. |
-| II · Coordinación | ¿Cómo se resuelve el hueco en el muro y el nivel exterior? | Planta, alzado, detalle y cotas del mismo vano. Revisión de la especialidad afectada. |
-| II · Compra | ¿Se midió una sola vez el cancel acordado? | Clave de cancel, medida, acabado, revisión y partida de suministro. |
-| III · Ejecución | ¿El claro construido coincide con el liberado? | Medición del vano, ubicación, evidencia de campo y corrección documentada si hubo diferencia. |
-| III · Entrega | ¿Qué recibe la familia y quién responde después? | Prueba de apertura, plano conforme a obra, ficha del elemento, mantenimiento y garantía aplicable. |
-| IV · Consulta | ¿De dónde salió cada dato y qué puede afirmarse? | E para el vocabulario, C para el cálculo, H para la identidad, I para la evidencia y L para los responsables. |
-
-**Cómo aplicarlo**
-
-Ejemplo de método. Estas filas no describen una obra realizada. En un expediente real, cada hecho se respalda con su revisión y documento.
-
-**Aplicación en el proyecto**
-
-- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
-- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
-- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
-- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
-
-**En el ciclo automático**
-
-- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
-
-##### [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
-
-**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
-
-IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
-
-| Capa | Qué permite afirmar |
-|---|---|
-| Índice maestro | Los 52 capítulos recorren 21 pasos. Doce temas reúnen 147 apartados de apoyo. Los identificadores originales siguen disponibles. |
-| Tomos | La guía recorre las 13 posiciones y remite a 88 lecturas de los doce tomos con desarrollo público. El tomo 11 permanece reservado. |
-| Código y vistas | Las funciones identificadas por lectura de fuentes deben contrastarse con su ejecución y con la revisión elegida. No se declara activo un control porque aparezca en una plantilla. |
-| Evidencia | Las fichas indican el caso comprobado y lo que falta. Los estados de una muestra no se proyectan sobre el programa completo. |
-| Ejemplo de diseño | La vivienda de 8 × 18 m generó alternativas sin acreditar una planta adoptada en el corte del plan. Se requiere la planta elegida y sus comprobaciones en planta y corte. |
-| Reserva | Los documentos y datos de clientes, las configuraciones, los registros operativos y el código interno quedan fuera de esta edición pública. |
-
-**Cómo aplicarlo**
-
-Para actualizar una afirmación, conservar el identificador, la evidencia anterior, la fuente nueva, el resultado observado y su fecha.
-
-**Aplicación en el proyecto**
-
-- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
-- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
-- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
-
-### Del comedor al jardín · ejemplo de lectura
-
-[Una puerta al jardín](https://gooddany-ux.github.io/indice.html#cap-1-7) · Comprueba si el comedor necesita vista, paso directo o ambos. Traza la ruta con las sillas retiradas.
-
-[La misma puerta en los planos](https://gooddany-ux.github.io/indice.html#cap-2-7) · Coteja el vano en planta, alzado y modelo. Revisa sus medidas y la cantidad que pasó al presupuesto.
-
-[La puerta que se instaló](https://gooddany-ux.github.io/indice.html#cap-3-19) · Si cambió en obra, busca autorización, plano actualizado, prueba de apertura y garantía asociada al elemento.
+- [12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12) · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
+- [14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14) · [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6)
+- [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16) · [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
+- [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
 
 ### Criterios para leer la evidencia
 

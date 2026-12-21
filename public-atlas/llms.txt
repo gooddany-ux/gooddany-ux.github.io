@@ -1,18 +1,30 @@
 # CC Arquitectura · Atlas visual
 
-[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.
+[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
-**Partes del índice maestro**
+**[Programa](https://gooddany-ux.github.io/indice.html#programa) · Proyecto y apoyo técnico**
 
 [1. Encargo y diseño](https://gooddany-ux.github.io/indice.html#diseno) · [2. Coordinación y entrega](https://gooddany-ux.github.io/indice.html#coordinacion) · [3. Obra y aprendizaje](https://gooddany-ux.github.io/indice.html#obra) · [4. Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales)
 
-**Consultas frecuentes**
+**[Empresa](https://gooddany-ux.github.io/indice.html#empresa) · Estudio del negocio**
+
+[K1 · Oferta](https://gooddany-ux.github.io/indice.html#apoyo-k1) · [K2 · Tres costos](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [K3 · Organización](https://gooddany-ux.github.io/indice.html#apoyo-k3) · [K4 · Dirección](https://gooddany-ux.github.io/indice.html#apoyo-k4) · [K5 · Mercado](https://gooddany-ux.github.io/indice.html#apoyo-k5) · [K6 · Servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6) · [K7 · Inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+
+[Procesos de empresa](https://gooddany-ux.github.io/empresa.html) · 18 temas de CC Arquitectura y 8 de Constructora Caballero. Las decisiones comerciales tienen su propia evidencia. Un servicio ofrecido requiere comprobar por separado la capacidad técnica que utiliza.
+
+**Cómo consultar**
+
+[Buscar en Programa](https://gooddany-ux.github.io/indice.html?ambito=programa#consulta) · [Buscar en Empresa](https://gooddany-ux.github.io/indice.html?ambito=empresa#consulta) · [Buscar en ambos](https://gooddany-ux.github.io/indice.html#consulta)
+
+En el JSON, indice_maestro.ambitos identifica las dos entradas. Cada ficha conserva su clave y su campo ambito. El prefijo histórico de la dirección web de K1 a K8 mantiene los enlaces previos. Para clasificar la ficha, usa ambito. Los enlaces_empresa de capítulos y pasos son referencias de gestión. Las comprobaciones de cada caso se leen en la ficha de la función correspondiente.
+
+**Consultas frecuentes del programa**
 
 [G26 · Seguimiento del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g26) · [G6 · Inicio y visores](https://gooddany-ux.github.io/indice.html#apoyo-g6) · [D4 · Cuatro habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d4) · [D11 · Trabajo con IA](https://gooddany-ux.github.io/indice.html#apoyo-d11) · [E31 · Diccionarios](https://gooddany-ux.github.io/indice.html#apoyo-e31) · [E45 · Bibliotecas](https://gooddany-ux.github.io/indice.html#apoyo-e45) · [E11 · Áreas y mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-e11) · [H4 · Elementos](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [I4 · Siete hitos](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [I8 · Hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i8)
 
 Los códigos de la parte IV y las referencias de evidencia se consultan por separado. Por ejemplo, F1 presenta un recorrido técnico y F01 remite a una prueba. La edición de la guía no cambia el estado probado del producto. El tomo 11 es de consulta reservada.
 
-Para citar una función, identifica la etapa, la revisión, el caso observado y el límite de la comprobación. Si falta la prueba correspondiente, indica «Por comprobar». El índice distingue 52 capítulos de proyecto y 12 temas de apoyo. Los 147 apartados dependen de esos 12 temas.
+Para citar una función, identifica la etapa, la revisión, el caso observado y el límite de la comprobación. Si falta la prueba correspondiente, indica «Por comprobar». De las 211 entradas del índice, Programa reúne 202 y Empresa reúne 9. El tema K y sus ocho apartados tienen un acceso propio.
 
 > Edición documental del 20 de diciembre de 2026. El estado de una capacidad depende de la prueba y del recorrido que la utilizó. El séptimo hito del Plan Único sigue por comprobar.
 
@@ -75,7 +87,7 @@ El índice estructurado contiene el objeto atlas_integral. Conserva el alcance d
 - [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/#cc-tomo-12) · Lecturas de este tema · L21, L72
 - [T13 · Publicidad y ventas](https://gooddany-ux.github.io/#cc-tomo-13) · Lecturas de este tema · L57
 
-Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar. Consulta el objeto indice_maestro del JSON para cruzar las etapas, capítulos, fichas y tomos. Los apartados A–L son transversales.
+Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar. Programa se comprueba en el proyecto. Empresa se estudia con el alcance del servicio, sus costos y sus compromisos. Consulta el objeto indice_maestro del JSON para cruzar las etapas, capítulos, fichas y tomos. Los temas A a J y L corresponden al apoyo transversal de Programa. El tema K pertenece a Empresa.
 
 ## Apoyo transversal por tema
 
@@ -89,7 +101,10 @@ Una entrada describe la función, su aplicación y qué comprobar. El estado de 
 - [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h) · 11 apartados
 - [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i) · 9 apartados
 - [J · Desarrollo y mantenimiento del programa](https://gooddany-ux.github.io/indice.html#cap-j) · 3 apartados
-- [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k) · 8 apartados
 - [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l) · 4 apartados
+
+## Estudio empresarial
+
+- [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k) · 8 apartados
 
 El campo indice_maestro del JSON incluye capitulos, apartados y etapas. En cada capítulo, desarrollo reúne el procedimiento y las relaciones. Las referencias y los destinos de las tablas permiten volver al artículo o a la evidencia concreta. La versión pública excluye datos operativos y archivos reservados.

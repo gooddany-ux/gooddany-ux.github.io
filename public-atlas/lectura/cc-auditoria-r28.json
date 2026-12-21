@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.5",
-  "edicion": "CC-WEB-20261220-IM01B",
+  "schema_version": "1.6",
+  "edicion": "CC-WEB-20261220-IM01B-PE",
   "fecha_editorial": "2026-12-20",
   "estado": "documentacion_publica_no_telemetria",
   "cortes": {
@@ -39510,11 +39510,6 @@
               "url": "/indice.html#apoyo-j2"
             },
             {
-              "clave": "K4",
-              "titulo": "Dirección y producto",
-              "url": "/indice.html#apoyo-k4"
-            },
-            {
               "clave": "L2",
               "titulo": "Procedencia, privacidad y permisos",
               "url": "/indice.html#apoyo-l2"
@@ -39524,6 +39519,13 @@
               "titulo": "Fuentes públicas y límites de la edición",
               "url": "/indice.html#apoyo-l4"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K4",
+              "titulo": "Dirección y producto",
+              "url": "/indice.html#apoyo-k4"
+            }
           ]
         },
         "lecturas_del_atlas": [
@@ -39531,7 +39533,8 @@
             "nombre": "L02 · El recorrido de una casa",
             "url": "/lectura/recorrido.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.2",
@@ -39742,7 +39745,9 @@
               "clave": "I2",
               "titulo": "Los 25 campos de la ficha maestra",
               "url": "/indice.html#apoyo-i2"
-            },
+            }
+          ],
+          "enlaces_empresa": [
             {
               "clave": "K1",
               "titulo": "Qué vende la empresa y qué entrega",
@@ -39765,7 +39770,8 @@
             "nombre": "L19 · Obra nueva y remodelación",
             "url": "/lectura/remodelacion-intervencion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.3",
@@ -39858,7 +39864,9 @@
               "clave": "E8",
               "titulo": "Ocho programas de referencia",
               "url": "/indice.html#apoyo-e8"
-            },
+            }
+          ],
+          "enlaces_empresa": [
             {
               "clave": "K1",
               "titulo": "Qué vende la empresa y qué entrega",
@@ -39871,7 +39879,8 @@
             "nombre": "L18 · Propósito y géneros de proyecto",
             "url": "/lectura/proposito-generos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.4",
@@ -40059,7 +40068,8 @@
             "nombre": "Encargo, sitio y normativa",
             "url": "/areas/encargo-sitio.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.5",
@@ -40183,7 +40193,8 @@
             "nombre": "L20 · Superficies, COS, CUS y CAS",
             "url": "/lectura/superficies-coeficientes.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.6",
@@ -40353,7 +40364,8 @@
             "nombre": "Cómo toma forma una casa",
             "url": "/diseno.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.7",
@@ -40523,7 +40535,8 @@
               "url": "/indice.html#apoyo-e39"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "1.8",
@@ -40682,7 +40695,8 @@
             "nombre": "Cómo toma forma una casa",
             "url": "/diseno.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.9",
@@ -40978,7 +40992,8 @@
             "nombre": "T03 · Diseño, evaluación y aprendizaje",
             "url": "/tomos/03.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.10",
@@ -41130,7 +41145,8 @@
               "url": "/indice.html#apoyo-g17"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "1.11",
@@ -41250,7 +41266,8 @@
             "nombre": "L34 · Llegadas y recorridos",
             "url": "/lectura/laberinto-recorridos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.12",
@@ -41392,7 +41409,8 @@
             "nombre": "Cómo toma forma una casa",
             "url": "/diseno.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.13",
@@ -41515,7 +41533,8 @@
             "nombre": "L70 · Paisaje y frentes",
             "url": "/lectura/paisaje-fachadas-contexto.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.14",
@@ -41701,7 +41720,8 @@
             "nombre": "Diseño, percepción y recorridos",
             "url": "/areas/diseno-percepcion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "1.15",
@@ -41871,14 +41891,17 @@
               "clave": "I5",
               "titulo": "Las 43 funciones revisadas",
               "url": "/indice.html#apoyo-i5"
-            },
+            }
+          ],
+          "enlaces_empresa": [
             {
               "clave": "K6",
               "titulo": "Piloto y servicio",
               "url": "/indice.html#apoyo-k6"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "2.1",
@@ -41989,7 +42012,8 @@
               "url": "/indice.html#apoyo-i2"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "2.2",
@@ -42129,7 +42153,8 @@
               "url": "/indice.html#apoyo-l3"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "2.3",
@@ -42268,7 +42293,8 @@
             "nombre": "Del elemento a la obra",
             "url": "/construccion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.4",
@@ -42386,7 +42412,8 @@
             "nombre": "Explorador de ingeniería",
             "url": "/ingenieria.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.5",
@@ -42511,7 +42538,8 @@
             "nombre": "Explorador de ingeniería",
             "url": "/ingenieria.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.6",
@@ -42680,7 +42708,8 @@
             "nombre": "Explorador de ingeniería",
             "url": "/ingenieria.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.7",
@@ -42852,7 +42881,8 @@
             "nombre": "Planos técnicos: áreas y datos que necesitan",
             "url": "/planos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.8",
@@ -42988,7 +43018,8 @@
               "url": "/indice.html#apoyo-h6"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "2.9",
@@ -43100,7 +43131,8 @@
             "nombre": "L23 · Intercambio de archivos",
             "url": "/lectura/interoperabilidad-detalle.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.10",
@@ -43267,7 +43299,8 @@
             "nombre": "L56 · Luz, luminarias y representación",
             "url": "/lectura/luz-proyecto-y-render.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.11",
@@ -43360,11 +43393,6 @@
               "url": "/indice.html#apoyo-e28"
             },
             {
-              "clave": "K2",
-              "titulo": "Tres costos que conviene separar",
-              "url": "/indice.html#apoyo-k2"
-            },
-            {
               "clave": "C1",
               "titulo": "De una intención a una medida",
               "url": "/indice.html#apoyo-c1"
@@ -43395,6 +43423,13 @@
               "clave": "G16",
               "titulo": "Documentos, consulta técnica y costos",
               "url": "/indice.html#apoyo-g16"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K2",
+              "titulo": "Tres costos que conviene separar",
+              "url": "/indice.html#apoyo-k2"
             },
             {
               "clave": "K7",
@@ -43408,7 +43443,8 @@
             "nombre": "Costos, cantidades y programación",
             "url": "/areas/costos-programa.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.12",
@@ -43513,11 +43549,6 @@
               "url": "/indice.html#apoyo-e22"
             },
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "H1",
               "titulo": "Tipo, ejemplar y representación",
               "url": "/indice.html#apoyo-h1"
@@ -43544,6 +43575,13 @@
               "titulo": "De los metros del plano a la compra",
               "url": "/indice.html#apoyo-e44"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
         },
         "lecturas_del_atlas": [
@@ -43555,7 +43593,8 @@
             "nombre": "L65 · Taller, suministro e instalación",
             "url": "/lectura/fabricacion-talleres.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.13",
@@ -43631,11 +43670,6 @@
           ],
           "apoyos": [
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "H10",
               "titulo": "Alcance comprobable de 1D a 11D",
               "url": "/indice.html#apoyo-h10"
@@ -43645,8 +43679,16 @@
               "titulo": "Las 74 especialidades técnicas",
               "url": "/indice.html#apoyo-f3"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "2.14",
@@ -43753,7 +43795,8 @@
             "nombre": "T12 · DRO, colegios y demostración profesional",
             "url": "/tomos/12.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "2.15",
@@ -43865,11 +43908,6 @@
           ],
           "apoyos": [
             {
-              "clave": "K1",
-              "titulo": "Qué vende la empresa y qué entrega",
-              "url": "/indice.html#apoyo-k1"
-            },
-            {
               "clave": "H11",
               "titulo": "Formato, utilidad y comprobación",
               "url": "/indice.html#apoyo-h11"
@@ -43937,6 +43975,18 @@
               "url": "/indice.html#apoyo-i5"
             },
             {
+              "clave": "L4",
+              "titulo": "Fuentes públicas y límites de la edición",
+              "url": "/indice.html#apoyo-l4"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K1",
+              "titulo": "Qué vende la empresa y qué entrega",
+              "url": "/indice.html#apoyo-k1"
+            },
+            {
               "clave": "K3",
               "titulo": "Cinco ámbitos de la empresa",
               "url": "/indice.html#apoyo-k3"
@@ -43955,11 +44005,6 @@
               "clave": "K6",
               "titulo": "Piloto y servicio",
               "url": "/indice.html#apoyo-k6"
-            },
-            {
-              "clave": "L4",
-              "titulo": "Fuentes públicas y límites de la edición",
-              "url": "/indice.html#apoyo-l4"
             }
           ]
         },
@@ -43972,7 +44017,8 @@
             "nombre": "L09 · Capacidades y entregables",
             "url": "/lectura/capacidades-detalladas.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.1",
@@ -44048,11 +44094,6 @@
           ],
           "apoyos": [
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "B4",
               "titulo": "Las 15 instancias del Director",
               "url": "/indice.html#apoyo-b4"
@@ -44074,6 +44115,13 @@
               "titulo": "Las 13 áreas técnicas",
               "url": "/indice.html#apoyo-f2"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
         },
         "lecturas_del_atlas": [
@@ -44081,7 +44129,8 @@
             "nombre": "L21 · Obra, responsables y cliente",
             "url": "/lectura/obra-roles-cliente.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.2",
@@ -44171,7 +44220,8 @@
               "url": "/indice.html#apoyo-h1"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.3",
@@ -44396,11 +44446,6 @@
               "url": "/indice.html#apoyo-f3"
             },
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "H2",
               "titulo": "Familias de construcción",
               "url": "/indice.html#apoyo-h2"
@@ -44411,6 +44456,13 @@
               "clave": "H4",
               "titulo": "Catálogo de 391 tipos de elemento",
               "url": "/indice.html#apoyo-h4"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
             }
           ]
         },
@@ -44423,7 +44475,8 @@
             "nombre": "Del elemento a la obra",
             "url": "/construccion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.4",
@@ -44512,11 +44565,6 @@
               "clave": "B4",
               "titulo": "Las 15 instancias del Director",
               "url": "/indice.html#apoyo-b4"
-            },
-            {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
             }
           ],
           "ampliaciones": [
@@ -44530,6 +44578,13 @@
               "titulo": "Índice de las 22 familias",
               "url": "/indice.html#apoyo-h3"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
         },
         "lecturas_del_atlas": [
@@ -44537,7 +44592,8 @@
             "nombre": "L65 · Taller, suministro e instalación",
             "url": "/lectura/fabricacion-talleres.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.5",
@@ -44653,7 +44709,8 @@
               "url": "/indice.html#apoyo-i9"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.6",
@@ -44759,7 +44816,8 @@
             "nombre": "Obra, entrega y operación",
             "url": "/areas/obra-operacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.7",
@@ -44848,7 +44906,8 @@
               "url": "/indice.html#apoyo-d2"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.8",
@@ -44966,14 +45025,17 @@
               "clave": "C1",
               "titulo": "De una intención a una medida",
               "url": "/indice.html#apoyo-c1"
-            },
+            }
+          ],
+          "enlaces_empresa": [
             {
               "clave": "K8",
               "titulo": "Constructora Caballero",
               "url": "/indice.html#apoyo-k8"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.9",
@@ -45060,16 +45122,6 @@
           ],
           "apoyos": [
             {
-              "clave": "K2",
-              "titulo": "Tres costos que conviene separar",
-              "url": "/indice.html#apoyo-k2"
-            },
-            {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "E28",
               "titulo": "Conceptos, precios y presupuesto",
               "url": "/indice.html#apoyo-e28"
@@ -45080,6 +45132,18 @@
               "clave": "E43",
               "titulo": "De la base de trabajo al presupuesto",
               "url": "/indice.html#apoyo-e43"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K2",
+              "titulo": "Tres costos que conviene separar",
+              "url": "/indice.html#apoyo-k2"
+            },
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
             },
             {
               "clave": "K7",
@@ -45093,7 +45157,8 @@
             "nombre": "Costos, cantidades y programación",
             "url": "/areas/costos-programa.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.10",
@@ -45169,11 +45234,6 @@
           ],
           "apoyos": [
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "E22",
               "titulo": "La biblioteca de un proyecto",
               "url": "/indice.html#apoyo-e22"
@@ -45190,6 +45250,13 @@
               "titulo": "De los metros del plano a la compra",
               "url": "/indice.html#apoyo-e44"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
         },
         "lecturas_del_atlas": [
@@ -45197,7 +45264,8 @@
             "nombre": "L42 · Trazabilidad de productos",
             "url": "/lectura/sku-trazabilidad.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.11",
@@ -45300,7 +45368,8 @@
               "url": "/indice.html#apoyo-l3"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.12",
@@ -45377,14 +45446,16 @@
               "url": "/indice.html#apoyo-l1"
             },
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "H10",
               "titulo": "Alcance comprobable de 1D a 11D",
               "url": "/indice.html#apoyo-h10"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
             }
           ]
         },
@@ -45393,7 +45464,8 @@
             "nombre": "L72 · Seguridad y bienestar",
             "url": "/lectura/seguridad-capacidades.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.13",
@@ -45502,7 +45574,8 @@
               "url": "/indice.html#apoyo-d13"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.14",
@@ -45584,17 +45657,20 @@
               "url": "/indice.html#apoyo-i9"
             },
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "H1",
               "titulo": "Tipo, ejemplar y representación",
               "url": "/indice.html#apoyo-h1"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.15",
@@ -45686,7 +45762,8 @@
               "url": "/indice.html#apoyo-i1"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.16",
@@ -45787,7 +45864,8 @@
               "url": "/indice.html#apoyo-h10"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.17",
@@ -45861,6 +45939,13 @@
           ],
           "apoyos": [
             {
+              "clave": "L1",
+              "titulo": "Personas y actos de responsabilidad",
+              "url": "/indice.html#apoyo-l1"
+            }
+          ],
+          "enlaces_empresa": [
+            {
               "clave": "K2",
               "titulo": "Tres costos que conviene separar",
               "url": "/indice.html#apoyo-k2"
@@ -45869,14 +45954,10 @@
               "clave": "K8",
               "titulo": "Constructora Caballero",
               "url": "/indice.html#apoyo-k8"
-            },
-            {
-              "clave": "L1",
-              "titulo": "Personas y actos de responsabilidad",
-              "url": "/indice.html#apoyo-l1"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.18",
@@ -45960,11 +46041,6 @@
               "clave": "I9",
               "titulo": "Evidencia de control y entrega de obra",
               "url": "/indice.html#apoyo-i9"
-            },
-            {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
             }
           ],
           "ampliaciones": [
@@ -45984,14 +46060,21 @@
               "url": "/indice.html#apoyo-e30"
             },
             {
-              "clave": "K3",
-              "titulo": "Cinco ámbitos de la empresa",
-              "url": "/indice.html#apoyo-k3"
-            },
-            {
               "clave": "L1",
               "titulo": "Personas y actos de responsabilidad",
               "url": "/indice.html#apoyo-l1"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            },
+            {
+              "clave": "K3",
+              "titulo": "Cinco ámbitos de la empresa",
+              "url": "/indice.html#apoyo-k3"
             }
           ]
         },
@@ -46008,7 +46091,8 @@
             "nombre": "Del elemento a la obra",
             "url": "/construccion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.19",
@@ -46126,11 +46210,6 @@
           ],
           "apoyos": [
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "L1",
               "titulo": "Personas y actos de responsabilidad",
               "url": "/indice.html#apoyo-l1"
@@ -46140,6 +46219,13 @@
               "titulo": "La biblioteca de un proyecto",
               "url": "/indice.html#apoyo-e22"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
+            }
           ]
         },
         "lecturas_del_atlas": [
@@ -46147,7 +46233,8 @@
             "nombre": "Del elemento a la obra",
             "url": "/construccion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.20",
@@ -46226,17 +46313,20 @@
               "url": "/indice.html#apoyo-l2"
             },
             {
-              "clave": "K1",
-              "titulo": "Qué vende la empresa y qué entrega",
-              "url": "/indice.html#apoyo-k1"
-            },
-            {
               "clave": "H11",
               "titulo": "Formato, utilidad y comprobación",
               "url": "/indice.html#apoyo-h11"
             }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K1",
+              "titulo": "Qué vende la empresa y qué entrega",
+              "url": "/indice.html#apoyo-k1"
+            }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "3.21",
@@ -46315,14 +46405,16 @@
               "url": "/indice.html#apoyo-i9"
             },
             {
-              "clave": "K8",
-              "titulo": "Constructora Caballero",
-              "url": "/indice.html#apoyo-k8"
-            },
-            {
               "clave": "B5",
               "titulo": "Memoria, aprendizaje y MOSCA",
               "url": "/indice.html#apoyo-b5"
+            }
+          ],
+          "enlaces_empresa": [
+            {
+              "clave": "K8",
+              "titulo": "Constructora Caballero",
+              "url": "/indice.html#apoyo-k8"
             }
           ]
         },
@@ -46331,7 +46423,8 @@
             "nombre": "Obra, entrega y operación",
             "url": "/areas/obra-operacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "3.22",
@@ -46520,7 +46613,8 @@
               "url": "/indice.html#apoyo-l4"
             }
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "A",
@@ -46594,7 +46688,8 @@
             "A2",
             "A3"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "B",
@@ -46673,7 +46768,8 @@
             "B5",
             "B6"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "C",
@@ -46761,7 +46857,8 @@
             "C4",
             "C5"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "D",
@@ -46865,7 +46962,8 @@
             "D20",
             "D21"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "E",
@@ -46987,7 +47085,8 @@
             "E44",
             "E45"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "F",
@@ -47072,7 +47171,8 @@
             "F5",
             "F6"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "G",
@@ -47177,7 +47277,8 @@
             "G25",
             "G26"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "H",
@@ -47269,7 +47370,8 @@
             "H10",
             "H11"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "I",
@@ -47361,7 +47463,8 @@
             "I8",
             "I9"
           ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "J",
@@ -47437,90 +47540,8 @@
             "J2",
             "J3"
           ]
-        }
-      },
-      {
-        "id": "K",
-        "titulo": "Empresa y modelo de negocio",
-        "etapas": [
-          1,
-          16,
-          21
-        ],
-        "tomos": [
-          9,
-          10,
-          13
-        ],
-        "ancla": "#cap-k",
-        "pregunta": "¿Qué se puede ofrecer y qué necesita una demostración adicional?",
-        "comprobar": "Cruza el servicio, sus destinatarios, alcance, entregables y evidencia. Distingue lo incluido en una propuesta comercial de lo que ya fue aceptado por quien recibe.",
-        "lectura": "/empresa.html#ambitos",
-        "fichas": [],
-        "url": "/indice.html#cap-k",
-        "grupo": "transversales",
-        "referencias": [
-          "/ciclo.html#etapa-01",
-          "/ciclo.html#etapa-16",
-          "/ciclo.html#etapa-21"
-        ],
-        "evidencia_relacionada": [],
-        "tomos_relacionados": [
-          "/tomos/09.html",
-          "/tomos/10.html",
-          "/tomos/13.html"
-        ],
-        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo.",
-        "desarrollo": {
-          "procedimiento": [
-            [
-              "Propuesta de servicio",
-              "Delimitar qué compra el cliente, qué requiere a otros profesionales y qué formato conservará al cierre."
-            ],
-            [
-              "Cobertura",
-              "Comparar lo ofrecido con el manifiesto por destino. Separar una muestra comercial de un proyecto recibido y aceptado."
-            ],
-            [
-              "Recursos y costo",
-              "Diferenciar costo de desarrollar el programa, honorarios del servicio y presupuesto estimado de la obra."
-            ],
-            [
-              "Demostración",
-              "Preparar una muestra sin datos privados que explique resultado, restricciones, evidencias y condiciones de uso."
-            ]
-          ],
-          "aplicaciones": [
-            {
-              "clave": "1.2",
-              "titulo": "Interpretación de las necesidades del cliente",
-              "url": "/indice.html#cap-1-2",
-              "uso": "Acordar qué necesita el cliente y qué se podrá demostrar al terminar el anteproyecto."
-            },
-            {
-              "clave": "2.15",
-              "titulo": "Los tres grandes paquetes de entregables",
-              "url": "/indice.html#cap-2-15",
-              "uso": "Relacionar alcance, responsable, revisión y archivos con cada paquete prometido."
-            },
-            {
-              "clave": "3.19",
-              "titulo": "Expediente de garantías",
-              "url": "/indice.html#cap-3-19",
-              "uso": "Identificar la cobertura de la garantía entregada y quién atiende cada incidencia posterior."
-            }
-          ],
-          "apartados": [
-            "K1",
-            "K2",
-            "K3",
-            "K4",
-            "K5",
-            "K6",
-            "K7",
-            "K8"
-          ]
-        }
+        },
+        "ambito": "programa"
       },
       {
         "id": "L",
@@ -47607,7 +47628,92 @@
             "L3",
             "L4"
           ]
-        }
+        },
+        "ambito": "programa"
+      },
+      {
+        "id": "K",
+        "titulo": "Empresa y modelo de negocio",
+        "etapas": [
+          1,
+          16,
+          21
+        ],
+        "tomos": [
+          9,
+          10,
+          13
+        ],
+        "ancla": "#cap-k",
+        "pregunta": "¿Qué se puede ofrecer y qué necesita una demostración adicional?",
+        "comprobar": "Cruza el servicio, sus destinatarios, alcance, entregables y evidencia. Distingue lo incluido en una propuesta comercial de lo que ya fue aceptado por quien recibe.",
+        "lectura": "/empresa.html#ambitos",
+        "fichas": [],
+        "url": "/indice.html#cap-k",
+        "grupo": "empresa",
+        "referencias": [
+          "/ciclo.html#etapa-01",
+          "/ciclo.html#etapa-16",
+          "/ciclo.html#etapa-21"
+        ],
+        "evidencia_relacionada": [],
+        "tomos_relacionados": [
+          "/tomos/09.html",
+          "/tomos/10.html",
+          "/tomos/13.html"
+        ],
+        "limite": "Por comprobar. Este índice no aporta una prueba directa del capítulo completo.",
+        "desarrollo": {
+          "procedimiento": [
+            [
+              "Propuesta de servicio",
+              "Delimitar qué compra el cliente, qué requiere a otros profesionales y qué formato conservará al cierre."
+            ],
+            [
+              "Cobertura",
+              "Comparar lo ofrecido con el manifiesto por destino. Separar una muestra comercial de un proyecto recibido y aceptado."
+            ],
+            [
+              "Recursos y costo",
+              "Diferenciar costo de desarrollar el programa, honorarios del servicio y presupuesto estimado de la obra."
+            ],
+            [
+              "Demostración",
+              "Preparar una muestra sin datos privados que explique resultado, restricciones, evidencias y condiciones de uso."
+            ]
+          ],
+          "aplicaciones": [
+            {
+              "clave": "1.2",
+              "titulo": "Interpretación de las necesidades del cliente",
+              "url": "/indice.html#cap-1-2",
+              "uso": "Acordar qué necesita el cliente y qué se podrá demostrar al terminar el anteproyecto."
+            },
+            {
+              "clave": "2.15",
+              "titulo": "Los tres grandes paquetes de entregables",
+              "url": "/indice.html#cap-2-15",
+              "uso": "Relacionar alcance, responsable, revisión y archivos con cada paquete prometido."
+            },
+            {
+              "clave": "3.19",
+              "titulo": "Expediente de garantías",
+              "url": "/indice.html#cap-3-19",
+              "uso": "Identificar la cobertura de la garantía entregada y quién atiende cada incidencia posterior."
+            }
+          ],
+          "apartados": [
+            "K1",
+            "K2",
+            "K3",
+            "K4",
+            "K5",
+            "K6",
+            "K7",
+            "K8"
+          ]
+        },
+        "ambito": "empresa"
       }
     ],
     "campos": [
@@ -47649,8 +47755,8 @@
       "Propuesto",
       "Retirado"
     ],
-    "alcance": "Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.",
-    "orientacion": "Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar.",
+    "alcance": "El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.",
+    "orientacion": "Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar. Programa se comprueba en el proyecto. Empresa se estudia con el alcance del servicio, sus costos y sus compromisos.",
     "escala": "El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proyecto, ejecución y operación. El Plan Único mide 7 hitos de desarrollo, con 6 de 7 comprobados en el corte del Atlas. El caso de 8 × 18 m sigue sin una planta adoptada y verificada en planta y corte.",
     "fecha_editorial": "2026-12-20",
     "bloques": [
@@ -47711,11 +47817,11 @@
       {
         "id": "transversales",
         "nombre": "Apoyo transversal",
-        "subtitulo": "Lenguaje, bibliotecas, matemáticas, asistentes, interfaces, empresa y verificación.",
+        "subtitulo": "Lenguaje, bibliotecas, matemáticas, asistentes, interfaces y verificación técnica.",
         "etapas": [],
         "tipo": "consulta",
-        "resumen": "Los 12 temas reúnen 147 apartados. Averigua quién decide, con qué datos, qué calcula el sistema y qué evidencia queda.",
-        "criterio": "Empezar por el tema, localizar una etapa y contrastar su evidencia. El índice se puede consultar en ambos sentidos.",
+        "resumen": "Los 11 temas reúnen 139 apartados. Consulta quién decide, con qué datos, qué calcula el programa y qué evidencia queda.",
+        "criterio": "Identifica la herramienta y el paso donde se usa. Revisa la evidencia del caso antes de atribuir un resultado al sistema.",
         "url": "/indice.html#transversales",
         "temas": [
           {
@@ -47779,12 +47885,6 @@
             "cantidad": 3
           },
           {
-            "clave": "K",
-            "titulo": "Empresa y modelo de negocio",
-            "url": "/indice.html#cap-k",
-            "cantidad": 8
-          },
-          {
             "clave": "L",
             "titulo": "Gobierno y responsabilidad",
             "url": "/indice.html#cap-l",
@@ -47836,8 +47936,7 @@
           "D",
           "F",
           "G",
-          "J",
-          "K"
+          "J"
         ],
         "apoyos": [
           {
@@ -47857,7 +47956,10 @@
           }
         ],
         "pregunta_de_control": "Encargo identificado, intención y canal de entrada.",
-        "buscar": "/indice.html?etapa=1#consulta"
+        "buscar": "/indice.html?etapa=1#consulta",
+        "temas_empresa": [
+          "K"
+        ]
       },
       {
         "numero": 2,
@@ -48191,15 +48293,17 @@
             "clave": "C1",
             "titulo": "De una intención a una medida",
             "url": "/indice.html#apoyo-c1"
-          },
+          }
+        ],
+        "pregunta_de_control": "Unidad, medición y origen del costo.",
+        "buscar": "/indice.html?etapa=12#consulta",
+        "enlaces_empresa": [
           {
             "clave": "K2",
             "titulo": "Tres costos que conviene separar",
             "url": "/indice.html#apoyo-k2"
           }
-        ],
-        "pregunta_de_control": "Unidad, medición y origen del costo.",
-        "buscar": "/indice.html?etapa=12#consulta"
+        ]
       },
       {
         "numero": 13,
@@ -48246,15 +48350,17 @@
             "clave": "F3",
             "titulo": "Las 74 especialidades técnicas",
             "url": "/indice.html#apoyo-f3"
-          },
+          }
+        ],
+        "pregunta_de_control": "Actividad, alcance del suministro y programación.",
+        "buscar": "/indice.html?etapa=14#consulta",
+        "enlaces_empresa": [
           {
             "clave": "K6",
             "titulo": "Piloto y servicio",
             "url": "/indice.html#apoyo-k6"
           }
-        ],
-        "pregunta_de_control": "Actividad, alcance del suministro y programación.",
-        "buscar": "/indice.html?etapa=14#consulta"
+        ]
       },
       {
         "numero": 15,
@@ -48295,8 +48401,7 @@
           "2.15",
           "G",
           "I",
-          "J",
-          "K"
+          "J"
         ],
         "apoyos": [
           {
@@ -48305,18 +48410,23 @@
             "url": "/indice.html#apoyo-h11"
           },
           {
-            "clave": "K1",
-            "titulo": "Qué vende la empresa y qué entrega",
-            "url": "/indice.html#apoyo-k1"
-          },
-          {
             "clave": "I1",
             "titulo": "De una función escrita a un resultado comprobado",
             "url": "/indice.html#apoyo-i1"
           }
         ],
         "pregunta_de_control": "Reapertura del paquete y destinatario correcto.",
-        "buscar": "/indice.html?etapa=16#consulta"
+        "buscar": "/indice.html?etapa=16#consulta",
+        "enlaces_empresa": [
+          {
+            "clave": "K1",
+            "titulo": "Qué vende la empresa y qué entrega",
+            "url": "/indice.html#apoyo-k1"
+          }
+        ],
+        "temas_empresa": [
+          "K"
+        ]
       },
       {
         "numero": 17,
@@ -48340,15 +48450,17 @@
             "clave": "F3",
             "titulo": "Las 74 especialidades técnicas",
             "url": "/indice.html#apoyo-f3"
-          },
+          }
+        ],
+        "pregunta_de_control": "Apertura, responsables y juego vigente de obra.",
+        "buscar": "/indice.html?etapa=17#consulta",
+        "enlaces_empresa": [
           {
             "clave": "K8",
             "titulo": "Constructora Caballero",
             "url": "/indice.html#apoyo-k8"
           }
-        ],
-        "pregunta_de_control": "Apertura, responsables y juego vigente de obra.",
-        "buscar": "/indice.html?etapa=17#consulta"
+        ]
       },
       {
         "numero": 18,
@@ -48379,18 +48491,20 @@
             "url": "/indice.html#apoyo-i9"
           },
           {
-            "clave": "K8",
-            "titulo": "Constructora Caballero",
-            "url": "/indice.html#apoyo-k8"
-          },
-          {
             "clave": "G19",
             "titulo": "Campo, realidad aumentada y colaboración",
             "url": "/indice.html#apoyo-g19"
           }
         ],
         "pregunta_de_control": "Medición, incidencias, pruebas y seguimiento.",
-        "buscar": "/indice.html?etapa=18#consulta"
+        "buscar": "/indice.html?etapa=18#consulta",
+        "enlaces_empresa": [
+          {
+            "clave": "K8",
+            "titulo": "Constructora Caballero",
+            "url": "/indice.html#apoyo-k8"
+          }
+        ]
       },
       {
         "numero": 19,
@@ -48417,15 +48531,17 @@
             "clave": "H1",
             "titulo": "Tipo, ejemplar y representación",
             "url": "/indice.html#apoyo-h1"
-          },
+          }
+        ],
+        "pregunta_de_control": "Cambio autorizado, plano final y costo.",
+        "buscar": "/indice.html?etapa=19#consulta",
+        "enlaces_empresa": [
           {
             "clave": "K2",
             "titulo": "Tres costos que conviene separar",
             "url": "/indice.html#apoyo-k2"
           }
-        ],
-        "pregunta_de_control": "Cambio autorizado, plano final y costo.",
-        "buscar": "/indice.html?etapa=19#consulta"
+        ]
       },
       {
         "numero": 20,
@@ -48472,8 +48588,7 @@
           "A",
           "D",
           "H",
-          "J",
-          "K"
+          "J"
         ],
         "apoyos": [
           {
@@ -48493,7 +48608,10 @@
           }
         ],
         "pregunta_de_control": "Lección documentada, traspaso y decisión futura.",
-        "buscar": "/indice.html?etapa=21#consulta"
+        "buscar": "/indice.html?etapa=21#consulta",
+        "temas_empresa": [
+          "K"
+        ]
       }
     ],
     "tomos": [
@@ -48525,7 +48643,8 @@
             "titulo": "Personas y actos de responsabilidad",
             "url": "/indice.html#apoyo-l1"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 2,
@@ -48552,7 +48671,8 @@
             "titulo": "04   Arquitectura e ingeniería de software",
             "url": "/indice.html#apoyo-d8"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 3,
@@ -48588,7 +48708,8 @@
             "titulo": "Comparar opciones sin ocultar pérdidas",
             "url": "/indice.html#apoyo-c5"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 4,
@@ -48627,7 +48748,8 @@
             "titulo": "Cómo llegar al seguimiento del ciclo automático",
             "url": "/indice.html#apoyo-g26"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 5,
@@ -48672,7 +48794,8 @@
             "titulo": "Las 40 conexiones revisadas",
             "url": "/indice.html#apoyo-i6"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 6,
@@ -48714,7 +48837,8 @@
             "titulo": "Los 16 hallazgos del corte",
             "url": "/indice.html#apoyo-i8"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 7,
@@ -48748,7 +48872,8 @@
             "titulo": "Qué biblioteca consultar primero",
             "url": "/indice.html#apoyo-e45"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 8,
@@ -48781,7 +48906,8 @@
             "titulo": "Alcance comprobable de 1D a 11D",
             "url": "/indice.html#apoyo-h10"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 9,
@@ -48801,7 +48927,8 @@
             "titulo": "Piloto y servicio",
             "url": "/indice.html#apoyo-k6"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "numero": 10,
@@ -48821,13 +48948,15 @@
             "titulo": "Costos e inversión",
             "url": "/indice.html#apoyo-k7"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "numero": 11,
         "nombre": "Referencia privada",
         "url": null,
-        "capitulos": []
+        "capitulos": [],
+        "ambito": "reservado"
       },
       {
         "numero": 12,
@@ -48851,7 +48980,8 @@
             "titulo": "Personas y actos de responsabilidad",
             "url": "/indice.html#apoyo-l1"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "numero": 13,
@@ -48871,7 +49001,8 @@
             "titulo": "Constructora Caballero",
             "url": "/indice.html#apoyo-k8"
           }
-        ]
+        ],
+        "ambito": "empresa"
       }
     ],
     "anterior": "IM-01",
@@ -48885,14 +49016,21 @@
       "megaetapas": 3,
       "pasos": 21,
       "capitulos": 52,
-      "apoyos": 12,
+      "apoyos": 11,
       "apartados": 147,
       "lecturas": 75,
       "tomos": 13,
       "tomos_con_guia_publica": 12,
       "entradas_principales": 64,
       "consultas_con_enlace": 211,
-      "enlaces_cruzados": 262
+      "enlaces_cruzados": 262,
+      "apartados_tecnicos": 139,
+      "temas_empresa": 1,
+      "apartados_empresa": 8,
+      "entradas_programa": 202,
+      "entradas_empresa": 9,
+      "procesos_gestion_cc": 18,
+      "procesos_gestion_constructora": 8
     },
     "criterio_publico": "Se publican explicaciones funcionales. Los expedientes, datos de clientes, configuraciones, registros internos y contenido reservado quedan fuera.",
     "apartados": [
@@ -48959,7 +49097,8 @@
             "nombre": "Operar, mantener y retroalimentar",
             "url": "/ciclo.html#etapa-21"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "A2",
@@ -49039,7 +49178,8 @@
             "nombre": "L58 · Cómo leer el corte R14",
             "url": "/lectura/fuentes-atlas.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "A3",
@@ -49531,7 +49671,8 @@
             "nombre": "Las 75 lecturas del Atlas",
             "url": "/resumen.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "B1",
@@ -49616,7 +49757,8 @@
             "nombre": "Entender y registrar el encargo",
             "url": "/ciclo.html#etapa-01"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "B2",
@@ -49693,7 +49835,8 @@
             "nombre": "Desarrollar y adoptar arquitectura",
             "url": "/ciclo.html#etapa-06"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "B3",
@@ -49794,7 +49937,8 @@
             "nombre": "Coordinar, evaluar y corregir",
             "url": "/ciclo.html#etapa-08"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "B4",
@@ -49918,7 +50062,8 @@
             "nombre": "Preparar ejecución de obra",
             "url": "/ciclo.html#etapa-17"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "B5",
@@ -49985,7 +50130,8 @@
             "nombre": "Operar, mantener y retroalimentar",
             "url": "/ciclo.html#etapa-21"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "B6",
@@ -50049,7 +50195,8 @@
             ]
           }
         ],
-        "aplicacion": "Ejemplo de comprobación. Si un generador entrega una semilla, localizar el armado posterior, el juicio y la opción adoptada antes de atribuirle un plano."
+        "aplicacion": "Ejemplo de comprobación. Si un generador entrega una semilla, localizar el armado posterior, el juicio y la opción adoptada antes de atribuirle un plano.",
+        "ambito": "programa"
       },
       {
         "id": "C1",
@@ -50122,7 +50269,8 @@
             "nombre": "Medir y presupuestar",
             "url": "/ciclo.html#etapa-12"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "C2",
@@ -50184,7 +50332,8 @@
             "nombre": "L33 · Personas, posturas y actividad",
             "url": "/lectura/personas-posturas.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "C3",
@@ -50279,7 +50428,8 @@
             "nombre": "Formalizar programa y entregas",
             "url": "/ciclo.html#etapa-04"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "C4",
@@ -50337,7 +50487,8 @@
             "nombre": "Interiores y acomodador de muebles",
             "url": "/areas/interiores-muebles.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "C5",
@@ -50408,7 +50559,8 @@
             "nombre": "Buscar y comparar alternativas",
             "url": "/ciclo.html#etapa-05"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D1",
@@ -50471,7 +50623,8 @@
             "nombre": "Entender y registrar el encargo",
             "url": "/ciclo.html#etapa-01"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D2",
@@ -50530,7 +50683,8 @@
             "nombre": "Preparar 3D, renders y presentación",
             "url": "/ciclo.html#etapa-11"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D3",
@@ -50578,7 +50732,8 @@
           }
         ],
         "ejemplo": "El sistema puede haber recuperado una cocina lineal y otra en L. Sólo si la propuesta cita la segunda y el modelo materializa esa relación se puede investigar qué efecto tuvo.",
-        "verificacion": "Seguir recuperación, citas y orden. Variar únicamente la referencia y comprobar qué cambia en planta y en el paso disponible ante el refrigerador."
+        "verificacion": "Seguir recuperación, citas y orden. Variar únicamente la referencia y comprobar qué cambia en planta y en el paso disponible ante el refrigerador.",
+        "ambito": "programa"
       },
       {
         "id": "D4",
@@ -50653,7 +50808,8 @@
             ]
           }
         ],
-        "aplicacion": "La cuarta habilidad puede intervenir en cualquiera de las tres primeras. Coordinar asistentes es un apoyo adicional. Una habilidad describe un procedimiento y puede apoyarse en varias funciones del programa."
+        "aplicacion": "La cuarta habilidad puede intervenir en cualquiera de las tres primeras. Coordinar asistentes es un apoyo adicional. Una habilidad describe un procedimiento y puede apoyarse en varias funciones del programa.",
+        "ambito": "programa"
       },
       {
         "id": "D5",
@@ -50708,7 +50864,8 @@
             "nombre": "L47 · Núcleo y herramientas de representación",
             "url": "/lectura/nucleo-lenguajes.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D6",
@@ -50768,7 +50925,8 @@
             "nombre": "Escena, render, VR y AR",
             "url": "/areas/visualizacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D7",
@@ -50828,7 +50986,8 @@
             "nombre": "Escena, render, VR y AR",
             "url": "/areas/visualizacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D8",
@@ -50893,7 +51052,8 @@
             "nombre": "T02 · Ingeniería de software e integraciones",
             "url": "/tomos/02.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D9",
@@ -50962,7 +51122,8 @@
             ]
           }
         ],
-        "aplicacion": "Al cambiar el proyecto, rastrear los derivados afectados antes de usar una imagen anterior. Consultar H1 para identidad y G5 para el alcance de un cambio."
+        "aplicacion": "Al cambiar el proyecto, rastrear los derivados afectados antes de usar una imagen anterior. Consultar H1 para identidad y G5 para el alcance de un cambio.",
+        "ambito": "programa"
       },
       {
         "id": "D10",
@@ -51011,7 +51172,8 @@
           }
         ],
         "ejemplo": "Dos asistentes abren la misma planta, pero uno consulta un plano previo. Identificar la revisión en pantalla antes de diagnosticar una diferencia de geometría.",
-        "verificacion": "Comparar la decisión recibida, la versión del proceso y el archivo guardado. Dejar pendiente cualquier equivalencia que sólo se deduce del nombre."
+        "verificacion": "Comparar la decisión recibida, la versión del proceso y el archivo guardado. Dejar pendiente cualquier equivalencia que sólo se deduce del nombre.",
+        "ambito": "programa"
       },
       {
         "id": "D11",
@@ -51122,7 +51284,8 @@
             "nombre": "Del código a la evidencia",
             "url": "/desarrollo.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D12",
@@ -51192,7 +51355,8 @@
             ]
           }
         ],
-        "aplicacion": "Gemini, Google Modo IA y DeepSeek son apoyos de investigación. Ver D14. La habilidad de configuración coordina el contexto. La de ingeniería comprueba el software. Ninguna reemplaza la decisión del arquitecto."
+        "aplicacion": "Gemini, Google Modo IA y DeepSeek son apoyos de investigación. Ver D14. La habilidad de configuración coordina el contexto. La de ingeniería comprueba el software. Ninguna reemplaza la decisión del arquitecto.",
+        "ambito": "programa"
       },
       {
         "id": "D13",
@@ -51242,7 +51406,8 @@
           }
         ],
         "ejemplo": "Hay una regla de lavado en el catálogo. Antes de pedir otro diccionario, revisar si el lector consulta esa regla al encontrar la palabra «patio» y qué tipo recibió el generador.",
-        "verificacion": "Conservar el vínculo entre entrada, productor, dato persistido, consumidor y resultado. Si una prueba sigue siendo comparable, recuperar su recibo. Ejecutar sólo lo que quedó sin acreditar."
+        "verificacion": "Conservar el vínculo entre entrada, productor, dato persistido, consumidor y resultado. Si una prueba sigue siendo comparable, recuperar su recibo. Ejecutar sólo lo que quedó sin acreditar.",
+        "ambito": "programa"
       },
       {
         "id": "D14",
@@ -51313,7 +51478,8 @@
             "nombre": "L74 · Origen de datos y modalidades",
             "url": "/lectura/fuentes-ampliacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D15",
@@ -51366,7 +51532,8 @@
           }
         ],
         "ejemplo": "Una silla retirada puede cortar el único camino al jardín aunque el comedor tenga área libre suficiente. El control conserva las mismas piezas y desplaza la mesa a una posición con paso continuo.",
-        "verificacion": "Registrar diferencias en ruta, cabida, puertas y superficie útil antes y después. Conservar en la ficha qué sugirió la IA, qué calculó el motor y qué aceptó el arquitecto."
+        "verificacion": "Registrar diferencias en ruta, cabida, puertas y superficie útil antes y después. Conservar en la ficha qué sugirió la IA, qué calculó el motor y qué aceptó el arquitecto.",
+        "ambito": "programa"
       },
       {
         "id": "D16",
@@ -51458,7 +51625,8 @@
             ]
           }
         ],
-        "aplicacion": "Dos correcciones que fallan por la misma causa exigen revisar la hipótesis. Reproducir la falla inicial, esperar o recuperar un resultado no son intentos de corrección."
+        "aplicacion": "Dos correcciones que fallan por la misma causa exigen revisar la hipótesis. Reproducir la falla inicial, esperar o recuperar un resultado no son intentos de corrección.",
+        "ambito": "programa"
       },
       {
         "id": "D17",
@@ -51513,7 +51681,8 @@
             "nombre": "L12 · Autonomía y servicio",
             "url": "/lectura/autonomia-saas.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D18",
@@ -51571,7 +51740,8 @@
             ]
           }
         ],
-        "aplicacion": "La necesidad de revisar una preferencia general corresponde a la dirección. Una instalación de estudio puede preceder a la evaluación visual. Respetar una revisión previa reservada expresamente. Guía 1.13, §§4 y 7.1."
+        "aplicacion": "La necesidad de revisar una preferencia general corresponde a la dirección. Una instalación de estudio puede preceder a la evaluación visual. Respetar una revisión previa reservada expresamente. Guía 1.13, §§4 y 7.1.",
+        "ambito": "programa"
       },
       {
         "id": "D19",
@@ -51645,7 +51815,8 @@
             "nombre": "L37 · Registro y continuidad",
             "url": "/lectura/registro-central.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "D20",
@@ -51694,7 +51865,8 @@
           }
         ],
         "ejemplo": "Medir el barrido de una puerta requiere geometría. Interpretar si el cliente quiere privacidad o aislamiento puede requerir una pregunta de diseño.",
-        "verificacion": "Conservar el resultado que se utilizó y su procedencia. Un aviso de cuota no es una confirmación de inicio del siguiente asistente."
+        "verificacion": "Conservar el resultado que se utilizó y su procedencia. Un aviso de cuota no es una confirmación de inicio del siguiente asistente.",
+        "ambito": "programa"
       },
       {
         "id": "D21",
@@ -51754,7 +51926,8 @@
             "nombre": "L30 · Formación del asistente",
             "url": "/lectura/formacion-arquitecto.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E1",
@@ -51808,7 +51981,8 @@
             "nombre": "L26 · Mapa de conocimiento",
             "url": "/lectura/mapa-conocimiento.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E2",
@@ -51861,7 +52035,8 @@
             "nombre": "L64 · Interpretación del encargo",
             "url": "/lectura/jarvis-comprension.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E3",
@@ -51908,7 +52083,8 @@
           }
         ],
         "ejemplo": "Ejemplo geométrico. Si una huella de 30 m² tiene 24 m² bajo cubierta y 6 m² a cielo abierto, su superficie funcional sigue siendo 30 m². No se agrega otro estacionamiento de 6 m².",
-        "verificacion": "Conciliar la suma de las partes disjuntas con la unión de la huella. Verificar que la cobertura real se acredita con losas o techos y que el peatón conserva su propio paso."
+        "verificacion": "Conciliar la suma de las partes disjuntas con la unión de la huella. Verificar que la cobertura real se acredita con losas o techos y que el peatón conserva su propio paso.",
+        "ambito": "programa"
       },
       {
         "id": "E4",
@@ -51963,7 +52139,8 @@
             "nombre": "L69 · Equipos, domos y vacíos",
             "url": "/lectura/equipos-domos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E5",
@@ -52208,7 +52385,8 @@
             ]
           }
         ],
-        "aplicacion": "Una traducción orienta la lectura. Si dos términos cambian la función de una pieza, consultar el contexto del proyecto antes de asociar el identificador."
+        "aplicacion": "Una traducción orienta la lectura. Si dos términos cambian la función de una pieza, consultar el contexto del proyecto antes de asociar el identificador.",
+        "ambito": "programa"
       },
       {
         "id": "E6",
@@ -52514,7 +52692,8 @@
             ]
           }
         ],
-        "aplicacion": "Comprender «ventana» deja todavía por identificar el vano, el muro, su posición, medidas y el alcance de la modificación."
+        "aplicacion": "Comprender «ventana» deja todavía por identificar el vano, el muro, su posición, medidas y el alcance de la modificación.",
+        "ambito": "programa"
       },
       {
         "id": "E7",
@@ -52570,7 +52749,8 @@
             "nombre": "L18 · Propósito y géneros de proyecto",
             "url": "/lectura/proposito-generos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E8",
@@ -52651,7 +52831,8 @@
             ]
           }
         ],
-        "aplicacion": "La vivienda y el local comercial tienen actores, equipos y entregas diferentes. Ajustar las relaciones al uso antes de ensayar el acomodo."
+        "aplicacion": "La vivienda y el local comercial tienen actores, equipos y entregas diferentes. Ajustar las relaciones al uso antes de ensayar el acomodo.",
+        "ambito": "programa"
       },
       {
         "id": "E9",
@@ -52746,7 +52927,8 @@
             ]
           }
         ],
-        "aplicacion": "Ejemplo. Una cocina abierta puede compartir volumen con el comedor y requerir una ruta propia de trabajo. La proximidad no equivale a una puerta directa."
+        "aplicacion": "Ejemplo. Una cocina abierta puede compartir volumen con el comedor y requerir una ruta propia de trabajo. La proximidad no equivale a una puerta directa.",
+        "ambito": "programa"
       },
       {
         "id": "E10",
@@ -52822,7 +53004,8 @@
             "nombre": "L34 · Llegadas y recorridos",
             "url": "/lectura/laberinto-recorridos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E11",
@@ -52914,7 +53097,8 @@
               "/diseno.html#grupo-10"
             ]
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E12",
@@ -53123,7 +53307,8 @@
             "nombre": "Formalizar programa y entregas",
             "url": "/ciclo.html#etapa-04"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E13",
@@ -53370,7 +53555,8 @@
             "nombre": "Interiores y acomodador de muebles",
             "url": "/areas/interiores-muebles.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E14",
@@ -53591,7 +53777,8 @@
             "nombre": "Formalizar programa y entregas",
             "url": "/ciclo.html#etapa-04"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E15",
@@ -53646,7 +53833,8 @@
             "nombre": "L61 · Acomodo y corrección",
             "url": "/lectura/acomodo-ciclo.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E16",
@@ -53702,7 +53890,8 @@
             "nombre": "L29 · Clases de conocimiento",
             "url": "/lectura/composicion-biblioteca.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E17",
@@ -53829,7 +54018,8 @@
             "nombre": "L26 · Mapa de conocimiento",
             "url": "/lectura/mapa-conocimiento.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E18",
@@ -53900,7 +54090,8 @@
             "nombre": "L74 · Origen de datos y modalidades",
             "url": "/lectura/fuentes-ampliacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E19",
@@ -53953,7 +54144,8 @@
             "nombre": "L27 · Conocimiento en PDF",
             "url": "/lectura/pdf-conocimiento.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E20",
@@ -54167,7 +54359,8 @@
             ]
           }
         ],
-        "aplicacion": "Para comprobar una cita, revisar la edición y la página de origen. La jurisdicción de una guía extranjera se conserva para evitar aplicarla como requisito local."
+        "aplicacion": "Para comprobar una cita, revisar la edición y la página de origen. La jurisdicción de una guía extranjera se conserva para evitar aplicarla como requisito local.",
+        "ambito": "programa"
       },
       {
         "id": "E21",
@@ -54318,7 +54511,8 @@
             ]
           }
         ],
-        "aplicacion": "Al solicitar una fuente, conservar título y autor, comprobar la edición y localizar la página pertinente. Si se usa en un cálculo, vincular el pasaje con la magnitud y la unidad."
+        "aplicacion": "Al solicitar una fuente, conservar título y autor, comprobar la edición y localizar la página pertinente. Si se usa en un cálculo, vincular el pasaje con la magnitud y la unidad.",
+        "ambito": "programa"
       },
       {
         "id": "E22",
@@ -54393,7 +54587,8 @@
             "nombre": "Vincular compras y fabricación",
             "url": "/ciclo.html#etapa-13"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E23",
@@ -54448,7 +54643,8 @@
             "nombre": "Buscar y comparar alternativas",
             "url": "/ciclo.html#etapa-05"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E24",
@@ -54641,7 +54837,8 @@
             "nombre": "L10 · Estilos, paletas y materiales",
             "url": "/lectura/estilos-materiales.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E25",
@@ -54701,7 +54898,8 @@
             "nombre": "Leer el predio y lo existente",
             "url": "/ciclo.html#etapa-02"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E26",
@@ -54769,7 +54967,8 @@
             "nombre": "Determinar factibilidad y restricciones",
             "url": "/ciclo.html#etapa-03"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E27",
@@ -54841,7 +55040,8 @@
             "nombre": "Preparar 3D, renders y presentación",
             "url": "/ciclo.html#etapa-11"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E28",
@@ -54908,7 +55108,8 @@
             "nombre": "Medir y presupuestar",
             "url": "/ciclo.html#etapa-12"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E29",
@@ -55018,7 +55219,8 @@
             "nombre": "Los 13 tomos",
             "url": "/coleccion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E30",
@@ -55595,7 +55797,8 @@
             "nombre": "Las 75 lecturas del Atlas",
             "url": "/resumen.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E31",
@@ -55653,7 +55856,8 @@
             "nombre": "T07 · Bibliotecas, datos y conocimiento",
             "url": "/tomos/07.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E32",
@@ -56087,7 +56291,8 @@
             ]
           }
         ],
-        "aplicacion": "Lea la sección citada antes de aplicar una regla. V13 distingue decisiones del despacho de propuestas sin confirmar. Esta guía no convierte una propuesta en especificación técnica."
+        "aplicacion": "Lea la sección citada antes de aplicar una regla. V13 distingue decisiones del despacho de propuestas sin confirmar. Esta guía no convierte una propuesta en especificación técnica.",
+        "ambito": "programa"
       },
       {
         "id": "E33",
@@ -56182,7 +56387,8 @@
           }
         ],
         "ejemplo": "«Garage para dos autos con franja descubierta y patio de servicio» plantea una cochera de dos plazas y una función de servicio diferenciada. Queda por precisar si el lavado se resuelve al aire libre o bajo techo.",
-        "verificacion": "Enviar la frase por Inicio y por la entrada de programa con el mismo contexto. Verificar tipo, cantidad, equipamiento, exterior y cubierta. Mantener la prueba que impide fusionar el patio de servicio con la cochera."
+        "verificacion": "Enviar la frase por Inicio y por la entrada de programa con el mismo contexto. Verificar tipo, cantidad, equipamiento, exterior y cubierta. Mantener la prueba que impide fusionar el patio de servicio con la cochera.",
+        "ambito": "programa"
       },
       {
         "id": "E34",
@@ -56318,7 +56524,8 @@
             ]
           }
         ],
-        "aplicacion": "Antes de adoptar una equivalencia, contrastar el texto, la ficha del programa y el resultado reabierto. Si el significado cambia el proyecto y sigue sin resolverse, solicitar la aclaración precisa."
+        "aplicacion": "Antes de adoptar una equivalencia, contrastar el texto, la ficha del programa y el resultado reabierto. Si el significado cambia el proyecto y sigue sin resolverse, solicitar la aclaración precisa.",
+        "ambito": "programa"
       },
       {
         "id": "E35",
@@ -56449,7 +56656,8 @@
             ]
           }
         ],
-        "aplicacion": "Sin asignación significa que la expresión aislada no identifica un nuevo local en esta tabla. Puede seguir siendo una condición de volumen, de cubierta o de programa. La identidad se comprueba en el expediente."
+        "aplicacion": "Sin asignación significa que la expresión aislada no identifica un nuevo local en esta tabla. Puede seguir siendo una condición de volumen, de cubierta o de programa. La identidad se comprueba en el expediente.",
+        "ambito": "programa"
       },
       {
         "id": "E36",
@@ -56534,7 +56742,8 @@
             "nombre": "L27 · Conocimiento en PDF",
             "url": "/lectura/pdf-conocimiento.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E37",
@@ -56685,7 +56894,8 @@
             ]
           }
         ],
-        "aplicacion": "La presencia de una ficha descargada o excluida no prueba que sus datos alimenten al generador. No sumar el registro, la geometría original y sus derivados como si fueran proyectos distintos."
+        "aplicacion": "La presencia de una ficha descargada o excluida no prueba que sus datos alimenten al generador. No sumar el registro, la geometría original y sus derivados como si fueran proyectos distintos.",
+        "ambito": "programa"
       },
       {
         "id": "E38",
@@ -56731,7 +56941,8 @@
           }
         ],
         "ejemplo": "En un predio alargado se compara un esquema de dos franjas con una planta que se abre a un patio. En un terreno ancho se revisan otras opciones. La forma del terreno permite proponer, no garantiza un partido ganador.",
-        "verificacion": "Comparar con el mismo programa. Registrar qué cambió en acceso, salida al jardín, desembarco, profundidad y superficie cubierta. Para atribuir influencia al precedente, rastrear el cambio real."
+        "verificacion": "Comparar con el mismo programa. Registrar qué cambió en acceso, salida al jardín, desembarco, profundidad y superficie cubierta. Para atribuir influencia al precedente, rastrear el cambio real.",
+        "ambito": "programa"
       },
       {
         "id": "E39",
@@ -56778,7 +56989,8 @@
           }
         ],
         "ejemplo": "Una casa patio puede incluir zaguán en la referencia. Si el encargo lo excluye, conservar la idea del patio sólo cuando pueda resolverse un acceso compatible.",
-        "verificacion": "Identificar diagrama, roles, relaciones obligatorias, preferidas y prohibidas. Contrastar el grafo con geometría y vanos de la candidata antes de atribuir cumplimiento."
+        "verificacion": "Identificar diagrama, roles, relaciones obligatorias, preferidas y prohibidas. Contrastar el grafo con geometría y vanos de la candidata antes de atribuir cumplimiento.",
+        "ambito": "programa"
       },
       {
         "id": "E40",
@@ -56826,7 +57038,8 @@
           }
         ],
         "ejemplo": "Una imagen de una sala permite identificar cómo se relacionan los sillones. Antes de usarla para dimensionar el cuarto se requieren las medidas de cada pieza y el espacio real que ocupa cuando se usa.",
-        "verificacion": "Abrir la ficha y localizar el archivo correcto. Revisar unidades, orientación, textura, geometría y permiso. Confirmar la instancia en la escena vinculada a la revisión."
+        "verificacion": "Abrir la ficha y localizar el archivo correcto. Revisar unidades, orientación, textura, geometría y permiso. Confirmar la instancia en la escena vinculada a la revisión.",
+        "ambito": "programa"
       },
       {
         "id": "E41",
@@ -56882,7 +57095,8 @@
             "nombre": "L66 · Entorno e interiorismo",
             "url": "/lectura/entorno-sol-interiorismo.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E42",
@@ -56939,7 +57153,8 @@
             "nombre": "L41 · Tiendas, distribuidores y marcas",
             "url": "/lectura/tiendas-marcas.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E43",
@@ -57012,7 +57227,8 @@
             "nombre": "Costos, cantidades y programación",
             "url": "/areas/costos-programa.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E44",
@@ -57067,7 +57283,8 @@
             "nombre": "L42 · Trazabilidad de productos",
             "url": "/lectura/sku-trazabilidad.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "E45",
@@ -57182,7 +57399,8 @@
             "nombre": "T07 · Bibliotecas, datos y conocimiento",
             "url": "/tomos/07.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "F1",
@@ -57251,7 +57469,8 @@
             "nombre": "Coordinar, evaluar y corregir",
             "url": "/ciclo.html#etapa-08"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "F2",
@@ -57382,7 +57601,8 @@
             "nombre": "T05 · Referencia técnica, módulos y pruebas",
             "url": "/tomos/05.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "F3",
@@ -57896,7 +58116,8 @@
             "nombre": "Preparar ejecución de obra",
             "url": "/ciclo.html#etapa-17"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "F4",
@@ -57969,7 +58190,8 @@
             "nombre": "L73 · Del censo a una capacidad",
             "url": "/lectura/censo-modulos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "F5",
@@ -58061,7 +58283,8 @@
             "nombre": "Quién hace qué",
             "url": "/sistema.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "F6",
@@ -58113,7 +58336,8 @@
           }
         ],
         "ejemplo": "Si una exportación se interrumpe después del PDF, revisar el índice de entregables y el archivo ya emitido. El DWG puede seguir pendiente aunque la revisión permanezca íntegra.",
-        "verificacion": "Reabrir el archivo, comprobar su identificación, distinguir salida válida y pendiente y registrar quién debe resolver el fallo."
+        "verificacion": "Reabrir el archivo, comprobar su identificación, distinguir salida válida y pendiente y registrar quién debe resolver el fallo.",
+        "ambito": "programa"
       },
       {
         "id": "G1",
@@ -58176,7 +58400,8 @@
             ]
           }
         ],
-        "aplicacion": "El texto de la conversación, el proceso conectado y los archivos de la instalación pueden pertenecer a cortes diferentes. Confirmar cada uno."
+        "aplicacion": "El texto de la conversación, el proceso conectado y los archivos de la instalación pueden pertenecer a cortes diferentes. Confirmar cada uno.",
+        "ambito": "programa"
       },
       {
         "id": "G2",
@@ -58223,7 +58448,8 @@
           }
         ],
         "ejemplo": "Si hay cuatro alternativas y falta completar su evaluación, la pantalla puede informar «4 generadas, evaluación pendiente». El porcentaje global requiere una base definida. Sin ella es mejor indicar la última acción comprobada.",
-        "verificacion": "Cotejar los eventos de una ejecución conocida con ambas vistas. Señalar huecos, diferencias o retrasos. Esta ficha describe cómo verificar la interfaz, sin certificar que todos los eventos se produzcan hoy."
+        "verificacion": "Cotejar los eventos de una ejecución conocida con ambas vistas. Señalar huecos, diferencias o retrasos. Esta ficha describe cómo verificar la interfaz, sin certificar que todos los eventos se produzcan hoy.",
+        "ambito": "programa"
       },
       {
         "id": "G3",
@@ -58295,7 +58521,8 @@
             "nombre": "Preparar 3D, renders y presentación",
             "url": "/ciclo.html#etapa-11"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G4",
@@ -58360,7 +58587,8 @@
             ]
           }
         ],
-        "aplicacion": "El número de una disciplina no determina el número de un modo o de un paso. Para cruzarlos, elegir la decisión y seguir la pieza que aparece en el proyecto."
+        "aplicacion": "El número de una disciplina no determina el número de un modo o de un paso. Para cruzarlos, elegir la decisión y seguir la pieza que aparece en el proyecto.",
+        "ambito": "programa"
       },
       {
         "id": "G5",
@@ -58437,7 +58665,8 @@
             "nombre": "Conciliar modelo y cierre económico",
             "url": "/ciclo.html#etapa-19"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G6",
@@ -58556,7 +58785,8 @@
             "nombre": "T04 · Uso, interfaz y lectura de planos",
             "url": "/tomos/04.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G7",
@@ -58608,7 +58838,8 @@
             "nombre": "Entender y registrar el encargo",
             "url": "/ciclo.html#etapa-01"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G8",
@@ -58669,7 +58900,8 @@
             ]
           }
         ],
-        "aplicacion": "Separar el acceso al proyecto, la presentación de las herramientas y la vista elegida. Las opciones que aparecen dependen de la sesión y del contexto."
+        "aplicacion": "Separar el acceso al proyecto, la presentación de las herramientas y la vista elegida. Las opciones que aparecen dependen de la sesión y del contexto.",
+        "ambito": "programa"
       },
       {
         "id": "G9",
@@ -58731,7 +58963,8 @@
             ]
           }
         ],
-        "aplicacion": "«Lista para tu DRO» identifica la consulta del paquete. La revisión y firma profesional requieren un acto independiente. Los seis actos generales del Atlas se consultan en G4."
+        "aplicacion": "«Lista para tu DRO» identifica la consulta del paquete. La revisión y firma profesional requieren un acto independiente. Los seis actos generales del Atlas se consultan en G4.",
+        "ambito": "programa"
       },
       {
         "id": "G10",
@@ -58813,7 +59046,8 @@
             ]
           }
         ],
-        "aplicacion": "La barra P0–P9 se contrasta con el selector de herramientas, la tarjeta del momento y la fase registrada. Un botón para ver entregables puede existir antes de que se haya emitido el primer PDF."
+        "aplicacion": "La barra P0–P9 se contrasta con el selector de herramientas, la tarjeta del momento y la fase registrada. Un botón para ver entregables puede existir antes de que se haya emitido el primer PDF.",
+        "ambito": "programa"
       },
       {
         "id": "G11",
@@ -58877,7 +59111,8 @@
             "nombre": "Desarrollar y adoptar arquitectura",
             "url": "/ciclo.html#etapa-06"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G12",
@@ -58938,7 +59173,8 @@
             ]
           }
         ],
-        "aplicacion": "Cuando no exista una imagen atribuible a la corrida, indicar qué información falta. Una imagen anterior sólo acredita el momento en que se generó."
+        "aplicacion": "Cuando no exista una imagen atribuible a la corrida, indicar qué información falta. Una imagen anterior sólo acredita el momento en que se generó.",
+        "ambito": "programa"
       },
       {
         "id": "G13",
@@ -59002,7 +59238,8 @@
             "nombre": "Desarrollar y adoptar arquitectura",
             "url": "/ciclo.html#etapa-06"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G14",
@@ -59049,7 +59286,8 @@
           }
         ],
         "ejemplo": "Si sólo se quiere observar el cálculo iniciado por otra persona, consultar el seguimiento G11. Pulsar «Continuar» en esta pantalla puede cambiar el estado del trabajo.",
-        "verificacion": "Comprobar por separado acceso por menú, carga de datos y ejecución de una orden. Aquí se verificaron rutas y controles en el código. No se enviaron órdenes ni se detuvo un proceso."
+        "verificacion": "Comprobar por separado acceso por menú, carga de datos y ejecución de una orden. Aquí se verificaron rutas y controles en el código. No se enviaron órdenes ni se detuvo un proceso.",
+        "ambito": "programa"
       },
       {
         "id": "G15",
@@ -59145,7 +59383,8 @@
             ]
           }
         ],
-        "aplicacion": "El nombre de una pantalla no prueba que se haya abierto para una vivienda concreta. Para una vista con imágenes, comprobar qué revisión originó cada archivo."
+        "aplicacion": "El nombre de una pantalla no prueba que se haya abierto para una vivienda concreta. Para una vista con imágenes, comprobar qué revisión originó cada archivo.",
+        "ambito": "programa"
       },
       {
         "id": "G16",
@@ -59209,7 +59448,8 @@
             ]
           }
         ],
-        "aplicacion": "Un acceso visible permite buscar datos. Cotejar el archivo emitido y la evidencia del cálculo que lo produjo."
+        "aplicacion": "Un acceso visible permite buscar datos. Cotejar el archivo emitido y la evidencia del cálculo que lo produjo.",
+        "ambito": "programa"
       },
       {
         "id": "G17",
@@ -59275,7 +59515,8 @@
             ]
           }
         ],
-        "aplicacion": "Cuando se use una referencia de diseño, comprobar dónde influyó en la revisión elegida y qué parte llegó al modelo."
+        "aplicacion": "Cuando se use una referencia de diseño, comprobar dónde influyó en la revisión elegida y qué parte llegó al modelo.",
+        "ambito": "programa"
       },
       {
         "id": "G18",
@@ -59335,7 +59576,8 @@
             "nombre": "Escena, render, VR y AR",
             "url": "/areas/visualizacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G19",
@@ -59394,7 +59636,8 @@
             "nombre": "Ejecutar, medir y controlar obra",
             "url": "/ciclo.html#etapa-18"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G20",
@@ -59561,7 +59804,8 @@
             ]
           }
         ],
-        "aplicacion": "Dos accesos pueden conducir al mismo proyecto. Una plantilla de salida, una página de prueba y una ventana de trabajo cumplen funciones distintas."
+        "aplicacion": "Dos accesos pueden conducir al mismo proyecto. Una plantilla de salida, una página de prueba y una ventana de trabajo cumplen funciones distintas.",
+        "ambito": "programa"
       },
       {
         "id": "G21",
@@ -59608,7 +59852,8 @@
           }
         ],
         "ejemplo": "Una alternativa resulta preferida. Si no hay evidencia de que la vivienda la adoptó, la leyenda debe conservar ese límite en el monitor y en la presentación. Resolver la discrepancia en la fuente que la produce.",
-        "verificacion": "Para una corrección, comprobar el lector sin señal, el proyecto equivocado, el retorno del servidor y la vista final. Conservar el monitor de consulta separado de los botones que ejecutan trabajo."
+        "verificacion": "Para una corrección, comprobar el lector sin señal, el proyecto equivocado, el retorno del servidor y la vista final. Conservar el monitor de consulta separado de los botones que ejecutan trabajo.",
+        "ambito": "programa"
       },
       {
         "id": "G22",
@@ -59655,7 +59900,8 @@
           }
         ],
         "ejemplo": "Si se ve la casa y falta la tarjeta, distinguir qué interfaz se abrió y si el panel está habilitado. Para observar el proyecto, usar «Ver seguimiento en vivo» cuando se ofrezca, o el acceso de Seguimiento automático.",
-        "verificacion": "Distinguir un fallo de lectura de la ausencia de pasos registrados. Verificar la preferencia efectiva en cada sesión."
+        "verificacion": "Distinguir un fallo de lectura de la ausencia de pasos registrados. Verificar la preferencia efectiva en cada sesión.",
+        "ambito": "programa"
       },
       {
         "id": "G23",
@@ -59702,7 +59948,8 @@
           }
         ],
         "ejemplo": "Para saber si el motor sigue distribuyendo recámaras, observar la corrida y su última señal. Para investigar cuándo cambió una puerta, revisar el recibo y las revisiones en Proceso. Para desarrollar el encargo, usar la orden de vivienda sólo si corresponde.",
-        "verificacion": "Verificar el proyecto de la respuesta, la orden y el estado guardado. Antes de continuar, comprobar que no haya otra solicitud en curso. El alcance «borrador coordinado» deja la revisión profesional abierta."
+        "verificacion": "Verificar el proyecto de la respuesta, la orden y el estado guardado. Antes de continuar, comprobar que no haya otra solicitud en curso. El alcance «borrador coordinado» deja la revisión profesional abierta.",
+        "ambito": "programa"
       },
       {
         "id": "G24",
@@ -59779,7 +60026,8 @@
             ]
           }
         ],
-        "aplicacion": "Una sola casa puede tener muchas corridas. Para asociar el dibujo a la acción son necesarios el proyecto, la corrida, la hora del último dato y la revisión guardada."
+        "aplicacion": "Una sola casa puede tener muchas corridas. Para asociar el dibujo a la acción son necesarios el proyecto, la corrida, la hora del último dato y la revisión guardada.",
+        "ambito": "programa"
       },
       {
         "id": "G25",
@@ -59832,7 +60080,8 @@
             "nombre": "L59 · Guía del uso a la evidencia",
             "url": "/lectura/guia-tematica.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "G26",
@@ -59965,7 +60214,8 @@
             "nombre": "T04 · Uso, interfaz y lectura de planos",
             "url": "/tomos/04.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H1",
@@ -60059,7 +60309,8 @@
             "nombre": "Conciliar modelo y cierre económico",
             "url": "/ciclo.html#etapa-19"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H2",
@@ -60153,7 +60404,8 @@
             "nombre": "Estructuras y cimentación",
             "url": "/areas/estructuras.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H3",
@@ -60327,7 +60579,8 @@
             "nombre": "Qué se dibuja y cómo",
             "url": "/elementos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H4",
@@ -63116,7 +63369,8 @@
             "nombre": "Qué se dibuja y cómo",
             "url": "/elementos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H5",
@@ -63186,7 +63440,8 @@
             "nombre": "Publicar planos técnicos y de oficio",
             "url": "/ciclo.html#etapa-09"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H6",
@@ -63319,7 +63574,8 @@
             "nombre": "Planos técnicos y representación",
             "url": "/areas/planos.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H7",
@@ -63427,7 +63683,8 @@
             "nombre": "Consolidar expediente y documentos",
             "url": "/ciclo.html#etapa-15"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H8",
@@ -63587,7 +63844,8 @@
             "nombre": "Publicar planos técnicos y de oficio",
             "url": "/ciclo.html#etapa-09"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H9",
@@ -63670,7 +63928,8 @@
             "nombre": "Exportar y validar intercambio BIM",
             "url": "/ciclo.html#etapa-10"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H10",
@@ -63800,7 +64059,8 @@
             "nombre": "Programar obra y suministros",
             "url": "/ciclo.html#etapa-14"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "H11",
@@ -63913,7 +64173,8 @@
             "nombre": "Comprobar y entregar el proyecto",
             "url": "/ciclo.html#etapa-16"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I1",
@@ -63994,7 +64255,8 @@
             "nombre": "Comprobar y entregar el proyecto",
             "url": "/ciclo.html#etapa-16"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I2",
@@ -64132,7 +64394,8 @@
             ]
           }
         ],
-        "aplicacion": "Aplicación sugerida. Seguir el mismo identificador desde la solicitud hasta la salida reabierta y comprobar qué decisión se tomó."
+        "aplicacion": "Aplicación sugerida. Seguir el mismo identificador desde la solicitud hasta la salida reabierta y comprobar qué decisión se tomó.",
+        "ambito": "programa"
       },
       {
         "id": "I3",
@@ -64217,7 +64480,8 @@
             "nombre": "L58 · Cómo leer el corte R14",
             "url": "/lectura/fuentes-atlas.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I4",
@@ -64310,7 +64574,8 @@
             "nombre": "Buscar y comparar alternativas",
             "url": "/ciclo.html#etapa-05"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I5",
@@ -64632,7 +64897,8 @@
             "nombre": "Consolidar expediente y documentos",
             "url": "/ciclo.html#etapa-15"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I6",
@@ -64924,7 +65190,8 @@
             "nombre": "T05 · Referencia técnica, módulos y pruebas",
             "url": "/tomos/05.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I7",
@@ -64998,7 +65265,8 @@
             "nombre": "L75 · Estado de integración",
             "url": "/lectura/estado-instalacion.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I8",
@@ -65150,7 +65418,8 @@
             "nombre": "T06 · Evidencia, tesis y validación profesional",
             "url": "/tomos/06.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "I9",
@@ -65221,7 +65490,8 @@
             "nombre": "Entregar el inmueble con evidencia",
             "url": "/ciclo.html#etapa-20"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "J1",
@@ -65289,7 +65559,8 @@
             "nombre": "Del código a la evidencia",
             "url": "/desarrollo.html"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "J2",
@@ -65360,7 +65631,8 @@
             "nombre": "Operar, mantener y retroalimentar",
             "url": "/ciclo.html#etapa-21"
           }
-        ]
+        ],
+        "ambito": "programa"
       },
       {
         "id": "J3",
@@ -65439,7 +65711,339 @@
               "/desarrollo.html#paso-08"
             ]
           }
-        ]
+        ],
+        "ambito": "programa"
+      },
+      {
+        "id": "L1",
+        "tema": "L",
+        "titulo": "Personas y actos de responsabilidad",
+        "url": "/indice.html#apoyo-l1",
+        "tipo_lectura": "Guía de uso y comprobación",
+        "aplicaciones": [
+          "1.4",
+          "1.5",
+          "2.4",
+          "2.14",
+          "3.1",
+          "3.11",
+          "3.12",
+          "3.15",
+          "3.17",
+          "3.19",
+          "3.18"
+        ],
+        "etapas": [
+          2,
+          3,
+          7,
+          8,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "tomos": [
+          1,
+          6,
+          12
+        ],
+        "descripcion": "El registro de una propuesta, la aprobación de un diseño, la revisión de especialidad y la resolución de un trámite son hechos diferentes. Anotar por separado los que realmente se produjeron.",
+        "bloques": [
+          {
+            "columnas": [
+              "Aspecto",
+              "Cómo se interpreta"
+            ],
+            "filas": [
+              [
+                "Cliente",
+                "Confirma prioridades, alcance y cambios solicitados. Indicar la revisión de la que se habla y qué parte recibió o aceptó."
+              ],
+              [
+                "Arquitectura e ingeniería",
+                "Documentan criterios, supuestos y revisión de las piezas de su ámbito. Distinguir observación, corrección, comprobación y firma cuando proceda."
+              ],
+              [
+                "DRO y autoridad",
+                "Separar directorio de referencia, selección, aceptación del encargo, revisión, firma y presentación. El comprobante de recepción y la resolución tienen sus propios documentos."
+              ],
+              [
+                "Ejecución y posventa",
+                "Identificar quién midió, quién recibió, quién debe corregir y qué garantía se entregó. Conservar fechas y elementos concretos."
+              ]
+            ]
+          }
+        ],
+        "ejemplo": "Una carpeta titulada «Lista para tu DRO» puede facilitar la revisión. Para saber si una persona aceptó y firmó el expediente hay que localizar sus actos y las piezas correspondientes.",
+        "verificacion": "Nunca atribuir una autorización basándose sólo en la existencia de un archivo. Registrar persona, ámbito, fecha, documento y revisión o mantenerlo por comprobar.",
+        "lecturas_del_atlas": [
+          {
+            "nombre": "L21 · Obra, responsables y cliente",
+            "url": "/lectura/obra-roles-cliente.html"
+          },
+          {
+            "nombre": "Gobierno, presentación y alcance comercial",
+            "url": "/areas/gobierno-comercial.html"
+          },
+          {
+            "nombre": "T01 · Arquitectura general y gobierno",
+            "url": "/tomos/01.html"
+          },
+          {
+            "nombre": "T12 · DRO, colegios y demostración profesional",
+            "url": "/tomos/12.html"
+          }
+        ],
+        "pasos_relacionados": [
+          {
+            "numero": 2,
+            "nombre": "Leer el predio y lo existente",
+            "url": "/ciclo.html#etapa-02"
+          },
+          {
+            "numero": 3,
+            "nombre": "Determinar factibilidad y restricciones",
+            "url": "/ciclo.html#etapa-03"
+          },
+          {
+            "numero": 7,
+            "nombre": "Calcular ingenierías pertinentes",
+            "url": "/ciclo.html#etapa-07"
+          },
+          {
+            "numero": 15,
+            "nombre": "Consolidar expediente y documentos",
+            "url": "/ciclo.html#etapa-15"
+          },
+          {
+            "numero": 20,
+            "nombre": "Entregar el inmueble con evidencia",
+            "url": "/ciclo.html#etapa-20"
+          }
+        ],
+        "ambito": "programa"
+      },
+      {
+        "id": "L2",
+        "tema": "L",
+        "titulo": "Procedencia, privacidad y permisos",
+        "url": "/indice.html#apoyo-l2",
+        "tipo_lectura": "Guía de uso y comprobación",
+        "aplicaciones": [
+          "2.15",
+          "3.6",
+          "3.20",
+          "1.1"
+        ],
+        "etapas": [
+          1,
+          13,
+          15,
+          16,
+          18,
+          20,
+          21
+        ],
+        "tomos": [
+          1,
+          6,
+          12
+        ],
+        "descripcion": "Cada recurso de trabajo debe conservar procedencia, finalidad, destinatario y permiso de uso. Esto incluye contenido visual, modelos, planos, fuentes de datos y documentos del cliente.",
+        "bloques": [
+          {
+            "columnas": [
+              "Aspecto",
+              "Cómo se interpreta"
+            ],
+            "filas": [
+              [
+                "Entrada",
+                "Identificar si el documento proviene del cliente, de una medición, de una fuente pública o de una colección del despacho. Guardar autoría, fecha y restricciones conocidas."
+              ],
+              [
+                "Uso interno",
+                "Separar el recurso recibido, la copia que utiliza el proyecto y el resultado derivado. Conservar las dependencias necesarias para reabrirlo."
+              ],
+              [
+                "Entrega",
+                "Revisar si el destinatario necesita el original editable, una vista o un índice. Verificar por separado los permisos para distribuir modelos, fuentes, fotografías o contenido de terceros."
+              ],
+              [
+                "Auditoría",
+                "Compartir sólo la evidencia necesaria. Reservar bitácoras, datos personales, contratos, costos internos y documentación sensible al entorno autorizado."
+              ]
+            ]
+          }
+        ],
+        "ejemplo": "Un mueble puede figurar en un render de presentación. La posibilidad de incluir el archivo 3D original en la entrega editable requiere revisar la autorización de uso que acompaña a ese recurso.",
+        "verificacion": "Contrastar el listado de archivos que se pretende entregar con el alcance acordado y los permisos efectivamente documentados.",
+        "lecturas_del_atlas": [
+          {
+            "nombre": "L31 · Origen de referencias y criterios",
+            "url": "/lectura/fuentes-conocimiento.html"
+          },
+          {
+            "nombre": "L45 · Fuentes de materiales y ejecución",
+            "url": "/lectura/fuentes-materiales-local.html"
+          }
+        ],
+        "pasos_relacionados": [
+          {
+            "numero": 13,
+            "nombre": "Vincular compras y fabricación",
+            "url": "/ciclo.html#etapa-13"
+          }
+        ],
+        "ambito": "programa"
+      },
+      {
+        "id": "L3",
+        "tema": "L",
+        "titulo": "La misma pieza en las tres megaetapas",
+        "url": "/indice.html#apoyo-l3",
+        "tipo_lectura": "Caso de lectura",
+        "aplicaciones": [
+          "3.18",
+          "1.12",
+          "2.2",
+          "3.11"
+        ],
+        "etapas": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          18,
+          19,
+          20
+        ],
+        "tomos": [
+          1,
+          6,
+          12
+        ],
+        "descripcion": "Ejemplo integrado. La familia pide salir al jardín desde el comedor sin levantar a las personas sentadas. Cada paso conserva el mismo requisito y determina qué evidencia falta.",
+        "bloques": [
+          {
+            "columnas": [
+              "Momento",
+              "Pregunta decisiva",
+              "Evidencia útil"
+            ],
+            "filas": [
+              [
+                "I · Encargo",
+                "¿Se pidió vista, paso o ambas cosas?",
+                "Frase original, capacidad de seis, nivel e identificadores de comedor y jardín."
+              ],
+              [
+                "I · Diseño",
+                "¿La puerta abre y la ruta funciona al retirar las sillas?",
+                "Planta con piezas individuales, recorridos y punto de estrechamiento. Corte del umbral."
+              ],
+              [
+                "II · Coordinación",
+                "¿Cómo se resuelve el hueco en el muro y el nivel exterior?",
+                "Planta, alzado, detalle y cotas del mismo vano. Revisión de la especialidad afectada."
+              ],
+              [
+                "II · Compra",
+                "¿Se midió una sola vez el cancel acordado?",
+                "Clave de cancel, medida, acabado, revisión y partida de suministro."
+              ],
+              [
+                "III · Ejecución",
+                "¿El claro construido coincide con el liberado?",
+                "Medición del vano, ubicación, evidencia de campo y corrección documentada si hubo diferencia."
+              ],
+              [
+                "III · Entrega",
+                "¿Qué recibe la familia y quién responde después?",
+                "Prueba de apertura, plano conforme a obra, ficha del elemento, mantenimiento y garantía aplicable."
+              ],
+              [
+                "IV · Consulta",
+                "¿De dónde salió cada dato y qué puede afirmarse?",
+                "E para el vocabulario, C para el cálculo, H para la identidad, I para la evidencia y L para los responsables."
+              ]
+            ]
+          }
+        ],
+        "aplicacion": "Ejemplo de método. Estas filas no describen una obra realizada. En un expediente real, cada hecho se respalda con su revisión y documento.",
+        "pasos_relacionados": [
+          {
+            "numero": 20,
+            "nombre": "Entregar el inmueble con evidencia",
+            "url": "/ciclo.html#etapa-20"
+          }
+        ],
+        "ambito": "programa"
+      },
+      {
+        "id": "L4",
+        "tema": "L",
+        "titulo": "Fuentes públicas y límites de la edición",
+        "url": "/indice.html#apoyo-l4",
+        "tipo_lectura": "Guía de uso y comprobación",
+        "aplicaciones": [
+          "1.1",
+          "2.15",
+          "3.22"
+        ],
+        "etapas": [
+          1,
+          15,
+          16,
+          21
+        ],
+        "tomos": [
+          1,
+          6,
+          12
+        ],
+        "descripcion": "IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.",
+        "bloques": [
+          {
+            "columnas": [
+              "Capa",
+              "Qué permite afirmar"
+            ],
+            "filas": [
+              [
+                "Índice maestro",
+                "El programa reúne 52 capítulos en 21 pasos y 139 apartados de apoyo técnico. Empresa tiene ocho apartados propios. Se conservan las 211 claves del índice."
+              ],
+              [
+                "Tomos",
+                "La guía recorre las 13 posiciones y remite a 88 lecturas de los doce tomos con desarrollo público. El tomo 11 permanece reservado."
+              ],
+              [
+                "Código y vistas",
+                "Las funciones identificadas por lectura de fuentes deben contrastarse con su ejecución y con la revisión elegida. No se declara activo un control porque aparezca en una plantilla."
+              ],
+              [
+                "Evidencia",
+                "Las fichas indican el caso comprobado y lo que falta. Los estados de una muestra no se proyectan sobre el programa completo."
+              ],
+              [
+                "Ejemplo de diseño",
+                "La vivienda de 8 × 18 m generó alternativas sin acreditar una planta adoptada en el corte del plan. Se requiere la planta elegida y sus comprobaciones en planta y corte."
+              ],
+              [
+                "Reserva",
+                "Los documentos y datos de clientes, las configuraciones, los registros operativos y el código interno quedan fuera de esta edición pública."
+              ]
+            ]
+          }
+        ],
+        "aplicacion": "Para actualizar una afirmación, conservar el identificador, la evidencia anterior, la fuente nueva, el resultado observado y su fecha.",
+        "ambito": "programa"
       },
       {
         "id": "K1",
@@ -65515,7 +66119,8 @@
             "nombre": "Comprobar y entregar el proyecto",
             "url": "/ciclo.html#etapa-16"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K2",
@@ -65578,7 +66183,8 @@
             "nombre": "Conciliar modelo y cierre económico",
             "url": "/ciclo.html#etapa-19"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K3",
@@ -65640,7 +66246,8 @@
             "nombre": "Cómo se organiza la empresa",
             "url": "/empresa.html"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K4",
@@ -65711,7 +66318,8 @@
             "nombre": "Gobierno, presentación y alcance comercial",
             "url": "/areas/gobierno-comercial.html"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K5",
@@ -65797,7 +66405,8 @@
             "nombre": "T13 · Publicidad y ventas",
             "url": "/tomos/13.html"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K6",
@@ -65882,7 +66491,8 @@
             "nombre": "Programar obra y suministros",
             "url": "/ciclo.html#etapa-14"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K7",
@@ -65941,7 +66551,8 @@
             "nombre": "T10 · Modelo comercial, SaaS e inversión",
             "url": "/tomos/10.html"
           }
-        ]
+        ],
+        "ambito": "empresa"
       },
       {
         "id": "K8",
@@ -66062,334 +66673,8 @@
             "nombre": "Ejecutar, medir y controlar obra",
             "url": "/ciclo.html#etapa-18"
           }
-        ]
-      },
-      {
-        "id": "L1",
-        "tema": "L",
-        "titulo": "Personas y actos de responsabilidad",
-        "url": "/indice.html#apoyo-l1",
-        "tipo_lectura": "Guía de uso y comprobación",
-        "aplicaciones": [
-          "1.4",
-          "1.5",
-          "2.4",
-          "2.14",
-          "3.1",
-          "3.11",
-          "3.12",
-          "3.15",
-          "3.17",
-          "3.19",
-          "3.18"
         ],
-        "etapas": [
-          2,
-          3,
-          7,
-          8,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20,
-          21
-        ],
-        "tomos": [
-          1,
-          6,
-          12
-        ],
-        "descripcion": "El registro de una propuesta, la aprobación de un diseño, la revisión de especialidad y la resolución de un trámite son hechos diferentes. Anotar por separado los que realmente se produjeron.",
-        "bloques": [
-          {
-            "columnas": [
-              "Aspecto",
-              "Cómo se interpreta"
-            ],
-            "filas": [
-              [
-                "Cliente",
-                "Confirma prioridades, alcance y cambios solicitados. Indicar la revisión de la que se habla y qué parte recibió o aceptó."
-              ],
-              [
-                "Arquitectura e ingeniería",
-                "Documentan criterios, supuestos y revisión de las piezas de su ámbito. Distinguir observación, corrección, comprobación y firma cuando proceda."
-              ],
-              [
-                "DRO y autoridad",
-                "Separar directorio de referencia, selección, aceptación del encargo, revisión, firma y presentación. El comprobante de recepción y la resolución tienen sus propios documentos."
-              ],
-              [
-                "Ejecución y posventa",
-                "Identificar quién midió, quién recibió, quién debe corregir y qué garantía se entregó. Conservar fechas y elementos concretos."
-              ]
-            ]
-          }
-        ],
-        "ejemplo": "Una carpeta titulada «Lista para tu DRO» puede facilitar la revisión. Para saber si una persona aceptó y firmó el expediente hay que localizar sus actos y las piezas correspondientes.",
-        "verificacion": "Nunca atribuir una autorización basándose sólo en la existencia de un archivo. Registrar persona, ámbito, fecha, documento y revisión o mantenerlo por comprobar.",
-        "lecturas_del_atlas": [
-          {
-            "nombre": "L21 · Obra, responsables y cliente",
-            "url": "/lectura/obra-roles-cliente.html"
-          },
-          {
-            "nombre": "Gobierno, presentación y alcance comercial",
-            "url": "/areas/gobierno-comercial.html"
-          },
-          {
-            "nombre": "T01 · Arquitectura general y gobierno",
-            "url": "/tomos/01.html"
-          },
-          {
-            "nombre": "T12 · DRO, colegios y demostración profesional",
-            "url": "/tomos/12.html"
-          }
-        ],
-        "pasos_relacionados": [
-          {
-            "numero": 2,
-            "nombre": "Leer el predio y lo existente",
-            "url": "/ciclo.html#etapa-02"
-          },
-          {
-            "numero": 3,
-            "nombre": "Determinar factibilidad y restricciones",
-            "url": "/ciclo.html#etapa-03"
-          },
-          {
-            "numero": 7,
-            "nombre": "Calcular ingenierías pertinentes",
-            "url": "/ciclo.html#etapa-07"
-          },
-          {
-            "numero": 15,
-            "nombre": "Consolidar expediente y documentos",
-            "url": "/ciclo.html#etapa-15"
-          },
-          {
-            "numero": 20,
-            "nombre": "Entregar el inmueble con evidencia",
-            "url": "/ciclo.html#etapa-20"
-          }
-        ]
-      },
-      {
-        "id": "L2",
-        "tema": "L",
-        "titulo": "Procedencia, privacidad y permisos",
-        "url": "/indice.html#apoyo-l2",
-        "tipo_lectura": "Guía de uso y comprobación",
-        "aplicaciones": [
-          "2.15",
-          "3.6",
-          "3.20",
-          "1.1"
-        ],
-        "etapas": [
-          1,
-          13,
-          15,
-          16,
-          18,
-          20,
-          21
-        ],
-        "tomos": [
-          1,
-          6,
-          12
-        ],
-        "descripcion": "Cada recurso de trabajo debe conservar procedencia, finalidad, destinatario y permiso de uso. Esto incluye contenido visual, modelos, planos, fuentes de datos y documentos del cliente.",
-        "bloques": [
-          {
-            "columnas": [
-              "Aspecto",
-              "Cómo se interpreta"
-            ],
-            "filas": [
-              [
-                "Entrada",
-                "Identificar si el documento proviene del cliente, de una medición, de una fuente pública o de una colección del despacho. Guardar autoría, fecha y restricciones conocidas."
-              ],
-              [
-                "Uso interno",
-                "Separar el recurso recibido, la copia que utiliza el proyecto y el resultado derivado. Conservar las dependencias necesarias para reabrirlo."
-              ],
-              [
-                "Entrega",
-                "Revisar si el destinatario necesita el original editable, una vista o un índice. Verificar por separado los permisos para distribuir modelos, fuentes, fotografías o contenido de terceros."
-              ],
-              [
-                "Auditoría",
-                "Compartir sólo la evidencia necesaria. Reservar bitácoras, datos personales, contratos, costos internos y documentación sensible al entorno autorizado."
-              ]
-            ]
-          }
-        ],
-        "ejemplo": "Un mueble puede figurar en un render de presentación. La posibilidad de incluir el archivo 3D original en la entrega editable requiere revisar la autorización de uso que acompaña a ese recurso.",
-        "verificacion": "Contrastar el listado de archivos que se pretende entregar con el alcance acordado y los permisos efectivamente documentados.",
-        "lecturas_del_atlas": [
-          {
-            "nombre": "L31 · Origen de referencias y criterios",
-            "url": "/lectura/fuentes-conocimiento.html"
-          },
-          {
-            "nombre": "L45 · Fuentes de materiales y ejecución",
-            "url": "/lectura/fuentes-materiales-local.html"
-          }
-        ],
-        "pasos_relacionados": [
-          {
-            "numero": 13,
-            "nombre": "Vincular compras y fabricación",
-            "url": "/ciclo.html#etapa-13"
-          }
-        ]
-      },
-      {
-        "id": "L3",
-        "tema": "L",
-        "titulo": "La misma pieza en las tres megaetapas",
-        "url": "/indice.html#apoyo-l3",
-        "tipo_lectura": "Caso de lectura",
-        "aplicaciones": [
-          "3.18",
-          "1.12",
-          "2.2",
-          "3.11"
-        ],
-        "etapas": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          18,
-          19,
-          20
-        ],
-        "tomos": [
-          1,
-          6,
-          12
-        ],
-        "descripcion": "Ejemplo integrado. La familia pide salir al jardín desde el comedor sin levantar a las personas sentadas. Cada paso conserva el mismo requisito y determina qué evidencia falta.",
-        "bloques": [
-          {
-            "columnas": [
-              "Momento",
-              "Pregunta decisiva",
-              "Evidencia útil"
-            ],
-            "filas": [
-              [
-                "I · Encargo",
-                "¿Se pidió vista, paso o ambas cosas?",
-                "Frase original, capacidad de seis, nivel e identificadores de comedor y jardín."
-              ],
-              [
-                "I · Diseño",
-                "¿La puerta abre y la ruta funciona al retirar las sillas?",
-                "Planta con piezas individuales, recorridos y punto de estrechamiento. Corte del umbral."
-              ],
-              [
-                "II · Coordinación",
-                "¿Cómo se resuelve el hueco en el muro y el nivel exterior?",
-                "Planta, alzado, detalle y cotas del mismo vano. Revisión de la especialidad afectada."
-              ],
-              [
-                "II · Compra",
-                "¿Se midió una sola vez el cancel acordado?",
-                "Clave de cancel, medida, acabado, revisión y partida de suministro."
-              ],
-              [
-                "III · Ejecución",
-                "¿El claro construido coincide con el liberado?",
-                "Medición del vano, ubicación, evidencia de campo y corrección documentada si hubo diferencia."
-              ],
-              [
-                "III · Entrega",
-                "¿Qué recibe la familia y quién responde después?",
-                "Prueba de apertura, plano conforme a obra, ficha del elemento, mantenimiento y garantía aplicable."
-              ],
-              [
-                "IV · Consulta",
-                "¿De dónde salió cada dato y qué puede afirmarse?",
-                "E para el vocabulario, C para el cálculo, H para la identidad, I para la evidencia y L para los responsables."
-              ]
-            ]
-          }
-        ],
-        "aplicacion": "Ejemplo de método. Estas filas no describen una obra realizada. En un expediente real, cada hecho se respalda con su revisión y documento.",
-        "pasos_relacionados": [
-          {
-            "numero": 20,
-            "nombre": "Entregar el inmueble con evidencia",
-            "url": "/ciclo.html#etapa-20"
-          }
-        ]
-      },
-      {
-        "id": "L4",
-        "tema": "L",
-        "titulo": "Fuentes públicas y límites de la edición",
-        "url": "/indice.html#apoyo-l4",
-        "tipo_lectura": "Guía de uso y comprobación",
-        "aplicaciones": [
-          "1.1",
-          "2.15",
-          "3.22"
-        ],
-        "etapas": [
-          1,
-          15,
-          16,
-          21
-        ],
-        "tomos": [
-          1,
-          6,
-          12
-        ],
-        "descripcion": "IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.",
-        "bloques": [
-          {
-            "columnas": [
-              "Capa",
-              "Qué permite afirmar"
-            ],
-            "filas": [
-              [
-                "Índice maestro",
-                "Los 52 capítulos recorren 21 pasos. Doce temas reúnen 147 apartados de apoyo. Los identificadores originales siguen disponibles."
-              ],
-              [
-                "Tomos",
-                "La guía recorre las 13 posiciones y remite a 88 lecturas de los doce tomos con desarrollo público. El tomo 11 permanece reservado."
-              ],
-              [
-                "Código y vistas",
-                "Las funciones identificadas por lectura de fuentes deben contrastarse con su ejecución y con la revisión elegida. No se declara activo un control porque aparezca en una plantilla."
-              ],
-              [
-                "Evidencia",
-                "Las fichas indican el caso comprobado y lo que falta. Los estados de una muestra no se proyectan sobre el programa completo."
-              ],
-              [
-                "Ejemplo de diseño",
-                "La vivienda de 8 × 18 m generó alternativas sin acreditar una planta adoptada en el corte del plan. Se requiere la planta elegida y sus comprobaciones en planta y corte."
-              ],
-              [
-                "Reserva",
-                "Los documentos y datos de clientes, las configuraciones, los registros operativos y el código interno quedan fuera de esta edición pública."
-              ]
-            ]
-          }
-        ],
-        "aplicacion": "Para actualizar una afirmación, conservar el identificador, la evidencia anterior, la fuente nueva, el resultado observado y su fecha."
+        "ambito": "empresa"
       }
     ],
     "accesos": [
@@ -66538,6 +66823,9 @@
         "titulo": "L12 · Autonomía y servicio",
         "apartados": [
           "D17",
+          "K6"
+        ],
+        "referencias_empresa": [
           "K6"
         ]
       },
@@ -66899,6 +67187,10 @@
         "apartados": [
           "K6",
           "K5"
+        ],
+        "referencias_empresa": [
+          "K6",
+          "K5"
         ]
       },
       {
@@ -67106,6 +67398,10 @@
           "K1",
           "K4",
           "L1"
+        ],
+        "referencias_empresa": [
+          "K1",
+          "K4"
         ]
       },
       {
@@ -67239,6 +67535,12 @@
           "K3",
           "K6",
           "K8"
+        ],
+        "referencias_empresa": [
+          "K1",
+          "K3",
+          "K6",
+          "K8"
         ]
       },
       {
@@ -67359,12 +67661,20 @@
         "apartados": [
           "K5",
           "K6"
+        ],
+        "referencias_empresa": [
+          "K5",
+          "K6"
         ]
       },
       {
         "url": "/tomos/10.html",
         "titulo": "T10 · Modelo comercial, SaaS e inversión",
         "apartados": [
+          "K1",
+          "K7"
+        ],
+        "referencias_empresa": [
           "K1",
           "K7"
         ]
@@ -67383,7 +67693,124 @@
         "apartados": [
           "K5",
           "K8"
+        ],
+        "referencias_empresa": [
+          "K5",
+          "K8"
         ]
+      }
+    ],
+    "revision_web": "IM-01B-PE",
+    "ambitos": [
+      {
+        "id": "programa",
+        "nombre": "Programa",
+        "url": "/indice.html#programa",
+        "consulta": "/indice.html?ambito=programa#consulta",
+        "bloques": [
+          "diseno",
+          "coordinacion",
+          "obra",
+          "transversales"
+        ],
+        "temas": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "L"
+        ],
+        "entradas": 202,
+        "capitulos": 52,
+        "apartados": 139,
+        "descripcion": "Diseño, ingeniería y obra. El apoyo técnico se utiliza a lo largo del proyecto."
+      },
+      {
+        "id": "empresa",
+        "nombre": "Empresa",
+        "url": "/indice.html#empresa",
+        "consulta": "/indice.html?ambito=empresa#consulta",
+        "estudio": "/empresa.html",
+        "temas": [
+          "K"
+        ],
+        "entradas": 9,
+        "apartados": 8,
+        "claves": [
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6",
+          "K7",
+          "K8"
+        ],
+        "tomos": [
+          9,
+          10,
+          13
+        ],
+        "descripcion": "Oferta, dirección, mercado, servicio e inversión de CC Arquitectura. La operación de Constructora Caballero se estudia por separado en K8.",
+        "procesos": [
+          {
+            "clave": "K4",
+            "titulo": "Dirección y producto",
+            "cantidad": 5,
+            "url": "/empresa.html#grupo-gobierno"
+          },
+          {
+            "clave": "K5",
+            "titulo": "Mercado y ventas",
+            "cantidad": 6,
+            "url": "/empresa.html#grupo-mercado"
+          },
+          {
+            "clave": "K6",
+            "titulo": "Piloto y servicio",
+            "cantidad": 4,
+            "url": "/empresa.html#grupo-servicio"
+          },
+          {
+            "clave": "K7",
+            "titulo": "Costos e inversión",
+            "cantidad": 3,
+            "url": "/empresa.html#grupo-finanzas"
+          },
+          {
+            "clave": "K8",
+            "titulo": "Constructora Caballero",
+            "cantidad": 8,
+            "url": "/empresa.html#grupo-constructora"
+          }
+        ]
+      }
+    ],
+    "criterio_de_lectura": "Las 64 entradas principales y los 147 apartados conservan sus destinos. El campo ambito separa las dos consultas. Los enlaces históricos de K conservan su dirección. Las relaciones con la empresa explican decisiones de gestión y contratación. Quedan fuera del apoyo transversal y de la secuencia de ejecución.",
+    "ejemplos_de_separacion": [
+      {
+        "clave": "2.11",
+        "concepto": "Presupuesto de obra",
+        "pregunta": "¿Cuánto cuesta construir lo proyectado?",
+        "url": "/indice.html#cap-2-11"
+      },
+      {
+        "clave": "K2",
+        "concepto": "Costo del servicio",
+        "pregunta": "¿Qué cuesta preparar y revisar la entrega?",
+        "url": "/indice.html#apoyo-k2"
+      },
+      {
+        "clave": "K7",
+        "concepto": "Inversión en CC",
+        "pregunta": "¿Qué recursos requiere desarrollar y mantener el producto?",
+        "url": "/indice.html#apoyo-k7"
       }
     ]
   }

@@ -3,11 +3,34 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const form = $('im-controls'), find = $('im-find'), stage = $('im-stage'), book = $('im-book');
-  const fields = [find, stage, book], expand = $('im-expand');
+  const scope = $('im-scope');
+  const fields = [find, stage, book, scope], expand = $('im-expand');
   const groups = Array.from(document.querySelectorAll('.im-section'));
   const top = Array.from(document.querySelectorAll('.im-item'));
   const parts = Array.from(document.querySelectorAll('.im-sub'));
   const entries = [...top,...parts];
+  const domain = el => el.closest('.im-section').dataset.ambito;
+  const controls = [...document.querySelectorAll('.im-scopes a')];
+  const home = $('programa'), business = $('im-biz-head');
+  const allCount = $('im-count').textContent;
+  const setDomain = () => {
+    const mode=scope.value, company=mode==='empresa';
+    document.documentElement.dataset.consulta=mode || 'todo';
+    for (const a of controls) {
+      if(a.hash==='#'+mode) a.setAttribute('aria-current','location');
+      else a.removeAttribute('aria-current');
+    }
+    home.hidden=company;
+    business.hidden=!company;
+    $('atajos').hidden=company;
+    $('ejemplo').hidden=company;
+    $('vinculos').hidden=mode==='programa' || !!(find.value || stage.value || book.value);
+    find.placeholder=company?'Ej. mercado, inversión o K7':mode==='programa'?'Ej. escalera, costos o E11':'Ej. escalera, costos o K2';
+    $('im-stage-label').textContent=company?'Vínculo con el ciclo':'Etapa del ciclo';
+    for (const a of document.querySelectorAll('.im-start a[href$="#consulta"],#im-back')) {
+      a.href=location.pathname+(mode?'?ambito='+mode:'')+'#consulta';
+    }
+  };
   const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const words = s => plain(s).split(/\s+/).filter(Boolean);
   const hay = new Map();
@@ -26,12 +49,15 @@
   }
   const result = $('im-results'), found = $('im-found');
   function filter(){
+    setDomain();
     const keys = words(find.value);
-    const byId = entries.find(el => plain(el.dataset.key) === plain(find.value));
+    const raw=plain(find.value).replace(/^([a-l]) (\d{1,2})$/,'$1$2');
+    const byId = entries.find(el => plain(el.dataset.key) === raw);
     const active = keys.length || stage.value || book.value;
-    const matches = el => (!stage.value || el.dataset.stages.split(' ').includes(stage.value)) &&
+    const matches = el => (!scope.value || domain(el)===scope.value) &&
+      (!stage.value || el.dataset.stages.split(' ').includes(stage.value)) &&
       (!book.value || el.dataset.books.split(' ').includes(book.value)) &&
-      (byId ? el === byId : keys.every(w=>hay.get(el).includes(w)));
+      (byId ? el === byId : keys.every(w=>hay.get(el).includes(w) || w===domain(el)));
     const matchesParts = parts.filter(el=>matches(el));
     const matchesTop = top.filter(el=>matches(el));
     const parents = new Set(matchesParts.map(el=>el.closest('.im-item')));
@@ -50,8 +76,12 @@
     });
     for (const group of groups) group.hidden = !group.querySelector('.im-item:not([hidden])');
     const n = matchesTop.length, m = matchesParts.length;
-    $('im-count').textContent = active ? n+' de 64 entradas · '+m+' de 147 apartados' :
-      '52 capítulos · 12 temas transversales · 147 apartados';
+    const total = entries.filter(el=>!scope.value || domain(el)===scope.value).length;
+    const caption = scope.value==='empresa' ? 'Empresa · 1 tema y 8 apartados' :
+      scope.value==='programa' ? 'Programa · 52 capítulos y 11 temas con 139 apartados' : allCount;
+    $('im-count').textContent = active ? (n+m)+' de '+total+' entradas · '+scope.selectedOptions[0].textContent : caption;
+    $('im-all').hidden=!scope.value;
+    $('im-results').querySelector('h2').textContent=scope.value ? 'Resultados de '+scope.selectedOptions[0].textContent : 'Resultados del índice';
     $('im-empty').hidden = !!(m+n);
     result.hidden = !active || !m && !n;
     found.replaceChildren();
@@ -62,9 +92,17 @@
       for (const el of list){
         const tag = document.createElement('a');
         tag.href = location.pathname+'#'+el.id;
+        tag.dataset.ambito=domain(el);
         const code = document.createElement('span');
         code.textContent = el.dataset.key;
-        tag.append(code,document.createTextNode(title(el)));
+        const name=document.createElement('span');
+        name.className='im-result-label';name.textContent=title(el);
+        if(!scope.value){
+          const group=document.createElement('small');
+          group.textContent=domain(el)==='empresa'?'Empresa':'Programa';
+          name.prepend(group);
+        }
+        tag.append(code,name);
         fragment.appendChild(tag);
       }
       found.appendChild(fragment);
@@ -82,7 +120,7 @@
     filter();
   }
   function clearAll(){
-    fields.forEach(f=>f.value='');
+    [find,stage,book].forEach(f=>f.value='');
     update();
     find.focus();
   }
@@ -90,14 +128,38 @@
   function restore(){
     const request = ++lastRestore;
     const params = new URLSearchParams(location.search);
-    for (const f of fields) f.value=params.get(f.name)||'';
+    for (const f of fields) {
+      f.value=params.get(f.name)||'';
+      if(f.selectedIndex===-1)f.selectedIndex=0;
+    }
     const el = $(location.hash.slice(1));
-    if (el && (el.closest('.im-section')||el.matches('.im-section')) && fields.some(f=>f.value)){
-      fields.forEach(f=>f.value='');
-      history.replaceState(null,'',location.pathname+location.hash);
+    const entrance=el===home || el===$('empresa');
+    const section=el?.closest('.im-section');
+    if (entrance || section || ['ejemplo','vinculos','atajos'].includes(el?.id)){
+      const selected=entrance ? el.id : section?.dataset.ambito || (el.id==='vinculos'?'empresa':'programa');
+      if (fields.some(f=>f.value)) {
+        for(const f of fields) f.value='';
+        history.replaceState(null,'',location.pathname+location.hash);
+      }
+      scope.value=selected;
     }
     filter();
     if (!el) return;
+    if (entrance || el.id==='vinculos') {
+      if(scope.value==='empresa')$('cap-k').open=true;
+      if (entrance) {
+        const choice=controls.find(a=>a.hash===location.hash);
+        if(document.activeElement!==document.body)choice.focus({preventScroll:true});
+        const show=()=>{
+          if(request!==lastRestore || $(location.hash.slice(1))!==el)return;
+          window.scrollTo({top:0,behavior:'instant'});
+        };
+        requestAnimationFrame(show);
+        document.fonts?.ready.then(show);
+        if(document.readyState!=='complete') window.addEventListener('load',show,{once:true});
+        return;
+      }
+    }
     let parent = el;
     while (parent) {
       if (parent.tagName==='DETAILS') parent.open=true;
@@ -119,7 +181,8 @@
   form.hidden = false;
   form.addEventListener('submit',e=>{e.preventDefault();update()});
   find.addEventListener('input',update);
-  for (const select of [stage,book]) select.addEventListener('change',update);
+  for (const select of [stage,book,scope]) select.addEventListener('change',update);
+  $('im-all').addEventListener('click',()=>{scope.value='';update();find.focus()});
   $('im-reset').addEventListener('click',clearAll);
   expand.addEventListener('click',()=>{
     const list=displayed(), open=!list.every(el=>el.open);
@@ -155,6 +218,7 @@
     if (url.href!==location.href) history.pushState(null,'',url);
     restore();
   });
+  // Al buscar desde una ficha, Atrás conserva la consulta y el ámbito del enlace de origen.
   addEventListener('hashchange',restore);
   addEventListener('popstate',restore);
   restore();

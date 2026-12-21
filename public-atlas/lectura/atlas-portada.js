@@ -254,7 +254,9 @@
     for(const item of directory){
       const fromIndex=support && item.key===exact && item.id.startsWith('/indice.html#apoyo-');
       if(!fromIndex && !keys.every(k=>item.terms.includes(k)||(aliases.has(k) && item.terms.includes(aliases.get(k)))))continue;
-      const score=(fromIndex?600:0)+(item.key===q?300:0)+(item.name===q?180:item.name===canonical?140:item.name.startsWith(q)?90:item.name.includes(q)?55:0)
+      const entrance=(q==='empresa' && item.id==='/indice.html#empresa') ||
+        (q==='programa' && item.id==='/indice.html#programa');
+      const score=(entrance?850:0)+(fromIndex?600:0)+(item.key===q?300:0)+(item.name===q?180:item.name===canonical?140:item.name.startsWith(q)?90:item.name.includes(q)?55:0)
         +keys.reduce((n,k)=>n+(item.name.includes(aliases.get(k)||k)?10:0),0)+(item.id==='plan-unico-diseno'&&q==='8x18'?36:0);
       scores.push({item,score});
     }
