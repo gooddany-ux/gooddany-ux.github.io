@@ -85,6 +85,7 @@
 .org-map .org-top,.org-map .fork>div,.org-map .org-base{position:relative;padding:18px 21px;background:var(--paper);border:1px solid #b3c5b6;border-radius:10px}
 .org-map .org-top,.org-map .org-base{max-width:512px;margin-inline:auto;text-align:center}
 .org-map .org-top{background:#194b41;color:white}
+.org-map .org-top p{color:inherit}
 .org-map span{display:block;margin-bottom:3px;font-size:.83rem;font-weight:630;text-transform:uppercase;letter-spacing:.05em}
 .org-map b{display:block;font-size:1.08rem;font-weight:640}
 .org-map p{margin:6px auto 0;font-size:.94rem;line-height:1.55}
