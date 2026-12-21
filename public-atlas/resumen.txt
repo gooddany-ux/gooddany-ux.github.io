@@ -1,6 +1,18 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
-[Índice maestro · IM-01](https://gooddany-ux.github.io/indice.html) · Las tres megaetapas son las tres etapas fundamentales de la metodología. Los 52 capítulos recorren 21 etapas de trabajo. Las 12 consultas transversales sirven en distintos momentos. La presencia de un tema en el índice no acredita su ejecución.
+[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.
+
+**Partes del índice maestro**
+
+[1. Encargo y diseño](https://gooddany-ux.github.io/indice.html#diseno) · [2. Coordinación y entrega](https://gooddany-ux.github.io/indice.html#coordinacion) · [3. Obra y aprendizaje](https://gooddany-ux.github.io/indice.html#obra) · [4. Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales)
+
+**Consultas frecuentes**
+
+[G26 · Seguimiento del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g26) · [G6 · Inicio y visores](https://gooddany-ux.github.io/indice.html#apoyo-g6) · [D4 · Cuatro habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d4) · [D11 · Trabajo con IA](https://gooddany-ux.github.io/indice.html#apoyo-d11) · [E31 · Diccionarios](https://gooddany-ux.github.io/indice.html#apoyo-e31) · [E45 · Bibliotecas](https://gooddany-ux.github.io/indice.html#apoyo-e45) · [E11 · Áreas y mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-e11) · [H4 · Elementos](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [I4 · Siete hitos](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [I8 · Hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i8)
+
+Los códigos de la parte IV y las referencias de evidencia se consultan por separado. Por ejemplo, F1 presenta un recorrido técnico y F01 remite a una prueba. La edición de la guía no cambia el estado probado del producto. El tomo 11 es de consulta reservada.
+
+Para citar una función, identifica la etapa, la revisión, el caso observado y el límite de la comprobación. Si falta la prueba correspondiente, indica «Por comprobar». El índice distingue 52 capítulos de proyecto y 12 temas de apoyo. Los 147 apartados dependen de esos 12 temas.
 
 Edición integral del 20 de diciembre de 2026 · [Portada](https://gooddany-ux.github.io/) · [Índice de 75 lecturas](https://gooddany-ux.github.io/resumen.html) · [Lectura continua y antecedentes](https://gooddany-ux.github.io/resumen.md) · [Datos estructurados](https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json)
 
@@ -11461,13 +11473,99 @@ Vocabulario y representación prevista por el catálogo. El estado declarado de 
 - [ORG-PROPIEDAD · Propiedad personalizada](https://gooddany-ux.github.io/elementos.html#ORG-PROPIEDAD) — Parcial. propiedad, parámetro, dato del elemento. Propiedades · nombre, miembros. Vistas · Documentación.
 - [ORG-ELEM-LIBRE · Elemento libre (lo que proponga el cerebro creativo)](https://gooddany-ux.github.io/elementos.html#ORG-ELEM-LIBRE) — En desarrollo. elemento libre, elemento nuevo, lo que propone el cerebro, elemento a medida. Propiedades · nombre, miembros. Vistas · Documentación.
 
-## [Índice maestro · IM-01](https://gooddany-ux.github.io/indice.html)
+## [Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html)
 
-Las tres megaetapas son las tres etapas fundamentales de la metodología. Los 52 capítulos recorren 21 etapas de trabajo. Las 12 consultas transversales sirven en distintos momentos. La presencia de un tema en el índice no acredita su ejecución.
+Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.
 
-Cada capítulo propone una pregunta y una comprobación. Los tomos orientan la lectura. Las fichas de evidencia acreditan sólo el caso y alcance que describen. Sin evidencia directa del uso que buscas, el resultado queda por comprobar.
+Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar.
 
 El ciclo reúne 21 etapas en 8 bloques. Los 3 horizontes de entrega separan proyecto, ejecución y operación. El Plan Único mide 7 hitos de desarrollo, con 6 de 7 comprobados en el corte del Atlas. El caso de 8 × 18 m sigue sin una planta adoptada y verificada en planta y corte.
+
+### Las 21 etapas y los recursos que utilizan
+
+[01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · Encargo identificado, intención y canal de entrada.
+
+[B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1) · [D1 · Qué interpreta la IA y qué calcula CC](https://gooddany-ux.github.io/indice.html#apoyo-d1) · [G7 · Inicio y el área de proyectos](https://gooddany-ux.github.io/indice.html#apoyo-g7) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=1#consulta)
+
+[02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02) · Predio, escala de documentos y procedencia.
+
+[E25 · Territorio y fuentes geográficas](https://gooddany-ux.github.io/indice.html#apoyo-e25) · [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22) · [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=2#consulta)
+
+[03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03) · Jurisdicción, datos de la norma y responsable.
+
+[E26 · Cobertura de fuentes normativas](https://gooddany-ux.github.io/indice.html#apoyo-e26) · [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=3#consulta)
+
+[04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04) · Tipos de espacio, capacidad, equipamiento y medidas.
+
+[E12 · Nombres, equivalencias y ámbito](https://gooddany-ux.github.io/indice.html#apoyo-e12) · [E14 · Superficies y criterio de dimensionamiento](https://gooddany-ux.github.io/indice.html#apoyo-e14) · [C3 · Nueve dotaciones de mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-c3) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=4#consulta)
+
+[05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05) · Alternativas, criterios, exclusiones y evidencia.
+
+[E23 · Patrones, precedentes y estilos](https://gooddany-ux.github.io/indice.html#apoyo-e23) · [C5 · Comparar opciones sin ocultar pérdidas](https://gooddany-ux.github.io/indice.html#apoyo-c5) · [I4 · Los siete hitos del Plan Único](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=5#consulta)
+
+[06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · Selección, aprobación y revisión reabierta.
+
+[B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2) · [G11 · Seguimiento automático del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11) · [G13 · Preferida, elegida y guardada](https://gooddany-ux.github.io/indice.html#apoyo-g13) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=6#consulta)
+
+[07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07) · Entradas de cada cálculo y responsable de revisarlo.
+
+[F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=7#consulta)
+
+[08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · Interferencias, responsables y efectos de los cambios.
+
+[B3 · Las siete disciplinas y sus responsables](https://gooddany-ux.github.io/indice.html#apoyo-b3) · [F1 · Cómo seguir un dato entre módulos](https://gooddany-ux.github.io/indice.html#apoyo-f1) · [G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=8#consulta)
+
+[09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09) · Visibilidad, plano, formato y escala de salida.
+
+[H5 · Perfil gráfico y lectura del dibujo](https://gooddany-ux.github.io/indice.html#apoyo-h5) · [H8 · Controles de las 16 familias de planos](https://gooddany-ux.github.io/indice.html#apoyo-h8) · [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=9#consulta)
+
+[10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10) · Dimensiones BIM e información en el receptor.
+
+[H9 · La convención BIM de CC](https://gooddany-ux.github.io/indice.html#apoyo-h9) · [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10) · [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=10#consulta)
+
+[11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11) · Recursos de escena, ejecutor y control visual.
+
+[E27 · Modelos, recursos y materiales](https://gooddany-ux.github.io/indice.html#apoyo-e27) · [G3 · Las cinco vistas de seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g3) · [D2 · Modelos, agentes y asistentes de desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-d2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=11#consulta)
+
+[12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12) · Unidad, medición y origen del costo.
+
+[E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28) · [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1) · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=12#consulta)
+
+[13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13) · Modelo elegido, ficha del artículo y permiso de uso.
+
+[E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22) · [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=13#consulta)
+
+[14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14) · Actividad, alcance del suministro y programación.
+
+[H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10) · [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=14#consulta)
+
+[15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · Responsable, alcance y documentos solicitados.
+
+[H7 · Familias de documentos técnicos](https://gooddany-ux.github.io/indice.html#apoyo-h7) · [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1) · [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=15#consulta)
+
+[16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16) · Reapertura del paquete y destinatario correcto.
+
+[H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11) · [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1) · [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=16#consulta)
+
+[17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · Apertura, responsables y juego vigente de obra.
+
+[B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4) · [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=17#consulta)
+
+[18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · Medición, incidencias, pruebas y seguimiento.
+
+[I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9) · [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8) · [G19 · Campo, realidad aumentada y colaboración](https://gooddany-ux.github.io/indice.html#apoyo-g19) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=18#consulta)
+
+[19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · Cambio autorizado, plano final y costo.
+
+[G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5) · [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1) · [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=19#consulta)
+
+[20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · Recepción, garantías, instrucciones y pendientes.
+
+[L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3) · [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1) · [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=20#consulta)
+
+[21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21) · Lección documentada, traspaso y decisión futura.
+
+[B5 · Memoria, aprendizaje y MOSCA](https://gooddany-ux.github.io/indice.html#apoyo-b5) · [A1 · Qué persigue el arquitecto virtual](https://gooddany-ux.github.io/indice.html#apoyo-a1) · [J2 · Relevo, instalación y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-j2) · [Consultar capítulos](https://gooddany-ux.github.io/indice.html?etapa=21#consulta)
 
 ### 01 · [Encargo y diseño](https://gooddany-ux.github.io/indice.html#diseno) · Diseño arquitectónico y anteproyecto
 
@@ -11481,6 +11579,80 @@ El encargo se traduce en espacios, recorridos y alternativas sobre el terreno. L
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Inicio del expediente** · Identificar si se abre una obra nueva, se continúa un encargo o se modifica una revisión ya emitida.
+- **Canal de entrada** · Relacionar Inicio, visor o asistente con el mismo encargo. Registrar qué mensaje originó cada cambio.
+- **Documentos recibidos** · Distinguir escritura, levantamiento, croquis, planos previos, fotos y referencias de estilo. Conservar sus unidades y su autoría.
+- **Continuidad** · Asignar responsable y siguiente acción. Al retomar, recuperar el último resultado confirmado y evitar duplicar trabajo.
+
+##### Puntos de revisión
+
+- Inicio del programa y reconocimiento del entorno.
+- Identificación del usuario.
+- Creación o recuperación de un proyecto.
+- Registrar el canal utilizado y el texto exacto del usuario.
+- Recepción de documentos, fotografías, videos y croquis.
+- Identificación de correcciones a un proyecto existente.
+- Recuperación de un encargo interrumpido.
+- Asignación de identidad y revisión al expediente.
+- Determinación del alcance contratado.
+
+**Apoyo transversal**
+
+- [G7 · Inicio y el área de proyectos](https://gooddany-ux.github.io/indice.html#apoyo-g7)
+- [G24 · Qué usar para seguir el ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g24)
+- [D1 · Qué interpreta la IA y qué calcula CC](https://gooddany-ux.github.io/indice.html#apoyo-d1)
+- [D4 · Las cuatro habilidades de CC Arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-d4)
+
+**Más consultas relacionadas**
+
+- [A1 · Qué persigue el arquitecto virtual](https://gooddany-ux.github.io/indice.html#apoyo-a1)
+- [A2 · Cómo cambió el alcance](https://gooddany-ux.github.io/indice.html#apoyo-a2)
+- [A3 · Las 75 lecturas temáticas](https://gooddany-ux.github.io/indice.html#apoyo-a3)
+- [B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1)
+- [D8 · 04   Arquitectura e ingeniería de software](https://gooddany-ux.github.io/indice.html#apoyo-d8)
+- [D10 · Cómo reconocer la guía vigente](https://gooddany-ux.github.io/indice.html#apoyo-d10)
+- [D11 · Cómo trabajamos con las IA](https://gooddany-ux.github.io/indice.html#apoyo-d11)
+- [D12 · Quién dirige, quién opera y quién revisa](https://gooddany-ux.github.io/indice.html#apoyo-d12)
+- [D13 · Un punto de partida compartido](https://gooddany-ux.github.io/indice.html#apoyo-d13)
+- [D16 · Las quince reglas de intervención](https://gooddany-ux.github.io/indice.html#apoyo-d16)
+- [D19 · Relevo entre Codex y Claude](https://gooddany-ux.github.io/indice.html#apoyo-d19)
+- [D20 · Presupuesto de trabajo y límites de autonomía](https://gooddany-ux.github.io/indice.html#apoyo-d20)
+- [E6 · Lenguaje operativo de las órdenes](https://gooddany-ux.github.io/indice.html#apoyo-e6)
+- [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+- [E29 · Los trece tomos como fuentes](https://gooddany-ux.github.io/indice.html#apoyo-e29)
+- [E30 · Guía de los tomos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e30)
+- [E45 · Qué biblioteca consultar primero](https://gooddany-ux.github.io/indice.html#apoyo-e45)
+- [F1 · Cómo seguir un dato entre módulos](https://gooddany-ux.github.io/indice.html#apoyo-f1)
+- [F4 · Archivos, entradas y definiciones](https://gooddany-ux.github.io/indice.html#apoyo-f4)
+- [F5 · Cuánto ocupa cada conjunto](https://gooddany-ux.github.io/indice.html#apoyo-f5)
+- [F6 · Contratos, errores y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-f6)
+- [G1 · Canales de entrada y consulta](https://gooddany-ux.github.io/indice.html#apoyo-g1)
+- [G2 · Seguimiento automático y vista compacta](https://gooddany-ux.github.io/indice.html#apoyo-g2)
+- [G4 · Cómo se relacionan las distintas numeraciones](https://gooddany-ux.github.io/indice.html#apoyo-g4)
+- [G6 · Inicio, visores y ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g6)
+- [G8 · Compacta, Clásica y presentación 2027](https://gooddany-ux.github.io/indice.html#apoyo-g8)
+- [G9 · El carril de seis momentos](https://gooddany-ux.github.io/indice.html#apoyo-g9)
+- [G10 · Diez accesos opcionales del visor](https://gooddany-ux.github.io/indice.html#apoyo-g10)
+- [G11 · Seguimiento automático del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11)
+- [G15 · Qué otra ventana conviene abrir](https://gooddany-ux.github.io/indice.html#apoyo-g15)
+- [G20 · 27 páginas y plantillas del visor](https://gooddany-ux.github.io/indice.html#apoyo-g20)
+- [G21 · Cómo se desarrolla una interfaz de CC](https://gooddany-ux.github.io/indice.html#apoyo-g21)
+- [G22 · Avance del ciclo en la tarjeta «Tu casa»](https://gooddany-ux.github.io/indice.html#apoyo-g22)
+- [G23 · Iniciar el trabajo y examinar el proceso](https://gooddany-ux.github.io/indice.html#apoyo-g23)
+- [G25 · Qué se comprobó sobre las pantallas](https://gooddany-ux.github.io/indice.html#apoyo-g25)
+- [G26 · Cómo llegar al seguimiento del ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g26)
+- [J1 · Cuándo cambia cada versión](https://gooddany-ux.github.io/indice.html#apoyo-j1)
+- [J2 · Relevo, instalación y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-j2)
+- [K4 · Dirección y producto](https://gooddany-ux.github.io/indice.html#apoyo-k4)
+- [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
+- [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+**Páginas relacionadas**
+
+- [L02 · El recorrido de una casa](https://gooddany-ux.github.io/lectura/recorrido.html)
+
 #### [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
 
 ¿Qué pidió el cliente y qué interpretó el programa? Separa cantidades, condiciones obligatorias y preferencias. Si de tres recámaras una va abajo, la ficha y los planos deben seguir sumando tres.
@@ -11488,6 +11660,76 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/funcionamiento.html#programa) · [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · [04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Personas y rutinas** · Describir habitantes, visitas, horarios, trabajo en casa, cuidados y necesidades de accesibilidad declaradas.
+- **Programa mínimo** · Distinguir una actividad indispensable de un local opcional que podría compartirla con otra.
+- **Condiciones y prioridades** · Separar lo obligatorio, lo preferido y lo que puede negociarse. Ante contradicciones, identificar la decisión que debe tomar el cliente.
+- **Recursos y futuro** · Aclarar presupuesto orientativo, plazos, crecimiento previsto, etapas de construcción y piezas que deben conservarse.
+
+##### Puntos de revisión
+
+«Quiero una casa de dos niveles, moderna, para una familia de cinco integrantes, con tres recámaras, cochera para dos automóviles, jardín y una cocina amplia.»
+
+| Variable | Información que debe interpretar |
+|---|---|
+| Género arquitectónico | Vivienda unifamiliar. |
+| Número de niveles | Dos. |
+| Habitantes | Cinco personas. |
+| Programa | Tres recámaras, cochera, jardín y cocina amplia. Aclarar baños y servicios. |
+| Capacidad | Dos automóviles y cinco habitantes. Confirmar las plazas de mesa y el reparto de dormitorios. |
+| Estilo | Moderno, sujeto a interpretación y preferencias. |
+| Prioridades | Funciones que deben conservarse. |
+| Restricciones | Presupuesto, terreno, normativa y condiciones particulares. |
+| Información faltante | Datos que es necesario solicitar o confirmar. |
+
+###### Necesidades por confirmar
+
+- Edades y composición familiar.
+- Rutinas de los habitantes.
+- Personas mayores.
+- Discapacidad y accesibilidad.
+- Mascotas.
+- Trabajo desde casa.
+- Visitas.
+- Necesidades de almacenamiento.
+- Crecimiento futuro.
+- Capacidad económica y presupuesto declarado.
+- Preferencias culturales.
+- Privacidad.
+- Necesidades de adaptación y flexibilidad.
+
+El programa debe distinguir lo que el cliente confirmó, lo que sugirió y lo que CC está proponiendo como solución.
+
+**Apoyo transversal**
+
+- [D1 · Qué interpreta la IA y qué calcula CC](https://gooddany-ux.github.io/indice.html#apoyo-d1)
+- [E2 · Cómo distinguir un sinónimo de otra necesidad](https://gooddany-ux.github.io/indice.html#apoyo-e2)
+- [A1 · Qué persigue el arquitecto virtual](https://gooddany-ux.github.io/indice.html#apoyo-a1)
+- [D11 · Cómo trabajamos con las IA](https://gooddany-ux.github.io/indice.html#apoyo-d11)
+
+**Más consultas relacionadas**
+
+- [B5 · Memoria, aprendizaje y MOSCA](https://gooddany-ux.github.io/indice.html#apoyo-b5)
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [D15 · Convertir una intención en una prueba](https://gooddany-ux.github.io/indice.html#apoyo-d15)
+- [D21 · Cómo aprende el despacho de una corrección](https://gooddany-ux.github.io/indice.html#apoyo-d21)
+- [E1 · Qué diccionario responde cada pregunta](https://gooddany-ux.github.io/indice.html#apoyo-e1)
+- [E6 · Lenguaje operativo de las órdenes](https://gooddany-ux.github.io/indice.html#apoyo-e6)
+- [E12 · Nombres, equivalencias y ámbito](https://gooddany-ux.github.io/indice.html#apoyo-e12)
+- [E31 · Qué versión corresponde a cada vocabulario](https://gooddany-ux.github.io/indice.html#apoyo-e31)
+- [E33 · Del término a un local identificable](https://gooddany-ux.github.io/indice.html#apoyo-e33)
+- [E34 · Pruebas de significado para el encargo](https://gooddany-ux.github.io/indice.html#apoyo-e34)
+- [G1 · Canales de entrada y consulta](https://gooddany-ux.github.io/indice.html#apoyo-g1)
+- [I2 · Los 25 campos de la ficha maestra](https://gooddany-ux.github.io/indice.html#apoyo-i2)
+- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
+- [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
+- [K5 · Mercado y ventas](https://gooddany-ux.github.io/indice.html#apoyo-k5)
+
+**Páginas relacionadas**
+
+- [L19 · Obra nueva y remodelación](https://gooddany-ux.github.io/lectura/remodelacion-intervencion.html)
 
 #### [1.3 · Clasificación de los géneros arquitectónicos](https://gooddany-ux.github.io/indice.html#cap-1-3)
 
@@ -11497,6 +11739,36 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se desarrolla
+
+- **Tipo de intervención** · Diferenciar obra nueva, ampliación, adecuación, conservación y regularización. Ubicar qué se mantiene y qué se modifica.
+- **Destino y ocupación** · Identificar vivienda, comercio, oficinas, equipamiento o uso mixto y las personas que comparten o separan recorridos.
+- **Escala de operación** · Relacionar unidades, aforos, horarios, abastecimiento y mantenimiento con los accesos y los servicios.
+- **Reglas aplicables** · Seleccionar únicamente criterios respaldados para ese género. Identificar qué necesita investigación o revisión especializada.
+
+##### Puntos de revisión
+
+###### Un programa cambia con su uso
+
+| Pregunta | Decisión para este encargo |
+|---|---|
+| ¿Quién entra? | En una vivienda, separar a familia, visitas y servicio. En un consultorio, rastrear al paciente, acompañante y personal. |
+| ¿Qué se comparte? | En un conjunto, distinguir el acceso común del acceso de cada vivienda. Un lote y varias unidades cambian el programa. |
+| ¿Qué permanece? | Si es ampliación, levantar primero lo existente y acordar qué piezas deben conservarse. |
+| ¿Qué se entrega? | Anotar si se pide anteproyecto, expediente técnico o preparación de obra. El género por sí solo deja abierto el alcance. |
+
+Elegir una tipología orienta la búsqueda. El encargo confirmado decide qué funciones se incluyen. Las referencias por género se encuentran en IV · E.
+
+**Apoyo transversal**
+
+- [E7 · Programa por género de proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e7)
+- [E8 · Ocho programas de referencia](https://gooddany-ux.github.io/indice.html#apoyo-e8)
+- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
+
+**Páginas relacionadas**
+
+- [L18 · Propósito y géneros de proyecto](https://gooddany-ux.github.io/lectura/proposito-generos.html)
+
 #### [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
 
 ¿Dónde se puede apoyar la primera propuesta? Relaciona ubicación, norte, linderos, accesos, cotas y pendientes con su fuente. Distingue el relieve aproximado de la topografía medida y comprueba su lectura en un corte.
@@ -11504,6 +11776,97 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/diseno.html#terreno) · [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [T08](https://gooddany-ux.github.io/tomos/08.html) · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03) · [F16](https://gooddany-ux.github.io/auditoria.html#estado-F16)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Referencia geográfica** · Relacionar dirección, coordenadas, norte y sistema de referencia con el polígono e identificar posibles discrepancias.
+- **Levantamiento** · Conservar vértices, linderos, niveles, banco de referencia, pendientes y precisión de cada fuente.
+- **Frente y entorno** · Ubicar calle, banqueta, accesos, servicios, colindancias, vegetación, construcciones existentes y obstáculos.
+- **Contexto ambiental** · Estudiar asoleamiento, vientos, lluvia, ruido, vistas y privacidad. Verificar qué datos describen el predio y cuáles sólo la localidad.
+
+##### Puntos de revisión
+
+###### Ubicación geográfica
+
+- Dirección.
+- País, estado y municipio.
+- Coordenadas geográficas.
+- GPS.
+- Altitud.
+- Orientación.
+- Localización urbana o rural.
+- Contexto inmediato.
+- Vialidades y accesos.
+
+###### Geometría del lote
+
+- Polígono del terreno.
+- Frente y fondo.
+- Superficie.
+- Ángulos.
+- Colindancias.
+- Terrenos regulares e irregulares.
+- Terrenos en esquina.
+- Terrenos con dos o más frentes.
+- Terrenos entre medianeras.
+
+###### Topografía
+
+- Curvas de nivel.
+- Pendiente longitudinal y transversal.
+- Elevaciones.
+- Desniveles.
+- Levantamientos.
+- Nubes de puntos.
+- Plataformas.
+- Cortes y rellenos.
+- Relación con la banqueta.
+- Nivel de desplante propuesto.
+
+###### Condiciones ambientales
+
+- Asoleamiento.
+- Trayectoria solar.
+- Temperatura.
+- Vientos.
+- Precipitación.
+- Humedad.
+- Vegetación.
+- Vistas favorables y desfavorables.
+- Ruido.
+- Condiciones del entorno.
+
+###### Riesgos y afectaciones
+
+- Atlas de riesgos.
+- Inundaciones.
+- Deslizamientos.
+- Cercanía a ríos y cuerpos de agua.
+- Riesgo sísmico.
+- Zonas de conservación.
+- Zonas históricas.
+- Zonas federales.
+- Servidumbres.
+- Infraestructura existente.
+
+Cada dato deberá indicar su procedencia, precisión y vigencia, así como la forma en que puede modificar las decisiones de diseño.
+
+**Apoyo transversal**
+
+- [E25 · Territorio y fuentes geográficas](https://gooddany-ux.github.io/indice.html#apoyo-e25)
+- [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Más consultas relacionadas**
+
+- [D14 · Investigar sin perder el contexto del proyecto](https://gooddany-ux.github.io/indice.html#apoyo-d14)
+- [E18 · Qué revisar cuando una fuente cambia](https://gooddany-ux.github.io/indice.html#apoyo-e18)
+
+**Páginas relacionadas**
+
+- [L19 · Obra nueva y remodelación](https://gooddany-ux.github.io/lectura/remodelacion-intervencion.html)
+- [L71 · Sombra, temperatura y energía](https://gooddany-ux.github.io/lectura/luz-rayos-energia.html)
+- [Encargo, sitio y normativa](https://gooddany-ux.github.io/areas/encargo-sitio.html)
 
 #### [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
 
@@ -11513,6 +11876,52 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Jurisdicción** · Distinguir competencias y fuentes federales, estatales y municipales. Documentar la fecha y alcance de aplicación propuesto.
+- **Riesgo y afectaciones** · Revisar antecedentes de inundación, deslave, cauces, zonas históricas o federales y servidumbres. Localizar las verificaciones prediales pendientes.
+- **Envolvente posible** · Representar usos, retiros, alturas y superficies admisibles sólo con datos aplicables. Separar huella, área construida por nivel y suelo descubierto.
+- **Dictamen de viabilidad** · Identificar alternativas compatibles, decisiones condicionadas y restricciones que impiden seguir con la opción estudiada.
+
+##### Puntos de revisión
+
+- Disposiciones federales.
+- Legislación estatal.
+- Reglamentación municipal.
+- Programas de desarrollo urbano.
+- Uso de suelo.
+- Compatibilidad de actividades.
+- Coeficientes de ocupación y utilización.
+- Superficies libres.
+- Restricciones frontales, laterales y posteriores.
+- Alturas permitidas.
+- Niveles.
+- Estacionamientos.
+- Accesibilidad.
+- Iluminación y ventilación.
+- Protección civil.
+- Requisitos de licencia.
+- Autorizaciones complementarias.
+
+El resultado debería ser una ficha de factibilidad que distinga lo permitido, lo condicionado, lo prohibido y lo que requiere investigación o confirmación profesional.
+
+**Apoyo transversal**
+
+- [E26 · Cobertura de fuentes normativas](https://gooddany-ux.github.io/indice.html#apoyo-e26)
+- [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Más consultas relacionadas**
+
+- [E18 · Qué revisar cuando una fuente cambia](https://gooddany-ux.github.io/indice.html#apoyo-e18)
+- [E19 · Libros, bibliografía y páginas recuperadas](https://gooddany-ux.github.io/indice.html#apoyo-e19)
+- [E20 · Libros y documentos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e20)
+- [G16 · Documentos, consulta técnica y costos](https://gooddany-ux.github.io/indice.html#apoyo-g16)
+
+**Páginas relacionadas**
+
+- [L20 · Superficies, COS, CUS y CAS](https://gooddany-ux.github.io/lectura/superficies-coeficientes.html)
+
 #### [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
 
 ¿Cómo se transforma una necesidad en un espacio medible? Relaciona cada actividad con capacidad, equipo, nivel y superficie útil. Una cochera parcialmente descubierta puede cumplir una sola función aunque se midan por separado sus superficies.
@@ -11520,6 +11929,59 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/diseno.html#areas) · [04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T08](https://gooddany-ux.github.io/tomos/08.html) · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04) · [F12](https://gooddany-ux.github.io/auditoria.html#estado-F12) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Normalización de nombres** · Vincular sinónimos como dormitorio y recámara. Conservar dos recintos cuando tienen identidad, ocupantes o niveles distintos.
+- **Funciones compartidas** · Diferenciar sala-comedor integrado de dos locales independientes. Contabilizar una franja descubierta de la cochera según su función y cubierta.
+- **Cuadro de áreas** · Separar mínimo funcional, objetivo y máximo justificado por ocupación, mobiliario, uso y restricciones. Documentar qué dato sigue abierto.
+- **Programa verificable** · Asignar identidad, cantidad, nivel, capacidad, adyacencias y criterio de aceptación a cada necesidad. Definir los entregables esperados.
+
+##### Puntos de revisión
+
+- Identificación de locales.
+- Unificación de nombres y sinónimos.
+- Clasificación por grupos funcionales.
+- Espacios obligatorios y complementarios.
+- Espacios de función múltiple.
+- Capacidades.
+- Dimensiones mínimas.
+- Dimensiones objetivo.
+- Dimensiones máximas.
+- Superficie construida.
+- Superficie cubierta.
+- Superficie exterior.
+- Superficie libre.
+- Necesidades de mobiliario.
+- Relaciones horizontales y verticales.
+
+Por ejemplo, una cochera puede contener una parte cubierta y otra descubierta. Ambas pueden pertenecer a la misma función de estacionamiento, conservando por separado sus condiciones físicas y sus superficies.
+
+**Apoyo transversal**
+
+- [E2 · Cómo distinguir un sinónimo de otra necesidad](https://gooddany-ux.github.io/indice.html#apoyo-e2)
+- [E3 · Una cochera con dos condiciones de cubierta](https://gooddany-ux.github.io/indice.html#apoyo-e3)
+- [E4 · Patio, jardín, vacío y doble altura](https://gooddany-ux.github.io/indice.html#apoyo-e4)
+- [E34 · Pruebas de significado para el encargo](https://gooddany-ux.github.io/indice.html#apoyo-e34)
+
+**Más consultas relacionadas**
+
+- [B6 · Seis funciones que conectan los motores](https://gooddany-ux.github.io/indice.html#apoyo-b6)
+- [C3 · Nueve dotaciones de mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-c3)
+- [D1 · Qué interpreta la IA y qué calcula CC](https://gooddany-ux.github.io/indice.html#apoyo-d1)
+- [D5 · 01   Arquitectura y planos](https://gooddany-ux.github.io/indice.html#apoyo-d5)
+- [E7 · Programa por género de proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e7)
+- [E8 · Ocho programas de referencia](https://gooddany-ux.github.io/indice.html#apoyo-e8)
+- [E9 · Ficha de espacio y relaciones](https://gooddany-ux.github.io/indice.html#apoyo-e9)
+- [E11 · Los diez grupos residenciales](https://gooddany-ux.github.io/indice.html#apoyo-e11)
+- [E14 · Superficies y criterio de dimensionamiento](https://gooddany-ux.github.io/indice.html#apoyo-e14)
+- [E33 · Del término a un local identificable](https://gooddany-ux.github.io/indice.html#apoyo-e33)
+- [E35 · Excepciones y atributos de área](https://gooddany-ux.github.io/indice.html#apoyo-e35)
+
+**Páginas relacionadas**
+
+- [L55 · Programa y dimensiones](https://gooddany-ux.github.io/lectura/programa-y-dimensiones.html)
+- [Cómo toma forma una casa](https://gooddany-ux.github.io/diseno.html)
 
 #### [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
 
@@ -11529,6 +11991,47 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Jerarquía espacial** · Ordenar desde la calle hasta las áreas de encuentro, transición, descanso y servicio. Distinguir ingreso al predio e ingreso a la vivienda.
+- **Tipo de relación** · Separar estar cerca, colindar, comunicar directamente, ver, ventilar y evitar el paso a través de otro espacio.
+- **Rutas por usuario** · Trazar visitas, familia, abastecimiento, mantenimiento y recorridos accesibles. Señalar cruces y pasos que invaden la intimidad.
+- **Relación entre plantas** · Relacionar núcleos húmedos, apoyos, vacíos y fachadas por nivel. Estudiar dónde conviene alinear y dónde un desfase aporta valor.
+
+##### Puntos de revisión
+
+###### Prueba de recorrido en una casa de dos niveles
+
+| Desde dónde | Qué se debe poder hacer |
+|---|---|
+| Banqueta | Distinguir el acceso al terreno y la puerta de la casa. Pueden coincidir. Localizar el paso peatonal aunque haya dos autos. |
+| Sala | Alcanzar el sanitario de visitas sin entrar en una recámara. Distinguir el jardín visible del jardín al que se puede salir. |
+| Comedor | Servir desde la cocina y llegar al patio con las sillas en uso. Si el paso corta la mesa, revisar orientación y borde libre. |
+| Escalera | Dibujar el desembarco superior y su relación con puertas y vacío. Comprobar que la ruta continúa después del último peldaño. |
+
+Conservar una habitación por cada necesidad identificada. El diccionario de áreas y las relaciones posibles se consultan en IV · E.
+
+**Apoyo transversal**
+
+- [E11 · Los diez grupos residenciales](https://gooddany-ux.github.io/indice.html#apoyo-e11)
+- [E12 · Nombres, equivalencias y ámbito](https://gooddany-ux.github.io/indice.html#apoyo-e12)
+- [E13 · Uso, equipo y relación de las 34 fichas](https://gooddany-ux.github.io/indice.html#apoyo-e13)
+- [E14 · Superficies y criterio de dimensionamiento](https://gooddany-ux.github.io/indice.html#apoyo-e14)
+
+**Más consultas relacionadas**
+
+- [E1 · Qué diccionario responde cada pregunta](https://gooddany-ux.github.io/indice.html#apoyo-e1)
+- [E3 · Una cochera con dos condiciones de cubierta](https://gooddany-ux.github.io/indice.html#apoyo-e3)
+- [E4 · Patio, jardín, vacío y doble altura](https://gooddany-ux.github.io/indice.html#apoyo-e4)
+- [E5 · Glosario de arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-e5)
+- [E9 · Ficha de espacio y relaciones](https://gooddany-ux.github.io/indice.html#apoyo-e9)
+- [E10 · Tres lenguajes de relación](https://gooddany-ux.github.io/indice.html#apoyo-e10)
+- [E15 · Del catálogo a una habitación concreta](https://gooddany-ux.github.io/indice.html#apoyo-e15)
+- [E31 · Qué versión corresponde a cada vocabulario](https://gooddany-ux.github.io/indice.html#apoyo-e31)
+- [E32 · Glosario V13 · 80 términos troncales](https://gooddany-ux.github.io/indice.html#apoyo-e32)
+- [E35 · Excepciones y atributos de área](https://gooddany-ux.github.io/indice.html#apoyo-e35)
+- [E39 · Diagramas de espacios y fragmentos](https://gooddany-ux.github.io/indice.html#apoyo-e39)
+
 #### [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
 
 ¿Qué superficie necesita el mobiliario cuando alguien lo utiliza? Mide cada pieza, su maniobra y el paso. Usa la unión de las huellas para contar la superficie una sola vez y revisa si dos usos simultáneos se estorban, por ejemplo al retirar una silla.
@@ -11536,6 +12039,47 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/diseno.html#mobiliario) · [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [T08](https://gooddany-ux.github.io/tomos/08.html) · [F14](https://gooddany-ux.github.io/auditoria.html#estado-F14) · [F15](https://gooddany-ux.github.io/auditoria.html#estado-F15) · [F19](https://gooddany-ux.github.io/auditoria.html#estado-F19) · [F20](https://gooddany-ux.github.io/auditoria.html#estado-F20) · [F30](https://gooddany-ux.github.io/auditoria.html#estado-F30)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Piezas individuales** · Especificar ancho, fondo, alto, giro, frente, apoyo y posición de cada artículo. Diferenciar mueble suelto, empotrado, suspendido y sobrepuesto.
+- **Acomodo en uso** · Colocar mesa y sillas por pieza, cama y burós, sofá y foco visual. Revisar cajones, puertas, sillas retiradas y acceso de limpieza.
+- **Variantes de tamaño** · Comparar productos reales de la misma capacidad. Conservar las piezas elegidas por el cliente e identificar las medidas supuestas.
+- **Ajuste del local** · Probar giro o cambio de posición antes de mover un muro. Si sobra superficie, ensayar devolverla al exterior y revisar los recintos vecinos.
+
+##### Puntos de revisión
+
+###### Prueba conjunta de seis plazas y un paso
+
+| Situación | Qué se contrasta en el modelo |
+|---|---|
+| Mesa en reposo | Asignar identidad y frente a la mesa y a cada silla. Conservar las plazas pedidas, las piezas confirmadas y el nivel. |
+| Comedor ocupado | Simular el retiro de las sillas y el paso de quien sirve. Localizar el punto más angosto de la ruta y el obstáculo. |
+| Salida al jardín | Abrir la hoja hacia el lado previsto. Comprobar la ruta cuando otra persona permanece sentada. |
+| Ajuste | Probar mesa y sillas en otra posición. Si falla el recinto, cambiar el paso o su borde y revisar cocina y fachada. |
+
+Si se recupera una franja sin perder función, estudiar su devolución al exterior. Para la superficie de uso y las dotaciones, ver IV · C.
+
+**Apoyo transversal**
+
+- [C4 · Un comedor para seis personas](https://gooddany-ux.github.io/indice.html#apoyo-c4)
+- [C3 · Nueve dotaciones de mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-c3)
+- [E14 · Superficies y criterio de dimensionamiento](https://gooddany-ux.github.io/indice.html#apoyo-e14)
+
+**Más consultas relacionadas**
+
+- [C2 · Mobiliario, área y movimiento](https://gooddany-ux.github.io/indice.html#apoyo-c2)
+- [E13 · Uso, equipo y relación de las 34 fichas](https://gooddany-ux.github.io/indice.html#apoyo-e13)
+- [E15 · Del catálogo a una habitación concreta](https://gooddany-ux.github.io/indice.html#apoyo-e15)
+- [E40 · Librerías adquiridas y archivos de SketchUp](https://gooddany-ux.github.io/indice.html#apoyo-e40)
+- [E41 · Muebles que pueden llegar al modelo](https://gooddany-ux.github.io/indice.html#apoyo-e41)
+
+**Páginas relacionadas**
+
+- [L33 · Personas, posturas y actividad](https://gooddany-ux.github.io/lectura/personas-posturas.html)
+- [L60 · Relaciones de mobiliario](https://gooddany-ux.github.io/lectura/muebles-relaciones.html)
+- [Interiores y acomodador de muebles](https://gooddany-ux.github.io/areas/interiores-muebles.html)
+- [Cómo toma forma una casa](https://gooddany-ux.github.io/diseno.html)
 
 #### [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
 
@@ -11545,6 +12089,90 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Idea rectora** · Traducir la intención en una relación reconocible, por ejemplo una sala conectada a un jardín protegido.
+- **Partido y zonificación** · Reservar primero accesos, espacios exteriores, núcleo vertical y áreas de organización. Probar más de una estructura espacial.
+- **Boceto y geometría** · Transformar la idea en posiciones y recintos por nivel. Conservar lo que el croquis exige y señalar desviaciones justificadas.
+- **Variación controlada** · Cambiar una decisión relevante y medir su efecto. Mantener identificable cada alternativa desde la idea hasta el descarte o adopción.
+
+##### Puntos de revisión
+
+1. Interpretación del encargo.
+2. Identificación de la intención arquitectónica.
+3. Consulta de antecedentes.
+4. Selección de patrones.
+5. Generación de semillas.
+6. Desarrollo de conceptos.
+7. Zonificación.
+8. Partido arquitectónico.
+9. Boceto.
+10. Distribución preliminar.
+11. Generación de alternativas.
+12. Evaluación geométrica.
+13. Evaluación funcional.
+14. Evaluación arquitectónica.
+15. Corrección de conflictos.
+16. Comparación.
+17. Selección.
+18. Adopción.
+19. Desarrollo de la solución seleccionada.
+
+Si ninguna propuesta cumple, conservar los motivos de descarte y el último boceto comprobado. Una referencia de respaldo debe identificarse como tal.
+
+###### Del concepto a las vistas
+
+El desglose de 19 operaciones de la página anterior se puede leer también en los ocho momentos creativos del Atlas. Una ronda de corrección puede volver a un momento anterior.
+
+| Momento | Qué ocurre | Qué revisar |
+|---|---|---|
+| [Leer la entrada](https://gooddany-ux.github.io/diseno.html#creativo-0) | Leer el pedido, detectar las fuentes disponibles y precisar el objetivo. Si se actualiza un encargo se conservan su identidad y los datos que siguen siendo válidos. | En «dos recámaras arriba y una abajo» contar tres estancias para dormir y conservar esa distribución por nivel. |
+| [Concebir](https://gooddany-ux.github.io/diseno.html#creativo-1) | Se combinan referencias y condicionantes del sitio para formular una organización espacial. La idea puede reservar el acceso, el vacío y un eje de circulación, aun sin cerrar todos los muros. | Contrastar dos partidos realmente diferentes. Registrar qué decisión procede del programa y qué cambió por la forma del lote. |
+| [Armar y corregir](https://gooddany-ux.github.io/diseno.html#creativo-2) | Se intenta convertir el partido en recintos por nivel. Se contrastan huellas, mobiliario, conexiones, escaleras y obstáculos. Las correcciones disponibles dependen del recorrido activo. | Comprobar si una silla impide pasar o si el descanso queda frente a una pared. Repetir la comprobación sobre el vecino afectado. |
+| [Juicio integral](https://gooddany-ux.github.io/diseno.html#creativo-3) | Reunir las medidas disponibles y las restricciones. Una condición obligatoria que falla puede hacer inelegible una alternativa. Las preferencias ayudan a ordenar las que pueden compararse. | Aclarar qué se midió, qué faltó y qué no correspondía. Una fuente ausente no acredita cumplimiento. Revisar por separado las condiciones legales y físicas. |
+| [Rondas](https://gooddany-ux.github.io/diseno.html#creativo-4) | Cada ronda explora variantes dentro del alcance y el tiempo disponible. Se conserva la identidad de cada candidata y la relación entre sus niveles para poder comparar una mejora con el estado anterior. | Registrar intentos y motivo de parada. Un límite de tiempo puede dejar propuestas dibujadas sin producir una elegible. |
+| [Adoptar la mejor](https://gooddany-ux.github.io/diseno.html#creativo-5) | El flujo automático puede adoptar una candidata elegible siguiendo el orden del juicio. En el recorrido asistido se espera la decisión prevista. Una solución de referencia debe quedar distinguida de una elegida en el estudio. | Contrastar la decisión del evento de adopción con la alternativa de la revisión guardada. Si no concuerdan, la adopción queda por comprobar. |
+| [Desarrollar la opción](https://gooddany-ux.github.io/diseno.html#creativo-6) | Puertas, superficies, fachada, paleta y mobiliario se desarrollan sobre la alternativa de trabajo. Cuando cambia un vano se vuelven a revisar la circulación, el amueblado y su efecto en la fachada. | Comprobar planta baja, planta alta y sección de la misma revisión. Verificar que sigue existiendo espacio de uso para cada actividad. |
+| [Preparar las vistas](https://gooddany-ux.github.io/diseno.html#creativo-7) | Se preparan las plantas, los cortes, las fachadas, el modelo 3D y las láminas que corresponden al encargo. Las publicaciones pueden tener dependencias y alcances distintos. | Abrir cada salida y cotejar nivel, hueco, eje, material, escala y revisión del elemento. Un render pendiente mantiene su propio estado. |
+
+**Apoyo transversal**
+
+- [B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1)
+- [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+- [E23 · Patrones, precedentes y estilos](https://gooddany-ux.github.io/indice.html#apoyo-e23)
+
+**Más consultas relacionadas**
+
+- [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
+- [C5 · Comparar opciones sin ocultar pérdidas](https://gooddany-ux.github.io/indice.html#apoyo-c5)
+- [D2 · Modelos, agentes y asistentes de desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-d2)
+- [D3 · De una referencia recuperada a una propuesta](https://gooddany-ux.github.io/indice.html#apoyo-d3)
+- [D17 · Qué propone la IA y qué adopta el sistema](https://gooddany-ux.github.io/indice.html#apoyo-d17)
+- [E16 · Biblioteca integral, Maestra y Viva](https://gooddany-ux.github.io/indice.html#apoyo-e16)
+- [E17 · Qué contiene el índice de la Maestra](https://gooddany-ux.github.io/indice.html#apoyo-e17)
+- [E21 · Referencias bibliográficas para contrastar](https://gooddany-ux.github.io/indice.html#apoyo-e21)
+- [E36 · Libros PDF por materia](https://gooddany-ux.github.io/indice.html#apoyo-e36)
+- [E38 · Qué se puede aprender de las plantas](https://gooddany-ux.github.io/indice.html#apoyo-e38)
+- [E45 · Qué biblioteca consultar primero](https://gooddany-ux.github.io/indice.html#apoyo-e45)
+- [F2 · Las 13 áreas técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f2)
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [G2 · Seguimiento automático y vista compacta](https://gooddany-ux.github.io/indice.html#apoyo-g2)
+- [G3 · Las cinco vistas de seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g3)
+- [G11 · Seguimiento automático del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11)
+- [G12 · Cómo aparece el diseño en el seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g12)
+- [G14 · Monitor de la interfaz nueva](https://gooddany-ux.github.io/indice.html#apoyo-g14)
+- [G22 · Avance del ciclo en la tarjeta «Tu casa»](https://gooddany-ux.github.io/indice.html#apoyo-g22)
+- [G23 · Iniciar el trabajo y examinar el proceso](https://gooddany-ux.github.io/indice.html#apoyo-g23)
+- [G24 · Qué usar para seguir el ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g24)
+- [G26 · Cómo llegar al seguimiento del ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g26)
+- [I4 · Los siete hitos del Plan Único](https://gooddany-ux.github.io/indice.html#apoyo-i4)
+
+**Páginas relacionadas**
+
+- [Diseño, percepción y recorridos](https://gooddany-ux.github.io/areas/diseno-percepcion.html)
+- [Cómo toma forma una casa](https://gooddany-ux.github.io/diseno.html)
+- [T03 · Diseño, evaluación y aprendizaje](https://gooddany-ux.github.io/tomos/03.html)
+
 #### [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
 
 ¿Cuándo convienen dos franjas, un patio o una distribución por alas? Contrasta frente y fondo útiles, vecindad, orientación y recorridos. Pide la medida o relación que mejoró al aplicar la referencia y el conflicto que todavía deja.
@@ -11552,6 +12180,54 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/diseno.html#partidos) · [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [F11](https://gooddany-ux.github.io/auditoria.html#estado-F11) · [F16](https://gooddany-ux.github.io/auditoria.html#estado-F16) · [F17](https://gooddany-ux.github.io/auditoria.html#estado-F17)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Terreno angosto** · Comparar dos franjas longitudinales, organización lineal y patio intermedio. Examinar profundidad iluminada y recorrido desde la calle.
+- **Terreno ancho o cuadrado** · Ensayar alas, núcleo central o jardín articulador. Comprobar si se reducen pasillos sin perder privacidad.
+- **Pendiente e irregularidad** · Comparar plataformas y cambios de nivel con una organización compacta. Revisar encuentro con banqueta y movimientos de tierra.
+- **Contraste con antecedentes** · Registrar qué patrón sugirió la biblioteca, qué cambió en la geometría y en qué otro predio dejaría de funcionar.
+
+##### Puntos de revisión
+
+- Franjas longitudinales.
+- Franjas transversales.
+- Patio central.
+- Patio intermedio.
+- Jardín posterior.
+- Jardín frontal.
+- Distribución lineal.
+- Distribución en L.
+- Distribución en U.
+- Organización por alas.
+- Núcleo central.
+- Núcleo lateral.
+- Medios niveles.
+- Distribución escalonada.
+- Organización alrededor de un vacío.
+- Doble altura.
+- Planta libre.
+
+Un terreno de 8 × 18 m puede favorecer dos franjas longitudinales. Un terreno de 18 × 18 m permite explorar organizaciones completamente diferentes. El sistema debe comparar las posibilidades según los datos del proyecto.
+
+**Apoyo transversal**
+
+- [E23 · Patrones, precedentes y estilos](https://gooddany-ux.github.io/indice.html#apoyo-e23)
+- [E10 · Tres lenguajes de relación](https://gooddany-ux.github.io/indice.html#apoyo-e10)
+- [C5 · Comparar opciones sin ocultar pérdidas](https://gooddany-ux.github.io/indice.html#apoyo-c5)
+
+**Más consultas relacionadas**
+
+- [D3 · De una referencia recuperada a una propuesta](https://gooddany-ux.github.io/indice.html#apoyo-d3)
+- [D14 · Investigar sin perder el contexto del proyecto](https://gooddany-ux.github.io/indice.html#apoyo-d14)
+- [E16 · Biblioteca integral, Maestra y Viva](https://gooddany-ux.github.io/indice.html#apoyo-e16)
+- [E17 · Qué contiene el índice de la Maestra](https://gooddany-ux.github.io/indice.html#apoyo-e17)
+- [E19 · Libros, bibliografía y páginas recuperadas](https://gooddany-ux.github.io/indice.html#apoyo-e19)
+- [E20 · Libros y documentos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e20)
+- [E37 · Fuentes de plantas, fachada y composición](https://gooddany-ux.github.io/indice.html#apoyo-e37)
+- [E38 · Qué se puede aprender de las plantas](https://gooddany-ux.github.io/indice.html#apoyo-e38)
+- [E39 · Diagramas de espacios y fragmentos](https://gooddany-ux.github.io/indice.html#apoyo-e39)
+- [G17 · Bibliotecas y taller de fachadas](https://gooddany-ux.github.io/indice.html#apoyo-g17)
 
 #### [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#cap-1-11)
 
@@ -11561,6 +12237,50 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Arranque y llegada** · Reservar el acceso inferior y la distribución superior antes de completar dormitorios y puertas.
+- **Tipo y sentido** · Comparar escalera recta, en L o en U, cambios de sentido y variantes espejadas según espacio y recorrido.
+- **Planta y sección** · Cruzar desarrollo, descansos, paso útil, hueco, losa, trabes, altura libre y protecciones de bordes.
+- **Conexiones superiores** · Verificar que se pueda salir al distribuidor, abrir puertas y acceder a las habitaciones sin recorridos conflictivos.
+
+##### Puntos de revisión
+
+- Planta baja.
+- Planta alta.
+- Sótanos.
+- Azoteas.
+- Desniveles.
+- Medios niveles.
+- Dobles alturas.
+- Vacíos.
+- Escaleras rectas.
+- Escaleras en L.
+- Escaleras en U.
+- Descansos.
+- Arranques y desembarcos.
+- Alturas libres.
+- Huecos de losa.
+- Barandales y protecciones.
+- Continuidad estructural.
+- Correspondencia entre niveles.
+
+Un ajuste en planta baja puede obligar a revisar la planta alta y viceversa.
+
+**Apoyo transversal**
+
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+
+**Más consultas relacionadas**
+
+- [E4 · Patio, jardín, vacío y doble altura](https://gooddany-ux.github.io/indice.html#apoyo-e4)
+
+**Páginas relacionadas**
+
+- [L34 · Llegadas y recorridos](https://gooddany-ux.github.io/lectura/laberinto-recorridos.html)
+
 #### [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
 
 ¿Qué parte de la distribución explica cada volumen de fachada? Relaciona cada vano con un recinto, cada saliente con su soporte y cada remetimiento con su efecto en luz o privacidad. Si cambia el frente, revisa otra vez la planta y el corte.
@@ -11568,6 +12288,59 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/diseno.html#fachadas) · [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [F26](https://gooddany-ux.github.io/auditoria.html#estado-F26) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Frente del predio** · Distinguir portón, acceso peatonal, jardín de transición y puerta principal. Comprobar el paso con la cochera ocupada.
+- **Composición de volúmenes** · Relacionar macizos, vacíos, alturas y retranqueos con la actividad interior. Evitar salientes y plafones sin soporte identificado.
+- **Aberturas y privacidad** · Comprobar desde cada espacio qué se ve y dónde permite abrir la condición de borde. Contrastar sombra y orientación.
+- **Corrección conjunta** · Si mover un volumen mejora el alzado, revisar la planta, el apoyo, los metros cubiertos y el efecto en costo antes de aceptarlo.
+
+##### Puntos de revisión
+
+- Fachada pública.
+- Fachada principal de la vivienda.
+- Fachadas laterales.
+- Fachadas posteriores.
+- Fachadas interiores.
+- Jerarquía del acceso.
+- Cochera y portones.
+- Composición de llenos y vacíos.
+- Proporciones.
+- Ritmo.
+- Alineación.
+- Simetría y asimetría.
+- Remetimientos.
+- Volados.
+- Balcones.
+- Terrazas.
+- Pretiles.
+- Celosías.
+- Protecciones solares.
+- Materiales.
+- Iluminación arquitectónica.
+- Integración con el paisaje.
+
+Mover el volumen de la fachada puede cambiar la planta. Revisar también cómo un cambio interior altera las aberturas y el alzado.
+
+**Apoyo transversal**
+
+- [E24 · Lenguajes de fachada y familias regionales](https://gooddany-ux.github.io/indice.html#apoyo-e24)
+- [E23 · Patrones, precedentes y estilos](https://gooddany-ux.github.io/indice.html#apoyo-e23)
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+
+**Más consultas relacionadas**
+
+- [D9 · Un vano, cuatro responsabilidades](https://gooddany-ux.github.io/indice.html#apoyo-d9)
+- [D14 · Investigar sin perder el contexto del proyecto](https://gooddany-ux.github.io/indice.html#apoyo-d14)
+- [E37 · Fuentes de plantas, fachada y composición](https://gooddany-ux.github.io/indice.html#apoyo-e37)
+- [G17 · Bibliotecas y taller de fachadas](https://gooddany-ux.github.io/indice.html#apoyo-g17)
+- [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
+
+**Páginas relacionadas**
+
+- [L70 · Paisaje y frentes](https://gooddany-ux.github.io/lectura/paisaje-fachadas-contexto.html)
+- [Cómo toma forma una casa](https://gooddany-ux.github.io/diseno.html)
 
 #### [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#cap-1-13)
 
@@ -11577,6 +12350,49 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Interiorismo** · Componer focos visuales, conjuntos de muebles, iluminación y materiales a escala de las personas.
+- **Paisaje funcional** · Asignar uso a cada exterior. El jardín de acceso, el patio de luz y el patio de servicio pueden cumplir propósitos distintos.
+- **Transición interior-exterior** · Estudiar umbrales, niveles, recorridos y protección frente al clima. Elegir el jardín por su relación con el espacio servido.
+- **Coherencia ambiental** · Cotejar vistas, privacidad, ventilación y confort con la orientación real y conservar los datos faltantes para el estudio correspondiente.
+
+##### Puntos de revisión
+
+- Diseño de interiores.
+- Paletas de color.
+- Materiales y texturas.
+- Acabados.
+- Iluminación natural y artificial.
+- Diseño de cocinas.
+- Diseño de baños.
+- Carpinterías.
+- Decoración.
+- Vegetación.
+- Jardines.
+- Caminamientos.
+- Terrazas.
+- Espejos de agua.
+- Iluminación exterior.
+- Relación interior-exterior.
+- Experiencia del usuario.
+
+**Apoyo transversal**
+
+- [E27 · Modelos, recursos y materiales](https://gooddany-ux.github.io/indice.html#apoyo-e27)
+- [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+- [C2 · Mobiliario, área y movimiento](https://gooddany-ux.github.io/indice.html#apoyo-c2)
+
+**Más consultas relacionadas**
+
+- [D7 · 03   Render experto](https://gooddany-ux.github.io/indice.html#apoyo-d7)
+- [E24 · Lenguajes de fachada y familias regionales](https://gooddany-ux.github.io/indice.html#apoyo-e24)
+
+**Páginas relacionadas**
+
+- [L66 · Entorno e interiorismo](https://gooddany-ux.github.io/lectura/entorno-sol-interiorismo.html)
+- [L70 · Paisaje y frentes](https://gooddany-ux.github.io/lectura/paisaje-fachadas-contexto.html)
+
 #### [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
 
 ¿Qué alternativa permite vivir mejor con el mismo programa? Ensaya el acceso con el coche estacionado, la circulación durante la comida y la privacidad al entrar. Separa lo medido de lo que realmente fue usado para descartar u ordenar las opciones.
@@ -11585,6 +12401,63 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Ensayos cotidianos** · Simular llegada, comida, descanso, aseo y servicio. Verificar giros, paso y disponibilidad de equipo bajo uso simultáneo.
+- **Eficiencia** · Medir superficie útil, circulación necesaria y área cubierta prescindible. Comprobar que reducir metros permita conservar la función.
+- **Selección razonada** · Descartar incumplimientos y comparar después las opciones viables por luz, privacidad, costo y distribución con evidencia comparable.
+- **Corrección y nueva medición** · Mover una pieza, ajustar el recinto o replantear el partido según la causa. Repetir las comprobaciones que dependen de ese cambio.
+
+##### Puntos de revisión
+
+- Recorridos de los habitantes.
+- Recorridos de visitas.
+- Recorridos de servicio.
+- Privacidad.
+- Uso simultáneo de espacios.
+- Accesibilidad.
+- Conflictos de puertas.
+- Utilización del mobiliario.
+- Funcionamiento de las escaleras.
+- Desperdicio de superficies.
+- Iluminación.
+- Ventilación.
+- Confort.
+- Seguridad de uso.
+- Posibilidad de crecimiento.
+- Coherencia espacial.
+- Viabilidad económica preliminar.
+
+Incluir ejemplos de propuestas rechazadas, corregidas y adoptadas.
+
+**Apoyo transversal**
+
+- [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
+- [I2 · Los 25 campos de la ficha maestra](https://gooddany-ux.github.io/indice.html#apoyo-i2)
+- [I4 · Los siete hitos del Plan Único](https://gooddany-ux.github.io/indice.html#apoyo-i4)
+
+**Más consultas relacionadas**
+
+- [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [C2 · Mobiliario, área y movimiento](https://gooddany-ux.github.io/indice.html#apoyo-c2)
+- [C4 · Un comedor para seis personas](https://gooddany-ux.github.io/indice.html#apoyo-c4)
+- [C5 · Comparar opciones sin ocultar pérdidas](https://gooddany-ux.github.io/indice.html#apoyo-c5)
+- [D15 · Convertir una intención en una prueba](https://gooddany-ux.github.io/indice.html#apoyo-d15)
+- [E15 · Del catálogo a una habitación concreta](https://gooddany-ux.github.io/indice.html#apoyo-e15)
+- [G12 · Cómo aparece el diseño en el seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g12)
+- [G13 · Preferida, elegida y guardada](https://gooddany-ux.github.io/indice.html#apoyo-g13)
+- [I6 · Las 40 conexiones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i6)
+- [I7 · Cómo clasificar los hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i7)
+- [I8 · Los 16 hallazgos del corte](https://gooddany-ux.github.io/indice.html#apoyo-i8)
+
+**Páginas relacionadas**
+
+- [L32 · Percepción y sentidos](https://gooddany-ux.github.io/lectura/sentidos-catalogo.html)
+- [L38 · Pruebas de percepción](https://gooddany-ux.github.io/lectura/fuentes-percepcion.html)
+- [L72 · Seguridad y bienestar](https://gooddany-ux.github.io/lectura/seguridad-capacidades.html)
+- [Diseño, percepción y recorridos](https://gooddany-ux.github.io/areas/diseno-percepcion.html)
+
 #### [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
 
 ¿Qué planta se eligió y qué quedó guardado? Identifica candidata, revisión y motivo. Reabre el modelo y compara programa, plantas, corte y fachada. Si sólo hay una preferencia o una alternativa de respaldo, conserva el impedimento para adoptar.
@@ -11592,6 +12465,61 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/funcionamiento.html#adopcion) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [F08](https://gooddany-ux.github.io/auditoria.html#estado-F08) · [F10](https://gooddany-ux.github.io/auditoria.html#estado-F10)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Identidad de la opción** · Distinguir la mejor puntuada, la aprobada para desarrollo y la que efectivamente se guardó.
+- **Correspondencia** · Reabrir el proyecto y verificar programa, superficies, escalera, posiciones de vanos y niveles en planta, corte y fachada.
+- **Ausencia de ganadora** · Registrar por qué se descartó cada alternativa o por qué terminó la búsqueda. Rotular cualquier referencia de respaldo.
+- **Paso a ingeniería** · Entregar al equipo la revisión adoptada, decisiones que deben conservarse y condiciones que siguen abiertas.
+
+##### Puntos de revisión
+
+- Ficha del encargo.
+- Diagnóstico del terreno.
+- Estudio de factibilidad.
+- Programa arquitectónico.
+- Tabla de superficies.
+- Diagramas de relaciones.
+- Zonificación.
+- Alternativas de diseño.
+- Justificación de la propuesta.
+- Plantas arquitectónicas amuebladas.
+- Plantas por nivel.
+- Cortes arquitectónicos.
+- Fachadas.
+- Volumetría.
+- Modelo tridimensional arquitectónico.
+- Propuesta de interiorismo.
+- Propuesta de paisaje.
+- Estudio visual preliminar.
+- Registro de observaciones y decisiones.
+
+La primera megaetapa termina cuando existe una propuesta arquitectónica adoptada, funcional, medible, identificada y susceptible de desarrollarse técnicamente.
+
+**Apoyo transversal**
+
+- [I4 · Los siete hitos del Plan Único](https://gooddany-ux.github.io/indice.html#apoyo-i4)
+- [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+- [G13 · Preferida, elegida y guardada](https://gooddany-ux.github.io/indice.html#apoyo-g13)
+
+**Más consultas relacionadas**
+
+- [A1 · Qué persigue el arquitecto virtual](https://gooddany-ux.github.io/indice.html#apoyo-a1)
+- [C5 · Comparar opciones sin ocultar pérdidas](https://gooddany-ux.github.io/indice.html#apoyo-c5)
+- [D17 · Qué propone la IA y qué adopta el sistema](https://gooddany-ux.github.io/indice.html#apoyo-d17)
+- [G3 · Las cinco vistas de seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g3)
+- [G4 · Cómo se relacionan las distintas numeraciones](https://gooddany-ux.github.io/indice.html#apoyo-g4)
+- [G6 · Inicio, visores y ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g6)
+- [G8 · Compacta, Clásica y presentación 2027](https://gooddany-ux.github.io/indice.html#apoyo-g8)
+- [G11 · Seguimiento automático del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11)
+- [G14 · Monitor de la interfaz nueva](https://gooddany-ux.github.io/indice.html#apoyo-g14)
+- [G25 · Qué se comprobó sobre las pantallas](https://gooddany-ux.github.io/indice.html#apoyo-g25)
+- [G26 · Cómo llegar al seguimiento del ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g26)
+- [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
+- [I3 · Estados y alcance de una capacidad](https://gooddany-ux.github.io/indice.html#apoyo-i3)
+- [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5)
+- [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6)
 
 ### 02 · [Coordinación y entrega](https://gooddany-ux.github.io/indice.html#coordinacion) · Ingeniería y proyecto ejecutivo
 
@@ -11605,6 +12533,44 @@ La revisión adoptada reúne estructura, instalaciones, planos, costos y documen
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se desarrolla
+
+- **Revisión base** · Anclar la planta adoptada, sistema de coordenadas, unidades, niveles y ejes antes de distribuir el trabajo.
+- **Objetos de proyecto** · Asignar identidades estables a recintos, elementos, tipos, instancias y relaciones con sus vecinos.
+- **Responsabilidad del dato** · Separar atributos arquitectónicos de características que completará el especialista. Indicar lo fijado y lo revisable.
+- **Propagación** · Comprobar con un cambio de vano qué se actualiza en planta, fachada, cómputo y modelo y qué requiere intervención.
+
+##### Puntos de revisión
+
+- Identidad de cada elemento.
+- Sistema de coordenadas.
+- Ejes.
+- Niveles.
+- Cotas.
+- Espesores.
+- Materiales.
+- Propiedades físicas.
+- Relaciones entre objetos.
+- Revisión vigente.
+- Dependencias.
+- Historial de modificaciones.
+
+Un mismo muro debe poder identificarse en planta, corte, fachada, modelo 3D, cuantificación y presupuesto.
+
+Si se modifica la geometría, el sistema debe determinar cuáles de esos resultados necesitan actualizarse.
+
+**Apoyo transversal**
+
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+- [F1 · Cómo seguir un dato entre módulos](https://gooddany-ux.github.io/indice.html#apoyo-f1)
+- [J1 · Cuándo cambia cada versión](https://gooddany-ux.github.io/indice.html#apoyo-j1)
+
+**Más consultas relacionadas**
+
+- [B6 · Seis funciones que conectan los motores](https://gooddany-ux.github.io/indice.html#apoyo-b6)
+- [D6 · 02   Modelado y visualización](https://gooddany-ux.github.io/indice.html#apoyo-d6)
+- [I2 · Los 25 campos de la ficha maestra](https://gooddany-ux.github.io/indice.html#apoyo-i2)
+
 #### [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
 
 ¿Qué información lleva un muro además de su contorno? Rastrea tipo, capas, material, espesor, altura, apoyo, vanos y encuentros. Contrasta cómo afecta una modificación a losa, piso, acabado y cantidades.
@@ -11612,6 +12578,41 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/construccion.html#muros) · [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07) · [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · [09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [F20](https://gooddany-ux.github.io/auditoria.html#estado-F20)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Muros y vanos** · Distinguir eje, caras, capas, arranque, remate, encuentros, dinteles y huecos del muro anfitrión.
+- **Losas y pisos** · Diferenciar elemento resistente, pendientes, impermeabilización y acabado. Identificar bordes, vacíos, cambios de nivel y colindancias.
+- **Elementos asociados** · Vincular barandales, escaleras, carpintería, zoclos, mobiliario fijo y preparaciones con su soporte y altura.
+- **Información de ejecución** · Asociar material, unidad de medición, detalle, oficio e inspección con la misma pieza física.
+
+##### Puntos de revisión
+
+###### Un muro con ventana, de la planta al despiece
+
+| En el proyecto | Control de la misma pieza |
+|---|---|
+| Localizar | Anotar ID de muro, piso, tramo entre ejes y cara de referencia. Elegir la revisión adoptada. |
+| Relacionar | Anclar el vano al muro y registrar antepecho, dintel y marco. Revisar su encuentro con columna, trabe y losa. |
+| Representar | Abrir planta, corte y alzado. Confirmar orientación, caras, cotas de arranque y hueco libre. |
+| Cuantificar | Distinguir superficie bruta, descuento por vano y superficies de retorno. Revisar cómo se mide cada concepto. |
+
+Registrar los trabajos que cambian si el vano se desplaza. La clasificación y las fichas de elementos se consultan en IV · H.
+
+**Apoyo transversal**
+
+- [H4 · Catálogo de 391 tipos de elemento](https://gooddany-ux.github.io/indice.html#apoyo-h4)
+- [H3 · Índice de las 22 familias](https://gooddany-ux.github.io/indice.html#apoyo-h3)
+- [H2 · Familias de construcción](https://gooddany-ux.github.io/indice.html#apoyo-h2)
+
+**Más consultas relacionadas**
+
+- [D9 · Un vano, cuatro responsabilidades](https://gooddany-ux.github.io/indice.html#apoyo-d9)
+- [E5 · Glosario de arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-e5)
+- [E31 · Qué versión corresponde a cada vocabulario](https://gooddany-ux.github.io/indice.html#apoyo-e31)
+- [E32 · Glosario V13 · 80 términos troncales](https://gooddany-ux.github.io/indice.html#apoyo-e32)
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+- [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
 
 #### [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#cap-2-3)
 
@@ -11621,6 +12622,54 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Apoyos y continuidad** · Localizar cambios de claro, elementos suspendidos, volados y discontinuidades que requieren comprobación especializada.
+- **Comportamiento** · Relacionar agua, temperatura, sonido y luz con condiciones de borde y composición de la envolvente.
+- **Posibilidad de montaje** · Examinar accesibilidad para equipos, orden de ejecución, tolerancias y mantenimiento de las piezas.
+- **Efecto en el proyecto** · Si una trabe reduce la altura útil de la cochera, revisar alternativas de sección, posición y nivel con el especialista.
+
+##### Puntos de revisión
+
+- Continuidad de apoyos.
+- Trayectorias de cargas.
+- Claros.
+- Compatibilidad entre elementos.
+- Condiciones de soporte.
+- Intersecciones.
+- Estabilidad geométrica.
+- Espesores.
+- Pendientes.
+- Escurrimientos.
+- Condiciones de montaje.
+- Accesibilidad para ejecución.
+- Mantenimiento.
+- Secuencia constructiva.
+- Compatibilidad de materiales.
+- Interferencias dimensionales.
+
+Distinguir la comprobación que realiza el programa de la que requiere información de sitio, cálculo especializado o validación profesional.
+
+**Apoyo transversal**
+
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+
+**Más consultas relacionadas**
+
+- [E21 · Referencias bibliográficas para contrastar](https://gooddany-ux.github.io/indice.html#apoyo-e21)
+- [E36 · Libros PDF por materia](https://gooddany-ux.github.io/indice.html#apoyo-e36)
+
+**Páginas relacionadas**
+
+- [L35 · Constructibilidad](https://gooddany-ux.github.io/lectura/constructibilidad-interna.html)
+- [L39 · Propiedades físicas](https://gooddany-ux.github.io/lectura/fisica-alcance.html)
+- [L71 · Sombra, temperatura y energía](https://gooddany-ux.github.io/lectura/luz-rayos-energia.html)
+- [Estructuras y cimentación](https://gooddany-ux.github.io/areas/estructuras.html)
+- [Materialidad, color y física](https://gooddany-ux.github.io/areas/materialidad-fisica.html)
+- [Del elemento a la obra](https://gooddany-ux.github.io/construccion.html)
+
 #### [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#cap-2-4)
 
 ¿Cómo llega el modelo al análisis estructural? Relaciona claros, apoyos, cargas y materiales con los elementos físicos. Exige concordancia entre geometría, hipótesis, resultados, memoria y planos antes de la revisión del responsable.
@@ -11628,6 +12677,50 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/sistema.html#area-est) · [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07) · [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [F29](https://gooddany-ux.github.io/auditoria.html#estado-F29)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Información de partida** · Identificar datos del suelo, sistema propuesto, geometría, usos, materiales y acciones de diseño por verificar.
+- **Esquema resistente** · Relacionar cimentaciones, apoyos, muros, columnas, trabes y losas con el camino de las cargas.
+- **Análisis y revisión** · Conservar modelo de cálculo, hipótesis, resultados, comprobaciones pendientes y revisión del profesional responsable.
+- **Documentación** · Cruzar los elementos analizados con plantas, detalles, especificaciones, cuantificación y memoria correspondiente.
+
+##### Puntos de revisión
+
+- Estudio de suelos disponible.
+- Sistema estructural.
+- Hipótesis de cálculo.
+- Materiales.
+- Cargas.
+- Acciones consideradas.
+- Modelado estructural.
+- Predimensionamiento.
+- Análisis.
+- Diseño de cimentación.
+- Columnas.
+- Trabes.
+- Losas.
+- Escaleras.
+- Elementos de contención.
+- Detalles.
+- Cuantificación.
+- Memoria estructural.
+- Revisión y responsabilidad profesional.
+
+Distinguir revisión geométrica, predimensionamiento, análisis y proyecto estructural revisado profesionalmente.
+
+**Apoyo transversal**
+
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Páginas relacionadas**
+
+- [L46 · Cálculo estructural externo](https://gooddany-ux.github.io/lectura/opensees-orquestacion.html)
+- [L68 · Soportes y vínculos verticales](https://gooddany-ux.github.io/lectura/apoyo-vertical.html)
+- [Estructuras y cimentación](https://gooddany-ux.github.io/areas/estructuras.html)
+- [Explorador de ingeniería](https://gooddany-ux.github.io/ingenieria.html)
 
 #### [2.5 · Ingeniería de instalaciones](https://gooddany-ux.github.io/indice.html#cap-2-5)
 
@@ -11637,6 +12730,49 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Agua y saneamiento** · Localizar consumos, fuentes, equipos, bajantes, registros, ventilación sanitaria y desalojo pluvial.
+- **Electricidad y comunicaciones** · Coordinar salidas, alumbrado, tableros, circuitos, canalizaciones y servicios de voz y datos.
+- **Sistemas complementarios** · Definir por encargo gas, climatización, protección, control y otros equipos con su espacio de servicio.
+- **Compatibilidad** · Reservar pasos y mantenimiento, verificar cotas y ligar cada salida con la pieza o actividad que la requiere.
+
+##### Puntos de revisión
+
+- Instalación hidráulica.
+- Instalación sanitaria.
+- Instalación pluvial.
+- Instalación eléctrica.
+- Iluminación.
+- Gas.
+- Climatización.
+- Ventilación mecánica.
+- Telecomunicaciones.
+- Voz y datos.
+- Seguridad.
+- Automatización y domótica.
+- Protección contra incendios.
+- Equipamiento especial.
+- Energías renovables.
+
+Para cada una se documentarían sus entradas, cálculos, equipos, trayectorias, conexiones, consumos, diagramas, planos, materiales y mantenimiento.
+
+Comprobar por separado la cobertura de cada especialidad.
+
+**Apoyo transversal**
+
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [H4 · Catálogo de 391 tipos de elemento](https://gooddany-ux.github.io/indice.html#apoyo-h4)
+- [G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5)
+
+**Páginas relacionadas**
+
+- [L15 · Ingenierías y planos técnicos](https://gooddany-ux.github.io/lectura/ingenierias-planos.html)
+- [L56 · Luz, luminarias y representación](https://gooddany-ux.github.io/lectura/luz-proyecto-y-render.html)
+- [L69 · Equipos, domos y vacíos](https://gooddany-ux.github.io/lectura/equipos-domos.html)
+- [Instalaciones e ingenierías de servicio](https://gooddany-ux.github.io/areas/instalaciones.html)
+- [Explorador de ingeniería](https://gooddany-ux.github.io/ingenieria.html)
+
 #### [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
 
 ¿Quién corrige un cruce y cómo se demuestra que quedó resuelto? Identifica los dos elementos, nivel, revisión y responsable. Después del ajuste revisa el cruce original y los espacios que recibieron la modificación.
@@ -11644,6 +12780,61 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/construccion.html#cruces) · [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [F22](https://gooddany-ux.github.io/auditoria.html#estado-F22) · [F24](https://gooddany-ux.github.io/auditoria.html#estado-F24) · [F28](https://gooddany-ux.github.io/auditoria.html#estado-F28)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Reunión de disciplinas** · Superponer las revisiones compatibles en una base común. Identificar qué elementos participan en cada conflicto.
+- **Clasificación del cruce** · Distinguir colisión física, pérdida de altura, acceso de mantenimiento, omisión y contradicción documental.
+- **Alternativas de corrección** · Valorar mover una ruta, cambiar una sección o ajustar un recinto. Identificar áreas, cantidades y especialistas afectados.
+- **Nueva coordinación** · Registrar la solución, volver a revisar el cruce y confirmar que los documentos afectados citan la misma revisión.
+
+##### Puntos de revisión
+
+###### Conflictos que deben revisarse
+
+- Una bajante que coincide con una trabe.
+- Una tubería que atraviesa un vano.
+- Una instalación que reduce una altura libre.
+- Una columna que invade una circulación.
+- Una puerta que interfiere con un equipo.
+- Un registro que queda inaccesible.
+- Una luminaria incompatible con un elemento estructural.
+
+###### Información de cada incidencia
+
+- Identificador.
+- Nivel.
+- Ubicación.
+- Elementos involucrados.
+- Responsable.
+- Gravedad.
+- Alternativa de solución.
+- Revisión afectada.
+- Resultado de la nueva comprobación.
+
+**Apoyo transversal**
+
+- [B3 · Las siete disciplinas y sus responsables](https://gooddany-ux.github.io/indice.html#apoyo-b3)
+- [G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5)
+- [F1 · Cómo seguir un dato entre módulos](https://gooddany-ux.github.io/indice.html#apoyo-f1)
+
+**Más consultas relacionadas**
+
+- [B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1)
+- [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
+- [B6 · Seis funciones que conectan los motores](https://gooddany-ux.github.io/indice.html#apoyo-b6)
+- [D12 · Quién dirige, quién opera y quién revisa](https://gooddany-ux.github.io/indice.html#apoyo-d12)
+- [D18 · Qué significa que el cambio funcionó](https://gooddany-ux.github.io/indice.html#apoyo-d18)
+- [F2 · Las 13 áreas técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f2)
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [F6 · Contratos, errores y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-f6)
+- [I6 · Las 40 conexiones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i6)
+
+**Páginas relacionadas**
+
+- [L46 · Cálculo estructural externo](https://gooddany-ux.github.io/lectura/opensees-orquestacion.html)
+- [Instalaciones e ingenierías de servicio](https://gooddany-ux.github.io/areas/instalaciones.html)
+- [Explorador de ingeniería](https://gooddany-ux.github.io/ingenieria.html)
 
 #### [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
 
@@ -11653,6 +12844,69 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Reglas de visibilidad** · Distinguir elementos cortados, visibles, ocultos y proyectados. Comprobar el efecto de una losa opaca y de un vacío real.
+- **Lectura por vista** · Ubicar ejes en plantas, cortes y fachadas. Revisar niveles, cotas, referencias de detalle, símbolos y sentido de las escaleras.
+- **Jerarquía gráfica** · Diferenciar corte, fondo, mobiliario y proyecciones con grosores, tramas y tipos de línea legibles a la escala final.
+- **Composición de lámina** · Acomodar vistas, notas, cuadros, leyenda y cajetín. Reabrir el PDF y comprobar sus dimensiones físicas antes de imprimir.
+
+##### Puntos de revisión
+
+###### Geometría y visibilidad
+
+- Plano de corte.
+- Elementos cortados.
+- Elementos visibles.
+- Elementos proyectados.
+- Elementos ocultos.
+- Vacíos.
+- Dobles alturas.
+- Ocultamiento por losas.
+- Proyección de niveles superiores.
+- Representación de escaleras.
+
+Aplicar el perfil gráfico a la geometría visible. Revisar en la escala de impresión que se lean ejes, niveles, cotas y llamadas de corte. El repertorio se consulta en IV · H.
+
+###### Composición de planos
+
+- Selección de vistas.
+- Escala de representación.
+- Distribución sobre la hoja.
+- Acomodador automático.
+- Márgenes.
+- Cajetín.
+- Índice.
+- Numeración.
+- Revisiones.
+- Formatos de impresión.
+- Control de traslapes.
+- Comprobación del PDF emitido.
+
+**Apoyo transversal**
+
+- [H5 · Perfil gráfico y lectura del dibujo](https://gooddany-ux.github.io/indice.html#apoyo-h5)
+- [H6 · Líneas y espesores de referencia](https://gooddany-ux.github.io/indice.html#apoyo-h6)
+- [H8 · Controles de las 16 familias de planos](https://gooddany-ux.github.io/indice.html#apoyo-h8)
+- [D5 · 01   Arquitectura y planos](https://gooddany-ux.github.io/indice.html#apoyo-d5)
+
+**Más consultas relacionadas**
+
+- [D4 · Las cuatro habilidades de CC Arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-d4)
+- [D9 · Un vano, cuatro responsabilidades](https://gooddany-ux.github.io/indice.html#apoyo-d9)
+- [G18 · Planta, modelo, presentación y móvil](https://gooddany-ux.github.io/indice.html#apoyo-g18)
+- [H7 · Familias de documentos técnicos](https://gooddany-ux.github.io/indice.html#apoyo-h7)
+
+**Páginas relacionadas**
+
+- [L17 · Evidencia de ingeniería y dibujo](https://gooddany-ux.github.io/lectura/fuentes-ingenierias.html)
+- [L47 · Núcleo y herramientas de representación](https://gooddany-ux.github.io/lectura/nucleo-lenguajes.html)
+- [L50 · Plantas, cortes y alzados](https://gooddany-ux.github.io/lectura/dibujo-plantas-alzados.html)
+- [L63 · Cotas y ejes](https://gooddany-ux.github.io/lectura/cotas-ejes-automaticos.html)
+- [L67 · Comprobaciones de representación](https://gooddany-ux.github.io/lectura/fuentes-relaciones.html)
+- [Planos técnicos y representación](https://gooddany-ux.github.io/areas/planos.html)
+- [Planos técnicos: áreas y datos que necesitan](https://gooddany-ux.github.io/planos.html)
+
 #### [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
 
 ¿Qué láminas y documentos requiere el encargo? Construye un índice por nivel, disciplina, revisión y destino. Incluye plantas, secciones, alzados, albañilería, detalles, ingenierías y memorias según alcance. Reabre PDF y editables por separado.
@@ -11660,6 +12914,43 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/construccion.html#grafica) · [09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09) · [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T12](https://gooddany-ux.github.io/tomos/12.html) · [F34](https://gooddany-ux.github.io/auditoria.html#estado-F34) · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Serie arquitectónica** · Relacionar conjunto, plantas por nivel, azotea, cortes, alzados, fachadas y cuadros con una misma revisión.
+- **Serie de construcción** · Desarrollar albañilería, replanteo, encuentros, acabados, pisos, plafones, carpintería, cancelería y herrería según el alcance.
+- **Serie de ingeniería** · Integrar estructura, redes y detalles de paso. Coordinar memorias, especificaciones y planos por especialidad.
+- **Emisión** · Enumerar vistas, láminas y archivos de manera independiente. Revisar el PDF, abrir el DXF y comprobar el DWG sólo cuando haya conversión válida.
+
+##### Puntos de revisión
+
+###### Elegir el juego según el destinatario
+
+| Quién lo usa | Qué debe encontrar al abrirlo |
+|---|---|
+| Proyectista | Planta con ejes, corte del núcleo, alzados y detalles relacionados con el modelo de la misma revisión. |
+| Revisión profesional | Índice, planos, memorias y pendientes de la jurisdicción. Identificar la revisión que espera firma o corrección. |
+| Cliente | Distribución legible, superficies y materiales propuestos. Separar las imágenes de presentación de las instrucciones de ejecución. |
+| Obra | Láminas liberadas por oficio, cotas y referencias cruzadas. Retirar del juego operativo la revisión sustituida. |
+
+Confirmar el formato de cada archivo abriéndolo. Las familias documentales y sus controles se consultan en IV · H.
+
+Los formatos deben identificarse por su disponibilidad y comprobación correspondiente, incluyendo PDF, DXF, DWG, IFC, modelos editables, hojas de cálculo e imágenes.
+
+También se debe distinguir qué formatos genera directamente CC y cuáles requieren conversión, proveedores o programas adicionales.
+
+**Apoyo transversal**
+
+- [H8 · Controles de las 16 familias de planos](https://gooddany-ux.github.io/indice.html#apoyo-h8)
+- [H7 · Familias de documentos técnicos](https://gooddany-ux.github.io/indice.html#apoyo-h7)
+- [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+
+**Más consultas relacionadas**
+
+- [G10 · Diez accesos opcionales del visor](https://gooddany-ux.github.io/indice.html#apoyo-g10)
+- [G15 · Qué otra ventana conviene abrir](https://gooddany-ux.github.io/indice.html#apoyo-g15)
+- [G16 · Documentos, consulta técnica y costos](https://gooddany-ux.github.io/indice.html#apoyo-g16)
+- [H6 · Líneas y espesores de referencia](https://gooddany-ux.github.io/indice.html#apoyo-h6)
 
 #### [2.9 · Metodología BIM de 1D a 11D](https://gooddany-ux.github.io/indice.html#cap-2-9)
 
@@ -11669,6 +12960,37 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Origen de la información** · Relacionar la necesidad, el dibujo y el objeto tridimensional con sus identificadores y revisión.
+- **Tiempo y costo** · Conectar actividades, cantidades, partidas y fechas únicamente cuando exista una referencia comprobable.
+- **Operación y desempeño** · Localizar información ambiental, de mantenimiento y prevención disponible en cada objeto.
+- **Alcance por dimensión** · Revisar por separado registro, cálculo y consumidor para cada dimensión de la convención BIM de CC.
+
+##### Puntos de revisión
+
+###### Seguir una puerta al intercambiar el proyecto
+
+| Comprobación | Resultado que se busca |
+|---|---|
+| Preparar | Seleccionar la puerta y su muro en la revisión acordada. Anotar nivel, sentido, dimensiones, material, unidades y origen. |
+| Enviar | Identificar exportador, versión del esquema, archivo, uso previsto y vínculo entre el ID propio y el de intercambio. |
+| Recibir | Reabrir en la aplicación de destino. Medir el claro y verificar piso, posición, relación con el hueco y propiedades que sí viajaron. |
+| Devolver | Si se requiere editar, modificar una copia de prueba y documentar las pérdidas al volver a importar. |
+
+Informar qué datos se transfirieron y con qué limitaciones. Las once dimensiones de la convención CC se explican en IV · H.
+
+**Apoyo transversal**
+
+- [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
+- [H9 · La convención BIM de CC](https://gooddany-ux.github.io/indice.html#apoyo-h9)
+- [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+
+**Páginas relacionadas**
+
+- [L11 · Dimensiones BIM](https://gooddany-ux.github.io/lectura/bim-detallado.html)
+- [L23 · Intercambio de archivos](https://gooddany-ux.github.io/lectura/interoperabilidad-detalle.html)
+
 #### [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
 
 ¿La imagen comunica lo que contiene el modelo? Vincula cámara, niveles, materiales, escala de texturas, luz y aberturas. Compara una previa con el alzado y revisa que el render y su posproducción mantengan la geometría adoptada.
@@ -11676,6 +12998,66 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/lectura/motor-3d-render.html) · [11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [F09](https://gooddany-ux.github.io/auditoria.html#estado-F09) · [F26](https://gooddany-ux.github.io/auditoria.html#estado-F26) · [F27](https://gooddany-ux.github.io/auditoria.html#estado-F27)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Construcción de la escena** · Derivar los volúmenes, huecos, niveles y elementos del modelo adoptado. Conservar una versión editable con sus recursos.
+- **Materialidad** · Asignar escala de textura, color, relieve, rugosidad, transparencia y reflexión por material. Revisar encuentros y juntas.
+- **Cámara e iluminación** · Elegir vistas exteriores e interiores que expliquen acceso, profundidad y relación con el jardín. Verificar una previa de la misma cámara.
+- **Producción y posproducción** · Conservar imagen original y final. Comparar silueta, barandales, cristales, letreros y aberturas para detectar alteraciones.
+
+##### Puntos de revisión
+
+- Generación de geometría 3D.
+- Importación y exportación.
+- Correspondencia con plantas y cortes.
+- Biblioteca de modelos.
+- Mobiliario.
+- Materiales.
+- Texturas.
+- Relieves.
+- Mapas de normales.
+- Transparencias.
+- Reflejos.
+- Iluminación natural.
+- Iluminación artificial.
+- HDRI.
+- Cámaras.
+- Escenas.
+- Blender.
+- Renderizado local.
+- Vistas preliminares.
+- Renderizado final.
+- Posproducción.
+- Comprobación de fidelidad.
+- Recorridos virtuales.
+- Realidad aumentada.
+- Realidad virtual y mixta.
+
+Cotejar los recursos utilizados y la correspondencia entre imagen final y proyecto modelado.
+
+**Apoyo transversal**
+
+- [E27 · Modelos, recursos y materiales](https://gooddany-ux.github.io/indice.html#apoyo-e27)
+- [D6 · 02   Modelado y visualización](https://gooddany-ux.github.io/indice.html#apoyo-d6)
+- [D7 · 03   Render experto](https://gooddany-ux.github.io/indice.html#apoyo-d7)
+- [D9 · Un vano, cuatro responsabilidades](https://gooddany-ux.github.io/indice.html#apoyo-d9)
+
+**Más consultas relacionadas**
+
+- [D2 · Modelos, agentes y asistentes de desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-d2)
+- [D4 · Las cuatro habilidades de CC Arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-d4)
+- [E40 · Librerías adquiridas y archivos de SketchUp](https://gooddany-ux.github.io/indice.html#apoyo-e40)
+- [E41 · Muebles que pueden llegar al modelo](https://gooddany-ux.github.io/indice.html#apoyo-e41)
+- [G3 · Las cinco vistas de seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g3)
+- [G15 · Qué otra ventana conviene abrir](https://gooddany-ux.github.io/indice.html#apoyo-g15)
+- [G18 · Planta, modelo, presentación y móvil](https://gooddany-ux.github.io/indice.html#apoyo-g18)
+- [G24 · Qué usar para seguir el ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g24)
+
+**Páginas relacionadas**
+
+- [L48 · Del modelo al render](https://gooddany-ux.github.io/lectura/motor-3d-render.html)
+- [L56 · Luz, luminarias y representación](https://gooddany-ux.github.io/lectura/luz-proyecto-y-render.html)
 
 #### [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
 
@@ -11685,6 +13067,59 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Generadores** · Medir longitud, área, volumen, masa o pieza por elemento. Identificar vanos, desperdicios, uniones y exclusiones.
+- **Catálogo de conceptos** · Relacionar la cantidad con unidad, especificación, ubicación y capítulo de obra. Evitar que dos partidas cobren el mismo suministro.
+- **Precio unitario** · Separar material, mano de obra, equipo, rendimiento y demás componentes del precio con fuente, fecha y plaza.
+- **Resumen del presupuesto** · Conciliar subtotales, impuestos aplicables, alcances incluidos y conceptos sin cotización. Mostrar al cliente qué queda abierto.
+
+##### Puntos de revisión
+
+Muro, superficie bruta, descuento de vanos, cantidad neta, insumos, mano de obra, rendimiento, precio unitario e importe de la partida.
+
+- Catálogo de conceptos.
+- Generadores de obra.
+- Cuantificación.
+- Unidades de medida.
+- Análisis de precios unitarios.
+- Materiales.
+- Mano de obra.
+- Herramienta.
+- Maquinaria.
+- Rendimientos.
+- Desperdicios.
+- Costos directos.
+- Costos indirectos.
+- Utilidad.
+- Impuestos.
+- Cotizaciones.
+- Actualización de precios.
+- Proveedores.
+- Comparación de alternativas.
+- Presupuesto por nivel.
+- Presupuesto por espacio.
+- Presupuesto por especialidad.
+
+**Apoyo transversal**
+
+- [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
+- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [E43 · De la base de trabajo al presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e43)
+
+**Más consultas relacionadas**
+
+- [E42 · Base Central Caballero y datos de origen](https://gooddany-ux.github.io/indice.html#apoyo-e42)
+- [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
+- [E45 · Qué biblioteca consultar primero](https://gooddany-ux.github.io/indice.html#apoyo-e45)
+- [G16 · Documentos, consulta técnica y costos](https://gooddany-ux.github.io/indice.html#apoyo-g16)
+- [K7 · Costos e inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7)
+
+**Páginas relacionadas**
+
+- [Costos, cantidades y programación](https://gooddany-ux.github.io/areas/costos-programa.html)
+
 #### [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
 
 ¿Qué se fabrica, qué se compra terminado y quién lo suministra? Para cada partida diferencia insumos de transformación, prefabricados, montaje y aportaciones del cliente. Comprueba que la misma pieza no se compre y cobre dos veces.
@@ -11692,6 +13127,46 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/construccion.html#compras) · [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Objeto que se adquiere** · Distinguir material a transformar, producto terminado, prefabricado y equipo suministrado por el cliente.
+- **Despiece y fabricación** · Relacionar planos de taller, dimensiones verificadas, formatos comerciales, cortes y accesorios con la pieza final.
+- **Pedido y recepción** · Precisar cantidad, unidad de compra, proveedor, plazo, frente de destino y persona que recibe.
+- **Sustitución** · Comparar compatibilidad, apariencia, costo, tiempo y mantenimiento antes de cambiar una especificación.
+
+##### Puntos de revisión
+
+| Tipo de suministro | Ejemplo |
+|---|---|
+| Materia prima | Cemento, arena, acero y madera. |
+| Material de aplicación directa | Pintura, adhesivos e impermeabilizantes. |
+| Producto terminado | Lavabo, inodoro, luminaria o calentador. |
+| Elemento prefabricado | Pieza que se recibe para montaje. |
+| Fabricación a medida | Cocina, clóset, cancelería o herrería. |
+| Equipo | Bombas, maquinaria y sistemas especiales. |
+| Suministro del cliente | Producto adquirido directamente por el propietario. |
+| Servicio especializado | Fabricación, instalación, prueba o puesta en marcha. |
+
+Esta información debe relacionarse con las cantidades, el presupuesto, la programación, la fecha de compra y la fecha necesaria en obra.
+
+**Apoyo transversal**
+
+- [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+- [E41 · Muebles que pueden llegar al modelo](https://gooddany-ux.github.io/indice.html#apoyo-e41)
+
+**Más consultas relacionadas**
+
+- [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
+- [E42 · Base Central Caballero y datos de origen](https://gooddany-ux.github.io/indice.html#apoyo-e42)
+- [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
+
+**Páginas relacionadas**
+
+- [L41 · Tiendas, distribuidores y marcas](https://gooddany-ux.github.io/lectura/tiendas-marcas.html)
+- [L65 · Taller, suministro e instalación](https://gooddany-ux.github.io/lectura/fabricacion-talleres.html)
 
 #### [2.13 · Programación y planeación de la construcción](https://gooddany-ux.github.io/indice.html#cap-2-13)
 
@@ -11701,6 +13176,37 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Paquetes de trabajo** · Descomponer el proyecto por nivel, frente y oficio. Indicar qué plano vigente debe recibir cada responsable.
+- **Dependencias** · Registrar precedencias, frentes compatibles, revisiones previas y tareas cuya demora afecta la fecha final.
+- **Duraciones y suministro** · Relacionar cantidades, rendimiento, cuadrillas, calendario, fabricación, entrega y disponibilidad del sitio.
+- **Línea base** · Conservar el programa autorizado para contrastar más tarde fechas, cantidades y costos reales.
+
+##### Puntos de revisión
+
+- Partidas.
+- Actividades.
+- Dependencias.
+- Precedencias.
+- Duración.
+- Cuadrillas.
+- Rendimientos.
+- Ruta crítica.
+- Calendario.
+- Suministros.
+- Flujo de efectivo.
+- Programa de compras.
+- Programa de contratación.
+- Programa de ejecución.
+- Revisiones y alternativas de plazo.
+
+**Apoyo transversal**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+
 #### [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
 
 ¿Qué queda para revisión profesional y qué corresponde a la autoridad? Confronta el expediente con el lugar y trámite concretos. Identifica al profesional elegido, revisión, correcciones, firmas y constancia de presentación, cada una con evidencia independiente.
@@ -11709,6 +13215,46 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Perfil del trámite** · Identificar ubicación, tipo de intervención y fuente vigente para delimitar los documentos que debe revisar la autoridad.
+- **Responsable profesional** · Ubicar el padrón o colegio pertinente. Distinguir referencia pública, contacto verificado, selección del usuario y aceptación del profesional.
+- **Revisión y reemisión** · Preparar planos, memorias y formularios según el caso. Registrar observaciones y reemitir las piezas afectadas.
+- **Actos independientes** · Diferenciar revisión, firma, presentación, prevención, resolución y permiso obtenido. Cada acto requiere su propio comprobante.
+
+##### Puntos de revisión
+
+- Identificación de la jurisdicción.
+- Requisitos aplicables.
+- Directorios de profesionales.
+- Colegios de arquitectos e ingenieros.
+- Registros de DRO.
+- Datos profesionales de contacto verificados.
+- Selección del responsable.
+- Aceptación del encargo.
+- Revisión y corrección.
+- Preparación de planos.
+- Memorias.
+- Formularios.
+- Documentación complementaria.
+- Firma profesional cuando corresponda.
+- Presentación.
+- Observaciones.
+- Correcciones.
+- Resolución de la autoridad.
+
+Identificar las decisiones del usuario, del profesional y de la autoridad.
+
+**Apoyo transversal**
+
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+- [E26 · Cobertura de fuentes normativas](https://gooddany-ux.github.io/indice.html#apoyo-e26)
+- [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5)
+
+**Páginas relacionadas**
+
+- [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/tomos/12.html)
+
 #### [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
 
 ¿Qué recibe cada destinatario y cómo se controla la vigencia? Distingue la carpeta de trámite y revisión del DRO, la presentación al cliente y el paquete técnico de ejecución. Registra destinatario, revisión, formato, piezas faltantes y acuse en cada entrega.
@@ -11716,6 +13262,79 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/ciclo.html#destinos) · [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [T12](https://gooddany-ux.github.io/tomos/12.html) · [F35](https://gooddany-ux.github.io/auditoria.html#estado-F35) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Carpeta de trámite** · Agrupar el juego para revisión del DRO y la autoridad, con índice, condiciones y firmas que correspondan.
+- **Carpeta del cliente** · Preparar plantas, fachadas, presentación, vistas, superficies, presupuesto y decisiones necesarias para entender la propuesta.
+- **Carpeta de ejecución** · Entregar planos coordinados, detalles por oficio, modelo, especificaciones, cantidades, compras y calendario según contrato.
+- **Manifiesto** · Identificar formato, versión, destinatario, archivo que abre, faltantes y acuse. Aislar archivos de trabajo sin uso para el receptor.
+
+##### Puntos de revisión
+
+###### A. Desarrollo Urbano
+
+Documentación correspondiente a la licencia y los requisitos de la jurisdicción.
+
+###### B. Cliente
+
+- Planos arquitectónicos.
+- Presentaciones.
+- Renders.
+- Modelo de consulta.
+- Cuadro de superficies.
+- Presupuesto.
+- Especificaciones.
+- Programa de obra.
+- Documentos contratados.
+
+###### C. Construcción
+
+- Proyecto ejecutivo.
+- Planos de oficio.
+- Detalles.
+- Archivos editables.
+- Modelo BIM.
+- Cuantificaciones.
+- Catálogo de conceptos.
+- Presupuesto.
+- Programa.
+- Listas de compras.
+- Identificación de elementos.
+- Controles de calidad.
+- Bases para el seguimiento.
+
+La segunda megaetapa termina cuando el proyecto está coordinado, documentado y comprobado dentro de su alcance, con los pendientes y autorizaciones claramente identificados.
+
+**Apoyo transversal**
+
+- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
+- [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+- [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
+
+**Más consultas relacionadas**
+
+- [A3 · Las 75 lecturas temáticas](https://gooddany-ux.github.io/indice.html#apoyo-a3)
+- [E29 · Los trece tomos como fuentes](https://gooddany-ux.github.io/indice.html#apoyo-e29)
+- [E30 · Guía de los tomos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e30)
+- [G4 · Cómo se relacionan las distintas numeraciones](https://gooddany-ux.github.io/indice.html#apoyo-g4)
+- [G9 · El carril de seis momentos](https://gooddany-ux.github.io/indice.html#apoyo-g9)
+- [G18 · Planta, modelo, presentación y móvil](https://gooddany-ux.github.io/indice.html#apoyo-g18)
+- [G20 · 27 páginas y plantillas del visor](https://gooddany-ux.github.io/indice.html#apoyo-g20)
+- [H8 · Controles de las 16 familias de planos](https://gooddany-ux.github.io/indice.html#apoyo-h8)
+- [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
+- [I3 · Estados y alcance de una capacidad](https://gooddany-ux.github.io/indice.html#apoyo-i3)
+- [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5)
+- [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
+- [K4 · Dirección y producto](https://gooddany-ux.github.io/indice.html#apoyo-k4)
+- [K5 · Mercado y ventas](https://gooddany-ux.github.io/indice.html#apoyo-k5)
+- [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6)
+- [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+**Páginas relacionadas**
+
+- [L08 · Demostración de principio a fin](https://gooddany-ux.github.io/lectura/ciclo-demo.html)
+- [L09 · Capacidades y entregables](https://gooddany-ux.github.io/lectura/capacidades-detalladas.html)
 
 ### 03 · [Obra y aprendizaje](https://gooddany-ux.github.io/indice.html#obra) · Construcción, supervisión de obra, entrega y garantías
 
@@ -11729,6 +13348,46 @@ La obra se contrasta con el proyecto. Se registran cambios, se comprueba la entr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Inicio autorizado** · Precisar el alcance de la obra, quién puede iniciarla y qué documentos deben estar disponibles para ese frente.
+- **Expediente base** · Entregar planos vigentes, programa, presupuesto y especificaciones. Marcar las revisiones que pierden vigencia.
+- **Organización del sitio** · Ubicar accesos, servicios temporales, circulación, zonas de descarga y resguardo según las condiciones de la obra.
+- **Registro inicial** · Documentar fecha real, condiciones del terreno, construcciones vecinas y discrepancias que requieren resolución.
+
+##### Puntos de revisión
+
+- Recepción del proyecto ejecutivo vigente.
+- Confirmación de la revisión autorizada.
+- Documentación de permisos.
+- Contratos.
+- Presupuesto autorizado.
+- Anticipos.
+- Programa de obra.
+- Personal responsable.
+- Residentes y supervisores.
+- Contratistas.
+- Proveedores.
+- Condiciones iniciales del terreno.
+- Registro fotográfico inicial.
+- Apertura de bitácora.
+- Organización del expediente de obra.
+
+**Apoyo transversal**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Más consultas relacionadas**
+
+- [B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1)
+- [F2 · Las 13 áreas técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f2)
+
+**Páginas relacionadas**
+
+- [L21 · Obra, responsables y cliente](https://gooddany-ux.github.io/lectura/obra-roles-cliente.html)
+
 #### [3.2 · Preparación del terreno y replanteo](https://gooddany-ux.github.io/indice.html#cap-3-2)
 
 ¿Se está trazando la casa en el lugar y a la altura acordados? Relaciona banco de nivel, referencias topográficas, linderos, ejes y cotas de desplante. Si aparece una diferencia, localiza su impacto en accesos y niveles antes de resolverla.
@@ -11736,6 +13395,34 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/diseno.html#terreno) · [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T08](https://gooddany-ux.github.io/tomos/08.html) · [F03](https://gooddany-ux.github.io/auditoria.html#estado-F03)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Referencias** · Identificar linderos, banco de nivel, orientación, ejes y puntos de control que deben conservarse durante la obra.
+- **Comparación con el proyecto** · Contrastar dimensiones y desniveles medidos en sitio con el levantamiento que originó el diseño.
+- **Trazo** · Relacionar alineamientos, desplantes, retiros y nivel de piso terminado con el plano que se entregó al oficio.
+- **Discrepancias** · Si cambia la cota de banqueta, revisar acceso, drenaje y fachada antes de liberar el trazo afectado.
+
+##### Puntos de revisión
+
+- Reconocimiento físico del predio.
+- Verificación de linderos.
+- Correspondencia con el levantamiento.
+- Bancos de nivel.
+- Referencias.
+- Ejes.
+- Trazo.
+- Niveles.
+- Ubicación de la construcción.
+- Comparación con el proyecto.
+- Registro de diferencias.
+- Autorización de ajustes.
+
+**Apoyo transversal**
+
+- [E25 · Territorio y fuentes geográficas](https://gooddany-ux.github.io/indice.html#apoyo-e25)
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
 
 #### [3.3 · Secuencia completa de construcción](https://gooddany-ux.github.io/indice.html#cap-3-3)
 
@@ -11745,6 +13432,70 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Trabajos previos** · Definir qué debe estar ejecutado, revisado y accesible antes de abrir cada frente.
+- **Secuencia física** · Relacionar los trabajos que se apoyan entre sí y las interferencias entre estructura, instalaciones y acabados.
+- **Revisión antes de ocultar** · Documentar las instalaciones o elementos que se cubrirán e identificar quién libera la actividad siguiente.
+- **Entrega entre oficios** · Confirmar cantidades, condiciones de recepción, defectos pendientes y cambios que afectan al oficio entrante.
+
+##### Puntos de revisión
+
+| Fase | Proceso constructivo |
+|---|---|
+| 01 | Preliminares, trazo y nivelación. |
+| 02 | Terracerías, plataformas y contención. |
+| 03 | Cimentación. |
+| 04 | Drenaje bajo firme, registros y cisterna. |
+| 05 | Rellenos y firmes. |
+| 06 | Muros, castillos y cerramientos. |
+| 07 | Columnas, trabes y losas. |
+| 08 | Azotea y cubiertas. |
+| 09 | Aplanados, plafones y recubrimientos. |
+| 10 | Pisos, zoclos y escalera. |
+| 11 | Carpintería, cancelería y herrería. |
+| 12 | Instalaciones, equipos y salidas. |
+| 13 | Obras exteriores y paisaje. |
+
+Cada fase explicaría la secuencia, los trabajos previos, las especialidades involucradas, los materiales, las cantidades, los planos correspondientes, las verificaciones y las evidencias necesarias.
+
+Estas fases sirven para ordenar el conocimiento constructivo. La ejecución real puede solapar actividades y requerir secuencias distintas según el sistema constructivo.
+
+###### Inspección por fase constructiva
+
+Trece referencias de control para el seguimiento. El orden de los trabajos concretos depende de la solución y de las preparaciones que requieren los oficios.
+
+| Frente de trabajo | Qué revisar | Evidencia de campo |
+|---|---|---|
+| [OC-01 · Preliminares, trazo y nivelación](https://gooddany-ux.github.io/construccion.html#oc-01) | Relacionar deslinde, punto de referencia y ejes del plano con el replanteo documentado. | Registro de trazo y comparación de ejes y cotas. |
+| [OC-02 · Terracerías, plataformas y contención](https://gooddany-ux.github.io/construccion.html#oc-02) | Contrastar el perfil natural con el perfil de proyecto. Separar corte, relleno y contención. | Perfiles, cantidades por plataforma y verificación de niveles. |
+| [OC-03 · Cimentación](https://gooddany-ux.github.io/construccion.html#oc-03) | Vincular excavación, apoyos y contratrabes con el diseño estructural y las reservas previstas. | Revisión del especialista, cotas y registro de pasos antes de quedar ocultos. |
+| [OC-04 · Drenaje bajo firme, registros y cisterna](https://gooddany-ux.github.io/construccion.html#oc-04) | Cotejar cada ramal bajo piso con su mueble, registro de salida y nivel de descarga. | Constancia de pruebas, niveles y tramos visibles antes del cierre. |
+| [OC-05 · Rellenos y firmes](https://gooddany-ux.github.io/construccion.html#oc-05) | Distinguir soporte, capas de relleno, firme y espesor del acabado. Revisar las instalaciones que quedan debajo. | Cotas de preparación y registros de control correspondientes al proyecto. |
+| [OC-06 · Muros, castillos y cerramientos](https://gooddany-ux.github.io/construccion.html#oc-06) | Identificar material y función del muro, vanos de obra, encuentros, previsiones de instalaciones y sus cotas. | Medición de huecos y registro de pasos y refuerzos conforme al detalle vigente. |
+| [OC-07 · Columnas, trabes y losas](https://gooddany-ux.github.io/construccion.html#oc-07) | Relacionar apoyos, entrepisos, azotea, pasos y huecos de escalera con las redes coordinadas. | Planta, corte y comprobación de las reservas frente al modelo estructural. |
+| [OC-08 · Azotea y cubiertas](https://gooddany-ux.github.io/construccion.html#oc-08) | Seguir pretil, cambios de pendiente, impermeabilización, bajadas y encuentros con fachada. | Detalle de remates, revisión de pendientes y evidencia de pruebas aplicables. |
+| [OC-09 · Aplanados, plafones y recubrimientos](https://gooddany-ux.github.io/construccion.html#oc-09) | Reconocer la cara de muro o el soporte de cielo que recibe cada acabado. Separar plafón, alero y losa. | Muestra seleccionada y ubicación, área y soporte cotejados por recinto. |
+| [OC-10 · Pisos, zoclos y escalera](https://gooddany-ux.github.io/construccion.html#oc-10) | Relacionar el acabado con el recinto, juntas, umbrales, cambios de nivel y borde libre de cada tramo. | Comprobación de cotas terminadas, superficie y longitud de zoclo por frente. |
+| [OC-11 · Carpintería, cancelería y herrería](https://gooddany-ux.github.io/construccion.html#oc-11) | Contrastar medidas terminadas de huecos y muebles con las cédulas de taller. Revisar giro, fijación y encuentros. | Despiece vigente, medidas verificadas y evidencia de montaje y operación. |
+| [OC-12 · Instalaciones, equipos y salidas](https://gooddany-ux.github.io/construccion.html#oc-12) | Coordinar conexiones finales, tableros, muebles y equipos con las preparaciones de fases anteriores. | Identificación, pruebas, acceso de mantenimiento y pendientes por sistema. |
+| [OC-13 · Obras exteriores y paisaje](https://gooddany-ux.github.io/construccion.html#oc-13) | Coordinar caminamiento, accesos, jardín y drenaje exterior con el nivel del interior de la vivienda. | Recorrido real, escurrimientos y registro de las áreas exteriores terminadas. |
+
+**Apoyo transversal**
+
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [H2 · Familias de construcción](https://gooddany-ux.github.io/indice.html#apoyo-h2)
+
+**Más consultas relacionadas**
+
+- [H4 · Catálogo de 391 tipos de elemento](https://gooddany-ux.github.io/indice.html#apoyo-h4)
+
+**Páginas relacionadas**
+
+- [L35 · Constructibilidad](https://gooddany-ux.github.io/lectura/constructibilidad-interna.html)
+- [Del elemento a la obra](https://gooddany-ux.github.io/construccion.html)
+
 #### [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#cap-3-4)
 
 ¿Qué debe recibir un oficio antes de iniciar y qué deja al siguiente? Asocia frente, responsable, plano vigente, materiales, tolerancias acordadas y condición de entrega. Una instalación pendiente de revisión puede afectar el cierre de un muro.
@@ -11752,6 +13503,52 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/empresa.html#tema-ejecucion) · [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T05](https://gooddany-ux.github.io/tomos/05.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se desarrolla
+
+- **Orden de trabajo** · Identificar actividad, frente, nivel, elemento, responsable y fecha de ejecución prevista.
+- **Información necesaria** · Aportar al oficio su plano, detalle, cotas, materiales, herramienta y límites de intervención.
+- **Interfaz con otros oficios** · Antes de cerrar un muro, contrastar las salidas previstas de instalaciones y la posición final de los vanos.
+- **Liberación** · Conservar resultado, comprobación y pendientes. Indicar qué queda disponible para otra cuadrilla.
+
+##### Puntos de revisión
+
+- Topógrafo.
+- Operador de maquinaria.
+- Albañil.
+- Fierrero.
+- Carpintero de obra.
+- Instalador hidráulico.
+- Instalador sanitario.
+- Electricista.
+- Instalador de gas.
+- Yesero.
+- Colocador de pisos.
+- Carpintero de acabados.
+- Herrero.
+- Cancelero.
+- Pintor.
+- Impermeabilizador.
+- Jardinero.
+- Instalador de equipos.
+- Especialistas de pruebas y puesta en marcha.
+
+Por ejemplo, el responsable de albañilería debería poder consultar sus planos, ejes, niveles, dimensiones, vanos, materiales, cantidades y pendientes correspondientes a su frente de trabajo.
+
+**Apoyo transversal**
+
+- [B3 · Las siete disciplinas y sus responsables](https://gooddany-ux.github.io/indice.html#apoyo-b3)
+- [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+
+**Más consultas relacionadas**
+
+- [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+- [H3 · Índice de las 22 familias](https://gooddany-ux.github.io/indice.html#apoyo-h3)
+
+**Páginas relacionadas**
+
+- [L65 · Taller, suministro e instalación](https://gooddany-ux.github.io/lectura/fabricacion-talleres.html)
 
 #### [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
 
@@ -11761,6 +13558,50 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Jornada** · Relacionar fecha, turno, clima relevante, frente, personal, equipos y trabajos observados.
+- **Producción diaria** · Registrar cantidades ejecutadas por concepto y unidad. Diferenciar reporte de cuadrilla y medición aceptada.
+- **Instrucciones** · Asociar cada observación con su proponente, responsable, plazo y respuesta.
+- **Trazabilidad** · Conservar versiones, fotografías, evidencia de cierre y decisiones que pasan a la jornada siguiente.
+
+##### Puntos de revisión
+
+- Fecha.
+- Obra.
+- Frente de trabajo.
+- Nivel.
+- Espacio.
+- Partida.
+- Elemento.
+- Personal.
+- Actividad.
+- Cantidad ejecutada.
+- Materiales utilizados.
+- Maquinaria.
+- Condiciones del día.
+- Incidencias.
+- Observaciones.
+- Fotografías.
+- Videos.
+- Responsable.
+- Autorizaciones.
+- Pendientes.
+
+La información debería poder consultarse por fecha, elemento, especialidad, espacio, contratista o etapa constructiva.
+
+**Apoyo transversal**
+
+- [G11 · Seguimiento automático del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11)
+- [F6 · Contratos, errores y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-f6)
+- [J2 · Relevo, instalación y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-j2)
+- [D8 · 04   Arquitectura e ingeniería de software](https://gooddany-ux.github.io/indice.html#apoyo-d8)
+
+**Más consultas relacionadas**
+
+- [I2 · Los 25 campos de la ficha maestra](https://gooddany-ux.github.io/indice.html#apoyo-i2)
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+
 #### [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6)
 
 ¿Qué se puede asegurar a partir de una fotografía de obra? Identifica fecha, frente, nivel y elemento. Compara la toma con la revisión vigente y distingue observación, medida calibrada y aceptación del trabajo. Señala lo que quedó oculto.
@@ -11768,6 +13609,46 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/lectura/opencv-alcance.html) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [T08](https://gooddany-ux.github.io/tomos/08.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se desarrolla
+
+- **Captura** · Identificar fecha, punto de toma, dirección, nivel, frente y elemento. Conservar el original y separar anotaciones.
+- **Registro espacial** · Ubicar la toma en el modelo mediante referencias verificables. Señalar escala disponible, precisión y zonas ocultas.
+- **Comparación** · Distinguir diferencia aparente por perspectiva de una desviación sustentada por medidas.
+- **Respuesta** · Relacionar la observación con su revisión, responsable y segunda comprobación una vez atendida.
+
+##### Puntos de revisión
+
+- Fotografías desde el celular.
+- Fotografías de detalle.
+- Videos de recorrido.
+- Imágenes de dron cuando correspondan.
+- Nubes de puntos.
+- Escaneo.
+- Mediciones en sitio.
+- Referencias geométricas.
+- Identificación de elementos.
+- Comparación con el proyecto.
+- Detección de posibles diferencias.
+- Registro de avance.
+- Conservación de evidencias.
+
+Ejemplo de campo. Una fotografía del muro ejecutado se relaciona con su identificador en el proyecto.
+
+El sistema debería indicar qué se esperaba construir, qué información se ha registrado, cuáles son las discrepancias observadas y qué falta comprobar físicamente.
+
+Una fotografía sin escala o sin referencias puede servir como evidencia visual, pero su capacidad para acreditar dimensiones y cantidades debe quedar delimitada.
+
+**Apoyo transversal**
+
+- [G19 · Campo, realidad aumentada y colaboración](https://gooddany-ux.github.io/indice.html#apoyo-g19)
+- [D2 · Modelos, agentes y asistentes de desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-d2)
+- [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
+
+**Páginas relacionadas**
+
+- [L44 · Imágenes y video](https://gooddany-ux.github.io/lectura/opencv-alcance.html)
+- [Obra, entrega y operación](https://gooddany-ux.github.io/areas/obra-operacion.html)
 
 #### [3.7 · Realidad aumentada, realidad mixta y supervisión visual](https://gooddany-ux.github.io/indice.html#cap-3-7)
 
@@ -11777,6 +13658,38 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se desarrolla
+
+- **Modelo de campo** · Elegir la revisión y disciplina que necesita la visita. Señalar qué datos están disponibles en el dispositivo.
+- **Alineación** · Comparar puntos de referencia y dimensiones conocidas para estimar el desfase entre el modelo y la realidad.
+- **Inspección** · Alternar capas y registrar diferencias visibles. Si se pierde la alineación, suspender las conclusiones métricas.
+- **Comprobación real** · Conservar evidencia de uso en dispositivo, condiciones del lugar y resultados contrastados con medidas independientes.
+
+##### Puntos de revisión
+
+- Visualización por capas.
+- Identificación de elementos.
+- Superposición del modelo.
+- Comparación de instalaciones.
+- Consulta de elementos que quedarán ocultos.
+- Visualización de tuberías y canalizaciones.
+- Consulta de detalles constructivos.
+- Detección preliminar de interferencias.
+- Navegación por niveles.
+- Referencias espaciales.
+- Calibración.
+- Compatibilidad con dispositivos.
+- Visores WebXR y dispositivos Quest.
+- Registro de observaciones desde campo.
+
+Aquí es especialmente importante distinguir entre contar con un modelo visualizable, poder posicionarlo correctamente en el sitio y tener una superposición con precisión comprobada.
+
+**Apoyo transversal**
+
+- [G19 · Campo, realidad aumentada y colaboración](https://gooddany-ux.github.io/indice.html#apoyo-g19)
+- [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+- [D2 · Modelos, agentes y asistentes de desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-d2)
+
 #### [3.8 · Control del avance físico](https://gooddany-ux.github.io/indice.html#cap-3-8)
 
 ¿Qué se ejecutó realmente respecto al programa? Contrasta cantidades previstas, ejecutadas y aceptadas por partida y fecha. Usa unidades y ponderaciones comparables. Conserva el motivo de la diferencia y la próxima comprobación.
@@ -11784,6 +13697,41 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/lectura/obra-roles-cliente.html) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T08](https://gooddany-ux.github.io/tomos/08.html) · [F41](https://gooddany-ux.github.io/auditoria.html#estado-F41)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Cantidad vigente** · Fijar unidad, periodo y base contractual que incorpora los cambios autorizados.
+- **Producción aceptada** · Registrar por ubicación lo ejecutado, lo comprobado y lo rechazado. Evitar sumar dos veces una misma captura.
+- **Avance por partida** · Dividir la cantidad comprobada entre la contratada vigente cuando el denominador sea válido. Investigar excedentes.
+- **Avance general** · Acordar ponderaciones y comparar el acumulado con lo previsto. Separar avance físico y valor económico.
+
+##### Puntos de revisión
+
+###### Ejemplo de medición por concepto
+
+| Concepto | Cantidad contratada | Cantidad comprobada | Avance |
+|---|---|---|---|
+| Muros | 200 m² | 150 m² | 75 % |
+| Pisos | 120 m² | 60 m² | 50 % |
+| Puertas | 10 piezas | 8 piezas | 80 % |
+| Ventanas | 12 piezas | 6 piezas | 50 % |
+
+El avance de cada concepto se puede relacionar con la cantidad comprobada y la cantidad vigente contratada. El avance global requiere una ponderación definida, por ejemplo, económica o por importancia contractual.
+
+###### Estados del avance
+
+- Avance programado.
+- Avance reportado.
+- Avance físicamente comprobado.
+- Avance aceptado.
+- Avance estimado para pago.
+- Avance pagado.
+
+**Apoyo transversal**
+
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+- [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
 
 #### [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
 
@@ -11793,6 +13741,53 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Importes del periodo** · Relacionar avances aceptados con los precios y condiciones de la contratación vigente.
+- **Estimación** · Conciliar importes previos y actuales, anticipos, amortización, retenciones y ajustes documentados.
+- **Pago** · Distinguir una estimación presentada de una autorizada y una pagada. Identificar el respaldo de cada operación.
+- **Proyección** · Separar lo comprometido, lo devengado y lo pendiente. Señalar qué desviación requiere decisión.
+
+##### Puntos de revisión
+
+- Presupuesto original.
+- Presupuesto vigente.
+- Costos comprometidos.
+- Costos ejecutados.
+- Compras.
+- Facturas.
+- Anticipos.
+- Estimaciones.
+- Mano de obra.
+- Subcontratos.
+- Retenciones.
+- Pagos.
+- Amortizaciones.
+- Conceptos extraordinarios.
+- Diferencias de cantidades.
+- Variaciones de precios.
+- Desperdicios.
+- Gastos indirectos.
+- Flujo de efectivo.
+- Proyección del costo final.
+- Utilidad prevista y real.
+- Finiquito.
+
+**Apoyo transversal**
+
+- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
+
+**Más consultas relacionadas**
+
+- [E43 · De la base de trabajo al presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e43)
+- [K7 · Costos e inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7)
+
+**Páginas relacionadas**
+
+- [Costos, cantidades y programación](https://gooddany-ux.github.io/areas/costos-programa.html)
+
 #### [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#cap-3-10)
 
 ¿El material recibido llegó a su destino? Sigue la relación pedido, recepción, almacén, salida, instalación y devolución. Comprueba existencias por unidad y registra mermas, cambios o suministro directo del propietario.
@@ -11800,6 +13795,44 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/empresa.html#tema-compras) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [F40](https://gooddany-ux.github.io/auditoria.html#estado-F40)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Recepción** · Contrastar pedido, remisión, unidad y estado de los insumos. Identificar proveedor y lote si corresponde.
+- **Existencias** · Conciliar saldo inicial, entradas, entregas, transferencias y devoluciones por ubicación.
+- **Destino** · Vincular el consumo con el elemento y frente de obra. Distinguir material almacenado de material instalado.
+- **Diferencias** · Investigar faltantes, mermas, daños o cambios de especificación con evidencia y responsable.
+
+##### Puntos de revisión
+
+- Material presupuestado.
+- Material solicitado.
+- Material comprado.
+- Material recibido.
+- Material almacenado.
+- Material entregado al oficio.
+- Material utilizado.
+- Material desperdiciado.
+- Material devuelto.
+- Material sobrante.
+- Material pendiente.
+- Existencia real.
+
+Separar consumibles, productos terminados, equipos, prefabricados y piezas a medida.
+
+**Apoyo transversal**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+- [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
+
+**Más consultas relacionadas**
+
+- [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
+
+**Páginas relacionadas**
+
+- [L42 · Trazabilidad de productos](https://gooddany-ux.github.io/lectura/sku-trazabilidad.html)
 
 #### [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
 
@@ -11809,6 +13842,43 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se desarrolla
+
+- **Criterio de aceptación** · Relacionar la inspección con el plano, especificación o muestra aprobada que corresponda.
+- **Verificación** · Conservar elemento, ubicación, método, tolerancia aplicable y resultado medido o visual.
+- **Incidencia** · Registrar el incumplimiento y a quién corresponde la corrección. Identificar lo que no se puede cubrir o recibir aún.
+- **Revisión de cierre** · Comparar la evidencia inicial con la corrección y registrar la decisión del responsable.
+
+##### Puntos de revisión
+
+- Inspecciones.
+- Listas de comprobación.
+- Ensayos de materiales.
+- Resultados de laboratorio.
+- Pruebas de instalaciones.
+- Verificación dimensional.
+- Comprobación de acabados.
+- Calidad visual.
+- Revisión de funcionamiento.
+- Identificación de defectos.
+- Trabajos rechazados.
+- Correcciones.
+- Nueva inspección.
+- Liberación de partidas.
+
+Cada revisión quedaría asociada al elemento, al responsable y a la evidencia que permitió aceptarla.
+
+**Apoyo transversal**
+
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+- [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
+
+**Más consultas relacionadas**
+
+- [I3 · Estados y alcance de una capacidad](https://gooddany-ux.github.io/indice.html#apoyo-i3)
+- [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
+
 #### [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#cap-3-12)
 
 ¿Qué condición del frente requiere intervención del responsable? Ubica actividad, riesgo observado, medida indicada, persona responsable y evidencia de revisión. Identifica quién puede autorizar el inicio o la reanudación conforme al procedimiento de la obra.
@@ -11816,6 +13886,38 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/empresa.html#tema-ejecucion) · [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T06](https://gooddany-ux.github.io/tomos/06.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se desarrolla
+
+- **Actividad y entorno** · Identificar frente, interacción entre oficios y condiciones temporales que requieren revisión.
+- **Responsabilidades** · Documentar el procedimiento aplicable, la persona competente y las medidas que indique para el trabajo.
+- **Seguimiento** · Registrar observaciones, incidencias y acciones pendientes con su evidencia y responsable.
+- **Continuación del trabajo** · Conservar la liberación correspondiente y las restricciones que sigan vigentes.
+
+##### Puntos de revisión
+
+- Riesgos por actividad.
+- Restricciones de acceso.
+- Equipos de protección.
+- Procedimientos autorizados.
+- Señalización.
+- Incidentes.
+- Inspecciones.
+- Capacitación.
+- Responsables.
+- Evidencias y acciones correctivas.
+
+Los criterios de seguridad deben estar respaldados por las disposiciones aplicables y por los responsables competentes de la obra.
+
+**Apoyo transversal**
+
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
+
+**Páginas relacionadas**
+
+- [L72 · Seguridad y bienestar](https://gooddany-ux.github.io/lectura/seguridad-capacidades.html)
 
 #### [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13)
 
@@ -11825,6 +13927,47 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Origen del cambio** · Registrar solicitante, motivo, elemento y revisión afectada. Identificar quién tiene atribuciones para decidir.
+- **Evaluación integral** · Contrastar funcionamiento, estructura, redes, cantidades, plazo y costo antes de emitir la solución.
+- **Autorización** · Distinguir propuesta, aceptación, rechazo y ejecución. Entregar al frente la revisión vigente y retirar la referencia superada.
+- **Resultado en obra** · Cotejar la modificación física y llevarla a planos, modelo, presupuesto y documentos de cierre.
+
+##### Puntos de revisión
+
+Caso de ejemplo. El propietario solicita sustituir una ventana por un ventanal de mayor dimensión.
+
+###### Secuencia de una orden de cambio
+
+1. Solicitud del cambio.
+2. Elemento afectado.
+3. Motivo.
+4. Revisión arquitectónica.
+5. Revisión estructural y de instalaciones cuando corresponda.
+6. Diferencia de materiales.
+7. Diferencia de costo.
+8. Impacto en plazo.
+9. Autorización.
+10. Modificación del proyecto.
+11. Actualización del presupuesto.
+12. Emisión de planos vigentes.
+13. Ejecución.
+14. Comprobación física.
+15. Registro de cierre.
+
+Esto permite mantener coherencia entre lo diseñado, lo contratado, lo modificado y lo construido.
+
+**Apoyo transversal**
+
+- [G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5)
+- [F6 · Contratos, errores y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-f6)
+- [J1 · Cuándo cambia cada versión](https://gooddany-ux.github.io/indice.html#apoyo-j1)
+
+**Más consultas relacionadas**
+
+- [D13 · Un punto de partida compartido](https://gooddany-ux.github.io/indice.html#apoyo-d13)
+
 #### [3.14 · Terminación de la obra](https://gooddany-ux.github.io/indice.html#cap-3-14)
 
 ¿Qué falta para considerar terminada la obra física? Haz un recorrido por zona y sistema, asigna responsable y fecha a cada pendiente y confirma su atención. Registra por separado terminación física, pruebas, recepción y pendientes aceptados.
@@ -11832,6 +13975,39 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/construccion.html#campo) · [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T06](https://gooddany-ux.github.io/tomos/06.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se desarrolla
+
+- **Inspección por recinto** · Revisar cada ambiente, instalaciones, equipos y exteriores contra el alcance acordado.
+- **Lista de pendientes** · Identificar elemento, defecto, prioridad, responsable y plazo con evidencia de origen.
+- **Correcciones** · Registrar la intervención y la comprobación posterior. Distinguir asuntos abiertos y reservas aceptadas expresamente.
+- **Terminación física** · Precisar fecha, alcance comprobado y qué falta para las pruebas, recepción o liquidación.
+
+##### Puntos de revisión
+
+- Revisión de los espacios terminados.
+- Pintura.
+- Acabados.
+- Carpintería.
+- Cancelería.
+- Herrería.
+- Accesorios.
+- Mobiliario fijo.
+- Equipos.
+- Jardinería.
+- Limpieza.
+- Instalaciones.
+- Corrección de detalles.
+- Inventario de pendientes.
+- Inspección final.
+
+Cada espacio de la casa debería poder revisarse individualmente.
+
+**Apoyo transversal**
+
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
 
 #### [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
 
@@ -11841,6 +14017,38 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se desarrolla
+
+- **Preparación** · Vincular sistema, equipo, identificador, documentación aplicable y responsable de la verificación.
+- **Prueba** · Registrar condiciones, método, resultados observados y criterio de aceptación definido por la especialidad.
+- **Corrección** · Documentar fallas y repetición de la prueba afectada. Vincular el resultado con el equipo instalado.
+- **Transferencia al usuario** · Conservar comprobantes, demostración de uso, indicaciones del fabricante e intervención futura requerida.
+
+##### Puntos de revisión
+
+Antes de entregar la vivienda se debe reunir la evidencia correspondiente a las comprobaciones realizadas.
+
+- Funcionamiento hidráulico.
+- Funcionamiento sanitario.
+- Funcionamiento eléctrico.
+- Funcionamiento de equipos.
+- Iluminación.
+- Impermeabilización.
+- Puertas y ventanas.
+- Sistemas de acceso.
+- Automatización.
+- Ventilación.
+- Equipos especiales.
+- Condiciones de operación.
+
+Conservar el resultado, la fecha y el responsable de cada comprobación.
+
+**Apoyo transversal**
+
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+- [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
+
 #### [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#cap-3-16)
 
 ¿El plano final representa lo que quedó construido? Contrasta el levantamiento de cierre y los cambios autorizados con la última revisión. Actualiza planos y modelo, registra instalaciones ocultas con respaldo y señala partes sin verificar.
@@ -11848,6 +14056,41 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/funcionamiento.html#cambios) · [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [F42](https://gooddany-ux.github.io/auditoria.html#estado-F42)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Levantamiento final** · Reunir dimensiones, posición de equipos y recorridos reales, con evidencia previa de instalaciones ocultas.
+- **Reconciliación** · Cruzar cambios ejecutados, instrucciones y autorizaciones con el diseño de partida.
+- **Documentación conforme a obra** · Actualizar planos por disciplina, modelo, fichas y datos de mantenimiento. Señalar lo que quedó sin verificar.
+- **Reapertura** · Elegir un equipo o una tubería y comprobar que pueda localizarse desde su ficha y desde el plano final.
+
+##### Puntos de revisión
+
+- Plantas definitivas.
+- Cortes definitivos.
+- Fachadas definitivas.
+- Instalaciones realmente ejecutadas.
+- Ubicación de tuberías.
+- Canalizaciones.
+- Equipos.
+- Materiales.
+- Cambios autorizados.
+- Modelo BIM actualizado.
+- Registro fotográfico.
+- Cantidades finales.
+- Especificaciones definitivas.
+
+La finalidad es que, si dentro de cinco años el propietario necesita modificar un baño o reparar una instalación, pueda consultar la información de lo que realmente se ejecutó.
+
+**Apoyo transversal**
+
+- [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+- [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+- [F1 · Cómo seguir un dato entre módulos](https://gooddany-ux.github.io/indice.html#apoyo-f1)
+
+**Más consultas relacionadas**
+
+- [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
 
 #### [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#cap-3-17)
 
@@ -11857,6 +14100,35 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Alcance ejecutado** · Conciliar cantidades contratadas con avances aceptados y cambios documentados.
+- **Balance** · Cruzar estimaciones, pagos, anticipos, adicionales y deducciones. Identificar diferencias y el responsable de su aclaración.
+- **Finiquito** · Relacionar el saldo con su comprobante o acuerdo pendiente. Registrar qué partes intervinieron.
+- **Obligaciones restantes** · Separar el cierre de pagos de las garantías, reservas y tareas pendientes de atención.
+
+##### Puntos de revisión
+
+- Conciliación de volúmenes.
+- Estimación final.
+- Trabajos extraordinarios.
+- Saldos.
+- Pagos pendientes.
+- Retenciones.
+- Contratos.
+- Finiquitos.
+- Costos definitivos.
+- Desviaciones.
+- Resultados económicos.
+- Documentación de terminación.
+- Cierre de proveedores y contratistas.
+
+**Apoyo transversal**
+
+- [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
 #### [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
 
 ¿Qué recibió el propietario, cuándo y en qué condiciones? Asocia el acta a la vivienda, responsables, fecha efectiva, llaves, controles, equipos, documentos y explicación de uso. Identifica reservas, responsables de corregirlas y evidencia de recepción.
@@ -11864,6 +14136,54 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/funcionamiento.html#recepcion) · [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T06](https://gooddany-ux.github.io/tomos/06.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se desarrolla
+
+- **Recorrido de entrega** · Revisar con el cliente espacios, equipos, exteriores, pendientes y acuerdos de atención.
+- **Inventario físico** · Relacionar juegos de llaves, controles, accesorios y equipos entregados con el receptor correspondiente.
+- **Carpeta del propietario** · Comprobar la apertura de planos finales, manuales, certificados, garantías y canales de atención.
+- **Acta** · Identificar alcance, fecha efectiva, participantes, conformidades y reservas. Distinguir entrega material y aceptación documentada.
+
+##### Puntos de revisión
+
+- Acta de entrega y recepción.
+- Inventario de llaves.
+- Controles remotos.
+- Accesos.
+- Equipos.
+- Manuales.
+- Planos finales.
+- Especificaciones de materiales.
+- Relación de proveedores.
+- Garantías.
+- Registro fotográfico.
+- Lista de pendientes aceptados.
+- Fechas de atención.
+- Responsables.
+- Observaciones del cliente.
+- Constancia de recepción.
+
+La entrega documental, la entrega física y la aceptación del cliente deben poder registrarse como actos independientes.
+
+**Apoyo transversal**
+
+- [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+
+**Más consultas relacionadas**
+
+- [A3 · Las 75 lecturas temáticas](https://gooddany-ux.github.io/indice.html#apoyo-a3)
+- [E29 · Los trece tomos como fuentes](https://gooddany-ux.github.io/indice.html#apoyo-e29)
+- [E30 · Guía de los tomos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e30)
+- [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Páginas relacionadas**
+
+- [L02 · El recorrido de una casa](https://gooddany-ux.github.io/lectura/recorrido.html)
+- [Obra, entrega y operación](https://gooddany-ux.github.io/areas/obra-operacion.html)
+- [Del elemento a la obra](https://gooddany-ux.github.io/construccion.html)
 
 #### [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19)
 
@@ -11873,6 +14193,42 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Objeto cubierto** · Identificar el elemento, trabajo o equipo, ubicación, proveedor, instalación y documento de respaldo.
+- **Cobertura** · Conservar condiciones, exclusiones, obligaciones de mantenimiento y hecho que da inicio al plazo.
+- **Calendario** · Determinar vencimientos sólo con información suficiente. Si falta el comprobante, marcar la fecha como pendiente.
+- **Atención** · Vincular aviso, diagnóstico, autorización, reparación y comprobación posterior con el expediente original.
+
+##### Puntos de revisión
+
+| Información | Ejemplo de contenido |
+|---|---|
+| Elemento | Impermeabilización de azotea. |
+| Identificador | Referencia del elemento en el modelo. |
+| Proveedor | Empresa o instalador responsable. |
+| Fecha de instalación | Fecha comprobada. |
+| Inicio de garantía | Conforme al documento aplicable. |
+| Vigencia | Periodo contractual comprobado. |
+| Cobertura | Conceptos incluidos. |
+| Exclusiones | Condiciones documentadas. |
+| Mantenimiento | Acciones requeridas para conservar la garantía. |
+| Evidencia | Factura, certificado, fotografías y documentos. |
+| Incidencias | Reportes y reparaciones. |
+| Cierre | Resultado de la atención. |
+
+La vigencia de cada garantía se determina con los documentos aplicables al producto, al trabajo y al contrato.
+
+**Apoyo transversal**
+
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+- [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+
+**Páginas relacionadas**
+
+- [Del elemento a la obra](https://gooddany-ux.github.io/construccion.html)
+
 #### [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#cap-3-20)
 
 ¿Cómo encuentra el propietario la información para cuidar su casa? Organiza instrucciones por espacio y equipo, planos finales, contactos de atención, fichas, mantenimientos y garantías. Verifica que los archivos abran y correspondan al inmueble recibido.
@@ -11880,6 +14236,33 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/funcionamiento.html#obra) · [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21) · [T04](https://gooddany-ux.github.io/tomos/04.html) · [T07](https://gooddany-ux.github.io/tomos/07.html) · [F43](https://gooddany-ux.github.io/auditoria.html#estado-F43)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se desarrolla
+
+- **Guía por espacio** · Relacionar ambientes con equipos, superficies, cuidados y contactos pertinentes.
+- **Guía por instalación** · Identificar controles, registros y recorridos mediante la documentación final y las instrucciones del responsable.
+- **Conservación** · Reunir manuales de fabricante, rutinas aplicables, comprobantes y próximas revisiones verificables.
+- **Consulta posterior** · Comprobar que el propietario encuentre un elemento desde el plano y llegue a su garantía y a su responsable.
+
+##### Puntos de revisión
+
+- Cómo funciona su vivienda.
+- Dónde se encuentran las instalaciones.
+- Dónde se ubican los registros.
+- Qué equipos tiene.
+- Cómo conservar los materiales.
+- Cómo realizar el mantenimiento correspondiente.
+- Qué productos se utilizaron.
+- A quién contactar para cada servicio.
+- Qué garantías están disponibles.
+- Qué documentos debe conservar.
+- Cuándo requiere la siguiente revisión.
+
+**Apoyo transversal**
+
+- [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
+- [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
+- [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
 
 #### [3.21 · Posventa, mantenimiento y vida útil](https://gooddany-ux.github.io/indice.html#cap-3-21)
 
@@ -11889,6 +14272,39 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se desarrolla
+
+- **Alta de incidencia** · Registrar aviso, elemento, fecha, evidencia y condición reportada por quien usa la casa.
+- **Clasificación** · Distinguir mantenimiento preventivo, incidencia correctiva y posible reclamación sujeta a revisión.
+- **Intervención** · Vincular visita, diagnóstico, reparación, repuestos y confirmación del resultado.
+- **Continuidad** · Determinar la próxima actividad según su base documental y última ejecución. Conservar el historial del activo.
+
+##### Puntos de revisión
+
+- Mantenimiento preventivo.
+- Mantenimiento correctivo.
+- Reportes del propietario.
+- Incidencias.
+- Visitas.
+- Reparaciones.
+- Sustituciones.
+- Historial de equipos.
+- Vencimientos.
+- Remodelaciones futuras.
+- Ampliaciones.
+- Actualización del expediente.
+- Conservación de información durante la vida útil del inmueble.
+
+**Apoyo transversal**
+
+- [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+- [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+- [B5 · Memoria, aprendizaje y MOSCA](https://gooddany-ux.github.io/indice.html#apoyo-b5)
+
+**Páginas relacionadas**
+
+- [Obra, entrega y operación](https://gooddany-ux.github.io/areas/obra-operacion.html)
+
 #### [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
 
 ¿Cuándo debe una incidencia cambiar el diseño de la próxima casa? Describe el defecto, su contexto y la causa comprobada. Formula una hipótesis, busca un contraejemplo y contrasta otro caso antes de proponer una nueva regla para el sistema.
@@ -11897,9 +14313,61 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
-### A–L · [Consultas transversales](https://gooddany-ux.github.io/indice.html#transversales) · Referencias compartidas por las tres megaetapas
+##### Cómo se desarrolla
 
-Estas preguntas atraviesan el ciclo. Sirven para averiguar quién decide, con qué datos, qué calculó el sistema y qué evidencia queda. Empezar por el tema, localizar una etapa y contrastar su evidencia. El índice se puede consultar en ambos sentidos.
+- **Diferencia observada** · Comparar diseño, cantidad, tiempo, costo y desempeño previstos con el resultado documentado.
+- **Causa** · Distinguir error de diseño, variación de obra, cambio solicitado y condición de operación.
+- **Aprendizaje verificable** · Traducir la experiencia en una hipótesis y probarla en otro proyecto sin imponer una solución universal.
+- **Retorno al diseño** · Identificar el dato, regla o biblioteca que cambiaría, el responsable de revisarlo y la evidencia que permitiría adoptarlo.
+
+##### Puntos de revisión
+
+- Un espacio que resultó incómodo.
+- Una escalera que fue necesario modificar.
+- Un material que tuvo un rendimiento diferente.
+- Un costo que se desvió.
+- Una solución constructiva difícil de ejecutar.
+- Una instalación que requirió mantenimiento frecuente.
+- Una fachada que funcionó mejor de lo esperado.
+- Una distribución que resultó muy cómoda para sus habitantes.
+- Una alternativa que evitó correcciones posteriores.
+
+Esa información puede convertirse en conocimiento para futuros proyectos, con procedencia, comprobación y autorización adecuadas.
+
+La construcción termina con la entrega y recepción correspondiente. El ciclo de conocimiento continúa con las garantías, el mantenimiento y el aprendizaje de la experiencia real.
+
+**Apoyo transversal**
+
+- [B5 · Memoria, aprendizaje y MOSCA](https://gooddany-ux.github.io/indice.html#apoyo-b5)
+- [A1 · Qué persigue el arquitecto virtual](https://gooddany-ux.github.io/indice.html#apoyo-a1)
+- [J2 · Relevo, instalación y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-j2)
+- [D19 · Relevo entre Codex y Claude](https://gooddany-ux.github.io/indice.html#apoyo-d19)
+
+**Más consultas relacionadas**
+
+- [A2 · Cómo cambió el alcance](https://gooddany-ux.github.io/indice.html#apoyo-a2)
+- [D4 · Las cuatro habilidades de CC Arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-d4)
+- [D8 · 04   Arquitectura e ingeniería de software](https://gooddany-ux.github.io/indice.html#apoyo-d8)
+- [D10 · Cómo reconocer la guía vigente](https://gooddany-ux.github.io/indice.html#apoyo-d10)
+- [D11 · Cómo trabajamos con las IA](https://gooddany-ux.github.io/indice.html#apoyo-d11)
+- [D12 · Quién dirige, quién opera y quién revisa](https://gooddany-ux.github.io/indice.html#apoyo-d12)
+- [D15 · Convertir una intención en una prueba](https://gooddany-ux.github.io/indice.html#apoyo-d15)
+- [D16 · Las quince reglas de intervención](https://gooddany-ux.github.io/indice.html#apoyo-d16)
+- [D18 · Qué significa que el cambio funcionó](https://gooddany-ux.github.io/indice.html#apoyo-d18)
+- [D20 · Presupuesto de trabajo y límites de autonomía](https://gooddany-ux.github.io/indice.html#apoyo-d20)
+- [D21 · Cómo aprende el despacho de una corrección](https://gooddany-ux.github.io/indice.html#apoyo-d21)
+- [F4 · Archivos, entradas y definiciones](https://gooddany-ux.github.io/indice.html#apoyo-f4)
+- [F5 · Cuánto ocupa cada conjunto](https://gooddany-ux.github.io/indice.html#apoyo-f5)
+- [G21 · Cómo se desarrolla una interfaz de CC](https://gooddany-ux.github.io/indice.html#apoyo-g21)
+- [I7 · Cómo clasificar los hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i7)
+- [I8 · Los 16 hallazgos del corte](https://gooddany-ux.github.io/indice.html#apoyo-i8)
+- [J1 · Cuándo cambia cada versión](https://gooddany-ux.github.io/indice.html#apoyo-j1)
+- [J3 · Ocho pasos de desarrollo del producto](https://gooddany-ux.github.io/indice.html#apoyo-j3)
+- [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+### 04 · [Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales) · Lenguaje, bibliotecas, matemáticas, asistentes, interfaces, empresa y verificación.
+
+Los 12 temas reúnen 147 apartados. Averigua quién decide, con qué datos, qué calcula el sistema y qué evidencia queda. Empezar por el tema, localizar una etapa y contrastar su evidencia. El índice se puede consultar en ambos sentidos.
 
 #### [A · Filosofía e historia](https://gooddany-ux.github.io/indice.html#cap-a)
 
@@ -11909,6 +14377,182 @@ Estas preguntas atraviesan el ciclo. Sirven para averiguar quién decide, con qu
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se usa
+
+- **Propósito del servicio** · Precisar qué decisión espera tomar la persona al final de este encargo.
+- **Historia del encargo** · Recuperar acuerdos anteriores, cambios justificados y decisiones que siguen vigentes.
+- **Evolución de CC** · Vincular cada afirmación de capacidad a una edición y a la evidencia que la sostiene.
+- **Límites del servicio** · Separar exploración, anteproyecto, ejecutivo y acompañamiento de obra en el alcance acordado.
+
+##### Uso en las tres megaetapas
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2) · ¿Qué modo de habitar pidió la familia? Recuperar palabras y prioridades antes de proponer una forma.
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15) · Comprobar si la entrega responde al alcance pactado y qué está sujeto a revisión.
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22) · Conservar la diferencia entre lo que se proyectó y lo que funciona una vez habitado.
+
+##### [A1 · Qué persigue el arquitecto virtual](https://gooddany-ux.github.io/indice.html#apoyo-a1)
+
+**Guía de uso y comprobación** · [A · Filosofía e historia](https://gooddany-ux.github.io/indice.html#cap-a)
+
+CC organiza las decisiones de un despacho alrededor de un expediente. La medida del avance es poder seguir una necesidad hasta una pieza que otra persona pueda revisar y utilizar.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Intención | Una familia pide comer junta y seguir viendo el jardín. Registrar usuarios, capacidad, prioridad y qué se debe conservar. La palabra «amplio» queda abierta a interpretación. |
+| Decisión de diseño | Comparar la posición de la mesa y la salida al jardín. Elegir por la ruta que funciona con los muebles en uso y por la relación visual que se haya pedido. |
+| Resultado coordinado | El hueco atraviesa un muro concreto. Su ID conecta acabado, alzado, precio, proveedor y montaje. Hay que revisar qué parte de esos vínculos está disponible. |
+| Vida útil | En obra se mide el claro ejecutado. Durante el uso se observa si la salida sigue siendo cómoda. Un caso aporta una pista para otros proyectos. |
+
+**Ejemplo**
+
+Un jardín visible detrás de un paño fijo puede resolver la vista y dejar pendiente la salida. Releer la frase inicial cambia qué se pide comprobar.
+
+**Qué comprobar**
+
+Seleccionar una sola necesidad y localizar su rastro en programa, planta, documento técnico y registro de obra. Marcar cualquier tramo sin comprobante.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [L08 · Demostración de principio a fin](https://gooddany-ux.github.io/lectura/ciclo-demo.html)
+
+**En el ciclo automático**
+
+- [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21)
+
+##### [A2 · Cómo cambió el alcance](https://gooddany-ux.github.io/indice.html#apoyo-a2)
+
+**Guía de uso y comprobación** · [A · Filosofía e historia](https://gooddany-ux.github.io/indice.html#cap-a)
+
+Fechas de los antecedentes que recoge el Atlas. La primera mención localizada y el inicio del esfuerzo de desarrollo pueden diferir.
+
+| Corte | Referencia | Qué aporta |
+|---|---|---|
+| Septiembre de 2026 | Antecedentes del diseño | Las solicitudes de planos y los primeros ensayos de representación preceden a la base conservada. A finales del mes ya se distinguían el dibujo, el modelo y la imagen. La fecha inicial exacta sigue abierta. |
+| 10 de octubre | Base de desarrollo | La primera revisión local conservada ya incluye desarrollo previo. Este punto sirve para comparar cambios posteriores. |
+| Noviembre · R14 | Mapa de capacidades | El archivo ordena 75 lecturas. Las áreas de consulta, disciplinas y componentes del censo responden a preguntas distintas. |
+| 2 de diciembre · R287 | Tres documentos maestros | Se complementan la visión general, la ingeniería y la Estrella del sistema. El Atlas funcional permite seguir una capacidad por sus entradas y salidas. |
+| Diciembre · R26 y R28 | Del índice a los trece tomos | La colección amplía diseño, uso, evidencia, datos, gobierno, mercado y revisión profesional. La edición de los documentos y la versión del programa tienen fechas propias. |
+| 20 de diciembre | Del componente a la prueba | Se distinguen pruebas acotadas, observaciones en el visor, mediciones aisladas y estudios en copia. En el caso 8 × 18 la adopción de una planta sigue por comprobar. |
+
+**Cómo aplicarlo**
+
+Para una decisión histórica conservar fecha, criterio y alcance original. Para saber si sigue vigente, contrastar el producto y el resultado de la revisión actual.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L06 · Alcances de la edición R277](https://gooddany-ux.github.io/lectura/alcances.html)
+- [L24 · Historia del desarrollo](https://gooddany-ux.github.io/lectura/historia-evidencia-uso.html)
+- [L51 · Evolución de R13 a R277](https://gooddany-ux.github.io/lectura/actualidad-r277.html)
+- [L58 · Cómo leer el corte R14](https://gooddany-ux.github.io/lectura/fuentes-atlas.html)
+
+##### [A3 · Las 75 lecturas temáticas](https://gooddany-ux.github.io/indice.html#apoyo-a3)
+
+**Referencia documental** · [A · Filosofía e historia](https://gooddany-ux.github.io/indice.html#cap-a)
+
+Índice de acceso a las lecturas recuperadas. La clave L identifica una lectura del Atlas. La T indica su tomo de referencia. Seleccionar una fila abre la lectura correspondiente.
+
+| Lectura | Pregunta de entrada | Comprobación sugerida |
+|---|---|---|
+| [L01 · Mapa del sistema · T01](https://gooddany-ux.github.io/lectura/mapa.html) | ¿Qué debe conservarse al pasar de una decisión a otra? | Elige una puerta y sigue su recinto, su nivel y su revisión desde la decisión de acceso hasta la lámina. Si el vínculo se rompe, ubica el primer salto. |
+| [L02 · El recorrido de una casa · T03](https://gooddany-ux.github.io/lectura/recorrido.html) | ¿Cómo se transforma la petición del cliente en un inmueble que se puede mantener? | Sigue el caso de tres recámaras. Una debe quedar abajo y las plantas reabiertas deben sumar exactamente tres. Después identifica a quién corresponde autorizar la salida. |
+| [L03 · Tiempos y decisiones · T06](https://gooddany-ux.github.io/lectura/tiempos.html) | ¿Qué parte tardó y con qué resultado terminó? | Compara sólo corridas con las mismas entradas, configuración y equipo. Registra inicio, último resultado y causa de término. Una ejecución corta que descartó todo no gana por velocidad. |
+| [L04 · Aprendizaje y reglas · T03](https://gooddany-ux.github.io/lectura/aprendizaje.html) | ¿Cuándo una corrección cambia una propuesta posterior? | Repite con una cocina expresamente cerrada. Comprueba que el requisito nuevo prevalece y qué parte del resultado cambió. |
+| [L05 · Mejoras y deuda pendiente · T05](https://gooddany-ux.github.io/lectura/mejoras.html) | ¿Qué separa una mejora propuesta de una corrección útil? | Escoge un hallazgo y vuelve a su función. Si existe una corrección posterior, busca la misma condición en la versión que la recibió y un caso vecino que no deba cambiar. |
+| [L06 · Alcances de la edición R277 · T05](https://gooddany-ux.github.io/lectura/alcances.html) | ¿Qué describe un inventario fechado? | Antes de contar capacidades identifica fecha, unidad de recuento y resultado. Para acreditar uso, busca qué parte recibe el dato y qué efecto puede observarse. |
+| [L07 · Volumen de la instalación · T07](https://gooddany-ux.github.io/lectura/peso-real.html) | ¿Por qué el tamaño del programa cambia entre cortes? | Comprueba que los conjuntos no se superponen antes de sumar. Para comparar dos ediciones usa la misma unidad, la misma base y separa recursos reutilizables de proyectos generados. |
+| [L08 · Demostración de principio a fin · T06](https://gooddany-ux.github.io/lectura/ciclo-demo.html) | ¿Qué tendría que ver alguien para confiar en una demostración? | Pide la planta guardada y el corte correspondiente. Si falta la selección, conserva el estudio como avance y explica qué impidió convertirlo en proyecto. |
+| [L09 · Capacidades y entregables · T04](https://gooddany-ux.github.io/lectura/capacidades-detalladas.html) | ¿Qué cambia según lo que pide el usuario? | Haz una lista de archivos prometidos, recibidos y pendientes por destinatario. Abre una muestra de cada formato y busca diferencias de revisión. |
+| [L10 · Estilos, paletas y materiales · T03](https://gooddany-ux.github.io/lectura/estilos-materiales.html) | ¿Cómo se pasa de una referencia de estilo a una fachada coherente? | Compara dos paletas desde la misma cámara y con la misma luz. Después comprueba que cada ventana y balcón tienen correspondencia con la planta. |
+| [L11 · Dimensiones BIM · T08](https://gooddany-ux.github.io/lectura/bim-detallado.html) | ¿Qué información aporta cada dimensión al modelo? | Elige un muro. Sigue su medida a la cantidad, la partida y la actividad. Cambia la longitud y localiza qué documento necesita una revisión. |
+| [L12 · Autonomía y servicio · T10](https://gooddany-ux.github.io/lectura/autonomia-saas.html) | ¿Qué decisiones puede preparar CC y quién debe autorizarlas? | Distingue tarea propuesta, acción ejecutada y resultado aceptado. Pide la evidencia que permitiría pasar de una de ellas a la siguiente. |
+| [L13 · Evidencia de las capacidades · T06](https://gooddany-ux.github.io/lectura/evidencia-capacidades.html) | ¿Qué acepta una ficha como prueba? | Lee juntas la función, la observación y la próxima comprobación. Si sólo hay una medición, mantén abierta su influencia en la selección. |
+| [L14 · Las 13 áreas de consulta · T01](https://gooddany-ux.github.io/lectura/organizacion-areas.html) | ¿Quién usa lo que produce cada disciplina? | Toma una modificación y consulta las áreas de origen y destino. Identifica qué reciben ambas y qué documento debe cambiar al final. |
+| [L15 · Ingenierías y planos técnicos · T04](https://gooddany-ux.github.io/lectura/ingenierias-planos.html) | ¿Qué láminas necesita la coordinación de una vivienda? | Compara un baño en planta, sección y red. Revisa que el ducto tenga continuidad y que ningún paso atraviese un elemento estructural sin solución revisada. |
+| [L16 · Agentes y responsables · T01](https://gooddany-ux.github.io/lectura/agentes-guia.html) | ¿Quién prepara, quién contrasta y quién decide? | Busca el dato que recibió cada participante, su respuesta y la decisión que cambió. Conserva aparte los acuerdos humanos. |
+| [L17 · Evidencia de ingeniería y dibujo · T05](https://gooddany-ux.github.io/lectura/fuentes-ingenierias.html) | ¿Qué respalda una afirmación sobre un plano técnico? | Relaciona el elemento dibujado con la revisión del cálculo y verifica unidades y niveles. Separa evidencia del dibujo y evidencia de seguridad profesional. |
+| [L18 · Propósito y géneros de proyecto · T01](https://gooddany-ux.github.io/lectura/proposito-generos.html) | ¿Qué cambia al pasar de una vivienda a otro tipo de edificio? | Identifica uso, personas, lugar, actividades y alcance antes de trasladar un patrón. Solicita un caso comprobado del mismo género. |
+| [L19 · Obra nueva y remodelación · T03](https://gooddany-ux.github.io/lectura/remodelacion-intervencion.html) | ¿Cómo se protege lo que ya existe? | Compara la zona protegida antes y después. Si se pide ampliar una cocina, revisa que el resto del inmueble conserve vanos, accesos y apoyos. |
+| [L20 · Superficies, COS, CUS y CAS · T11](https://gooddany-ux.github.io/lectura/superficies-coeficientes.html) | ¿Qué parte del predio se construye y qué queda libre? | Separa las superficies por nivel, evita duplicar solapes y conserva la definición aplicable a la jurisdicción. No infieras una licencia a partir de un único coeficiente. |
+| [L21 · Obra, responsables y cliente · T12](https://gooddany-ux.github.io/lectura/obra-roles-cliente.html) | ¿Qué distingue el avance previsto del avance registrado? | Abre una partida con fecha, evidencia, cantidad y unidad. Comprueba la autorización del cambio y la referencia al modelo conforme a obra. |
+| [L22 · Precios, bibliotecas y normativa · T07](https://gooddany-ux.github.io/lectura/precios-bibliotecas-leyes.html) | ¿Quién responde por la vigencia de un dato? | Cambia la localidad o la fecha de consulta. Revisa que un precio de referencia y un criterio de otra jurisdicción no se conviertan en confirmación. |
+| [L23 · Intercambio de archivos · T02](https://gooddany-ux.github.io/lectura/interoperabilidad-detalle.html) | ¿Qué sobrevive al abrir el archivo en otro programa? | Reabre un archivo y compara unidades, niveles, un vano y un identificador. Para acreditar ida y vuelta, modifica una pieza y comprueba el regreso. |
+| [L24 · Historia del desarrollo · T06](https://gooddany-ux.github.io/lectura/historia-evidencia-uso.html) | ¿Cuándo se documentó cada avance? | Lee la cronología junto a su fuente. Distingue la edad de un antecedente, la edición de un documento y la revisión técnica que produjo el resultado. |
+| [L25 · Biblioteca integral · T07](https://gooddany-ux.github.io/lectura/biblioteca-unica.html) | ¿Dónde consultar el dato que manda? | Busca una mesa, comprueba dimensiones y origen y revisa qué versión usaron la planta y las cantidades. Registra si se usó una medida supuesta. |
+| [L26 · Mapa de conocimiento · T07](https://gooddany-ux.github.io/lectura/mapa-conocimiento.html) | ¿Cómo se sigue una idea hasta su fuente? | Elige un criterio y sigue fuente, fecha, aplicabilidad y evidencia. Compara con un caso donde la condición no aplique. |
+| [L27 · Conocimiento en PDF · T07](https://gooddany-ux.github.io/lectura/pdf-conocimiento.html) | ¿Qué parte de un libro llegó realmente al proyecto? | Busca la misma entrada por tema y por documento. Verifica la página y anota las excepciones antes de trasladar el criterio a un recinto. |
+| [L28 · Catálogo documental · T07](https://gooddany-ux.github.io/lectura/catalogo-documental.html) | ¿Cómo encontrar una referencia sin conocer su título? | Compara el tema de cada resultado con la pregunta original. Una coincidencia de palabras es sólo el comienzo de la consulta. |
+| [L29 · Clases de conocimiento · T07](https://gooddany-ux.github.io/lectura/composicion-biblioteca.html) | ¿Qué informa la composición de la biblioteca? | Selecciona una categoría, identifica la unidad contada y localiza un ejemplo aplicado. Evita atribuir calidad de diseño a la cantidad de referencias. |
+| [L30 · Formación del asistente · T03](https://gooddany-ux.github.io/lectura/formacion-arquitecto.html) | ¿Cómo se distingue una sugerencia de un criterio adoptado? | Prueba un terreno distinto y busca una decisión que cambió de forma explicable. Si sólo cambió el nombre del patrón, la influencia queda pendiente. |
+| [L31 · Origen de referencias y criterios · T07](https://gooddany-ux.github.io/lectura/fuentes-conocimiento.html) | ¿Cómo se audita una recomendación de diseño? | Pide el antecedente, la condición del lote que lo hace pertinente y el conflicto que resolvió o dejó pendiente. |
+| [L32 · Percepción y sentidos · T08](https://gooddany-ux.github.io/lectura/sentidos-catalogo.html) | ¿Se pudo medir una condición o sólo describirla? | Desde un acceso concreto identifica observador, objetivo y obstáculo. Cambia la posición y registra qué parte de la conclusión sigue siendo válida. |
+| [L33 · Personas, posturas y actividad · T03](https://gooddany-ux.github.io/lectura/personas-posturas.html) | ¿Qué cambia al usar el mueble? | Prueba la mesa ocupada y la silla retirada. Comprueba que alguien aún pueda llegar al jardín sin perder una plaza. |
+| [L34 · Llegadas y recorridos · T04](https://gooddany-ux.github.io/lectura/laberinto-recorridos.html) | ¿Se puede llegar a donde hace falta? | Recorre desde la calle hasta la sala y desde la sala hasta el baño de visitas. Revisa si algún tramo invade un dormitorio o depende de mover un vehículo. |
+| [L35 · Constructibilidad · T05](https://gooddany-ux.github.io/lectura/constructibilidad-interna.html) | ¿Cómo se sostiene y cómo se ejecuta una propuesta? | Revisa en sección el borde de una losa, su apoyo y los pasos necesarios. Si falta el cálculo o el detalle, conserva el punto como pendiente. |
+| [L36 · Conexiones y hallazgos · T05](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html) | ¿Qué merece una corrección y qué requiere otra prueba? | Abre una conexión, localiza el hallazgo asociado y sigue su función. Busca el caso que demuestra el efecto antes de declarar una desconexión. |
+| [L37 · Registro y continuidad · T02](https://gooddany-ux.github.io/lectura/registro-central.html) | ¿Cómo se evita trabajar dos veces sobre el mismo encargo? | Vuelve a consultar el encargo. Comprueba identidad, último estado confirmado, responsable y tarea pendiente antes de repetir un trabajo. |
+| [L38 · Pruebas de percepción · T06](https://gooddany-ux.github.io/lectura/fuentes-percepcion.html) | ¿Una medición intervino en la decisión? | Contrasta dos accesos con distinta vista al interior y el resto de condiciones iguales. Registra medida, decisión y causa de cualquier diferencia. |
+| [L39 · Propiedades físicas · T08](https://gooddany-ux.github.io/lectura/fisica-alcance.html) | ¿Qué significa que un material tenga una propiedad física? | Elige un muro y revisa material, espesor, fuente y unidad. Identifica qué cálculo utilizó ese dato y conserva el valor desconocido como tal. |
+| [L40 · Materiales y aplicaciones · T07](https://gooddany-ux.github.io/lectura/materiales-catalogados.html) | ¿Qué se debe conocer para especificar un acabado? | Toma un paño y coteja el despiece de la elevación, la escala de la textura y la unidad de compra. Incluye cortes y remates cuando estén definidos. |
+| [L41 · Tiendas, distribuidores y marcas · T07](https://gooddany-ux.github.io/lectura/tiendas-marcas.html) | ¿Qué falta para convertir una referencia en una compra? | Contrasta la presentación ofrecida con la requerida en obra. Verifica fecha, unidad y disponibilidad antes de incluirla como suministro confirmado. |
+| [L42 · Trazabilidad de productos · T07](https://gooddany-ux.github.io/lectura/sku-trazabilidad.html) | ¿Cómo vincular el artículo dibujado con el que se compra? | Sigue una puerta del plano a la partida y la orden de compra. Revisa mano, medidas y acabado para detectar una sustitución inadvertida. |
+| [L43 · Ejecución local y herramientas · T02](https://gooddany-ux.github.io/lectura/entorno-local.html) | ¿Dónde se hace cada parte del trabajo? | Comprueba la disponibilidad del recurso en el entorno que ejecuta la tarea. Identifica el archivo recibido y ábrelo con la herramienta de destino. |
+| [L44 · Imágenes y video · T08](https://gooddany-ux.github.io/lectura/opencv-alcance.html) | ¿Cuándo una foto aporta geometría útil? | Localiza una distancia conocida y una segunda medida de contraste. Señala las zonas ocultas y evita deducir toda la profundidad de una sola vista. |
+| [L45 · Fuentes de materiales y ejecución · T07](https://gooddany-ux.github.io/lectura/fuentes-materiales-local.html) | ¿Qué respalda el material propuesto y lo que se ve en pantalla? | Compara nombre, variante, escala y archivo utilizado en una vista. Marca cualquier material provisional y su efecto sobre las cantidades. |
+| [L46 · Cálculo estructural externo · T05](https://gooddany-ux.github.io/lectura/opensees-orquestacion.html) | ¿Qué regresa de un cálculo en OpenSees u otro programa? | Revisa el vínculo entre elemento de proyecto y elemento analítico, las advertencias del cálculo y el documento que realmente recibió el resultado. |
+| [L47 · Núcleo y herramientas de representación · T02](https://gooddany-ux.github.io/lectura/nucleo-lenguajes.html) | ¿Qué parte decide y cuál muestra el resultado? | Cambia una abertura en el modelo de trabajo y coteja planta, alzado y visualización. Identifica el primer resultado que conservó la revisión anterior. |
+| [L48 · Del modelo al render · T04](https://gooddany-ux.github.io/lectura/motor-3d-render.html) | ¿Qué necesita una perspectiva para representar el proyecto? | Desde la misma cámara compara el alzado y la imagen. Confirma que un volumen, una ventana o una protección no aparezcan sólo en el retoque. |
+| [L49 · IA, comunicación y posproducción · T04](https://gooddany-ux.github.io/lectura/gemini-comunicador-postpro.html) | ¿Qué puede cambiar el retoque sin cambiar el proyecto? | Superpone mentalmente o por capas la vista original y la final. Revisa balcones, huecos, reflejos y elementos de apoyo antes de aceptar una imagen. |
+| [L50 · Plantas, cortes y alzados · T04](https://gooddany-ux.github.io/lectura/dibujo-plantas-alzados.html) | ¿Por qué una misma pieza se dibuja de forma distinta según la vista? | Sigue la escalera entre dos plantas y un corte. Localiza arranque, descanso, hueco y llegada. Revisa también ejes, cotas y correspondencia de niveles. |
+| [L51 · Evolución de R13 a R277 · T05](https://gooddany-ux.github.io/lectura/actualidad-r277.html) | ¿Qué cambió entre las revisiones de noviembre? | Al leer una mejora busca qué revisión se examinó y si la comprobación cubrió el mismo caso. Usa las fichas de diciembre para ver el contraste posterior. |
+| [L52 · Organigrama y disciplinas · T01](https://gooddany-ux.github.io/lectura/jefes-y-disciplinas.html) | ¿Por qué hay varios recuentos de áreas? | Sigue una puerta desde arquitectura hasta planos y compras. Indica quién la especifica, quién la dibuja y quién recibe el dato en cada momento. |
+| [L53 · Funciones verificables · T06](https://gooddany-ux.github.io/lectura/atlas-visual.html) | ¿Qué ocurrió realmente y qué falta ver? | Filtra por evidencia y abre una función. Sigue el hallazgo cuando exista. Que una ficha carezca de observación adversa no acredita la ejecución completa. |
+| [L54 · Pilotos, interfaz y ayudas · T04](https://gooddany-ux.github.io/lectura/pilotos-y-ayuda.html) | ¿Qué puede resolver un usuario sin acompañamiento? | Pide a una persona que localice la alternativa adoptada y que vuelva al encargo. Registra en qué punto necesitó ayuda y qué seguía sin entender. |
+| [L55 · Programa y dimensiones · T03](https://gooddany-ux.github.io/lectura/programa-y-dimensiones.html) | ¿Cómo se justifica el tamaño de una habitación? | Comprueba dos distribuciones de la misma capacidad. Si sobra una franja sin función, estudia devolverla al exterior sin obstruir un acceso ni perjudicar al vecino. |
+| [L56 · Luz, luminarias y representación · T08](https://gooddany-ux.github.io/lectura/luz-proyecto-y-render.html) | ¿Por qué un render luminoso no prueba que el interior funcione? | Revisa la abertura en sección, la fuente de luz prevista y la toma de referencia. Mantén fija la exposición cuando compares alternativas visuales. |
+| [L57 · Comunicar una demostración · T13](https://gooddany-ux.github.io/lectura/brief-publicidad.html) | ¿Qué se puede prometer con la evidencia disponible? | Contrasta cada frase con una ficha o un archivo de salida fechado. Cuando falte evidencia, formula el siguiente ensayo y evita presentar la intención como resultado. |
+| [L58 · Cómo leer el corte R14 · T06](https://gooddany-ux.github.io/lectura/fuentes-atlas.html) | ¿Qué puede concluirse a partir de la colección histórica? | Anota fecha, condición observada y límite. Busca la ficha de diciembre si necesitas saber qué se volvió a revisar. |
+| [L59 · Guía del uso a la evidencia · T04](https://gooddany-ux.github.io/lectura/guia-tematica.html) | ¿Dónde empezar si la pregunta viene de un edificio? | Prueba con llegar desde el comedor al jardín. Busca el mueble, la circulación y la condición de uso. Termina en la ficha que muestra hasta dónde se verificó. |
+| [L60 · Relaciones de mobiliario · T03](https://gooddany-ux.github.io/lectura/muebles-relaciones.html) | ¿Qué elementos deben funcionar juntos? | Comprueba huella por pieza, orientación, superficie de uso y relación con sus acompañantes. Revisa la salida con todo el conjunto en uso. |
+| [L61 · Acomodo y corrección · T03](https://gooddany-ux.github.io/lectura/acomodo-ciclo.html) | ¿Cuándo basta mover un mueble y cuándo hay que replantear el recinto? | Prueba el cambio conservando cantidad y tamaño de las piezas. Vuelve a medir el punto más estrecho antes de declarar resuelto el conflicto. |
+| [L62 · Plumas y tipos de línea · T04](https://gooddany-ux.github.io/lectura/plumas-trazos.html) | ¿Cómo se distingue lo cortado de lo proyectado? | Compara una escalera y un vacío en pantalla y en la hoja a tamaño de salida. Revisa líneas discontinuas, contraste y legibilidad de símbolos. |
+| [L63 · Cotas y ejes · T04](https://gooddany-ux.github.io/lectura/cotas-ejes-automaticos.html) | ¿Qué mantiene alineadas las distintas vistas? | Sigue el mismo eje por ambas plantas y un corte. Verifica extremos de las cadenas de cotas, escala y legibilidad en el PDF y el editable. |
+| [L64 · Interpretación del encargo · T02](https://gooddany-ux.github.io/lectura/jarvis-comprension.html) | ¿Cómo sabe el asistente si le pides una corrección? | Indica tres recámaras y aclara que una va abajo. Revisa el total, el nivel y la identidad del proyecto antes y después de reabrir. |
+| [L65 · Taller, suministro e instalación · T07](https://gooddany-ux.github.io/lectura/fabricacion-talleres.html) | ¿Se fabrica una pieza o se compra para instalarla? | Sigue una ventana de fachada hasta el concepto de obra. Revisa que la misma pieza no se compre dos veces y que queden identificados los trabajos de instalación. |
+| [L66 · Entorno e interiorismo · T03](https://gooddany-ux.github.io/lectura/entorno-sol-interiorismo.html) | ¿Qué debe conservarse entre la experiencia interior y la fachada? | Compara desde la calle y desde la posición de uso. Contrasta una protección, un giro del mueble o un cambio de abertura con la misma referencia. |
+| [L67 · Comprobaciones de representación · T05](https://gooddany-ux.github.io/lectura/fuentes-relaciones.html) | ¿Dónde se verifica que una regla gráfica llegó al plano? | Elige una referencia, revisa dónde aparece y abre el PDF a tamaño final. Compara el mismo elemento en el archivo editable. |
+| [L68 · Soportes y vínculos verticales · T08](https://gooddany-ux.github.io/lectura/apoyo-vertical.html) | ¿Cuándo pueden coincidir dos piezas en planta? | Comprueba en corte el elemento que sostiene la pieza, el espacio libre debajo y el acceso real para usarla o mantenerla. |
+| [L69 · Equipos, domos y vacíos · T05](https://gooddany-ux.github.io/lectura/equipos-domos.html) | ¿Qué ocurre cuando un hueco atraviesa varios niveles? | Cruza cada nivel con un corte. Verifica si la cubierta interrumpe el paso, dónde se apoya el equipo y cómo se accede para mantenerlo. |
+| [L70 · Paisaje y frentes · T03](https://gooddany-ux.github.io/lectura/paisaje-fachadas-contexto.html) | ¿Cuál jardín necesita cada espacio? | Identifica el jardín por su relación con el recinto. Comprueba acceso, vista y privacidad por separado. Revisa la posición del vano en la fachada. |
+| [L71 · Sombra, temperatura y energía · T08](https://gooddany-ux.github.io/lectura/luz-rayos-energia.html) | ¿Qué se puede concluir de una sombra? | Compara dos protecciones con el mismo norte, lugar y hora. Anota las variables que faltan antes de atribuirles un ahorro o una mejora de confort. |
+| [L72 · Seguridad y bienestar · T12](https://gooddany-ux.github.io/lectura/seguridad-capacidades.html) | ¿Qué puede revisar el modelo y qué requiere criterio profesional? | Escoge un recorrido real, identifica desniveles y cambios de dirección y confronta los supuestos con las necesidades declaradas y el criterio profesional. |
+| [L73 · Del censo a una capacidad · T05](https://gooddany-ux.github.io/lectura/censo-modulos.html) | ¿Cuántos componentes producen un efecto demostrable? | Elige una función y busca quién recibe su resultado. Si no encuentras un enlace, distingue una operación manual, una ruta opcional y una carencia demostrada. |
+| [L74 · Origen de datos y modalidades · T07](https://gooddany-ux.github.io/lectura/fuentes-ampliacion.html) | ¿Cómo se conserva la procedencia de una entrada? | Toma una dimensión que aparezca en dos fuentes y compara unidad, referencia y vigencia. Deja visible la contradicción mientras se resuelve. |
+| [L75 · Estado de integración · T06](https://gooddany-ux.github.io/lectura/estado-instalacion.html) | ¿En qué momento puede darse por resuelto un cambio? | Sigue el séptimo hito. Exige una planta seleccionada, el programa respetado en ambos niveles y un corte que confirme la escalera. Si falta una pieza conserva el pendiente. |
+
+[Explorar el Atlas](https://gooddany-ux.github.io/)
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+
+**Páginas relacionadas**
+
+- [Las 75 lecturas del Atlas](https://gooddany-ux.github.io/resumen.html)
+
 #### [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
 
 ¿Quién coordina el proyecto y quién toma cada decisión? Sigue el encargo del director a las especialidades y de regreso. Distingue quien propone, quien calcula, quien revisa y quien puede autorizar el resultado.
@@ -11916,6 +14560,240 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/ciclo.html#organigrama) · [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T05](https://gooddany-ux.github.io/tomos/05.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se usa
+
+- **Dirección** · Definir quién recibe el encargo, distribuye responsabilidades y reúne los resultados.
+- **Especialidades** · Identificar qué información necesita sitio, arquitectura, estructuras, instalaciones, presupuesto y obra.
+- **Coordinación** · Señalar qué decisión pertenece a dos áreas y quién resuelve una contradicción entre sus requisitos.
+- **Autoridad humana** · Distinguir quién acepta el diseño, quién responde por una especialidad y quién recibe la obra.
+
+##### Uso en las tres megaetapas
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9) · El Director organiza el turno y pide evaluar la semilla. Identificar qué propuesta quedó en estudio.
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6) · Vincular el conflicto entre dos disciplinas con quien debe corregirlo y con el filtro que vuelve a medirlo.
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11) · Ante una diferencia de campo, dejar el elemento identificable y el responsable de la inspección.
+
+##### [B1 · El Director y el turno de trabajo](https://gooddany-ux.github.io/indice.html#apoyo-b1)
+
+**Guía de uso y comprobación** · [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
+
+El Director coordina la lectura de una revisión, las propuestas y sus objeciones. En el organigrama consultado, Director y Juez son responsabilidades diferentes.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Contexto | Se abre la revisión y se reúne la información que necesitan los especialistas. Revisar antes qué expediente y qué nivel se tienen delante. |
+| Consulta al Juez | El Director pide una evaluación del estado. El fallo de una regla y la ausencia de datos requieren acciones distintas. |
+| Propuestas y objeciones | Los responsables de la etapa hacen propuestas. Otros agentes pueden objetarlas. El plan debe conservar el motivo de la decisión, la fase y las restricciones. |
+| Revisión o aplicación | El turno de revisión informa. El de aplicación requiere proyecto y condiciones para actuar. Comprobar qué orden se realizó u omitió y qué cambió en la revisión siguiente. |
+
+**Ejemplo**
+
+La alternativa B puede quedar mejor ordenada que A y seguir sin adoptarse. El dato decisivo es qué revisión se guardó con la planta elegida.
+
+**Qué comprobar**
+
+Seguir el mismo ID en entrada, propuesta, decisión y archivo reabierto. Una pregunta al usuario, una recomendación y una orden realizada tienen efectos distintos.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
+
+**Páginas relacionadas**
+
+- [L01 · Mapa del sistema](https://gooddany-ux.github.io/lectura/mapa.html)
+- [L03 · Tiempos y decisiones](https://gooddany-ux.github.io/lectura/tiempos.html)
+- [L52 · Organigrama y disciplinas](https://gooddany-ux.github.io/lectura/jefes-y-disciplinas.html)
+- [Jarvis, agentes y aprendizaje](https://gooddany-ux.github.io/areas/agentes-aprendizaje.html)
+- [Del encargo a la operación](https://gooddany-ux.github.io/ciclo.html)
+- [Quién hace qué](https://gooddany-ux.github.io/sistema.html)
+
+**En el ciclo automático**
+
+- [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01)
+
+##### [B2 · El Juez y los límites de una decisión](https://gooddany-ux.github.io/indice.html#apoyo-b2)
+
+**Guía de uso y comprobación** · [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
+
+El Juez reúne los filtros solicitados y emite una sentencia sobre la revisión. El resultado expresa el alcance de los filtros disponibles.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Restricciones principales | Auditoría, normativa, matriz, superficie y evacuación forman el conjunto duro en esta función. Un incumplimiento produce «no pasa». |
+| Dato faltante | Con el conjunto duro sin incumplimientos, un filtro duro desconocido, con error o de referencia puede producir «desconocido». Comprobar qué filtros se pidieron realmente. |
+| Revisión técnica | Las colisiones tienen una sentencia técnica separada. Una prueba de distribución puede acabar bien y dejar la coordinación de instalaciones pendiente. |
+| Información de salida | Planos, imagen y costo informan sobre lo entregado. Para la aceptación se requiere la revisión que corresponda al cliente, al profesional o a la autoridad. |
+
+**Ejemplo**
+
+Si falta el dato para comprobar una condición del predio, la ficha debe señalar qué documento permite resolverla. Un mejor resultado estético deja esa duda intacta.
+
+**Qué comprobar**
+
+Registrar la lista de filtros, si tenía datos, su revisión y su resultado. Exigir evidencia adicional para afirmar que se resuelve el encargo completo.
+
+**Aplicación en el proyecto**
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#cap-1-11)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#cap-2-3)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+**Páginas relacionadas**
+
+- [L32 · Percepción y sentidos](https://gooddany-ux.github.io/lectura/sentidos-catalogo.html)
+- [Cómo funciona CC](https://gooddany-ux.github.io/funcionamiento.html)
+
+**En el ciclo automático**
+
+- [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03)
+- [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06)
+
+##### [B3 · Las siete disciplinas y sus responsables](https://gooddany-ux.github.io/indice.html#apoyo-b3)
+
+**Guía de uso y comprobación** · [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
+
+El organigrama del producto agrupa el trabajo en siete disciplinas. La lista de participación general y la activación real en cada turno se verifican por separado.
+
+| Disciplina | Titular | Especialistas | Otros apoyos |
+|---|---|---|---|
+| 1 · Terreno y programa | Sitio | Sin asignación adicional | Arquitectura |
+| 2 · Distribución | Arquitectura | Modelo, Interiores, Paisajismo | Normativa |
+| 3 · Planos | Planos | Fachadas | Normativa |
+| 4 · Estructura | Estructura | Sin asignación adicional | Según el caso |
+| 5 · Instalaciones | Instalaciones | Sin asignación adicional | Según el caso |
+| 6 · Render y 3D | Visualización | Sin asignación adicional | Interiores |
+| 7 · Presupuesto y entrega | Entrega | Presupuesto, Presentación | Memoria |
+
+**Cómo aplicarlo**
+
+Normativa y Memoria son los dos apoyos transversales declarados por el organigrama. El Juez evalúa las restricciones. El Director coordina el turno. Ninguno de esos dos últimos forma parte de las 15 instancias de AGENTES.
+
+**Aplicación en el proyecto**
+
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#cap-3-4)
+
+**Páginas relacionadas**
+
+- [L16 · Agentes y responsables](https://gooddany-ux.github.io/lectura/agentes-guia.html)
+- [L52 · Organigrama y disciplinas](https://gooddany-ux.github.io/lectura/jefes-y-disciplinas.html)
+- [Cómo funciona CC](https://gooddany-ux.github.io/funcionamiento.html)
+- [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/tomos/01.html)
+
+**En el ciclo automático**
+
+- [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08)
+
+##### [B4 · Las 15 instancias del Director](https://gooddany-ux.github.io/indice.html#apoyo-b4)
+
+**Guía de uso y comprobación** · [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
+
+El director organiza quince instancias de apoyo. Cada una estudia una responsabilidad distinta. La lista describe a quién se podría recurrir. Para determinar quién intervino en un caso, se necesita su registro.
+
+| Instancia | Responsabilidad de consulta | Ejemplo para revisar |
+|---|---|---|
+| Sitio | Confronta predio, acceso y restricciones. | ¿Qué borde corresponde a la calle? |
+| Arquitecto | Estudia programa y distribución. | ¿Se llega al jardín con las sillas en uso? |
+| Modelo | Mantiene coherencia espacial y niveles. | ¿La caja de escalera coincide en ambas plantas? |
+| Interiores | Relaciona actividad, mobiliario y acabado. | ¿Se puede abrir el clóset y permanecer frente a él? |
+| Paisajismo | Distingue jardín, recorrido y entorno. | ¿Qué jardín beneficia a cada estancia? |
+| Normativa | Localiza condiciones y datos faltantes. | ¿Se conoce el predio al que aplica el criterio? |
+| Fachadas | Relaciona envolvente, vanos y composición. | ¿La ventana sirve al recinto que se muestra? |
+| Planos | Comprueba las vistas y el juego de salida. | ¿Aparecen los mismos ejes en planta y corte? |
+| Estructura | Relaciona apoyos, claros y estabilidad. | ¿Dónde descarga el borde de la losa? |
+| Instalaciones | Coordina redes, pasos y registros. | ¿El ducto interfiere con una viga o una abertura? |
+| Visualización | Prepara escena y lectura visual. | ¿El vidrio sigue el vano real de la revisión? |
+| Presupuesto | Relaciona cantidad, concepto y precio. | ¿Se descontó una sola vez la puerta? |
+| Presentación | Ordena la explicación del proyecto. | ¿Se distingue la opción elegida del estudio? |
+| Entrega | Ordena piezas para cada destinatario. | ¿Se abrió el archivo anunciado en el índice? |
+| Memoria | Relaciona antecedentes y decisiones. | ¿A qué caso y revisión pertenece la preferencia? |
+
+**Cómo aplicarlo**
+
+Leer el turno concreto y el estado de su acción. La presencia de un nombre en el organigrama acredita una asignación posible.
+
+**Aplicación en el proyecto**
+
+- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
+- [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#cap-3-4)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+
+**Páginas relacionadas**
+
+- [L16 · Agentes y responsables](https://gooddany-ux.github.io/lectura/agentes-guia.html)
+
+**En el ciclo automático**
+
+- [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17)
+
+##### [B5 · Memoria, aprendizaje y MOSCA](https://gooddany-ux.github.io/indice.html#apoyo-b5)
+
+**Guía de uso y comprobación** · [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
+
+Conviene separar lo que pasó en un expediente, la interpretación de esa experiencia y el peso que una preferencia puede tener en un estudio nuevo.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Hecho guardado | Una decisión del arquitecto conserva la opción elegida, las alternativas descartadas y el contexto. Corregir una puerta en una casa no establece una preferencia universal. |
+| Memoria derivada | MOSCA representa asociaciones y puede devolver valor, familiaridad, novedad y confianza por dominio. Revisar de qué decisiones o señales provienen. |
+| Influencia | Para atribuir un cambio a ese apoyo, cotejar que el dominio se consultó y que la señal llegó al orden de opciones. Registrar si se usó el ajuste o quedó neutro. |
+| Límite | La preferencia puede orientar la comparación. La geometría, los requisitos, las comprobaciones técnicas y quien aprueba conservan su función. |
+
+**Ejemplo**
+
+Un patio central aceptado en un lote profundo puede ser inútil en otro con frente amplio. Comparar asoleamiento, circulación y privacidad antes de repetirlo.
+
+**Qué comprobar**
+
+Mantener las mismas opciones y registrar su orden con y sin la señal. Explicar si varió la decisión y comprobar que las restricciones siguieron vigentes.
+
+**Aplicación en el proyecto**
+
+- [3.21 · Posventa, mantenimiento y vida útil](https://gooddany-ux.github.io/indice.html#cap-3-21)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+
+**Páginas relacionadas**
+
+- [L04 · Aprendizaje y reglas](https://gooddany-ux.github.io/lectura/aprendizaje.html)
+- [Jarvis, agentes y aprendizaje](https://gooddany-ux.github.io/areas/agentes-aprendizaje.html)
+
+**En el ciclo automático**
+
+- [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21)
+
+##### [B6 · Seis funciones que conectan los motores](https://gooddany-ux.github.io/indice.html#apoyo-b6)
+
+**Guía de uso y comprobación** · [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b)
+
+Mapa explicativo para seguir una necesidad. Estas seis familias resumen responsabilidades. Un motor puede servir a varias y tener varios consumidores.
+
+| Función | Qué hace | Traspaso |
+|---|---|---|
+| Recepción e interpretación | Transforma la solicitud en una ficha revisable. La IA puede sugerir cómo interpretarla, pero no convierte una sugerencia en un requisito. | Encargo y predio → ficha y faltantes |
+| Generación nativa de alternativas | Combina programa, sitio y relaciones para proponer partidos, núcleos verticales y acomodo. Proponer no es elegir. | Ficha válida → variantes |
+| Medición y decisión | Mide rutas, giros, puertas, mobiliario y uso. Compara alternativas de igual alcance, documenta el descarte y, si corresponde, vuelve a proponer. | Variantes → resultado comparado y elección |
+| Modelo, dibujo e ingeniería | Comparte la geometría de referencia entre vistas. Coordinación técnica y revisión profesional tienen su propio alcance. | Opción elegida → representación y verificaciones |
+| Visualización, costos y entrega | Consume una revisión identificable y produce salidas según encargo. Conserva datos pendientes, la publicación no los vuelve aprobados. | Modelo y fuentes → entregables y manifiesto |
+| Memoria, visión e historia | La biblioteca puede sugerir precedentes, la visión ayuda en revisión. Documentar un aprendizaje no prueba que influya en una decisión actual. | Referencias y resultados ↔ revisión o experimentación |
+
+**Cómo aplicarlo**
+
+Ejemplo de comprobación. Si un generador entrega una semilla, localizar el armado posterior, el juicio y la opción adoptada antes de atribuirle un plano.
+
+**Aplicación en el proyecto**
+
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+- [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#cap-2-1)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
 
 #### [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c)
 
@@ -11925,6 +14803,199 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se usa
+
+- **Datos y unidades** · Especificar anchos, fondos, alturas, posición, orientación, nivel y procedencia de cada elemento que interviene.
+- **Restricciones** · Separar capacidad y accesibilidad exigidas de preferencias que permiten intercambios entre dos opciones válidas.
+- **Medición sin duplicados** · Calcular el área de la unión de huellas, maniobras y circulación. Comprobar además si las maniobras que coinciden ocurren al mismo tiempo.
+- **Comparación** · Conservar la muestra, el criterio y la incertidumbre. Una dimensión sin medir queda pendiente y no recibe un cero inventado.
+
+##### Uso en las tres megaetapas
+
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8) · Calcular la superficie en uso y el ancho que queda en la ruta al jardín.
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11) · Descontar cada vano una vez y conservar las caras que efectivamente reciben acabado.
+- [3.8 · Control del avance físico](https://gooddany-ux.github.io/indice.html#cap-3-8) · Contrastar cantidades instaladas y aceptadas con el total comparable del mismo frente.
+
+##### [C1 · De una intención a una medida](https://gooddany-ux.github.io/indice.html#apoyo-c1)
+
+**Guía de uso y comprobación** · [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c)
+
+Las relaciones arquitectónicas necesitan magnitudes distintas. Especificar quién se mueve, en qué nivel, bajo qué condición y qué se pretende preservar.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Geometría | Ubicar un polígono, cotas, origen y ejes del nivel. Distinguir metros lineales, metros cuadrados, metros cúbicos y cantidades de piezas. Medir el área útil y la construida por separado. |
+| Topología | Modelar los locales como nodos y las comunicaciones como enlaces verificables. Dos recintos vecinos pueden estar separados por un muro continuo. |
+| Escenario de uso | Definir una ruta y el estado de las piezas móviles. Las sillas ocupadas y la hoja abierta pueden cambiar el paso mínimo. Anotar si las maniobras ocurren a la vez. |
+| Criterio de elección | Aplicar primero requisitos, después comparar alternativas válidas. Declarar qué criterio es una preferencia del usuario, un dato medido o un supuesto. |
+
+**Ejemplo**
+
+«Quiero el comedor cerca de la cocina» puede medirse por recorrido entre dos puntos de servicio. «Con puerta directa» exige una abertura compartida. El mismo par de espacios da lugar a dos pruebas.
+
+**Qué comprobar**
+
+Identificar la distancia, el recorrido dibujado y las puertas que lo hacen posible. Si faltan posición o giro, la prueba de uso permanece pendiente.
+
+**Aplicación en el proyecto**
+
+- [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#cap-1-11)
+- [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#cap-2-3)
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [3.2 · Preparación del terreno y replanteo](https://gooddany-ux.github.io/indice.html#cap-3-2)
+- [3.8 · Control del avance físico](https://gooddany-ux.github.io/indice.html#cap-3-8)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+**Páginas relacionadas**
+
+- [T08 · Catálogo de variables y medidores](https://gooddany-ux.github.io/tomos/08.html)
+
+**En el ciclo automático**
+
+- [12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12)
+
+##### [C2 · Mobiliario, área y movimiento](https://gooddany-ux.github.io/indice.html#apoyo-c2)
+
+**Guía de uso y comprobación** · [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c)
+
+La huella del mueble, su maniobra y la circulación se leen en la misma planta. Cuando hay superposiciones verticales se comprueban también las alturas y el soporte.
+
+###### Cinco dimensiones de uso
+
+1. Geometría. Cuánto mide y ocupa cada pieza.
+2. Topología. Con qué elementos se relaciona.
+3. Ergonomía. Qué superficie necesita una persona para utilizarla.
+4. Movimiento. Qué ocurre cuando se abre, gira, desplaza o utiliza.
+5. Habitabilidad. Cómo afecta al funcionamiento cotidiano del espacio.
+
+Área funcional = área de la unión de M, U, C y R. Se cuentan una sola vez las superficies que pueden compartirse.
+
+###### Componentes del área funcional
+
+- M representa la ocupación física del mobiliario.
+- U representa las zonas de utilización.
+- C representa la circulación.
+- R representa las reservas necesarias para otros movimientos y restricciones.
+
+La unión geométrica permite calcular superficies sin duplicar las intersecciones compatibles. Después deben comprobarse por separado los usos simultáneos que podrían entrar en conflicto.
+
+El objetivo es que CC pueda reducir las dimensiones de una habitación conservando su funcionalidad y devolver la superficie innecesaria al exterior cuando corresponda.
+
+**Cómo aplicarlo**
+
+Caso calculado. Dos reservas de 2.00 y 1.50 m² se cruzan en 0.40 m². Su unión mide 3.10 m². Si dos personas necesitan la intersección al mismo tiempo, hay un conflicto que el área total por sí sola no revela.
+
+**Aplicación en el proyecto**
+
+- [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#cap-1-13)
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+**Páginas relacionadas**
+
+- [L33 · Personas, posturas y actividad](https://gooddany-ux.github.io/lectura/personas-posturas.html)
+
+##### [C3 · Nueve dotaciones de mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-c3)
+
+**Guía de uso y comprobación** · [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c)
+
+Lectura de las pautas de uso de espacios. Para cada perfil se suman los tramos de cada eje y luego se multiplican los dos lados. Las cifras son módulos de partida, anteriores a los ajustes del proyecto.
+
+| Uso | Básica | Familiar | Holgada |
+|---|---|---|---|
+| Sala | 2.55 × 3.15 m / 8.03 m² | 3.60 × 3.85 m / 13.86 m² | 4.70 × 4.85 m / 22.80 m² |
+| Comedor | 2.00 × 2.40 m / 4.80 m² | 2.55 × 2.80 m / 7.14 m² | 2.90 × 4.40 m / 12.76 m² |
+| Cocina | 1.50 × 3.10 m / 4.65 m² | 2.40 × 3.65 m / 8.76 m² | 3.60 × 4.60 m / 16.56 m² |
+| Medio baño | 1.00 × 1.80 m / 1.80 m² | 1.10 × 2.00 m / 2.20 m² | 1.30 × 2.35 m / 3.06 m² |
+| Lavado | 1.50 × 1.65 m / 2.47 m² | 2.15 × 1.80 m / 3.87 m² | 2.30 × 2.80 m / 6.44 m² |
+| Recámara principal | 3.00 × 3.20 m / 9.60 m² | 3.00 × 3.80 m / 11.40 m² | 3.70 × 4.40 m / 16.28 m² |
+| Baño principal | 1.50 × 2.25 m / 3.38 m² | 1.75 × 2.50 m / 4.38 m² | 2.10 × 3.40 m / 7.14 m² |
+| Baño completo | 1.50 × 2.15 m / 3.22 m² | 1.60 × 2.25 m / 3.60 m² | 1.80 × 2.55 m / 4.59 m² |
+| Recámara secundaria | 3.00 × 3.20 m / 9.60 m² | 3.20 × 3.40 m / 10.88 m² | 3.70 × 3.50 m / 12.95 m² |
+
+**Cómo aplicarlo**
+
+El intervalo de programa se consulta en IV · E. Las dotaciones describen combinaciones de mobiliario. Los complementos, la geometría real y los requerimientos del encargo pueden aumentar la reserva. Las cifras son orientativas.
+
+**Aplicación en el proyecto**
+
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+**En el ciclo automático**
+
+- [04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04)
+
+##### [C4 · Un comedor para seis personas](https://gooddany-ux.github.io/indice.html#apoyo-c4)
+
+**Caso de lectura** · [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c)
+
+Ejemplo aritmético del perfil familiar COM de CC. Las dimensiones que siguen proceden de la tabla de dotación y permiten reconstruir el cálculo de partida.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Mesa | Una mesa de 1.60 × 0.90 m ocupa 1.44 m². Las sillas se deben identificar por separado para probar una disposición concreta. |
+| Primer eje | A los 0.90 m del tablero se agregan 0.60 m de cada lado y una franja de 0.45 m. El eje de referencia suma 2.55 m. |
+| Segundo eje | Al largo de 1.60 m se agregan dos franjas de 0.60 m. Resultado de referencia de 2.80 m. El rectángulo equivale a 7.14 m². |
+| Prueba de uso | Situar las seis sillas, el giro de la hoja y el frente del aparador si existe. Medir el paso al jardín en el punto más estrecho. El tramo de 0.45 m es un sumando del catálogo. No acredita una ruta accesible. |
+
+**Ejemplo**
+
+Una habitación de 1.70 × 4.20 m también tiene 7.14 m². Su lado corto queda 0.85 m por debajo del módulo de 2.55 m. Hay que replantear el acomodo antes de aceptar esa equivalencia.
+
+**Qué comprobar**
+
+Comparar dos orientaciones con seis plazas, abrir la puerta y simular el retiro de las sillas. Exigir que el resultado mantenga la capacidad, el servicio y el recorrido.
+
+**Aplicación en el proyecto**
+
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+**Páginas relacionadas**
+
+- [L61 · Acomodo y corrección](https://gooddany-ux.github.io/lectura/acomodo-ciclo.html)
+- [Interiores y acomodador de muebles](https://gooddany-ux.github.io/areas/interiores-muebles.html)
+
+##### [C5 · Comparar opciones sin ocultar pérdidas](https://gooddany-ux.github.io/indice.html#apoyo-c5)
+
+**Guía de uso y comprobación** · [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c)
+
+Una comparación útil necesita alternativas del mismo programa, datos medidos con reglas compatibles y una explicación de los conflictos que quedan abiertos.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Restricción | Una vivienda que omite la recámara pedida abajo incumple el programa aunque ahorre superficie. Registrar la carencia antes de ordenar preferencias. |
+| Comparabilidad | Señalar criterio, unidad, fase y fuente. Tratar «falta medir» y «no aplica» como condiciones distintas. Un número agregado puede ocultar diferencias de cobertura. |
+| Preferencia | Comparar utilidad de la superficie, privacidad, luz y costo. Si A deja mejor ruta y B ofrece mejor vista, explicar el intercambio antes de decidir. |
+| Estadística | Informar muestra, género, condiciones, dispersión y casos excluidos. Separar una coincidencia de patrón de la demostración de que produjo una mejor vivienda. |
+
+**Ejemplo**
+
+Sobre un lote de 144 m², reducir la huella en planta baja de 94 a 88 m² libera 6 m² de suelo. Sólo cuentan como descubiertos si no los cubren otro nivel, techo o volado y si ambos inventarios usan el mismo criterio.
+
+**Qué comprobar**
+
+Comparar la unión de las proyecciones de cubierta dentro del predio, la suma de superficies por nivel y el costo por concepto. Identificar qué exterior aprovecha la franja liberada.
+
+**Aplicación en el proyecto**
+
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [L38 · Pruebas de percepción](https://gooddany-ux.github.io/lectura/fuentes-percepcion.html)
+- [Diseño, percepción y recorridos](https://gooddany-ux.github.io/areas/diseno-percepcion.html)
+- [T03 · Diseño, evaluación y aprendizaje](https://gooddany-ux.github.io/tomos/03.html)
+
+**En el ciclo automático**
+
+- [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05)
+
 #### [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
 
 ¿Qué parte del trabajo corresponde a la IA? Distingue interpretación y apoyo al diseño de los cálculos geométricos y las decisiones profesionales. Sigue una condición expresada en lenguaje natural hasta la comprobación en el modelo.
@@ -11932,6 +15003,650 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/funcionamiento.html#modelos) · [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05) · [11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11) · [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T02](https://gooddany-ux.github.io/tomos/02.html) · [T03](https://gooddany-ux.github.io/tomos/03.html) · [F01](https://gooddany-ux.github.io/auditoria.html#estado-F01) · [F04](https://gooddany-ux.github.io/auditoria.html#estado-F04)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se usa
+
+- **Interpretación del lenguaje** · Extraer cantidades, negaciones, prioridades y términos ambiguos sin adivinar dimensiones.
+- **Asistentes y agentes** · Diferenciar la intervención de una IA de las funciones internas del Director y sus especialistas.
+- **Cálculo verificable** · Enviar al cálculo geométrico medidas y relaciones explícitas. Devolver al usuario la magnitud calculada y su procedencia.
+- **Revisión de propuestas** · Tratar sugerencias externas como hipótesis. Rechazar las que contradigan datos confirmados del encargo.
+
+##### Uso en las tres megaetapas
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2) · Distinguir una corrección del cliente de un local adicional antes de pedir un diseño.
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10) · Contrastar la imagen asistida con el vano y la cámara de la revisión que se entregará.
+- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6) · Vincular una fotografía con elemento, fecha y vista. Solicitar medición si la evidencia visual resulta insuficiente.
+
+##### [D1 · Qué interpreta la IA y qué calcula CC](https://gooddany-ux.github.io/indice.html#apoyo-d1)
+
+**Guía de uso y comprobación** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Una propuesta en lenguaje natural tiene que traducirse en instrucciones que el sistema pueda comprobar. Hay que conservar la frase del cliente para revisar lo interpretado.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Interpretación | Extraer cantidad, ocupantes, ubicación, relaciones, preferencias y negaciones. Si la frase modifica una condición anterior, conservar la intención vigente. |
+| Propuesta | El asistente puede plantear una distribución o sugerir qué variable revisar. Etiquetar qué datos aportó el cliente y cuáles se infirieron. |
+| Comprobación | El cálculo necesita el polígono, el tipo de pieza, el movimiento y la unidad. El resultado devuelve una distancia, una interferencia o un dato faltante. |
+| Adopción | Verificar si la propuesta pasó a una orden, qué cambió en el modelo y qué revisión puede reabrirse. Conservar la razón de un descarte. |
+
+**Ejemplo**
+
+«Tres recámaras, una abajo» pide tres en total. Una buena lectura mantiene esa cantidad. Hace falta que el reparto por niveles y las plantas reabiertas conserven las tres.
+
+**Qué comprobar**
+
+Cotejar petición, programa estructurado y lista de habitaciones por nivel. El ensayo de lectura F01 y la comprobación de planta F04 responden a preguntas distintas.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+**Páginas relacionadas**
+
+- [L64 · Interpretación del encargo](https://gooddany-ux.github.io/lectura/jarvis-comprension.html)
+
+**En el ciclo automático**
+
+- [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01)
+
+##### [D2 · Modelos, agentes y asistentes de desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-d2)
+
+**Guía de uso y comprobación** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Antes de atribuir un resultado a una IA hay que identificar el tipo de trabajo, el ejecutor efectivo y la evidencia que devolvió.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Agente interno | Una función Python puede coordinar, calcular o revisar sin enviar una consulta a un modelo de lenguaje. El turno del Director identifica a sus participantes. |
+| Modelo local | El sistema puede preparar contexto y llamar a un modelo disponible. Verificar tarea, modelo efectivo y respuesta registrada. Un archivo de pesos sólo acredita su presencia. |
+| Servicio externo | Confirmar qué proveedor se utilizó, qué datos podía recibir y con qué autorización. Registrar el gasto sólo si existe una fuente de cobro o consumo comparable. |
+| Asistentes de desarrollo | Codex y Claude pueden relevarse en una ficha. Google o Gemini pueden aportar hipótesis. El cambio se comprueba contra el código, la prueba y la salida del producto. |
+
+**Ejemplo**
+
+Que una conversación proponga girar el comedor no mueve la mesa. Para demostrar la modificación hacen falta los ID, las posiciones antes y después y la ruta medida.
+
+**Qué comprobar**
+
+Distinguir ejecutor solicitado, ejecutor real, respuesta, aplicación y resultado. Si no existe evidencia del ejecutor real, dejarlo por comprobar.
+
+**Aplicación en el proyecto**
+
+- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6)
+- [3.7 · Realidad aumentada, realidad mixta y supervisión visual](https://gooddany-ux.github.io/indice.html#cap-3-7)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+**En el ciclo automático**
+
+- [11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11)
+
+##### [D3 · De una referencia recuperada a una propuesta](https://gooddany-ux.github.io/indice.html#apoyo-d3)
+
+**Guía de uso y comprobación** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+El asistente puede obtener conocimiento de una biblioteca y usarlo para proponer una solución. La cadena de evidencia incluye varios pasos independientes.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Pregunta | Precisar tema, género y tipo de local. Una petición sobre distribución puede necesitar precedentes distintos de una petición de acabados. |
+| Recuperación | El lector obtiene referencias y pasajes con identificadores y procedencia. Registrar también el caso en que no recupera material pertinente. |
+| Cita | Diferenciar lo que el lector recuperó de lo que seleccionó la respuesta. Identificar una cita ausente del conjunto recuperado. |
+| Efecto | La propuesta que devuelve esta ruta conserva aplicado=False. Para afirmar un cambio, identificar la orden, la medición posterior y el archivo de destino. |
+
+**Ejemplo**
+
+El sistema puede haber recuperado una cocina lineal y otra en L. Sólo si la propuesta cita la segunda y el modelo materializa esa relación se puede investigar qué efecto tuvo.
+
+**Qué comprobar**
+
+Seguir recuperación, citas y orden. Variar únicamente la referencia y comprobar qué cambia en planta y en el paso disponible ante el refrigerador.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+
+
+##### [D4 · Las cuatro habilidades de CC Arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-d4)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Una habilidad es una guía de trabajo con un ámbito definido. Las tres primeras se pasan la misma revisión del proyecto. La cuarta revisa cómo está hecho el software que permite ese intercambio. Selecciona una fila para profundizar.
+
+| Habilidad | Qué le corresponde | Cómo se comprueba |
+|---|---|---|
+| [01 · Arquitectura y planos](https://gooddany-ux.github.io/indice.html#apoyo-d5) | Traducir el encargo, resolver el partido y coordinar planta, sección, fachada y documentación. | Reabrir la revisión elegida, localizar los objetos y cotejar sus vistas. |
+| [02 · Modelado y visualización](https://gooddany-ux.github.io/indice.html#apoyo-d6) | Construir la escena del proyecto, vincular materiales y conservar cámaras, escalas, huecos e identidad. | Comparar una vista previa con la planta y el corte de la misma revisión. |
+| [03 · Render experto](https://gooddany-ux.github.io/indice.html#apoyo-d7) | Trabajar luz, color, reflejos, ruido y acabado visual desde la escena controlada. | Cotejar la misma cámara antes y después. Revisar que la imagen conserve lo construido. |
+| [04 · Arquitectura e ingeniería de software](https://gooddany-ux.github.io/indice.html#apoyo-d8) | Localizar fallos de código y datos entre entradas, motores, archivos y consumidores. Preparar una corrección comprobable. | Mostrar el caso que falló, la causa y la prueba que pasa. La instalación necesita su propio recibo. |
+| [Paso entre habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d9) | Seguir una ventana del encargo a la imagen. Detectar en qué momento cambió la pieza o dejó de viajar una propiedad. | Comparar ID, revisión y evidencia en cada relevo. Ver D9. |
+| [Vigencia y configuración](https://gooddany-ux.github.io/indice.html#apoyo-d10) | Separar la guía original, la copia consultada por cada asistente, la versión del programa y la sesión. | Comparación de fuentes de esta edición en D10. |
+
+**Cómo aplicarlo**
+
+La cuarta habilidad puede intervenir en cualquiera de las tres primeras. Coordinar asistentes es un apoyo adicional. Una habilidad describe un procedimiento y puede apoyarse en varias funciones del programa.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D5 · 01   Arquitectura y planos](https://gooddany-ux.github.io/indice.html#apoyo-d5)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+La habilidad de arquitectura y planos recibe el encargo y organiza el proyecto arquitectónico. Su responsabilidad incluye conservar las decisiones y producir vistas que se puedan confrontar entre sí.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Entrada | Objetivo, terreno y orientación, usuarios, necesidades, condiciones de acceso, prioridades y restricciones. Identificar datos aportados, medidos, propuestos y aún desconocidos. |
+| Diseño | Convertir palabras en usos, cantidades y relaciones. Comparar opciones de partido, revisar circulaciones y mobiliario, y resolver escalera, sección y fachada en conjunto. Identificar qué opción se llegó a adoptar. |
+| Representación | Proyectar muros, pisos, losas, vanos, huecos, niveles y elementos de fachada. Para la salida solicitada comprobar ejes, cotas, escala, corte, visibilidad y correspondencia entre planos. |
+| Entrega | Compartir la revisión que abre el lector del expediente y la composición de fachada que le corresponde. Distinguir una prueba de anteproyecto de una emisión técnica revisada. Mantener visibles las decisiones por confirmar. |
+
+**Ejemplo**
+
+Se pide una ventana hacia el patio del comedor. La relación «ver» requiere comprobar el vano y la línea de vista. Si además se quiere salir, hacen falta una apertura transitable y una ruta en planta.
+
+**Qué comprobar**
+
+Localizar la ventana por ID en el muro y el nivel correctos. Comparar ancho, antepecho y altura en planta, corte y fachada antes de crear la escena.
+
+**Aplicación en el proyecto**
+
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+**Páginas relacionadas**
+
+- [L47 · Núcleo y herramientas de representación](https://gooddany-ux.github.io/lectura/nucleo-lenguajes.html)
+
+##### [D6 · 02   Modelado y visualización](https://gooddany-ux.github.io/indice.html#apoyo-d6)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+La habilidad de modelado y visualización prepara una escena editable a partir de la geometría y las decisiones de la revisión aceptada para ese propósito. Distingue una previa de trabajo de la producción final.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Recibir | Comprobar el mismo expediente, referencia de nivel y composición de fachada. Revisar las dependencias del registro de la fachada antes de incorporar una proyección o un marco. |
+| Modelar | Traducir elementos a mallas, respetar aberturas y espesores y colocar carpintería y mobiliario con escala, apoyo, frente y giro verificables. Registrar sustituciones de modelos ausentes. |
+| Vestir y encuadrar | Vincular acabado y textura con su pieza, revisar escala del dibujo, orientación, relieve y reflexión. Conservar cámara, lente y transformación para comparar la misma vista. |
+| Entregar | Identificar el trabajo de escena, la escena maestra editable y la ficha del proyecto. Comprobar al reabrir que se resuelven las referencias externas, las cámaras y los materiales. |
+
+**Ejemplo**
+
+La ventana del comedor se abre en el muro correcto. Si al compilar aparece vidrio sobre toda la pared, revisar la asociación entre vano, marco y panel antes de cambiar la luz.
+
+**Qué comprobar**
+
+Superponer la vista de control con la fachada o un corte. Medir el hueco y la cota del antepecho. Verificar que el nivel superior y el patio conservan su vacío donde corresponda.
+
+**Aplicación en el proyecto**
+
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+- [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#cap-2-1)
+
+**Páginas relacionadas**
+
+- [L48 · Del modelo al render](https://gooddany-ux.github.io/lectura/motor-3d-render.html)
+- [Escena, render, VR y AR](https://gooddany-ux.github.io/areas/visualizacion.html)
+
+##### [D7 · 03   Render experto](https://gooddany-ux.github.io/indice.html#apoyo-d7)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+La habilidad de render toma la escena y la cámara preparadas. Su trabajo es que la luz y los materiales permitan leer el espacio y reconocer las decisiones de arquitectura en la imagen final.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Preparar | Identificar escena, versión, cámara, referencias de exposición, paleta y objetivo de la vista. Comprobar qué recursos locales requiere el trabajo y si se conservaron al abrir. |
+| Iluminar | Comparar posición solar, ambiente, aportes interiores y comportamiento de vidrios. Revisar en una prueba pequeña zonas quemadas, sombras sin detalle, reflejos que tapan el interior y ruido. |
+| Procesar | Pasar de una previa a la resolución de entrega con ajustes identificados. Mantener la imagen original y separar la corrección de tono, el ajuste de materiales y la posproducción. |
+| Revisar | Comparar antes y después desde la misma cámara. Ante una alteración del diseño, regresar a la escena o al proyecto. Registrar vista, revisión, archivo y resultado. |
+
+**Ejemplo**
+
+La ventana ya tiene la medida correcta, pero el jardín desaparece por un reflejo. Revisar vidrio, entorno e iluminación. Si el marco cambia sólo en la imagen retocada, descartar esa edición y conservar la original.
+
+**Qué comprobar**
+
+Cotejar bordes, huecos, barandal, plafones y sombras de contacto. Comprobar que las texturas tengan escala coherente y que se pueda reproducir la vista con la ficha guardada.
+
+**Aplicación en el proyecto**
+
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+- [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#cap-1-13)
+
+**Páginas relacionadas**
+
+- [L49 · IA, comunicación y posproducción](https://gooddany-ux.github.io/lectura/gemini-comunicador-postpro.html)
+- [Escena, render, VR y AR](https://gooddany-ux.github.io/areas/visualizacion.html)
+
+##### [D8 · 04   Arquitectura e ingeniería de software](https://gooddany-ux.github.io/indice.html#apoyo-d8)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+La habilidad de arquitectura e ingeniería de software ayuda a corregir el programa cuando una decisión se pierde, se interpreta mal o llega de forma distinta a otra parte. Es transversal al proyecto, al modelado y al render.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Localizar | Precisar el encargo, la versión y el síntoma. Comprobar quién genera el dato, dónde se guarda, quién lo lee y qué muestra al usuario. Distinguir una sesión anterior de una fuente modificada. |
+| Diagnosticar | Reducir el problema al caso más pequeño que lo explica. Comparar resultado esperado y observado. Conservar una prueba de contraste que deba seguir funcionando. |
+| Corregir y probar | Trabajar con el dueño de la función y el contrato ya existente. Reservar las rutas afectadas. Medir el efecto del cambio en el productor, el consumidor y las pruebas alcanzadas. |
+| Instalar y comprobar | Entregar al responsable único con versión, evidencia y reversa. Distinguir candidato, prueba en copia, instalación y reapertura real. Actualizar la misma ficha con los pendientes. |
+
+**Ejemplo**
+
+El catálogo reconoce «patio de servicio» como lavado, pero un lector podría quedarse con «patio». El caso de control pide «patio de luz». La corrección debe preservar ambos sentidos y no alterar el conteo de recintos.
+
+**Qué comprobar**
+
+Comparar el programa estructurado, los ID y el plano reabierto. Si el defecto se encuentra sólo en una etiqueta de visor, debe corregirse en esa presentación. Si cambia el tipo de recinto, seguir el primer punto de pérdida.
+
+**Aplicación en el proyecto**
+
+- [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L43 · Ejecución local y herramientas](https://gooddany-ux.github.io/lectura/entorno-local.html)
+- [Del código a la evidencia](https://gooddany-ux.github.io/desarrollo.html)
+- [T02 · Ingeniería de software e integraciones](https://gooddany-ux.github.io/tomos/02.html)
+
+##### [D9 · Un vano, cuatro responsabilidades](https://gooddany-ux.github.io/indice.html#apoyo-d9)
+
+**Guía de uso y comprobación** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Caso didáctico. Se pidió una ventana al patio. Seguir la misma pieza en cada entrega permite asignar la corrección al punto donde apareció el cambio.
+
+| Punto de control | Qué se conserva | Si falla |
+|---|---|---|
+| 1 · Encargo | Comedor, patio, relación visual, privacidad, necesidad de ventilación y datos que falten. | Aclarar si se pide ver, ventilar, salir o una combinación. |
+| 2 · Proyecto | ID de la ventana, muro anfitrión, nivel, dimensiones y relación con el patio. | Si falta el vano en la revisión, volver al diseño. Una propuesta preferida puede seguir sin adoptarse. |
+| 3 · Planos | Mismo vano en planta, corte y alzado. Verificar las reglas de visibilidad de cada vista. | Si el modelo lo contiene y la planta lo oculta indebidamente, revisar la proyección. |
+| 4 · Escena | Mismo hueco, marco, hoja, vidrio, malla y material asignado. | Si cambia el tamaño durante la conversión, localizar qué unidad o transformación se usó. |
+| 5 · Imagen | Misma cámara, geometría y profundidad de lectura. Original y posproducción comparables. | Si la alteración sólo aparece después del retoque, volver al original. |
+| 6 · Ingeniería de software | Primera divergencia, versiones, ejemplo mínimo, caso contrario y prueba de reapertura. | Documentar prueba, solución y comprobación en el consumidor afectado. Confirmar la versión instalada por separado. |
+
+**Cómo aplicarlo**
+
+Al cambiar el proyecto, rastrear los derivados afectados antes de usar una imagen anterior. Consultar H1 para identidad y G5 para el alcance de un cambio.
+
+**Aplicación en el proyecto**
+
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+
+
+
+##### [D10 · Cómo reconocer la guía vigente](https://gooddany-ux.github.io/indice.html#apoyo-d10)
+
+**Discrepancias y límites** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Un documento, una instalación y una sesión de trabajo pueden estar en versiones distintas. La referencia de una guía explica cómo actuar. El estado del producto exige su propia comprobación.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Guía aplicable | Identificar tarea, edición, alcance y responsable. Los cambios más recientes pueden modificar una instrucción conservada en una copia anterior. |
+| Instalación | Verificar que la revisión del producto contiene la función y sus recursos. Revisar la evidencia de instalación y los límites del ensayo. |
+| Sesión | Contrastar qué proceso responde en el visor y en el conector utilizado. Abrir un diálogo anterior no garantiza un proceso nuevo. |
+| Diferencia detectada | Se encontraron encabezados de guías de producción de fechas distintas. Al relevar un encargo se deben cotejar instrucciones y vigencia antes de atribuir el mismo comportamiento a ambos asistentes. |
+
+**Ejemplo**
+
+Dos asistentes abren la misma planta, pero uno consulta un plano previo. Identificar la revisión en pantalla antes de diagnosticar una diferencia de geometría.
+
+**Qué comprobar**
+
+Comparar la decisión recibida, la versión del proceso y el archivo guardado. Dejar pendiente cualquier equivalencia que sólo se deduce del nombre.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D11 · Cómo trabajamos con las IA](https://gooddany-ux.github.io/indice.html#apoyo-d11)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+El punto de partida es una decisión que el equipo necesita resolver mejor. Cada fila conduce a las responsabilidades, las pruebas o el relevo de esa fase. Los asistentes pueden intercambiar funciones si conservan la misma referencia.
+
+| Momento | Qué hace el equipo | Qué debe quedar |
+|---|---|---|
+| [1 Encomendar](https://gooddany-ux.github.io/indice.html#apoyo-d12) | La dirección fija el resultado. El coordinador identifica el trabajo y quién lleva el siguiente paso. | Encargo, alcance y decisión reservada al arquitecto. |
+| [2 Recuperar](https://gooddany-ux.github.io/indice.html#apoyo-d13) | Abrir la ficha vigente, la base y los documentos que cambien la decisión. | Se identifica qué está hecho y qué falta comprobar. |
+| [3 Investigar](https://gooddany-ux.github.io/indice.html#apoyo-d14) | Cuando exista una duda nueva, comparar alternativas, fuentes originales y contraejemplos. | Una hipótesis comprobable, con límites. |
+| [4 Formalizar](https://gooddany-ux.github.io/indice.html#apoyo-d15) | Traducir palabras a elementos, unidades, geometría y criterio de aceptación. | Una entrada y un caso opuesto que no deben confundirse. |
+| [5 Desarrollar](https://gooddany-ux.github.io/indice.html#apoyo-d16) | Seguir las quince reglas del despacho. Corregir en el módulo responsable y proteger el caso contrario. | Cambio identificable, evidencia y posibilidad de reversa. |
+| [6 Decidir](https://gooddany-ux.github.io/indice.html#apoyo-d17) | Separar proponer, medir, elegir y guardar. | Queda claro qué alternativa llegó al expediente. |
+| [7 Comprobar](https://gooddany-ux.github.io/indice.html#apoyo-d18) | Revisar P1 a P4 según el tipo de cambio. | Prueba, integración, calidad y operación declaradas aparte. |
+| [8 Relevar](https://gooddany-ux.github.io/indice.html#apoyo-d19) | Compartir la misma ficha y reservar por ruta. | Otro asistente puede reanudar sin reconstruir la historia. |
+| [9 Limitar](https://gooddany-ux.github.io/indice.html#apoyo-d20) | Controlar intentos, cuota y decisiones que requieren autorización. | Coste comprobable y condición de parada. |
+| [10 Aprender](https://gooddany-ux.github.io/indice.html#apoyo-d21) | Comparar dos casos y registrar qué corrigió la dirección. | Resultado, límites y siguiente decisión. |
+
+**Cómo aplicarlo**
+
+Para retomar basta «Continúa con CC» en el contexto correcto. Si hay más de una posibilidad, mencionar el encargo o el ID. Una pausa expresa sigue vigente. Esta edición explica el método y remite a sus fuentes.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L30 · Formación del asistente](https://gooddany-ux.github.io/lectura/formacion-arquitecto.html)
+- [Jarvis, agentes y aprendizaje](https://gooddany-ux.github.io/areas/agentes-aprendizaje.html)
+- [Del código a la evidencia](https://gooddany-ux.github.io/desarrollo.html)
+
+##### [D12 · Quién dirige, quién opera y quién revisa](https://gooddany-ux.github.io/indice.html#apoyo-d12)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+La distribución de tareas depende del encargo, el acceso y el resultado exigido. El responsable puede cambiar. La autoridad sobre el proyecto y el turno de instalación se mantienen explícitos.
+
+| Responsable | Qué aporta | Qué debe devolver |
+|---|---|---|
+| Dirección y equipo | Definen el problema, programa y prioridades. Deciden ante alternativas arquitectónicas incompatibles y validan preferencias. | Condiciones que deben preservarse y una decisión profesional cuando corresponda. |
+| Coordinación | Recupera la ficha, comprueba versión y propietario, evita duplicados y distribuye tareas independientes. | Alcance, reservas, evidencia, destinatario y acción siguiente. |
+| ChatGPT y Codex | Formulan la pregunta, contrastan fuentes y siguen el dato hasta una salida. Codex puede implementar y probar dentro de su reserva. | Diagnóstico o cambio con caso reproducible, consumidor y límite. |
+| Claude y Claude Code | Pueden dirigir, programar, probar o revisar la propuesta de otro autor. La disponibilidad efectiva depende de la sesión. | Cambio, prueba y estado en la ficha común. Un mensaje no confirma que se haya ejecutado. |
+| Duet y otros accesos | Sirven para plantear o trasladar trabajo al proyecto adecuado. La cuenta y el equipo que ejecuta se comprueban por separado. | Respuesta del destino, revisión y evidencia del acceso real al equipo si fue necesario. |
+| Ingeniería e instalador | Ingeniería resuelve contratos y regresiones. Sólo el titular vigente del turno puede promover el paquete al producto. | Origen y destino, alcance probado, respaldo, sello y estado de la conexión. |
+| Director y especialistas de CC | Los componentes del programa calculan y coordinan sobre datos del expediente. El Juez interviene según el recorrido. | Medidas, decisiones y archivos con la misma identidad de proyecto y revisión. |
+
+**Cómo aplicarlo**
+
+Gemini, Google Modo IA y DeepSeek son apoyos de investigación. Ver D14. La habilidad de configuración coordina el contexto. La de ingeniería comprueba el software. Ninguna reemplaza la decisión del arquitecto.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D13 · Un punto de partida compartido](https://gooddany-ux.github.io/indice.html#apoyo-d13)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+En cada relevo, la pregunta útil es qué resultado está acreditado en la versión pertinente y qué decisión sigue pendiente. La conversación aporta intención. Los archivos y recibos permiten contrastar su ejecución.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Reglas estables | Consultar las directrices del proyecto, la metodología y la guía de la especialidad. Las memorias de los asistentes pueden diferir. |
+| Datos que cambian | Recuperar la ficha del trabajo por su identificador. Leer la última acción confirmada, la evidencia válida, el responsable y el siguiente paso exacto. |
+| Versión efectiva | Distinguir la versión instalada, el servidor al que se conecta el asistente, el visor y el expediente abierto. Cotejar la revisión leída en cada uno antes de atribuir un cambio. |
+| Decidir la acción | Documentar si funciona y falta explicarlo. Conectar si el dato no llega. Validar si aún falta observarlo. Desarrollar si se confirmó la carencia. Usar «Sin cotejar» si el acceso o la fuente son insuficientes. |
+
+**Ejemplo**
+
+Hay una regla de lavado en el catálogo. Antes de pedir otro diccionario, revisar si el lector consulta esa regla al encontrar la palabra «patio» y qué tipo recibió el generador.
+
+**Qué comprobar**
+
+Conservar el vínculo entre entrada, productor, dato persistido, consumidor y resultado. Si una prueba sigue siendo comparable, recuperar su recibo. Ejecutar sólo lo que quedó sin acreditar.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13)
+
+
+
+##### [D14 · Investigar sin perder el contexto del proyecto](https://gooddany-ux.github.io/indice.html#apoyo-d14)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+La guía pide investigación cuando una incógnita pueda cambiar una decisión. Para una consulta de estado basta la evidencia local. Con una pregunta nueva, formular un ejemplo anónimo y pedir respuestas independientes.
+
+| Intervención | Aporte observado o buscado | Límite y contraste |
+|---|---|---|
+| Antes de consultar | Definir pregunta, punto de pérdida y variable a medir. Revisar lo investigado. Crear un caso ficticio con los datos mínimos. | Preservar código, rutas, credenciales, planos y datos de clientes. La autorización de consulta no permite publicar. |
+| Gemini | Comparar formas de organizar acceso, escalera, vacío, zona social y cochera. Pedir alternativas y supuestos. | Una planta espejada puede cambiar la orientación, la colindancia o la privacidad. Volver al sitio concreto. |
+| Google Modo IA | Describir el propósito de CC y localizar antecedentes, fuentes técnicas y documentación original. | Abrir el original. Comprobar fecha, jurisdicción y si respalda la afirmación completa. |
+| DeepSeek | Proponer contraejemplos, revisar el razonamiento y separar las variables de una comparación. | Una distribución puede fallar arriba aunque encaje en planta baja. Comprobar posición, llegada, vacío y sección. |
+| Consolidación | Registrar en el mismo estudio pregunta, fecha, aportación, discrepancia y prueba que pudiera refutar la hipótesis. | Resolver con fuente primaria, código, medición y revisión. La coincidencia entre respuestas no decide el resultado. |
+| Entrega al autor | Transmitir regla, entradas, límites, dependencia, casos de aceptación y lo que debe conservarse. | El autor puede verificar sin releer las conversaciones. Dejar pendiente la fuente que no pudo consultarse. |
+
+**Cómo aplicarlo**
+
+El contraste de propuestas sirve para establecer una prueba medible. La respuesta de otro asistente o de un buscador no demuestra que la función esté conectada al producto.
+
+**Aplicación en el proyecto**
+
+- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+**Páginas relacionadas**
+
+- [L74 · Origen de datos y modalidades](https://gooddany-ux.github.io/lectura/fuentes-ampliacion.html)
+
+##### [D15 · Convertir una intención en una prueba](https://gooddany-ux.github.io/indice.html#apoyo-d15)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Ejemplo del comedor. El cliente pide seis plazas y una salida al jardín utilizable sin interrumpir la mesa. El equipo debe definir primero qué se va a medir.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Palabras y condición | Identificar habitantes y visita, mesa, seis sillas, puerta, jardín y recorrido. Aclarar si se quiere vista, acceso o ambas cosas. Conservar piezas elegidas, capacidad, origen y destino. |
+| Modelo y medición | Registrar dimensiones, posición, giro y frente de cada ID. Comparar silla recogida y en uso. Medir la unión de las huellas para contar una sola vez los solapes. Verificar el recorrido continuo y su punto más estrecho. |
+| Criterio | Contrastar el ancho libre con el requerido por el encargo y la fuente aplicable. Si falta el umbral, documentar la medida y el pendiente. Un total de metros libres no demuestra que la ruta sea continua. |
+| Decisión | Comparar girar la mesa, desplazar el paso a un borde o cambiar el acceso. Si no se resuelve, ajustar el recinto y volver a comprobar los vecinos. No reducir la capacidad de forma silenciosa. |
+
+**Ejemplo**
+
+Una silla retirada puede cortar el único camino al jardín aunque el comedor tenga área libre suficiente. El control conserva las mismas piezas y desplaza la mesa a una posición con paso continuo.
+
+**Qué comprobar**
+
+Registrar diferencias en ruta, cabida, puertas y superficie útil antes y después. Conservar en la ficha qué sugirió la IA, qué calculó el motor y qué aceptó el arquitecto.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D16 · Las quince reglas de intervención](https://gooddany-ux.github.io/indice.html#apoyo-d16)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Quince reglas de intervención que permiten continuar un trabajo con una misma definición de alcance, un responsable y un criterio de comprobación.
+
+| Regla | Acción del responsable |
+|---|---|
+| 01 | Aclarar resultado y alcance autorizado, incluida cualquier pausa. |
+| 02 | Confirmar base, recursos, responsable y reserva antes de escribir. |
+| 03 | Buscar la capacidad existente y seguirla hasta su consumidor. |
+| 04 | Especificar la regla con unidad, condición, procedencia y excepción. |
+| 05 | Intentar reproducir el defecto con la prueba mínima que lo distinga. |
+| 06 | Cambiar el módulo responsable y conservar contratos, datos y reversa. |
+| 07 | Proteger el encargo original, los casos negativos y los criterios de aceptación. |
+| 08 | Mantener experimentos fuera del producto y consolidar las pruebas útiles en la suite oficial. |
+| 09 | Usar un único escritor en integración y respetar las fuentes congeladas. |
+| 10 | Tras dos intentos fallidos por la misma causa, detener esa vía, informar la evidencia y revisar la hipótesis. Cambiar de estrategia solo si hay información nueva y alcance autorizado. Respetar cualquier indicación de la dirección de esperar. El relevo conserva los intentos anteriores. |
+| 11 | Comprobar entrada, cálculo, decisión, persistencia, consumidor y reapertura pertinentes. |
+| 12 | El autor resuelve sus fallos y entrega la diferencia con pruebas y límites. El instalador no reconstruye el diagnóstico. |
+| 13 | Reutilizar resultados solo si versión relevante, datos, contrato y alcance siguen siendo comparables. |
+| 14 | El instalador único respalda, aplica, comprueba por impacto y verifica la activación real. |
+| 15 | Registrar el resultado en la misma ficha y actualizar solo la documentación afectada por el cierre. |
+
+**Cómo aplicarlo**
+
+Dos correcciones que fallan por la misma causa exigen revisar la hipótesis. Reproducir la falla inicial, esperar o recuperar un resultado no son intentos de corrección.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D17 · Qué propone la IA y qué adopta el sistema](https://gooddany-ux.github.io/indice.html#apoyo-d17)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Cuatro decisiones distintas explican por qué pueden existir varias alternativas y seguir pendiente una casa adoptada. Cada paso conserva su responsable y su propia evidencia.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Generar | Conservar el encargo, terreno y revisión base. Identificar cada alternativa y sus espacios. La IA puede sugerir relaciones y variantes. El generador produce una geometría que se puede examinar. |
+| Medir | Calcular con los servicios nativos de CC los recorridos, áreas útiles, condiciones de uso y requisitos pertinentes. Distinguir cumplido, incumplido, inaplicable y pendiente. Si cambia la geometría, identificar qué se necesita volver a medir. |
+| Elegir | Comparar candidatas con las mismas exigencias y evidencia comparable. Guardar el motivo del descarte y las ventajas y sacrificios de la preferida. Si falta una condición obligatoria, dejarla pendiente. |
+| Guardar | La orden autorizada debe conservar identidad de la candidata, revisión esperada y solicitud única. Reabrir el expediente y comparar planta, corte y vistas con la misma geometría. Una lámina aislada no acredita adopción. |
+
+**Ejemplo**
+
+En el corte del caso de 8 × 18 m hubo alternativas y quedó sin acreditar una planta adoptada. Para cerrar el séptimo hito hace falta identificarla y demostrar en planta y corte que satisface el programa.
+
+**Qué comprobar**
+
+Verificar desde Inicio la misma ficha. Conservar el descarte, la reparación, la elección, la revisión comprometida y la reapertura. Mantener visible la diferencia entre alternativa recomendada y guardada.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [L12 · Autonomía y servicio](https://gooddany-ux.github.io/lectura/autonomia-saas.html)
+
+##### [D18 · Qué significa que el cambio funcionó](https://gooddany-ux.github.io/indice.html#apoyo-d18)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Cada fila responde una pregunta independiente. Al revisar un paquete se anota el estado de cada una con su evidencia. Si una no corresponde, hay que explicar por qué.
+
+| Prueba | Pregunta de la dirección | Evidencia útil y límite |
+|---|---|---|
+| P1 · Corrección | ¿Resolvió la falla que encontramos? | El caso positivo pasa y el negativo sigue detectándose. Anotar ejemplo, diferencia y resultado. |
+| P2 · Integración | ¿El flujo que utilizo recibe la corrección? | Seguir el dato hasta el consumidor real. Confirmar que se guarda y se recupera en la misma revisión. |
+| P3 · Mejora de diseño | ¿Me ahorra correcciones sin perder calidad? | Comparación de plantas y cortes equivalentes, programa conservado, otro terreno sin reajustar las reglas y criterio profesional cuando corresponde. |
+| P4 · Instalación | ¿Lo estoy utilizando en el equipo correcto? | Versión anterior y nueva, respaldo, prueba nativa por impacto, sello y comprobación de la superficie afectada. |
+| Cierre breve | ¿Qué quedó listo y qué depende de mí? | Indicar P1 y P2, si el banco mejoró, siguió igual o empeoró, y si falta revisión visual o instalación. Cuando falte evidencia escribir «Por comprobar». |
+
+**Cómo aplicarlo**
+
+La necesidad de revisar una preferencia general corresponde a la dirección. Una instalación de estudio puede preceder a la evaluación visual. Respetar una revisión previa reservada expresamente. Guía 1.13, §§4 y 7.1.
+
+**Aplicación en el proyecto**
+
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D19 · Relevo entre Codex y Claude](https://gooddany-ux.github.io/indice.html#apoyo-d19)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Una ficha por objetivo. Los dos asistentes pueden consultar, investigar y trabajar en partes aisladas. Cada ruta tiene un único escritor, igual que la rama de integración. El turno de instalación se transfiere por separado.
+
+| En la ficha existente | Qué deja quien entrega | Qué comprueba quien recibe |
+|---|---|---|
+| 1 · Objetivo | Objetivo general, resultado del paquete y decisiones del arquitecto que hay que conservar. | Alcance, pausas, criterio de aceptación y qué decisión sigue pendiente. |
+| 2 · Versión | Edición, base, rama, producto, proceso, expediente y revisión. | Qué código responde, qué cambió y qué evidencia sigue siendo válida. |
+| 3 · Autoría | Autor, coordinador, apoyo, instalador, archivos modificados y reservas. | Quién puede escribir y si hay una instalación o prueba en curso. |
+| 4 · Paquete | Ruta exacta, archivo de cambios, huella, dependencias y trabajo sin instalar. | Que la entrega local corresponda a la misma base y que no esté retirada o sustituida. |
+| 5 · Evidencia | Entrada, esperado y obtenido, pruebas aprobadas y pendientes, errores e intentos. | Caso que debe funcionar y caso que debe seguir rechazándose. |
+| 6 · Reanudación | Último paso confirmado, proceso activo, siguiente acción precisa, responsable y condición de parada. | Recuperar el resultado antes de repetir trabajo. Un aviso se distingue del acuse. |
+| 7 · Cierre | Prueba por impacto, respaldo, recibo, versión activa, entrega y estado documental. | Resultados de programa, visor y MCP por sesión. PDF y web llevan comprobantes separados. |
+
+**Cómo aplicarlo**
+
+La ficha conserva quién entrega el trabajo y quién lo acepta. Un aviso enviado, un cambio probado y una instalación comprobada son hechos distintos. La recepción se confirma de manera independiente.
+
+**Aplicación en el proyecto**
+
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**Páginas relacionadas**
+
+- [L37 · Registro y continuidad](https://gooddany-ux.github.io/lectura/registro-central.html)
+
+##### [D20 · Presupuesto de trabajo y límites de autonomía](https://gooddany-ux.github.io/indice.html#apoyo-d20)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+Elegir el recurso adecuado depende del problema, del permiso vigente y de la evidencia que falta. Conviene conservar el resultado del trabajo local para que el siguiente asistente no repita un cálculo terminado.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Comprobación local | Contar, medir geometría, verificar archivos y comparar resultados mediante herramientas deterministas. Recuperar la última salida válida antes de repetir una operación. |
+| Razonamiento asistido | Usar una consulta cuando pueda resolver una discrepancia concreta o aportar una alternativa verificable. Separar el análisis de la ejecución de una orden. |
+| Relevo | Anotar el objetivo, el estado, la hipótesis descartada y la siguiente comprobación. La existencia de una ficha no prueba que otro asistente haya tomado el trabajo. |
+| Autorizaciones | Separar consumo técnico, disponibilidad observada y costo documentado. Comprobar permisos y límites antes de recurrir a servicios externos. |
+
+**Ejemplo**
+
+Medir el barrido de una puerta requiere geometría. Interpretar si el cliente quiere privacidad o aislamiento puede requerir una pregunta de diseño.
+
+**Qué comprobar**
+
+Conservar el resultado que se utilizó y su procedencia. Un aviso de cuota no es una confirmación de inicio del siguiente asistente.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [D21 · Cómo aprende el despacho de una corrección](https://gooddany-ux.github.io/indice.html#apoyo-d21)
+
+**Método de trabajo** · [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d)
+
+El objetivo es reducir correcciones repetidas y mantener las decisiones acertadas. Un resultado preferido puede pertenecer sólo a esa casa. La evidencia permite decidir si vale la pena generalizarlo.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Comparación justa | Presentar A y B con el mismo programa, escala, mobiliario, gráfica y tiempo de búsqueda comparable. Cuando se juzga diseño, ocultar qué motor produjo cada opción hasta recoger la evaluación. |
+| Qué registrar | Anotar motivo y lugar de la corrección, decisión que se conserva, limitaciones del terreno y si se trata de una preferencia, un defecto técnico o una excepción de proyecto. |
+| Control independiente | Repetir en una segunda situación sin modificar las reglas a la medida de la primera. Conservar los casos en los que la supuesta mejora produce una pérdida. |
+| Balance y cierre | Registrar minutos de trabajo, tiempo de cálculo, tiempo del relevo, pruebas repetidas y correcciones necesarias. Informar el consumo sólo si está disponible. Actualizar los documentos afectados por separado. |
+
+**Ejemplo**
+
+Codex localiza la ambigüedad en «patio de servicio». Claude recibe la prueba esperada y revisa el consumidor. Si se invierten los papeles, se conserva el mismo ID y cambia el responsable. Caso explicativo, sin afirmar que se haya instalado.
+
+**Qué comprobar**
+
+Si dos intentos fallan por la misma causa, detener esa vía. Enviar un contrato roto a ingeniería, una preferencia incompatible a la dirección y una interrupción al responsable del proceso. Mantener el historial de intentos al relevar.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L04 · Aprendizaje y reglas](https://gooddany-ux.github.io/lectura/aprendizaje.html)
+- [L30 · Formación del asistente](https://gooddany-ux.github.io/lectura/formacion-arquitecto.html)
 
 #### [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
 
@@ -11941,6 +15656,1864 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se usa
+
+- **Localización de fuentes** · Vincular levantamientos, planos anteriores, referencias de distribución, catálogos y fichas técnicas con su origen.
+- **Vigencia y escala** · Comprobar fecha, cobertura territorial, versión, escala, unidades y condiciones de uso antes de reutilizar una fuente.
+- **Aplicación al caso** · Indicar qué variable proviene de una biblioteca y qué decisión concreta cambia al incorporarla.
+- **Vacíos de conocimiento** · Registrar diferencias entre la referencia y el proyecto. Pedir el dato crítico en lugar de completar el vacío con un valor ficticio.
+
+##### Uso en las tres megaetapas
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7) · Resolver sinónimos y definir qué cuenta como local, zona, elemento o parte de un mismo uso.
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2) · Vincular el tipo de catálogo con la pieza instalada en el modelo, su material y sus documentos.
+- [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#cap-3-10) · Rastrear una pieza de la ficha de compra al artículo recibido y al lugar donde se instaló.
+
+##### [E1 · Qué diccionario responde cada pregunta](https://gooddany-ux.github.io/indice.html#apoyo-e1)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Una misma palabra puede servir para pedir una acción, nombrar un recinto o identificar un componente. La pregunta correcta determina dónde consultar.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Diccionario del agente | AGX-R01 define conceptos de trabajo, como local, semilla, ID y relaciones. Un ID permite distinguir dos recámaras con el mismo nombre de una sola recámara descrita con dos palabras. |
+| Glosario cultural | Conserva términos, equivalencias regionales y sentidos. Sus 35 entradas CA-R01 cubren vocabulario de arquitectura y construcción. Algunas requieren contexto adicional. |
+| Lenguaje operativo | El archivo R187 reúne 55 términos, formas de decirlos y datos a precisar. También documenta equivalencias para acciones como mover, alinear y duplicar. |
+| Catálogo residencial | MZE-R04 fija el tipo de área y su grupo. La nota de sinónimos cita el glosario de áreas v3.1 y V13 para el significado. En E31 se distingue la edición documental de los datos del programa. |
+
+**Ejemplo**
+
+«Mueve la pared» contiene una acción y un objeto. Falta precisar de qué muro se trata, su referencia, dirección y desplazamiento. El nombre de un objeto no basta para ejecutar una modificación.
+
+**Qué comprobar**
+
+Contrastar lo que reconoció la entrada con el identificador que recibe el consumidor. La mención a V13 en el catálogo no demuestra una carga de ese archivo en todas las sesiones.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+
+**Páginas relacionadas**
+
+- [L26 · Mapa de conocimiento](https://gooddany-ux.github.io/lectura/mapa-conocimiento.html)
+
+##### [E2 · Cómo distinguir un sinónimo de otra necesidad](https://gooddany-ux.github.io/indice.html#apoyo-e2)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La interpretación debe conservar la cantidad, el nivel, el uso y los modificadores que cambian el programa. Conviene comparar la frase original con los datos estructurados.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Una alternativa verbal | «Recámara o dormitorio» puede nombrar una sola petición. «Recámara y dormitorio» conserva dos menciones en la lectura revisada. Si el encargo resulta dudoso, se debe confirmar la cantidad. |
+| Un atributo | «Principal» distingue un perfil dentro de recámara. «Desayunador» puede referirse al comedor de diario. Registrar si la familia quiere un solo comedor o dos espacios diferentes. |
+| Un término ambiguo | «Parteluz» puede designar un sombreador vertical o un mainel del cancel. El contexto de sol y sombra difiere del contexto de marco. Con pistas insuficientes, conservar ambas opciones. |
+| Una exclusión | «Sin zaguán» es una condición del encargo. Que el término figure como variante de pórtico no permite añadir uno. Verificar la negación en programa y planta antes de cerrar el caso. |
+
+**Ejemplo**
+
+Si se piden dos habitaciones y luego se aclara que una es principal, señalar cuál de las dos cambia de perfil. Generar una tercera habitación sería una decisión diferente.
+
+**Qué comprobar**
+
+Revisar primero clave, cantidad, nivel y vía de interpretación. Después localizar los ID en la revisión adoptada. La conservación de todas las negaciones queda por comprobar en cada entrada.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+**Páginas relacionadas**
+
+- [L64 · Interpretación del encargo](https://gooddany-ux.github.io/lectura/jarvis-comprension.html)
+
+##### [E3 · Una cochera con dos condiciones de cubierta](https://gooddany-ux.github.io/indice.html#apoyo-e3)
+
+**Caso de lectura** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Caso de lectura. «Garaje para dos autos con una franja descubierta de la cochera». Separar la capacidad solicitada, el número de recintos y la proyección de la losa.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Asignación | Con un referente único del mismo nivel, vincular la franja a la cochera. Con dos cocheras posibles, pedir a cuál corresponde. Conservar un estacionamiento independiente cuando así se haya solicitado. |
+| Uso | El vehículo ocupa una posición real. Revisar acceso desde la calle, apertura de puertas, maniobra y llegada peatonal con los dos cajones ocupados. |
+| Geometría | Medir la unión de las partes a la misma referencia. Intersectar la huella con la cobertura efectiva. Mantener separadas las superficies a ejes y las útiles. |
+| Salida | El programa puede tener una cochera para dos autos. El cuadro de superficies distingue lo abierto y lo cubierto. El plano de azotea y el corte explican dónde termina el techo. |
+
+**Ejemplo**
+
+Ejemplo geométrico. Si una huella de 30 m² tiene 24 m² bajo cubierta y 6 m² a cielo abierto, su superficie funcional sigue siendo 30 m². No se agrega otro estacionamiento de 6 m².
+
+**Qué comprobar**
+
+Conciliar la suma de las partes disjuntas con la unión de la huella. Verificar que la cobertura real se acredita con losas o techos y que el peatón conserva su propio paso.
+
+**Aplicación en el proyecto**
+
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+
+
+
+##### [E4 · Patio, jardín, vacío y doble altura](https://gooddany-ux.github.io/indice.html#apoyo-e4)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Estas cuatro palabras describen condiciones distintas. Hay que leer juntos el uso, el espacio abierto, la cobertura superior y el nivel desde el que se observa.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Patio de luz | «Cubo de luz» puede resolverse como patio si entra el apoyo del glosario y existe correspondencia operativa. Su función requiere comprobar abertura, relación con las piezas y sección. |
+| Servicio y exterior | En el catálogo, «patio de servicio» remite a lavado y «patio trasero» a jardín. El lector directo puede reconocer antes la palabra «patio» y omitir la segunda consulta. |
+| Vacío | La falta de piso en la planta alta puede explicar una doble altura cubierta. Verificar si hay losa superior, si existe suelo transitable y qué nivel tiene el espacio habitable. |
+| Cubierta y acabado | Un plafón es un acabado inferior. Su presencia no prueba que exista una losa. Un acabado exterior exige localizar el soporte y la extensión de su cara inferior. |
+
+**Ejemplo**
+
+Pedir por separado «patio de servicio», «patio trasero» y «cubo de luz». La misma palabra inicial puede acabar en una interpretación distinta al pasar del catálogo a una entrada directa.
+
+**Qué comprobar**
+
+Por comprobar en el flujo. Comparar clave, vía y programa registrado en el encargo en las tres frases. Después medir la huella y revisar el corte. El riesgo de prioridad del lector se identificó en código.
+
+**Aplicación en el proyecto**
+
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#cap-1-11)
+
+**Páginas relacionadas**
+
+- [L69 · Equipos, domos y vacíos](https://gooddany-ux.github.io/lectura/equipos-domos.html)
+
+##### [E5 · Glosario de arquitectura](https://gooddany-ux.github.io/indice.html#apoyo-e5)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Las 35 entradas de CA-R01 se muestran con sus variantes registradas. Las etiquetas MX, ES y EN reproducen los campos de la fuente. El guion indica que el campo está vacío.
+
+| Clave y término | MX | ES | EN |
+|---|---|---|---|
+| GLO-001 · castillo | castillo, castillo ahogado | elemento confinante vertical, columna de confinamiento | tie-column, vertical tie |
+| GLO-002 · dala | dala, cadena, cerramiento | elemento confinante horizontal | tie-beam, horizontal tie |
+| GLO-003 · cadena de desplante | cadena de desplante, dala de desplante | — | tie-beam |
+| GLO-004 · mampostería confinada | muro confinado, muro con castillos y dalas | — | confined masonry |
+| GLO-005 · pretil | pretil, muro de azotea | parapeto | parapet |
+| GLO-006 · alero | alero, vuelo de techo | — | eave, eaves |
+| GLO-007 · jamba | — | jamba | jamb |
+| GLO-008 · dintel | cerramiento, dintel | dintel | lintel |
+| GLO-009 · parteluz | — | mainel | mullion, vertical fin |
+| GLO-010 · cornisa | cornisa, moldura, imposta | — | cornice |
+| GLO-011 · pórtico | pórtico, portal, porche | — | portico, porch |
+| GLO-012 · repisón | repisón | alféizar, vierteaguas | sill, window sill |
+| GLO-013 · cubierta a cuatro aguas | techo a cuatro aguas | — | hipped roof, hip roof |
+| GLO-014 · celosía | celosía, block calado, petatillo | — | lattice, breeze block |
+| GLO-015 · remate de muro | remate, remate de pretil | — | coping |
+| GLO-016 · chaflán | — | ochava | chamfer |
+| GLO-017 · arquitectura | — | firmeza, utilidad y belleza | architecture |
+| GLO-018 · euritmia | — | — | eurythmy |
+| GLO-019 · simetría | — | conmensuración, proporción entre partes y todo | symmetry |
+| GLO-020 · proporción | — | sección áurea | proportion, golden section |
+| GLO-021 · escala humana | — | Modulor | human scale, Modulor |
+| GLO-022 · partido | — | partido arquitectónico, idea generadora | parti |
+| GLO-023 · umbral | — | transición de acceso, espacio de transición | entrance transition, threshold |
+| GLO-024 · gradiente de intimidad | — | de lo público a lo íntimo | intimacy gradient |
+| GLO-025 · ventilación cruzada | — | luz en dos lados | cross ventilation, light on two sides |
+| GLO-026 · orientación | — | — | orientation |
+| GLO-027 · troje | troje, troje purépecha | — | — |
+| GLO-028 · tapanco | tapanco | — | loft |
+| GLO-029 · biofilia | — | diseño biofílico | biophilic design |
+| GLO-030 · BIM | — | modelado de información de la construcción | Building Information Modeling, IFC, openBIM |
+| GLO-031 · Passivhaus | — | casa pasiva | Passive House |
+| GLO-032 · EDGE | — | certificación EDGE | EDGE certification |
+| GLO-033 · atrio | atrio, capilla posa | — | atrium |
+| GLO-034 · aplanado | aplanado | — | — |
+| GLO-035 · plafón | plafón, falso plafón | falso techo | suspended ceiling, soffit lining |
+
+**Cómo aplicarlo**
+
+Una traducción orienta la lectura. Si dos términos cambian la función de una pieza, consultar el contexto del proyecto antes de asociar el identificador.
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+
+
+
+##### [E6 · Lenguaje operativo de las órdenes](https://gooddany-ux.github.io/indice.html#apoyo-e6)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Los 55 términos del registro R187 relacionan la palabra con otras formas de nombrarla y con datos que permiten concretar la acción. La tabla reproduce el alcance de ese vocabulario.
+
+| Término | Variantes registradas | Datos que conviene precisar |
+|---|---|---|
+| muro | pared, paredes, muros | material, espesor, función portante, ubicación |
+| pieza de tabique | ladrillo, tabicón, block | tipo de pieza, resistencia, dimensiones, muro o insumo |
+| dala | cadena, cadena de cerramiento, cadenamiento | función, sección, armado, nivel, detalle estructural |
+| castillo | castillo ahogado, columna de confinamiento | sección, refuerzo, nivel, detalle estructural |
+| trabe | viga, viga de concreto, viga de acero | material, sección, apoyos, claro, cálculo y armado |
+| columna | pilar | material, sección, apoyos, cálculo |
+| zapata | zapata corrida, zapata aislada | suelo, cargas, geometría, armado |
+| cimiento de piedra | renchido de piedra, ranchido de piedra, mampostería de cimentación | sección, material, mortero, suelo |
+| firme | firme de concreto | espesor, base, refuerzo, acabado |
+| losa | losa maciza, losa reticular, losa encasetonada, losa aligerada | sistema, espesor, apoyos, cargas, armado |
+| cimbra | encofrado, cimbrado | superficie de contacto, altura, acabado aparente, reutilización |
+| acero de refuerzo | varilla, varillas, estribos, anillos | diámetro, grado, longitud, anclajes, separación |
+| pretil | parapeto, muro de azotea | altura, espesor, anclaje, impermeabilización |
+| aplanado | repello, repellado, zarpeado, enjarrado | soporte, mortero, espesor, textura, área |
+| plafón | cielo raso, falso techo, cielo falso | sistema, suspensión, altura libre, registros, humedad |
+| lambrín | lambriz, panel de muro, revestimiento de muro | material, formato, altura, fijación, sustrato |
+| recubrimiento cerámico | vitropiso, porcelanato, loseta, azulejo | modelo, formato, uso interior o exterior, soporte, junta, despiece |
+| zoclo | rodapié, zócalo de piso | material, altura, longitud, remates |
+| boquilla | junteador, lechada de juntas | uso, ancho de junta, producto, color |
+| impermeabilización | impermeabilizante, impermeabilizar | sistema, soporte, pendientes, preparación, garantía |
+| pintura | pintura mate, pintura satinada, esmalte, pintura exterior | sustrato, exposición, producto, color, brillo, manos |
+| ventana | ventanal, ventanas | ancho, alto, antepecho, apertura, perfil, vidrio |
+| puerta | puertas, portón, portones | material, ancho, alto, abatimiento, herrajes |
+| cancel | mampara, cancel de baño, cancel de aluminio | función, medidas, material, vidrio de seguridad, apertura |
+| vidrio | cristal, cristal templado, vidrio laminado | composición, espesor, dimensiones, apoyo, seguridad |
+| barandal | baranda, balaustrada | altura, relleno, anclajes, material, cargas |
+| pérgola | pergolado | material, claro, apoyos, cubierta, protección |
+| celosía | celocia, louver, louvers | material, lamas, separación, orientación, anclajes |
+| carpintería fija | clóset, ropero empotrado, alacena, mueble bajo lavabo, cocina integral | medidas, tablero o madera, acabado, herrajes, equipos |
+| contacto eléctrico | tomacorriente, enchufe, toma eléctrica | circuito, tensión, carga, protección, posición |
+| apagador | interruptor de luz, switch de luz | circuito, conmutación, carga, ubicación |
+| luminaria | lámpara, arbotante, spot, dirigible, downlight | fotometría, potencia, temperatura de color, IP, montaje |
+| tira LED | tira de led, led lineal, luz indirecta | potencia por metro, longitud, fuente, perfil, difusor, control |
+| tablero eléctrico | centro de carga, pastillas, interruptor termomagnético | circuitos, cargas, fases, protecciones |
+| bajada pluvial | B.A.P., BAP, bajante pluvial, bajada de lluvia | área tributaria, diámetro, cotas, ruta, descarga |
+| bajada sanitaria | B.A.N., BAN, bajante sanitaria, bajada de aguas negras | aparatos, diámetro, cotas, ventilación, descarga |
+| registro sanitario | registro de drenaje, caja de registro | servicio, cotas, dimensiones, tapa, conexiones |
+| cisterna | aljibe, aljiber | capacidad, agua de uso, material, equipo, ubicación |
+| tratamiento sanitario en sitio | fosa séptica, biodigestor | usuarios, afluente, terreno, descarga, mantenimiento, producto |
+| inodoro | WC, excusado, taza de baño | modelo, descarga, alimentación, espacio libre, accesorios |
+| lavabo | lavamanos, ovalín | modelo, montaje, mezcladora, desagüe, medidas |
+| tarja | fregadero | modelo, cubetas, montaje, grifería, desagüe |
+| grifería | monomando, mezcladora, llave de agua | servicio, presión, conexiones, modelo |
+| céspol | sifón, trampa hidráulica | aparato, diámetro, sello hidráulico, registro |
+| calentador de agua | boiler, calentador de paso | combustible, capacidad, ventilación, presión, ubicación |
+| trazo y nivelación | replanteo, trazo de ejes | levantamiento, ejes, banco de nivel, tolerancias |
+| excavación | zanja, cepa, excavar | suelo, sección, profundidad, estabilidad, retiro |
+| relleno compactado | compactación, relleno | material, volumen, capas, humedad, prueba |
+| acarreo | acarreos, retiro de escombro, tirada de tierra | material, volumen, distancia, medio, destino |
+| demolición o desmontaje | demoler, demolición, desmontaje, desmantelar | elemento, condición existente, servicios, protecciones, retiro |
+| nivel de piso terminado | N.P.T., NPT | banco de nivel, nivel, capas de piso |
+| paño | cara del muro, a paños | cara interior o exterior, acabado, referencia |
+| claro libre | paso libre, luz libre | límites, medida, acabados, uso |
+| recámara | dormitorio, alcoba | nivel, nombre, ocupantes, mobiliario |
+| cochera | garaje, garage | vehículos, acceso, niveles |
+
+**Cómo aplicarlo**
+
+Comprender «ventana» deja todavía por identificar el vano, el muro, su posición, medidas y el alcance de la modificación.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+
+
+
+##### [E7 · Programa por género de proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e7)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El listado inicial propone estudiar los siguientes encargos. Mezcla usos de edificio, perfiles de vivienda y tipo de intervención. Mantenerlos como campos compatibles para poder describir, por ejemplo, una ampliación de vivienda.
+
+- Vivienda económica.
+- Vivienda de interés social.
+- Vivienda media.
+- Vivienda residencial.
+- Vivienda residencial plus.
+- Vivienda de descanso.
+- Vivienda multifamiliar.
+- Departamentos.
+- Conjuntos habitacionales.
+- Oficinas.
+- Locales comerciales.
+- Restaurantes.
+- Hoteles.
+- Escuelas.
+- Consultorios.
+- Hospitales.
+- Edificios industriales.
+- Bodegas.
+- Edificios de uso mixto.
+- Equipamiento urbano.
+- Remodelaciones y ampliaciones.
+
+Para cada género se documentan programa, usuarios, relaciones, mobiliario, instalaciones, restricciones y evidencia de uso. La lista delimita temas por estudiar.
+
+**Cómo aplicarlo**
+
+Un género puede disponer de programa de referencia y conservar el armado automático por comprobar. La tabla siguiente identifica las ocho fichas de género localizadas en el Atlas.
+
+**Aplicación en el proyecto**
+
+- [1.3 · Clasificación de los géneros arquitectónicos](https://gooddany-ux.github.io/indice.html#cap-1-3)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+**Páginas relacionadas**
+
+- [L18 · Propósito y géneros de proyecto](https://gooddany-ux.github.io/lectura/proposito-generos.html)
+
+##### [E8 · Ocho programas de referencia](https://gooddany-ux.github.io/indice.html#apoyo-e8)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Los conteos pertenecen a las fichas del Atlas. Identifican posibilidades de consulta. Un encargo puede requerir más de una instancia de un tipo, o prescindir de él.
+
+| Género | Locales y relaciones | Ejemplo de relación |
+|---|---|---|
+| [Casa habitación (1 a 3 niveles)](https://gooddany-ux.github.io/elementos.html#genero-1) | 19 locales y 10 relaciones | Cocina · directa · Comedor / Cocina · directa · Lavado y patio de servicio |
+| [Edificio de departamentos](https://gooddany-ux.github.io/elementos.html#genero-2) | 11 locales y 3 relaciones | Vestíbulo común · directa · Escalera y elevador / Estacionamiento · cercana · Escalera y elevador |
+| [Nave industrial, fábrica o bodega](https://gooddany-ux.github.io/elementos.html#genero-3) | 31 locales y 13 relaciones | Caseta de vigilancia y control de acceso · contigua · Filtro peatonal / Caseta de vigilancia y control de acceso · cercana · Portón de acceso vehicular |
+| [Bodega agroindustrial (empaque, compra-venta de fruta)](https://gooddany-ux.github.io/elementos.html#genero-4) | 10 locales y 4 relaciones | Recepción de fruta · directa · Área de empaque / Área de empaque · directa · Cámaras de frío |
+| [Plaza comercial o strip center](https://gooddany-ux.github.io/elementos.html#genero-5) | 11 locales y 4 relaciones | Local comercial · directa · Andador o pasillo comercial / Estacionamiento de clientes · directa · Andador o pasillo comercial |
+| [Local comercial (óptica, boutique, cafetería)](https://gooddany-ux.github.io/elementos.html#genero-6) | 8 locales y 5 relaciones | Aparador y fachada · visual · Área de venta y exhibición / Caja y mostrador · contigua · Área de venta y exhibición |
+| [Oficinas corporativas](https://gooddany-ux.github.io/elementos.html#genero-7) | 30 locales y 15 relaciones | Recepción y espera · cercana · Sala de juntas / Dirección · directa · Área abierta de trabajo |
+| [Restaurante o bar](https://gooddany-ux.github.io/elementos.html#genero-8) | 19 locales y 4 relaciones | Cocina caliente y fría · cercana · Área de comensales / Cocina caliente y fría · contigua · Lavado de loza |
+
+**Cómo aplicarlo**
+
+La vivienda y el local comercial tienen actores, equipos y entregas diferentes. Ajustar las relaciones al uso antes de ensayar el acomodo.
+
+**Aplicación en el proyecto**
+
+- [1.3 · Clasificación de los géneros arquitectónicos](https://gooddany-ux.github.io/indice.html#cap-1-3)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+
+
+##### [E9 · Ficha de espacio y relaciones](https://gooddany-ux.github.io/indice.html#apoyo-e9)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El grupo responde a qué familia pertenece el lugar. La zona describe su papel en la distribución. El ámbito distingue interior, exterior y umbral. La ficha del encargo añade nivel, cantidad e identidad.
+
+###### Ficha de cada espacio
+
+- Su propósito.
+- Sus usuarios.
+- Su mobiliario.
+- Su geometría.
+- Sus condiciones de utilización.
+- Sus dimensiones.
+- Sus necesidades ambientales.
+- Su privacidad.
+- Sus accesos.
+- Sus relaciones con otros espacios.
+- Sus posibles posiciones en el terreno.
+- Su relación con las fachadas.
+- Sus relaciones con los niveles superiores e inferiores.
+- Sus incompatibilidades.
+- Sus condiciones de construcción.
+
+###### Relaciones entre espacios
+
+| Relación | Ejemplo |
+|---|---|
+| Proximidad | Cocina cercana al comedor. |
+| Colindancia | Baños que comparten un muro de instalaciones. |
+| Comunicación | Recámara comunicada con vestidor. |
+| Relación visual | Sala orientada al jardín. |
+| Separación | Recámara protegida del acceso público. |
+| Transición | Vestíbulo entre exterior e interior. |
+| Superposición | Baño en planta alta relacionado con núcleo húmedo inferior. |
+| Continuidad | Piso interior y terraza vinculados mediante una abertura. |
+| Incompatibilidad | Circulación principal atravesando un dormitorio. |
+| Función compartida | Un mismo ambiente de sala y comedor. |
+
+**Cómo aplicarlo**
+
+Ejemplo. Una cocina abierta puede compartir volumen con el comedor y requerir una ruta propia de trabajo. La proximidad no equivale a una puerta directa.
+
+**Aplicación en el proyecto**
+
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+
+
+
+##### [E10 · Tres lenguajes de relación](https://gooddany-ux.github.io/indice.html#apoyo-e10)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El diccionario del agente describe intenciones. La matriz del despacho sintetiza preferencias. El modelo permite medir o verificar el resultado. No aplicar una equivalencia automática entre los tres niveles.
+
+| Clave de relación | Sentido en el diccionario |
+|---|---|
+| cerca | que queden próximos |
+| separado | que no se toquen |
+| conectado | que tengan comunicación |
+| conexion directa | puerta o vano entre los dos |
+| adyacente | que compartan muro |
+| mismo nivel | en el mismo nivel |
+| distinto nivel | en niveles distintos |
+| convergente | llegan los dos a un tercero (via) |
+| intersticial | pasan por un espacio intermedio (via) |
+| filtro necesario | se pasa por un filtro antes (via) |
+
+**Cómo aplicarlo**
+
+Las relaciones distinguen contigüidad o puerta directa, cercanía que admite un espacio intermedio y separación. Para comprobar el uso, recorrer el trayecto real con el mobiliario en posición de servicio.
+
+**Aplicación en el proyecto**
+
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+
+**Páginas relacionadas**
+
+- [L34 · Llegadas y recorridos](https://gooddany-ux.github.io/lectura/laberinto-recorridos.html)
+
+##### [E11 · Los diez grupos residenciales](https://gooddany-ux.github.io/indice.html#apoyo-e11)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Son diez grupos funcionales. Para saber si se cuenta un recinto, revisar el tipo de ficha y su ámbito. La agrupación orienta la elección de piezas y relaciones.
+
+| Grupo | Finalidad | Comprobación en proyecto |
+|---|---|---|
+| [Áreas primarias (dormir y retiro)](https://gooddany-ux.github.io/diseno.html#grupo-01) | Dormir, asearse y guardar | Recorre la casa desde la sala y desde la escalera. Comprueba a qué recámara pertenece cada baño y quién puede llegar a él. |
+| [Áreas de convivencia (social)](https://gooddany-ux.github.io/diseno.html#grupo-02) | Recibir y convivir | Compara el recorrido al jardín con todas las sillas retiradas y con la mesa en su posición normal. |
+| [Áreas secundarias (apoyo habitable)](https://gooddany-ux.github.io/diseno.html#grupo-03) | Trabajar o estar en familia | Distingue una sala de televisión independiente de un segundo nombre para la sala principal. |
+| [Áreas de servicio](https://gooddany-ux.github.io/diseno.html#grupo-04) | Preparar, lavar y guardar | Simula abrir la nevera mientras alguien sirve la mesa y revisa la salida del lavado hacia el tendido. |
+| [Circulación (distribución)](https://gooddany-ux.github.io/diseno.html#grupo-05) | Entrar, distribuir y cambiar de nivel | Recorre el arranque y la salida en ambas plantas. Revisa la altura libre en el corte y la continuidad del pasillo. |
+| [Cochera](https://gooddany-ux.github.io/diseno.html#grupo-06) | Llegar en automóvil | Con el vehículo estacionado, prueba la apertura de puertas, el paso peatonal, el gálibo y la llegada desde la calle. |
+| [Exterior social (terraza, patio, porche)](https://gooddany-ux.github.io/diseno.html#grupo-07) | Estar al aire libre | Comprueba si el espacio exterior se ve, se alcanza y sirve al recinto que lo necesita. Verifica el vacío en la planta superior. |
+| [Jardinería (jardín y vegetación)](https://gooddany-ux.github.io/diseno.html#grupo-08) | Aportar luz, sombra y privacidad | Distingue suelo permeable, jardinera sobre losa y superficie bajo cubierta. Revisa desde dónde se disfruta o se mantiene. |
+| [Caminamientos y accesos exteriores](https://gooddany-ux.github.io/diseno.html#grupo-09) | Conectar calle, umbral y jardín | Revisa el trayecto completo a pie, incluyendo pendientes, cambios de dirección y el cruce con la maniobra vehicular. |
+| [Ductería y cuartos de instalaciones](https://gooddany-ux.github.io/diseno.html#grupo-10) | Alojar redes y equipo | Sigue el conducto en cada entrepiso y reconoce qué losa cruza, qué equipo alimenta y dónde se accede. |
+
+[Explorar el diseño](https://gooddany-ux.github.io/diseno.html)
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+
+
+##### [E12 · Nombres, equivalencias y ámbito](https://gooddany-ux.github.io/indice.html#apoyo-e12)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+MZE-R04 reúne 34 fichas en diez grupos. Treinta son locales o zonas y cuatro son elementos. Hay 99 formas registradas en 29 listas. Un guion significa que el tipo carece de lista. Se conserva la escritura de las claves.
+
+| Espacio o elemento | También puede llamarse | Ámbito y clase |
+|---|---|---|
+| Recámara | dormitorio, habitacion, cuarto, cuarto de ninos, cuarto de huespedes, cuarto de visitas, cuarto flexible, cuarto adicional | interior · local o zona |
+| Baño principal | bano de la recamara principal, bano de la suite | interior · local o zona |
+| Baño completo | bano, bano compartido, bano comun, bano de visitas con regadera | interior · local o zona |
+| Vestidor | walk-in closet, closet vestidor | interior · local o zona |
+| Blancos | blancos, cuarto de blancos, closet de blancos | interior · local o zona |
+| Sala | living | interior · local o zona |
+| Comedor | antecomedor, desayunador | interior · local o zona |
+| Sala y comedor | sala-comedor, estancia-comedor, area social, great room, gran sala | interior · local o zona |
+| Medio baño | medio bano, 1/2 bano, bano de visitas, tocador, wc, sanitario | interior · local o zona |
+| Estudio | oficina, despacho, estudio flexible | interior · local o zona |
+| Estancia familiar | estancia familiar, sala de tv, family, cuarto de tv | interior · local o zona |
+| Cocina | cocineta, cocina integral | interior · local o zona |
+| Lavado | lavado, lavanderia, lavadero, cuarto de lavado, area de lavado | interior · local o zona |
+| Despensa | despensa, alacena | interior · local o zona |
+| Limpieza | cuarto de aseo, closet de limpieza | interior · local o zona |
+| Bodega | almacen, storage | interior · local o zona |
+| Tendido | tendido, tendedero, patio de tendido | exterior · local o zona |
+| Cuarto de servicio | cuarto de servicio, recamara de servicio, habitacion de servicio, cuarto de empleados, cuarto de la muchacha | interior · local o zona |
+| Recibidor | vestibulo, hall, lobby | interior · local o zona |
+| Distribuidor o pasillo | pasillo, distribuidor | interior · local o zona |
+| Escalera | escalinata | interior · local o zona |
+| Cochera | garage, estacionamiento, carport | umbral · local o zona |
+| Terraza | roof garden, terraza de servicio, terraza posterior | exterior · local o zona |
+| Patio | patio de luz, patio central, patio interior, patio corazon, cubo de luz, pozo de luz, jardin interior, vacio con jardin, patio luz, lightwell, courtyard | exterior · local o zona |
+| Pórtico | portico, entrada techada, acceso cubierto, zaguan | exterior · local o zona |
+| Balcón | — | exterior · local o zona |
+| Jardín | area verde, jardin seco | exterior · local o zona |
+| Jardinera | — | exterior · elemento |
+| Andador | caminamiento, sendero, pasillo exterior | exterior · local o zona |
+| Acceso peatonal | entrada peatonal, puerta peatonal, acceso | exterior · local o zona |
+| Rampa exterior | — | exterior · elemento |
+| Ducto | — | interior · elemento |
+| Cuarto de máquinas | cuarto tecnico, cuarto de equipos, cuarto de bombas | interior · local o zona |
+| Tinaco | — | interior · elemento |
+
+**Cómo aplicarlo**
+
+Jardinera, rampa exterior, ducto y tinaco conservan grupo y geometría. La cisterna se registra aparte como elemento enterrado. Tendido pertenece a servicio y tiene ámbito exterior.
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+
+**En el ciclo automático**
+
+- [04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04)
+
+##### [E13 · Uso, equipo y relación de las 34 fichas](https://gooddany-ux.github.io/indice.html#apoyo-e13)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Las 34 fichas incluyen zonas y cuatro elementos representados por área. Los grupos, equivalencias, rangos y ámbito se detallan en el mismo capítulo E.
+
+| Espacio y función | Piezas y posición | Relaciones y conflictos |
+|---|---|---|
+| [Recámara · Dormir y vestirse](https://gooddany-ux.github.io/diseno.html#espacio-recamara) | Cama, buró y guardado planta baja si se pide. En planta alta, salida al distribuidor. | De distribuidor a recámara. En suite, hacia vestidor o baño propio. Paso ajeno y vista directa desde acceso o sala. |
+| [Baño principal · Aseo de la suite](https://gooddany-ux.github.io/diseno.html#espacio-bano-principal) | Lavabo, WC y regadera. Doble lavabo según encargo. Junto a bajante, sobre otro húmedo si se puede. | Desde la recámara principal o su vestidor. Garantizar privacidad. Acceso desde comedor o dependencia de otra recámara. |
+| [Baño completo · Aseo compartido o de suite](https://gooddany-ux.github.io/diseno.html#espacio-bano-completo) | Lavabo, WC y regadera Próximo al núcleo de instalaciones de ese nivel. | Si es común, entrar desde distribuidor. Si es propio, desde la suite. Usar una recámara ajena como acceso al baño común. |
+| [Vestidor · Guardar y cambiarse](https://gooddany-ux.github.io/diseno.html#espacio-vestidor) | Roperos, cajones y espejo En el mismo nivel de la recámara que sirve. | A un lado del dormitorio. Puede mediar con el baño propio. Puertas y cajones que invadan el paso útil. |
+| [Blancos · Guardar ropa limpia](https://gooddany-ux.github.io/diseno.html#espacio-cuarto-blancos) | Estantes y puertas de clóset Cerca de los dormitorios atendidos. | Junto al reparto de cuartos o baño común. Reducir la llegada de la escalera al abrirlo. |
+| [Sala · Recibir y conversar](https://gooddany-ux.github.io/diseno.html#espacio-sala) | Sofá, mesa y foco visual Preferir nivel de acceso si el sitio lo permite. | Desde el recibidor, al lado del comedor y orientada al jardín. Partir el grupo de asientos con el paso a terraza. |
+| [Comedor · Comer y servir](https://gooddany-ux.github.io/diseno.html#espacio-comedor) | Mesa y sillas retiradas al usarse Mismo nivel de preparación y servicio. | Entre sala y cocina cuando convenga. Llevar el paso por un costado. Cruzar entre sillas en uso o abrir un baño a la mesa. |
+| [Sala y comedor · Convivir y comer en un ambiente](https://gooddany-ux.github.io/diseno.html#espacio-sala-comedor) | Asientos, mesa y sillas Preferir continuidad sin escalones. | Un solo recinto, dos usos. Conectar cocina, entrada y terraza. Contar el área dos veces o perder plazas al circular. |
+| [Medio baño · Atender a la visita](https://gooddany-ux.github.io/diseno.html#espacio-medio-bano) | WC y lavabo En la planta donde se recibe. Buscar bajante próxima. | En ramal discreto de recibidor o distribuidor. Cerca de sala. Puerta a cocina o comedor y cruzar la zona privada. |
+| [Estudio · Trabajar o estudiar](https://gooddany-ux.github.io/diseno.html#espacio-estudio) | Escritorio, silla y librero Según usuario, luz y necesidad de acceso. | Cerca del acceso si recibe visitas. Si es familiar, cerca del estar. Ser paso obligado hacia dormitorios o lavado. |
+| [Estancia familiar · Convivencia de la familia](https://gooddany-ux.github.io/diseno.html#espacio-estancia) | Asientos y foco de lectura o TV Junto al distribuidor familiar, en planta baja o planta alta. | Puede mediar entre la zona social y dormitorios. Usar el grupo de asientos como pasillo. |
+| [Cocina · Guardar, lavar, preparar y servir](https://gooddany-ux.github.io/diseno.html#espacio-cocina) | Refrigerador, tarja, cubierta y estufa Junto a instalaciones y extracción según proyecto. | Al lado del comedor, con ramal a despensa y lavado. Tránsito de visitas por la zona de trabajo. |
+| [Lavado · Lavar y secar ropa](https://gooddany-ux.github.io/diseno.html#espacio-cuarto-lavado) | Lavadora, lavadero y secado previsto Alinear con bajantes cuando sea viable. | Conectar con servicio y tendido. Acceso propio cuando se solicite. Paso único de visita o camino obligado al dormitorio. |
+| [Despensa · Guardar alimentos](https://gooddany-ux.github.io/diseno.html#espacio-alacena-despensa) | Repisas y frente de uso En el nivel de cocina. | Entrada por cocina o zona de preparación. Convertirla en atajo o confundir gabinete con cuarto. |
+| [Limpieza · Guardar útiles de aseo](https://gooddany-ux.github.io/diseno.html#espacio-cuarto-limpieza) | Armario, repisas y útiles largos En el nivel atendido, con acceso de mantenimiento. | En ramal de servicio, junto al lavado. Invadir circulaciones o mezclar con alimentos. |
+| [Bodega · Guardar equipo](https://gooddany-ux.github.io/diseno.html#espacio-bodega) | Estantes según objetos reales Cerca del punto de uso y carga. | De servicio o cochera, según lo que se guarde. Cruzar zonas habitables para meter bultos. |
+| [Tendido · Secar ropa al exterior](https://gooddany-ux.github.io/diseno.html#espacio-area-tendido) | Tendedero, ropa extendida y maniobra Si sube a azotea, verificar el trayecto con carga. | Salida desde lavado a patio de servicio. Cruce con la terraza social o una ruta sin protección. |
+| [Cuarto de servicio · Dormitorio de apoyo doméstico](https://gooddany-ux.github.io/diseno.html#espacio-cuarto-servicio) | Cama y guardado Planta baja o nivel de servicio. en casas de varios niveles, sótano o azotea con acceso propio. | Contiguo al cuarto de lavado o al acceso de servicio. Su baño es un local aparte y contiguo (baño completo). Entrar a él desde la zona privada o cruzando lo social. |
+| [Recibidor · Recibir y orientar](https://gooddany-ux.github.io/diseno.html#espacio-recibidor) | Hoja de puerta, giro y consola opcional Planta de la entrada real. | Entre acceso y sala. Separar ramas de visita, familia y servicio. Vista directa a cama o sanitario al abrir la puerta. |
+| [Distribuidor o pasillo · Repartir sin invadir](https://gooddany-ux.github.io/diseno.html#espacio-circulacion) | Paso y maniobra, puertas en uso Asegurar ambos desembarcos y sus ramales. | Entre núcleo y destinos. Dar acceso al baño común. Metros sin destino o paso obligado por otra recámara. |
+| [Escalera · Cambiar de nivel](https://gooddany-ux.github.io/diseno.html#espacio-escalera) | Tramos, descansos, barandal y hueco Comprobar arranque, hueco, gálibo y llegada en corte. | Recibir abajo desde la distribución y repartir arriba. Llegar contra una puerta o a un paso estrangulado. |
+| [Cochera · Estacionar y maniobrar](https://gooddany-ux.github.io/diseno.html#espacio-cochera) | Auto real y apertura de puertas De acuerdo con acceso, rampa y desnivel. | Desde la calle hacia transición o servicio. Usar el cajón ocupado como ruta peatonal independiente. |
+| [Terraza · Estar al aire libre](https://gooddany-ux.github.io/diseno.html#espacio-terraza) | Mesa, asientos o tumbonas según uso En planta baja, salida a jardín. En planta alta, revisar apoyo y borde. | Conectar con sala, comedor o estancia correspondiente. Salida bloqueada por muebles o invasión de privacidad. |
+| [Patio · Iluminar, ventilar o convivir](https://gooddany-ux.github.io/diseno.html#espacio-patio) | Según uso. Un patio de luz puede quedar libre. Verificar si el hueco continúa libre en pisos superiores. | Social hacia sala. De servicio hacia lavado. De luz junto al local servido. Contar el mismo hueco como patio útil y como losa. |
+| [Pórtico · Proteger la llegada](https://gooddany-ux.github.io/diseno.html#espacio-porche) | Puerta, espera y maniobra Nivel de banqueta o transición de acceso. | Entre acceso peatonal y recinto que recibe la entrada. Confundir un pórtico lateral con la puerta principal. |
+| [Balcón · Extender un recinto al exterior](https://gooddany-ux.github.io/diseno.html#espacio-balcon) | Protección y asiento si cabe Revisar vuelo, apoyo y privacidad del piso inferior. | Acceso desde el local al que pertenece. Contarlo como acceso desde la calle en PA. |
+| [Jardín · Recreación, luz y vegetación](https://gooddany-ux.github.io/diseno.html#espacio-jardin) | Arbolado y zona libre según uso Preferir suelo libre. Distinguir cubierta y terreno. | Enlazar con sala o terraza. Delimitar uso frente y fondo. Llamar jardín útil a una franja inaccesible. |
+| [Jardinera · Separar, sombrear o enmarcar](https://gooddany-ux.github.io/diseno.html#espacio-jardinera) | Plantas, sustrato y drenaje Sobre losa, revisar soporte y drenaje. | En el borde de patio, paso o terraza. Restar paso libre o bloquear un vano. |
+| [Andador · Guiar el recorrido exterior](https://gooddany-ux.github.io/diseno.html#espacio-andador) | Paso, giros y alumbrado Resolver cotas, pendientes y cruces. | Conectar acceso con porche y jardín. Atravesar la huella de un auto estacionado. |
+| [Acceso peatonal · Entrar desde la banqueta](https://gooddany-ux.github.io/diseno.html#espacio-acceso-peatonal) | Portón, maniobra y aproximación Iniciar en la cota de calle documentada. | Entre calle, andador y umbral real. Confundir acceso de vehículos con paso independiente. |
+| [Rampa exterior · Salvar un desnivel](https://gooddany-ux.github.io/diseno.html#espacio-rampa-exterior) | Tramos, descansos y protecciones Dimensionar con cotas y uso confirmado. | En continuidad con el acceso y el destino. Desembarcar en un obstáculo o barrido de puerta. |
+| [Ducto · Conducir instalaciones](https://gooddany-ux.github.io/diseno.html#espacio-ducto) | Canalizaciones y registro Alinear pisos con espacio para conexiones y registro. | Contiguo a los servicios que alimenta. Usarlo como paso humano o superficie habitable. |
+| [Cuarto de máquinas · Alojar y mantener equipo](https://gooddany-ux.github.io/diseno.html#espacio-cuarto-maquinas) | Equipo, registro y área de sustitución Según redes, soporte y ventilación. | Acceso de mantenimiento desde servicio. Ruido junto al descanso o falta de acceso para sustitución. |
+| [Tinaco · Almacenar y distribuir agua](https://gooddany-ux.github.io/diseno.html#espacio-tinaco) | Depósito, base y conexión Cota según el proyecto hidráulico y el soporte verificado. | Relacionar con red de agua y acceso técnico. Tratarlo como una habitación o asumir presión suficiente. |
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+
+**Páginas relacionadas**
+
+- [L60 · Relaciones de mobiliario](https://gooddany-ux.github.io/lectura/muebles-relaciones.html)
+- [Interiores y acomodador de muebles](https://gooddany-ux.github.io/areas/interiores-muebles.html)
+
+##### [E14 · Superficies y criterio de dimensionamiento](https://gooddany-ux.github.io/indice.html#apoyo-e14)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Lectura del catálogo de vivienda compacta con las claves de uso de MZE-R04. Las 34 fichas y la variante principal de recámara dan 35 filas de consulta. Los intervalos son referencias de diseño ajustables.
+
+| Tipo o variante | Intervalo útil o criterio | Mobiliario o condición de uso |
+|---|---|---|
+| Recámara | 7.2 a 17 m² | Cama, buró y guardado |
+| Recámara principal | 9.9 a 18 m² | Cama, buró y guardado |
+| Baño principal | 5.94 a 7.5 m² | Lavabo, WC y regadera. Doble lavabo según encargo. |
+| Baño completo | 3.3 a 5.9 m² | Lavabo, WC y regadera |
+| Vestidor | 2.1 a 5 m² | Roperos, cajones y espejo |
+| Blancos | 0.6 a 2.2 m² | Estantes y puertas de clóset |
+| Sala | 9 a 34 m² | Sofá, mesa y foco visual |
+| Comedor | 6 a 20 m² | Mesa y sillas retiradas al usarse |
+| Sala y comedor | 15 a 26 m² | Asientos, mesa y sillas |
+| Medio baño | 1.35 a 3.2 m² | WC y lavabo |
+| Estudio | 6 a 14 m² | Escritorio, silla y librero |
+| Estancia familiar | 9 a 24 m² | Asientos y foco de lectura o TV |
+| Cocina | 4 a 15 m² | Refrigerador, tarja, cubierta y estufa |
+| Lavado | 4.32 a 5.5 m² | Lavadora, lavadero y secado previsto |
+| Despensa | 1.2 a 3 m² | Repisas y frente de uso |
+| Limpieza | 1.2 a 2.5 m² | Armario, repisas y útiles largos |
+| Bodega | 1.5 a 4 m² | Estantes según objetos reales |
+| Tendido | Longitud de tendido, ropa desplegada y circulación. | Tendedero, ropa extendida y maniobra |
+| Cuarto de servicio | Cama individual, guardado y paso libre. | Cama y guardado |
+| Recibidor | 1.8 a 6 m² | Hoja de puerta, giro y consola opcional |
+| Distribuidor o pasillo | Ancho libre, giros y trayecto requerido. | Paso y maniobra, puertas en uso |
+| Escalera | Entrepisos, ancho útil, llegadas, gálibo y hueco. | Tramos, descansos, barandal y hueco |
+| Cochera | Vehículos, apertura de puertas y maniobra. | Auto real y apertura de puertas |
+| Terraza | Uso, área exterior aprovechable, acceso y apoyos. | Mesa, asientos o tumbonas según uso |
+| Patio | Predio, iluminación, requerimientos del encargo y superficie libre. | Según uso. Un patio de luz puede quedar libre. |
+| Pórtico | Paso, giro, acceso y protección. | Puerta, espera y maniobra |
+| Balcón | Uso, área exterior aprovechable, acceso y apoyos. | Protección y asiento si cabe |
+| Jardín | Predio, iluminación, requerimientos del encargo y superficie libre. | Arbolado y zona libre según uso |
+| Jardinera | Especie, volumen de raíces y borde libre. | Plantas, sustrato y drenaje |
+| Andador | Ancho libre, trayectoria, cruces y giros. | Paso, giros y alumbrado |
+| Acceso peatonal | Paso, giro, acceso y protección. | Portón, maniobra y aproximación |
+| Rampa exterior | Desnivel, pendiente aplicable, ancho y descansos. | Tramos, descansos y protecciones |
+| Ducto | Alcance técnico, iluminación, ventilación y sección. | Canalizaciones y registro |
+| Cuarto de máquinas | Huella de equipos, acceso, retiro y mantenimiento. | Equipo, registro y área de sustitución |
+| Tinaco | Capacidad, base y acceso de mantenimiento. | Depósito, base y conexión |
+
+**Cómo aplicarlo**
+
+La ficha orienta el programa. Para comprobar el resultado, medir la superficie útil del recinto y contrastar geometría, uso, circulación y requisitos del proyecto. Los rangos de esta tabla carecen de valor normativo propio.
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+**Páginas relacionadas**
+
+- [L55 · Programa y dimensiones](https://gooddany-ux.github.io/lectura/programa-y-dimensiones.html)
+
+**En el ciclo automático**
+
+- [04 · Formalizar programa y entregas](https://gooddany-ux.github.io/ciclo.html#etapa-04)
+
+##### [E15 · Del catálogo a una habitación concreta](https://gooddany-ux.github.io/indice.html#apoyo-e15)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El programa cruza nombres, grupo, ámbito, dotación y relaciones. Es importante saber qué se determina por configuración y qué sólo puede conocerse al abrir el modelo.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Ficha y variante | En recámara, la variante principal puede tener un intervalo distinto. Al asignarla se conserva la identidad del mismo local y se revisa el equipo solicitado. |
+| Referencia de planta | El perfil de uso aporta el equipo orientativo, la relación preferida, los lados que se deben revisar y, en ciertos tipos, un intervalo de área. |
+| Medición | La lectura de anteproyecto trabaja con la superficie útil medida en m². Puede quedar sin medida, dimensionarse por función o compararse con el intervalo disponible. |
+| Conjunto | El baño debe poder equiparse y utilizarse. Comparar baños equivalentes. Un baño con doble lavabo y otro de visitas exigen programas distintos. Después revisar instalaciones, sección y relación con los colindantes. |
+
+**Ejemplo**
+
+El comedor de referencia permite estudiar un intervalo de 6 a 20 m². La dotación familiar suma 7.14 m² en el ejemplo de C4. La diferencia hasta el máximo queda disponible para comparar opciones y conservar exterior.
+
+**Qué comprobar**
+
+Comprobar zona, nivel, ID, superficie útil, ancho, equipo que falta y recorrido. Una habitación dentro del intervalo puede seguir fallando por su forma o por una puerta.
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+**Páginas relacionadas**
+
+- [L61 · Acomodo y corrección](https://gooddany-ux.github.io/lectura/acomodo-ciclo.html)
+
+##### [E16 · Biblioteca integral, Maestra y Viva](https://gooddany-ux.github.io/indice.html#apoyo-e16)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La consulta L25 del Atlas llama Biblioteca integral a la organización de fuentes que comparten una entrada de búsqueda. En esa organización la Maestra aporta el índice consultable. Los registros de cada especialidad conservan el dato de origen.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Biblioteca integral | Reúne accesos a catálogos y colecciones distintos. Un mueble, un material, una norma y un precedente necesitan métodos de validación propios. |
+| Biblioteca Maestra | Organiza bloques por clase, texto, etiquetas y relaciones. Permite rastrear el origen y comprobar la huella de una fuente antes de usar un resultado. |
+| Biblioteca Viva | Conserva conocimiento adquirido con fuente, cita, fecha de verificación y vigencia. Comprobar si un fragmento sigue siendo aplicable. La interfaz también agrupa recursos gráficos bajo este nombre. |
+| Biblioteca del proyecto | Reúne los recursos seleccionados para una obra y sus documentos. La elección concreta se comprueba en el expediente, donde se pueden distinguir referencias, usos y revisiones. |
+
+**Ejemplo**
+
+Una búsqueda devuelve un sillón de la biblioteca general. El proyecto conserva la copia elegida, el nivel, la posición y su relación con una mesa. El modelo final permite verificar si realmente apareció.
+
+**Qué comprobar**
+
+Identificar el bloque, su fuente, la revisión y la pieza resultante. Si la ficha está en un índice pero falta la selección, consignar que falta acreditar uso.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+**Páginas relacionadas**
+
+- [L25 · Biblioteca integral](https://gooddany-ux.github.io/lectura/biblioteca-unica.html)
+- [L29 · Clases de conocimiento](https://gooddany-ux.github.io/lectura/composicion-biblioteca.html)
+
+##### [E17 · Qué contiene el índice de la Maestra](https://gooddany-ux.github.io/indice.html#apoyo-e17)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El índice cotejado reúne 2,000 bloques en 29 clases, con 38 fuentes. El inventario del Atlas distingue 2,126 etiquetas y 2,074 relaciones. Cada cifra usa una unidad diferente.
+
+| Clase de bloque | Bloques | Clase de bloque | Bloques |
+|---|---|---|---|
+| Fachada | 604 | Grupo biblioteca | 29 |
+| Bibliotecas adquiridas | 447 | Paleta | 19 |
+| Prototipo espacio | 157 | Preconfiguraciones | 16 |
+| Acomodo | 99 | Criterio documental | 15 |
+| Materiales PBR | 70 | Complemento | 14 |
+| Muebles 3D | 59 | Criterio internet | 14 |
+| Material | 57 | Espacio funcional | 11 |
+| Organización | 52 | Estilo | 10 |
+| Criterio nativo | 49 | Esquema documental | 8 |
+| Vínculos de material | 49 | Color | 6 |
+| Interiorismo | 47 | Patron fachada | 4 |
+| Libro | 46 | Diagrama | 3 |
+| Pieza | 44 | Marco existente | 3 |
+| Matriz | 35 | Norma documental | 3 |
+| Bibliografía | 30 |  |  |
+
+**Cómo aplicarlo**
+
+Un bloque puede describir una ficha o un conjunto de datos. Por ejemplo, 604 bloques de fachada no equivalen a 604 proyectos construidos. Ver E18 para conocer los límites del índice.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+**Páginas relacionadas**
+
+- [L26 · Mapa de conocimiento](https://gooddany-ux.github.io/lectura/mapa-conocimiento.html)
+
+##### [E18 · Qué revisar cuando una fuente cambia](https://gooddany-ux.github.io/indice.html#apoyo-e18)
+
+**Discrepancias y límites** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+En el cotejo de la Biblioteca Maestra se localizaron seis familias en las que el índice y la fuente de referencia no coincidían. Es una diferencia entre documentos. Su efecto en una casa concreta queda por comprobar.
+
+| Fuente que requiere contraste | Qué podría afectar | Qué verificar |
+|---|---|---|
+| Tendencias de materiales | Estilos, materiales y paletas | Identificación y escala del acabado. |
+| Acomodo | Diagramas, espacios funcionales, organización y piezas | Medida del mueble y recorrido libre. |
+| Criterios de composición | Color y complementos | Paleta y propósito de la estancia. |
+| Relación de materiales | Vínculos de materiales | Correspondencia entre acabado, pieza y escena. |
+| Normas | Marco de referencia de normas | Fuente, edición y jurisdicción. |
+| Normas estructurales | Marco de referencia de estructura | Supuestos de uso, carga y sistema. |
+
+**Cómo aplicarlo**
+
+Tras una corrección se debe verificar que la consulta recupera la fuente esperada y que llega a la decisión correspondiente. La discrepancia por sí sola no demuestra un error en un plano.
+
+**Aplicación en el proyecto**
+
+- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+
+**Páginas relacionadas**
+
+- [L31 · Origen de referencias y criterios](https://gooddany-ux.github.io/lectura/fuentes-conocimiento.html)
+- [L74 · Origen de datos y modalidades](https://gooddany-ux.github.io/lectura/fuentes-ampliacion.html)
+
+##### [E19 · Libros, bibliografía y páginas recuperadas](https://gooddany-ux.github.io/indice.html#apoyo-e19)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La colección distingue un documento cuyo archivo se puede contrastar, una recomendación bibliográfica y un fragmento que la consulta recuperó. Cada afirmación requiere una prueba distinta.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Documento local | Cada documento se reconoce por su título, edición e identidad de archivo. Una ficha bibliográfica sin ejemplar disponible todavía no permite citar una página. |
+| Estado del índice | Un ejemplar puede estar localizado, disponible para búsqueda o pendiente de extracción. Para justificar un valor, comprobar que se recuperó el pasaje pertinente. |
+| Bibliografía | Las 30 fichas de bibliografía registran un título y un autor para consulta. El registro las marca como referencias sin descarga. La cifra no debe sumarse a los 46 archivos para anunciar 76 libros leídos. |
+| Uso efectivo | Para citar una página, conservar edición, página, huella, pasaje recuperado y decisión donde se aplicó. El rastreo debe identificar la consulta que produjo esa selección. |
+
+**Ejemplo**
+
+«Las medidas de una casa» figura en la bibliografía del sistema. Para justificar un valor de diseño hay que ubicar la edición, el pasaje y su aplicabilidad a los usuarios. El título orienta la búsqueda.
+
+**Qué comprobar**
+
+Identificar un pasaje y seguirlo a la variable del proyecto. Contrastar esa variable con la medición del modelo. La disponibilidad de archivos y la calidad de su lectura son dos comprobaciones distintas.
+
+**Aplicación en el proyecto**
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+**Páginas relacionadas**
+
+- [L27 · Conocimiento en PDF](https://gooddany-ux.github.io/lectura/pdf-conocimiento.html)
+
+##### [E20 · Libros y documentos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e20)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Catálogo bibliográfico de consulta. Los títulos permiten identificar las obras. Antes de atribuirles una dimensión, una regla o un detalle, verificar la edición, la página y el ámbito de uso.
+
+| Título de referencia | Tema o ámbito |
+|---|---|
+| 21 jóvenes arquitectos mexicanos: relevo generacional | Referentes y contexto mexicano |
+| Aplicaciones prácticas de la antropometría para el diseño | Interiores y vivienda |
+| Aprendiendo en familia: Guia de Autoconstruccion de Vivienda | México |
+| Architectura mechanica: la profesión y el oficio | Referentes y contexto mexicano |
+| Arquitectura de raíces, naturaleza e identidad | Proyecto y composición |
+| Arquitectura efímera: reflexiones sobre la mutabilidad del espacio construido | Referentes y contexto mexicano |
+| Arquitectura experimental: del cinismo al quinismo | Proyecto y composición |
+| Arquitectura interior como punto de partida | Interiores y vivienda |
+| Arquitectura: una forma de energía | Clima y sustentabilidad |
+| Carlos González Lobo. Arquitectura apropiada y social | Referentes y contexto mexicano |
+| Degradación y durabilidad de materiales y componentes constructivos | Materiales y construcción |
+| Design guide for wheelchair accessible housing | Reino Unido; guia historica |
+| Detalles constructivos de elementos a cielo abierto | Materiales y construcción |
+| Diseñar y la figura: Un proceso cognitivo | Proyecto y composición |
+| El diseño arquitectónico: un acertijo epistemológico | Proyecto y composición |
+| El pasado es prólogo: conservación del patrimonio arquitectónico de México | Referentes y contexto mexicano |
+| Espacios verdes públicos: estudios culturales, sociales y ambientales | Paisaje y ciudad |
+| Especificaciones generales de vivienda social con componentes de madera | México |
+| Estrategias de adaptación progresivas para accesibilidad en la vivienda | Accesibilidad |
+| Estrategias de diseño arquitectónico con enfoque bioclimático | Bioclimática |
+| Evolución de los sistemas constructivos y su repercusión en la arquitectura: las edificaciones de altura en la Ciudad de México en la primera mitad del S.XX | Materiales y construcción |
+| Experiencias participativas en intervenciones de vivienda | Usuario |
+| Glosario de arquitectura de paisaje | Paisaje y ciudad |
+| Guía de uso eficiente de la energía en la vivienda | Energía |
+| II. Infraestructura verde en ciudades mexicanas | Paisaje y ciudad |
+| Ideas y obra del arquitecto Reinaldo Pérez Rayón | Referentes y contexto mexicano |
+| Innovación social y diseño | Proyecto y composición |
+| La otra vivienda colectiva moderna en México: los edificios de apartamentos de Boris Albin (1950-1980) | Interiores y vivienda |
+| La vivienda integral triqui: inclusión en los procesos de producción social del hábitat. | Interiores y vivienda |
+| Matemáticas aplicadas a la arquitectura. Algunos problemas | Referentes y contexto mexicano |
+| Materiales para la edificación: material complementario para las asignaturas de Sistemas Ambientales I y II | Materiales y construcción |
+| Max L. Cetto. Arquitectura Moderna en México | Referentes y contexto mexicano |
+| Módulo de plantación: técnica de reforestación con base ecológica | Paisaje y ciudad |
+| National Design Guide | Inglaterra |
+| National Model Design Code: Part 2 Guidance Notes | Inglaterra |
+| Naturaleza en el habitar: tradiciones constructivas de barro y piedra | Interiores y vivienda |
+| Paisaje, ordenamiento y sustentabilidad: diálogos multidisciplinares con la Arquitectura de Paisaje | Clima y sustentabilidad |
+| Proyecto arquitectónico de máxima eficiencia energética | Clima y sustentabilidad |
+| Recomendaciones de habitabilidad por espacios en la vivienda | Habitabilidad |
+| Recomendaciones de mantenimiento | México |
+| Recomendaciones de obra nueva | México |
+| Recomendaciones para materiales de construcción | Materiales |
+| Reflexiones en torno a la actividad proyectual y la producción humana en la forma de lo arquitectónico. Vol. 7 | Proyecto y composición |
+| Sustainable Building Design for Tropical Climates | Africa oriental; transferencia climatica condicionada |
+| Technical housing standards: nationally described space standard | Inglaterra |
+| Tránsitos y fragmentos: textos críticos de Alberto Pérez-Gómez | Referentes y contexto mexicano |
+
+**Cómo aplicarlo**
+
+Para comprobar una cita, revisar la edición y la página de origen. La jurisdicción de una guía extranjera se conserva para evitar aplicarla como requisito local.
+
+**Aplicación en el proyecto**
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+
+
+##### [E21 · Referencias bibliográficas para contrastar](https://gooddany-ux.github.io/indice.html#apoyo-e21)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Catálogo bibliográfico de consulta. Los títulos permiten identificar las obras. Antes de atribuirles una dimensión, una regla o un detalle, verificar la edición, la página y el ámbito de uso.
+
+| Título de referencia | Autor registrado |
+|---|---|
+| Análisis y diseño lógico | Óscar Olea y Carlos González Lobo |
+| Arquitectura habitacional | Alfredo Plazola Cisneros |
+| Arquitectura vernácula en México | Francisco Javier López Morales |
+| Arquitectura y clima | Roberto Rivero |
+| Arquitectura y pensamiento | Agustín Hernández |
+| Arquitectura: forma, espacio y orden | Francis D. K. Ching |
+| Arquitectura: teoría, diseño y contexto | Enrique Yáñez |
+| Conceptos básicos para un arquitecto | Roberto Vélez González |
+| Costo y tiempo en la edificación | Carlos Suárez Salazar |
+| Datos prácticos de instalaciones hidráulicas y sanitarias | Diego Onésimo Becerril |
+| Diseño bioclimático | S. Fernández Calvo y otros |
+| Ecodiseño | Fernando Tudela |
+| El proyecto arquitectónico: su contexto y un proceso de composición | Óscar Navarro Sánchez |
+| Fundamentos del diseño bi y tridimensional | Wucius Wong |
+| La arquitectura de integración | Brent C. Brolin |
+| La arquitectura de la ciudad | Aldo Rossi |
+| La casa ecológica autosuficiente | Armando Deffis Caso |
+| Las dimensiones humanas en los espacios interiores | Julius Panero y Martin Zelnik |
+| Las medidas de una casa: antropometría de la vivienda | Xavier Fonseca; el programa registra Javier Fonseca |
+| Lineamientos de diseño urbano | Carlos Corral y Bécker |
+| Manual de conceptos de formas arquitectónicas | Edward T. White |
+| Manual de criterios de diseño urbano | Jan Bazant |
+| Materiales y procedimientos de construcción | Fernando Barbará Zetina |
+| Metodología para el diseño arquitectónico | Óscar Olea y Carlos González Lobo |
+| Principios del color | Wucius Wong |
+| Redes y ritmos espaciales | Rafael Leoz |
+| Seis temas sobre la proporción de la arquitectura | José Villagrán García |
+| Sistemas de ordenamiento | Edward T. White |
+| Soleamiento, climas y edificaciones | Francisco Serrano |
+| Teoría de la arquitectura | José Villagrán García |
+
+**Cómo aplicarlo**
+
+Al solicitar una fuente, conservar título y autor, comprobar la edición y localizar la página pertinente. Si se usa en un cálculo, vincular el pasaje con la magnitud y la unidad.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#cap-2-3)
+
+
+
+##### [E22 · La biblioteca de un proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e22)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Un expediente incorpora una selección de documentos, decisiones, recursos de representación y resultados. Se debe poder reconstruir la selección sin confundirla con el catálogo general.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Documentación de entrada | Identificar origen, fecha, escala, versión y alcance de croquis, levantamientos y antecedentes. Una referencia de estilo y un levantamiento tienen usos distintos. |
+| Activos seleccionados | El flujo de render puede pedir un conjunto de modelos según género y contexto. Comprobar qué copia de mobiliario se incorporó al expediente y en qué recinto se instanció. |
+| Libros de registro | Al reabrir una revisión, el proyecto recupera historial y solicitudes. Esos registros operativos explican las decisiones del caso y se distinguen de los títulos de consulta. |
+| Piezas emitidas | Vincular planta, escena, imagen, presupuesto e índice del paquete a su revisión. Mantener original y corrección identificables y revisar qué referencias siguen accesibles. |
+
+**Ejemplo**
+
+Un cliente aporta una silla específica. Conservar el modelo confirmado y su tamaño real. Si se cambia el acabado, revisar el material representado y la ficha de compra sin alterar inadvertidamente las dimensiones.
+
+**Qué comprobar**
+
+Reabrir el expediente, localizar el ID, comprobar la geometría y el recurso seleccionado y seguirlo hasta una vista o una partida. Registrar cualquier sustitución por falta de archivo.
+
+**Aplicación en el proyecto**
+
+- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
+- [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#cap-1-13)
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+- [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#cap-3-10)
+- [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**Páginas relacionadas**
+
+- [L29 · Clases de conocimiento](https://gooddany-ux.github.io/lectura/composicion-biblioteca.html)
+
+**En el ciclo automático**
+
+- [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02)
+- [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13)
+
+##### [E23 · Patrones, precedentes y estilos](https://gooddany-ux.github.io/indice.html#apoyo-e23)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Una referencia puede inspirar una organización, medir la frecuencia de una solución o facilitar la presentación. Documentar la tarea antes de evaluar su influencia.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Precedente de partido | Con un encargo textual y el enlace habilitado, el proceso creativo puede obtener referencias de la Maestra y compararlas con el catálogo. La ficha conceptual conserva el precedente seleccionado. |
+| Patrón medido | El lector de patrones agrega características de una muestra. Revisar si las plantas son comparables y si una calibración llegó realmente a la medición. |
+| Lenguaje de fachada | Comparar proporciones, alineación, profundidad, protección y relación con los espacios. Un estilo de referencia orienta la composición sin fijar por sí solo los vanos. |
+| Recursos visuales | Distinguir el patrón de una referencia material, una textura, una paleta o un modelo de representación. Confirmar el recurso efectivo en la escena. |
+
+**Ejemplo**
+
+Una casa angosta admite investigar dos franjas longitudinales y un patio. Un frente ancho permite comparar alas y jardín. El precedente aporta una hipótesis. La planta, el corte y el uso deciden su validez.
+
+**Qué comprobar**
+
+Registrar consulta, ID recuperado, candidato afectado y medición antes y después. Si únicamente se identifica la consulta, conservar pendiente la atribución de mejora.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+**En el ciclo automático**
+
+- [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05)
+
+##### [E24 · Lenguajes de fachada y familias regionales](https://gooddany-ux.github.io/indice.html#apoyo-e24)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Trece lenguajes de referencia. Elegir por composición, escala, clima y uso. El nombre del estilo por sí solo no justifica una solución.
+
+| Lenguaje | Decisión espacial | Lectura del resultado |
+|---|---|---|
+| [Brutalismo contemporáneo](https://gooddany-ux.github.io/diseno.html#lenguaje-01) | El espesor aparente, la profundidad de los huecos y el contacto con el suelo importan tanto como el acabado. | Leer juntos canto, sombra y apoyo. Una textura de concreto en una superficie delgada puede dar una señal positiva engañosa. |
+| [Moderno](https://gooddany-ux.github.io/diseno.html#lenguaje-02) | Contrastar los planos horizontales, el ritmo de apoyos y la continuidad de los huecos con la modulación interior. | Una ventana ancha aislada puede activar un indicio sin que la fachada tenga una secuencia horizontal coherente. |
+| [Minimalista](https://gooddany-ux.github.io/diseno.html#lenguaje-03) | Reducir elementos visibles exige resolver juntas, drenaje, marcos y proporción del acceso. | Comprobar qué se simplificó y qué se ocultó. La limpieza de un paño sigue necesitando lectura de alzado y detalle. |
+| [Mexicano de muro y luz](https://gooddany-ux.github.io/diseno.html#lenguaje-04) | Una sucesión de muros puede dirigir la mirada hacia un patio iluminado y resguardar el interior desde la calle. | Verificar en planta la transición y en corte el ingreso de luz. El registro de madera o vegetación aporta sólo una parte de la lectura. |
+| [Contemporáneo mexicano](https://gooddany-ux.github.io/diseno.html#lenguaje-05) | Combinar un volumen alto con una planta de acceso, filtros de luz y un espacio exterior relacionado con la vida interior. | Revisar que la celosía filtre una vista o dé sombra donde se necesita. Comprobar qué apoya el volumen superior. |
+| [Vernáculo michoacano](https://gooddany-ux.github.io/diseno.html#lenguaje-06) | Leer la relación entre portal, estructura de madera, cubierta y patio. Una referencia regional depende de técnica y sitio. | Contrastar pendiente y profundidad del portal con escurrimiento, acceso y cubierta. Evitar decidir el tipo por la sola presencia de madera. |
+| [Colonial californiano](https://gooddany-ux.github.io/diseno.html#lenguaje-07) | Relacionar arcadas y vanos con pórticos o balcones, sus recorridos y sus remates de cubierta. | Seguir el paso al balcón desde el recinto. Ubicar en el corte los arcos y la protección del borde. |
+| [Hacienda mexicana](https://gooddany-ux.github.io/diseno.html#lenguaje-08) | El patio organiza los cuerpos y los recorridos bajo cubierta. Las crujías responden a profundidad, uso y luz. | Comprobar si el patio articula rutas y si los espacios que lo rodean se iluminan y ventilan según lo previsto. |
+| [Regionalismo tapatío](https://gooddany-ux.github.io/diseno.html#lenguaje-09) | Contrastar planos de color, aperturas, sombras y transición entre calle y patio. | El lector automático deja los tres rasgos de referencia pendientes de medida directa. El juicio debe volver a la planta, el alzado y el material. |
+| [Ladrillo aparente latinoamericano](https://gooddany-ux.github.io/diseno.html#lenguaje-10) | El aparejo, las celosías y el espesor del paño cambian la luz y la escala de la fachada. | Contrastar despiece, junta y profundidad. La detección de un filtro no comprueba por sí misma el ladrillo ni su colocación. |
+| [Neoclásico mexicano](https://gooddany-ux.github.io/diseno.html#lenguaje-11) | La composición puede ordenar planta baja, cuerpo y remate con ejes y proporciones relacionadas. | Revisar arranques, correspondencia con la modulación interior y continuidad de los elementos en esquina. |
+| [Porfiriano ecléctico](https://gooddany-ux.github.io/diseno.html#lenguaje-12) | Comparar la jerarquía del acceso, el ritmo de vanos y la relación entre el cuerpo del edificio y su cubierta. | La mansarda o el ornamento necesitan una vista comprobable. Revisar su espesor, material y correspondencia con la sección. |
+| [Art déco mexicano](https://gooddany-ux.github.io/diseno.html#lenguaje-13) | La lectura se apoya en relieves geométricos, escalonamientos y una jerarquía vertical clara. | Comprobar en una sección o detalle que los relieves dibujados tengan espesor y continuidad en el modelo. |
+
+| Familia | Referencia | Qué observar |
+|---|---|---|
+| [Troje purépecha](https://gooddany-ux.github.io/diseno.html#regional-01) | México | El volumen ligero, el portal y la cubierta inclinada forman conjunto. Distinguir el cuerpo de madera de un acabado añadido a otro sistema. |
+| [Casa de adobe de la Cañada](https://gooddany-ux.github.io/diseno.html#regional-02) | México | El paso bajo cubierta conduce al patio. El zaguán se justifica por el trazado y el acceso, sin imponerlo a una vivienda con entrada directa. |
+| [Casona de cantera de Morelia](https://gooddany-ux.github.io/diseno.html#regional-03) | México | Leer profundidad de vanos, proporción de la base y correspondencia entre los cuerpos y el patio. |
+| [Casa lacustre con alero y balcón](https://gooddany-ux.github.io/diseno.html#regional-04) | México | El balcón se relaciona con una estancia alta y el alero con la protección del paso. Comprobar apoyo y desagüe. |
+| [Portal con comercio y vivienda](https://gooddany-ux.github.io/diseno.html#regional-05) | México | Coordinar el ritmo de apoyos de la planta baja con la vivienda del nivel superior y separar los recorridos cuando se requiera. |
+| [Regionalismo de muros y color](https://gooddany-ux.github.io/diseno.html#regional-06) | México | Alternar paños y aperturas según vistas, sol y privacidad. El color se lee en relación con el vacío y la luz. |
+| [Casa de remesas con ornamento](https://gooddany-ux.github.io/diseno.html#regional-07) | México | Referencia de reconocimiento. Un frontón o una columna permiten describir un antecedente sin convertirlo en propuesta obligatoria. |
+| [Vivienda progresiva](https://gooddany-ux.github.io/diseno.html#regional-08) | México | Comprobar que la planta ejecutada funciona por sí misma. Una preparación para crecer requiere prever estructura, escalera, redes y nueva revisión. |
+| [Bungalow con porche](https://gooddany-ux.github.io/diseno.html#regional-09) | Estados Unidos | El porche y los apoyos articulan la transición desde el acceso. Revisar si su profundidad corresponde al espacio disponible. |
+| [Casa rancho](https://gooddany-ux.github.io/diseno.html#regional-10) | Estados Unidos | La distribución baja y extendida depende de un frente suficiente. Revisar longitud de recorridos y relación con el exterior. |
+| [Escuela de la pradera](https://gooddany-ux.github.io/diseno.html#regional-11) | Estados Unidos | Las líneas horizontales y el alero ancho exigen revisar la sección y el apoyo. Comparar la profundidad de sombra con las ventanas servidas. |
+
+**Aplicación en el proyecto**
+
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+- [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#cap-1-13)
+
+**Páginas relacionadas**
+
+- [L10 · Estilos, paletas y materiales](https://gooddany-ux.github.io/lectura/estilos-materiales.html)
+
+##### [E25 · Territorio y fuentes geográficas](https://gooddany-ux.github.io/indice.html#apoyo-e25)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Un punto, un polígono de propiedad y una zona normativa representan cosas distintas.
+
+| Referencia | Información y límite |
+|---|---|
+| Municipio y calles | El índice de Michoacán contiene 113 municipios. La colección de Uruapan reúne 2,743 registros de calles. Una coincidencia de nombre orienta la búsqueda. El frente se contrasta con el acceso y el trazo del predio. |
+| Uso y compatibilidad | Para Uruapan se localizaron 8 registros de zona y 4,742 entradas de zonificación de usos en otra capa. Esta última procede de una digitalización por color. Los trazos próximos a un límite requieren contraste con la fuente y el dictamen. |
+| Peligros y alcance | El conjunto municipal incluye sequía, incendio forestal, inundación, granizo, movimientos de masas y enfermedad transmitida por vectores. Deslaves y erosión se agrupan con otros movimientos. El aviso por zona deja pendiente la afectación puntual. |
+| Condición especial | Revisa la cercanía a cauces, zona federal, protección patrimonial, derecho de vía y pendientes. En el expediente importa si hay una declaración, una consulta cartográfica o un dictamen. Una condición sin investigar conserva su incertidumbre. |
+
+**Cómo aplicarlo**
+
+Relacionar fuente, fecha y escala con el polígono de interés. La decisión que depende del lugar requiere confirmar aplicabilidad predial.
+
+**Aplicación en el proyecto**
+
+- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
+- [3.2 · Preparación del terreno y replanteo](https://gooddany-ux.github.io/indice.html#cap-3-2)
+
+**Páginas relacionadas**
+
+- [Encargo, sitio y normativa](https://gooddany-ux.github.io/areas/encargo-sitio.html)
+
+**En el ciclo automático**
+
+- [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02)
+
+##### [E26 · Cobertura de fuentes normativas](https://gooddany-ux.github.io/indice.html#apoyo-e26)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El índice contiene 40 referencias de fuente, 146 entradas de jurisdicción y 12 condiciones de contexto. Son conteos documentales del sistema, sin certificación de vigencia ni cobertura de todos los casos.
+
+| Referencia | Información y límite |
+|---|---|
+| Selección de fuentes | El recorrido distingue cinco niveles. Reconoce ámbito federal, referencia técnica por remisión, estado, municipio y localidad. La búsqueda de una cifra tiene su propio orden de consulta y un valor de referencia queda sujeto a confirmación. |
+| Ámbito federal | La tabla examinada reúne 25 entradas de valor. En el filtro se consideran materias como aguas, ambiente, monumentos y protección civil según los datos del encargo. |
+| Michoacán | El archivo estatal consultado conserva nueve entradas de artículos y marca una verificación pendiente. El catálogo técnico deja abierta la asignación de esta especialidad. Ambas observaciones pueden coexistir. |
+| Municipios de ejemplo | Las tablas locales contienen 140 entradas de valor para Uruapan, 14 para Morelia y 13 para Tancítaro. La cantidad de registros no indica cuántos son obligatorios, aplicables o vigentes. |
+| Control de discrepancias | La transcripción municipal consultada para Uruapan incluye 498 entradas de artículos y señala huecos. Hay 16 registros para contrastar discrepancias y un banco de 48 casos de referencia. Contar casos no demuestra que estén probados. |
+
+**Cómo aplicarlo**
+
+Para un requisito concreto hay que distinguir fuente, jurisdicción, texto vigente, aplicabilidad al lote y documento emitido por el responsable.
+
+**Aplicación en el proyecto**
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
+
+**Páginas relacionadas**
+
+- [L20 · Superficies, COS, CUS y CAS](https://gooddany-ux.github.io/lectura/superficies-coeficientes.html)
+- [Encargo, sitio y normativa](https://gooddany-ux.github.io/areas/encargo-sitio.html)
+
+**En el ciclo automático**
+
+- [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03)
+
+##### [E27 · Modelos, recursos y materiales](https://gooddany-ux.github.io/indice.html#apoyo-e27)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La lectura directa del índice encontró 2,000 bloques, 38 fuentes, 2,126 etiquetas y 2,074 relaciones. Las unidades son distintas y no se suman como si fueran documentos.
+
+| Referencia | Información y límite |
+|---|---|
+| Fuentes y patrones | Los 29 tipos de bloque incluyen fachadas, acomodos, piezas, libros, criterios, paletas y prototipos. El índice orienta la búsqueda. Sólo el vínculo a un candidato explica si influyó en el proyecto. |
+| Mobiliario | Hay 99 clases en el catálogo de muebles, 89 entradas de uso por pieza y 59 modelos de la biblioteca residencial. Una clase, una postura de uso y un archivo tridimensional se relacionan por función y medida. No tienen una equivalencia uno a uno garantizada. |
+| Fachadas y acabados | El registro de fachada dispone de 16 preconfiguraciones. El de tendencias de materiales contempla 19 paletas. Para saber qué se usó hay que revisar la pieza seleccionada, sus materiales y la imagen de la misma revisión. |
+| Aplicación | Una consulta de antecedentes puede orientar una variante. Si cambia el programa, comprueba que la referencia conserve el uso, las dimensiones, los accesos y el contexto de la nueva propuesta. |
+
+**Cómo aplicarlo**
+
+Para el material elegido comparar código de artículo, acabado, escala de textura, pieza del modelo y muestra de obra.
+
+**Aplicación en el proyecto**
+
+- [1.13 · Interiorismo, paisaje y ambiente](https://gooddany-ux.github.io/indice.html#cap-1-13)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+**Páginas relacionadas**
+
+- [L10 · Estilos, paletas y materiales](https://gooddany-ux.github.io/lectura/estilos-materiales.html)
+- [L40 · Materiales y aplicaciones](https://gooddany-ux.github.io/lectura/materiales-catalogados.html)
+- [L45 · Fuentes de materiales y ejecución](https://gooddany-ux.github.io/lectura/fuentes-materiales-local.html)
+- [Materialidad, color y física](https://gooddany-ux.github.io/areas/materialidad-fisica.html)
+
+**En el ciclo automático**
+
+- [11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11)
+
+##### [E28 · Conceptos, precios y presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e28)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Cotejo de tablas de la base local del 20 de diciembre. La fecha de un registro de precio y la fecha de lectura del catálogo son distintas.
+
+| Referencia | Información y límite |
+|---|---|
+| 5,426 conceptos | La base distingue 1,776 conceptos con estado activo, 3,645 de tabulador y 5 referencias documentales sin homologar. El estado activo de un concepto no demuestra que haya precio actualizado. |
+| 173 insumos | Se cuentan 152 materiales, 11 insumos de mano de obra y 10 de equipo. Las unidades del insumo y las de compra se contrastan antes de valorar una partida. |
+| 188 registros de precio | Representan 169 insumos distintos. Cuatro insumos carecen de fila de precio en esa tabla. Las fechas registradas van del 10 de septiembre de 2025 al 7 de septiembre de 2026. Revisa vigencia y fuente para cada obra. |
+| 121 claves con desglose | Los 716 renglones de APU se agrupan en 121 claves. Hay otras 207 claves en la tabla de referencia, con posible solapamiento. Una fila de material no representa por sí sola un análisis completo. |
+| Estimación por superficie | Hay una vía paramétrica para contrastar vivienda en anteproyecto e índices regionales con 32 entidades. Esa estimación se distingue del presupuesto por cantidades, rendimientos y precios de la revisión. |
+
+**Cómo aplicarlo**
+
+Separar precio registrado, cotización vigente y costo ejecutado. Reconciliar la unidad de compra con la cantidad del proyecto antes de emitir un pedido.
+
+**Aplicación en el proyecto**
+
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
+- [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#cap-3-10)
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+
+**Páginas relacionadas**
+
+- [L22 · Precios, bibliotecas y normativa](https://gooddany-ux.github.io/lectura/precios-bibliotecas-leyes.html)
+
+**En el ciclo automático**
+
+- [12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12)
+
+##### [E29 · Los trece tomos como fuentes](https://gooddany-ux.github.io/indice.html#apoyo-e29)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Las tres megaetapas y el apoyo transversal comparten los trece tomos de R28. El tomo 11 se identifica por su alcance general. Se conserva su reserva.
+
+| Tomo y nombre | Qué permite consultar |
+|---|---|
+| [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/tomos/01.html) | Organigrama, responsabilidades y arquitectura integral. |
+| [T02 · Ingeniería de software e integraciones](https://gooddany-ux.github.io/tomos/02.html) | Núcleo, lenguajes, coordenadas, visor e intercambio. |
+| [T03 · Diseño, evaluación y aprendizaje](https://gooddany-ux.github.io/tomos/03.html) | Director, variantes, juicio y trabajo nocturno. |
+| [T04 · Uso, interfaz y lectura de planos](https://gooddany-ux.github.io/tomos/04.html) | Recorrido del encargo, sitio, diagnóstico y entrega. |
+| [T05 · Referencia técnica, módulos y pruebas](https://gooddany-ux.github.io/tomos/05.html) | Áreas, componentes, órdenes, formatos y control por impacto. |
+| [T06 · Evidencia, tesis y validación profesional](https://gooddany-ux.github.io/tomos/06.html) | Método, alcance de pruebas y evaluación con usuarios externos. |
+| [T07 · Bibliotecas, datos y conocimiento](https://gooddany-ux.github.io/tomos/07.html) | Fuentes, lectores, glosarios y referencias de diseño. |
+| [T08 · Catálogo de variables y medidores](https://gooddany-ux.github.io/tomos/08.html) | Fichas con medidas, fórmulas, fuentes y localizadores. |
+| [T09 · Mercado y competencia](https://gooddany-ux.github.io/tomos/09.html) | Comparación por tarea y demanda residencial. |
+| [T10 · Modelo comercial, SaaS e inversión](https://gooddany-ux.github.io/tomos/10.html) | Piloto, escenarios económicos y condiciones para escalar. |
+| T11 · Referencia reservada | Contenido excluido de la edición pública. |
+| [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/tomos/12.html) | Validación con profesionales y alcance territorial. |
+| [T13 · Publicidad y ventas](https://gooddany-ux.github.io/tomos/13.html) | Propuesta, demostración y primer piloto. |
+
+**Cómo aplicarlo**
+
+La colección tiene trece posiciones. Doce tienen una guía pública de consulta. El tomo 11 permanece reservado.
+
+[Consultar la colección](https://gooddany-ux.github.io/coleccion.html)
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+
+**Páginas relacionadas**
+
+- [L28 · Catálogo documental](https://gooddany-ux.github.io/lectura/catalogo-documental.html)
+- [Los 13 tomos](https://gooddany-ux.github.io/coleccion.html)
+
+##### [E30 · Guía de los tomos por tema](https://gooddany-ux.github.io/indice.html#apoyo-e30)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Las 88 referencias de los doce tomos con guía pública conservan la página de la edición compacta. El enlace conduce a la explicación del Atlas. El material privado se consulta por separado.
+
+| Tomo y página | Qué aporta | Cómo contrastarlo |
+|---|---|---|
+| [T01 · p. 4 · Cómo leer el sistema](https://gooddany-ux.github.io/tomos/01.html#p1) | Una misma vivienda permite ubicar a quien plantea la necesidad, al responsable del modelo y a quien comprueba la salida. Cada uno responde una pregunta distinta. | Sigue una solicitud hasta la vista donde debe reconocerse su efecto. |
+| [T01 · p. 11 · Directrices y alcance](https://gooddany-ux.github.io/tomos/01.html#p11) | El alcance empieza con un encargo acotado. La asistencia en diseño, la revisión técnica y la emisión de documentos pueden requerir grados distintos de intervención. | Separa lo que el usuario pidió, lo que el sistema resolvió y lo que una persona debe aceptar. |
+| [T01 · p. 32 · Organización, historia y coordinación](https://gooddany-ux.github.io/tomos/01.html#p25) | Una ficha de desarrollo preserva el problema, la reserva, la prueba y el responsable de instalar. La cadena de producción del proyecto usa otra identidad, la del expediente y su revisión. | Comprueba qué se está siguiendo antes de interpretar una marca de terminado. |
+| [T01 · p. 34 · Evaluación y respaldo](https://gooddany-ux.github.io/tomos/01.html#p34) | El índice de decisiones permite ubicar las fuentes de una afirmación. Una edición de referencia y un resultado medido tienen fechas y alcances propios. | Relaciona la emisión consultada con su comprobante y revisa si corresponde al mismo caso. |
+| [T01 · p. 90 · Evolución del gobierno](https://gooddany-ux.github.io/tomos/01.html#p74) | Las doce etapas distribuyen responsabilidad desde la entrada hasta operación. Cuando se revisa una puerta, interesa tanto el área que la propone como el control que puede detener el avance. | Compara las etapas del Director con los filtros del Juez y el estado de la pantalla. |
+| [T01 · p. 215 · Arquitectura maestra y mapa funcional](https://gooddany-ux.github.io/tomos/01.html#p159) | La documentación histórica ya describe recorridos autónomos de diez pasos. El número de pasos por sí solo no identifica el flujo ni el significado del último estado. | Identifica el nombre de la ruta y el dato con que acreditaba su cierre antes de compararla con la interfaz reciente. |
+| [T01 · p. 531 · Ediciones anteriores](https://gooddany-ux.github.io/tomos/01.html#p531) | Las portadas y referencias de edición ayudan a reconstruir qué significaba una decisión cuando se escribió. Los cambios posteriores se revisan en el corte operativo. | Toma un componente del mapa histórico y busca su función en la clasificación vigente. |
+| [T02 · p. 4 · Lectura de una conexión](https://gooddany-ux.github.io/tomos/02.html#p1) | Un elemento cambia de representación cuando pasa del proyecto al análisis, la vista o el presupuesto. Para relacionar esas salidas se necesita la identidad de origen. | Identifica el muro, el vano que aloja y las salidas que usan sus dimensiones. |
+| [T02 · p. 10 · Accesos, componentes y coordenadas](https://gooddany-ux.github.io/tomos/02.html#p10) | Una posición XYZ se interpreta respecto de un origen y un nivel. El modelo analítico añade apoyos y cargas, y el visual necesita las superficies que verá la cámara. | Comprueba qué conserva cada transformación y qué información incorpora. |
+| [T02 · p. 20 · Dependencias y relevo](https://gooddany-ux.github.io/tomos/02.html#p15) | La geometría compartida separa operaciones elementales, como evaluar segmentos y coordenadas, de la decisión que usa el resultado. Un error de intersección puede afectar varios lectores. | Busca productor y consumidor antes de atribuir un defecto a la pantalla. |
+| [T02 · p. 24 · Condiciones de ejecución](https://gooddany-ux.github.io/tomos/02.html#p24) | La interpretación del encargo, las acciones sobre el expediente y los cálculos del producto tienen responsabilidades separadas. El alcance de cada llamada depende de su entrada y contexto. | Rastrea la diferencia entre iniciar una solicitud y obtener un resultado persistente. |
+| [T02 · p. 28 · Interfaces y contratos](https://gooddany-ux.github.io/tomos/02.html#p28) | El recorrido desde una pantalla pasa por una petición y un servicio hasta llegar al expediente. La dirección opuesta lleva una proyección del estado guardado al visor. | Compara la respuesta de la interfaz con la revisión y el resultado que volvió a abrirse. |
+| [T02 · p. 55 · Mapa histórico de conexiones](https://gooddany-ux.github.io/tomos/02.html#p55) | Los mapas de conexiones anteriores dan puntos de partida para una revisión. Una ruta pudo cambiar de nombre, quedar como compatibilidad o pasar a otro dueño. | Busca una lectura vigente del dato antes de considerar activa una flecha del mapa. |
+| [T02 · p. 119 · Referencia de edición](https://gooddany-ux.github.io/tomos/02.html#p119) | La referencia de edición conserva la organización que tuvo la documentación técnica. La versión cargada por una sesión se determina aparte. | Contrasta el corte del mapa con la instalación y las sesiones comprobadas. |
+| [T03 · p. 4 · Leer una alternativa](https://gooddany-ux.github.io/tomos/03.html#p1) | Una alternativa se entiende mejor leyendo las dos plantas y una sección juntas. La relación entre una recámara, un patio y una escalera se aprecia a varias alturas. | Localiza la llegada al nivel superior y el vacío que la permite. |
+| [T03 · p. 10 · De la intención al partido](https://gooddany-ux.github.io/tomos/03.html#p10) | El partido es la organización básica de usos, recorridos y vacíos. Puede variar aunque se conserve el número de recintos del programa. | Compara un recorrido lineal con otro alrededor de un patio. Señala qué relación mejora y cuál empeora. |
+| [T03 · p. 17 · Muebles, programa y comparación](https://gooddany-ux.github.io/tomos/03.html#p14) | La capacidad del comedor se traduce en piezas y espacio para ocuparlas. La mesa con sus sillas guardadas describe sólo una de las situaciones de uso. | Abre las sillas en el estudio de circulación y comprueba la salida al jardín. |
+| [T03 · p. 33 · Habitantes, relaciones y niveles](https://gooddany-ux.github.io/tomos/03.html#p33) | El perfil de la vivienda orienta hipótesis de equipamiento y compra. La posición y el uso de las piezas se verifican en el recinto real. | Contrasta la dotación supuesta con las dimensiones y el número de usuarios que fijó el encargo. |
+| [T03 · p. 50 · Criterios de distintas especialidades](https://gooddany-ux.github.io/tomos/03.html#p50) | Una alternativa se mira desde varias disciplinas. Una buena composición puede conservar un conflicto entre estructura, circulación, luz o servicio. | Separa impedimentos, preferencias y criterios para los que falta una medida. |
+| [T03 · p. 88 · Referencias y antecedentes creativos](https://gooddany-ux.github.io/tomos/03.html#p88) | Los antecedentes creativos sirven para proponer una organización o una relación entre volúmenes. Su pertinencia depende del frente, fondo, orientación, programa y niveles. | Identifica la decisión que cambió tras considerar la referencia y vuelve a medir el resultado. |
+| [T03 · p. 156 · Corte documental anterior](https://gooddany-ux.github.io/tomos/03.html#p156) | El corte anterior fija qué alternativas y formas de evaluación se describían entonces. Permite comparar cómo se presenta hoy una candidata con el procedimiento de origen. | Comprueba si cambió la geometría elegida, el orden de comparación o sólo la forma de informar. |
+| [T03 · p. 159 · Casa, jardín y cochera](https://gooddany-ux.github.io/tomos/03.html#p159) | En los estudios de retiro, comparar jardines implica valorar con qué espacio se relacionan. La zona elegida conserva su posición para el siguiente paso de paisaje. | Comprueba que la salida de la sala llega al jardín previsto, incluso si otra zona libre es mayor. |
+| [T04 · p. 9 · Orientación en la interfaz](https://gooddany-ux.github.io/tomos/04.html#p1) | Las 21 etapas muestran entregas y controles de proyecto, obra y operación. La receta de diez posiciones de la página anterior trata un caso particular. | Pregunta qué se esperaba observar al final de cada recorrido y qué evidencia existe de ello. |
+| [T04 · p. 12 · Entrada y recorrido del proyecto](https://gooddany-ux.github.io/tomos/04.html#p11) | El seguimiento de Jarvis muestra cinco etapas, entre ellas una puerta que puede detener o liberar el trabajo técnico según el encargo. | Distingue la espera por decisión de una ejecución que se detuvo y de un trabajo de imagen en cola. |
+| [T04 · p. 42 · Seguimiento y relaciones por nivel](https://gooddany-ux.github.io/tomos/04.html#p25) | Relaciones permite consultar un recinto por nivel y ver mobiliario, contactos y conexiones. La huella en piso y la zona para usar una pieza responden a preguntas distintas. | Busca el mismo espacio en Proyectos y Visor y comprueba que ambas lecturas correspondan a la misma revisión. |
+| [T04 · p. 44 · Escala, usuarios y medición](https://gooddany-ux.github.io/tomos/04.html#p44) | Desde una vista general se llega a superficies de trabajo distintas. Leer una medida en un gráfico exige conocer las unidades y la escala de salida prevista. | Distingue ampliar en pantalla, cambiar escala de vista y preparar una hoja de impresión. |
+| [T04 · p. 51 · Familias de planos](https://gooddany-ux.github.io/tomos/04.html#p51) | Cada familia de planos organiza información para una decisión. El plano amueblado comunica el uso y el de albañilería debe explicar trazo y huecos. | Revisa el mismo muro en ambas emisiones y localiza qué cambió en la representación. |
+| [T04 · p. 74 · Historia del visor](https://gooddany-ux.github.io/tomos/04.html#p74) | Las versiones previas del visor muestran cómo se agruparon las acciones y el avance. La etiqueta antigua sirve para localizar una intención de uso. | Comprueba qué paso y qué registro corresponden a esa acción en el flujo actual. |
+| [T04 · p. 160 · Antecedente editorial](https://gooddany-ux.github.io/tomos/04.html#p160) | La edición de origen conserva referencias a menús y láminas de su época. El destino actual de una función se contrasta con la navegación y su salida. | Separa el nombre de la vista del documento real que abre o publica. |
+| [T04 · p. 164 · Superficies y funciones compartidas](https://gooddany-ux.github.io/tomos/04.html#p163) | La función de cochera puede extenderse sobre una parte descubierta. Una maniobra ligada al mismo vehículo y un estacionamiento adicional son encargos diferentes. | Cruza capacidad, continuidad de la maniobra, cubierta y superficie exterior sin duplicar cajones. |
+| [T05 · p. 4 · Lectura del mapa técnico](https://gooddany-ux.github.io/tomos/05.html#p1) | Un caso tridimensional ayuda a situar el propietario del dato, la operación que lo transforma y la prueba del resultado. | Revisa qué lectores consumen el espesor y la cota de una losa. |
+| [T05 · p. 11 · Áreas y alcance de prueba](https://gooddany-ux.github.io/tomos/05.html#p11) | El mapa de áreas organiza la selección de pruebas según las responsabilidades afectadas. Una prueba directa puede dejar sin comprobar otro lector del dato. | Identifica el área, la especialidad y los consumidores que podrían cambiar por el mismo ajuste. |
+| [T05 · p. 48 · BIM, mobiliario y entrega de cambios](https://gooddany-ux.github.io/tomos/05.html#p15) | El perfil del esbozo guarda referencias de frente y profundidad para la composición. El vínculo técnico permite revisar la procedencia de la fachada. | Comprueba en planta y alzado si el frente realmente cambió, y conserva las decisiones humanas. |
+| [T05 · p. 51 · Mapas de referencia](https://gooddany-ux.github.io/tomos/05.html#p51) | El mapa histórico de módulos sirve para ubicar responsabilidades y sus relaciones de origen. La distribución de archivos cambia con las ediciones. | Contrasta la capacidad documentada con el área y los registros presentes en el corte observado. |
+| [T05 · p. 151 · Componentes y catálogos históricos](https://gooddany-ux.github.io/tomos/05.html#p151) | Una variable, una acción y una salida gráfica pueden aparecer en catálogos diferentes. El vínculo técnico se comprueba siguiendo el dato que comparte la misma revisión. | Comprueba si la variable llegó a medirse, se guardó y fue leída al decidir. |
+| [T05 · p. 285 · Contratos y resultados](https://gooddany-ux.github.io/tomos/05.html#p285) | Una entrada declarada expone una operación y sus parámetros. Varias entradas pueden usar la misma función y una sola operación puede tener múltiples dependencias. | Distingue el inventario de entradas del de archivos y de los casos de uso comprobados. |
+| [T05 · p. 422 · Edición de origen](https://gooddany-ux.github.io/tomos/05.html#p422) | La referencia de origen permite entender una discrepancia entre dos recuentos históricos. Los módulos, las entradas y las pruebas tienen unidades distintas. | Conserva la unidad de conteo, la fecha y el criterio de inclusión. |
+| [T05 · p. 426 · Interior y exterior en el modelo](https://gooddany-ux.github.io/tomos/05.html#p425) | El control de programa compara lo solicitado con la planta y los niveles existentes. Una petición de estacionamiento independiente no se satisface sólo cambiando el nombre de una cochera. | Coteja qué petición llevó a crear una segunda pieza y si tiene geometría propia. |
+| [T06 · p. 4 · Cómo situar la evidencia](https://gooddany-ux.github.io/tomos/06.html#p1) | Un modelo de estudio sirve para mostrar un control, pero no acredita por sí mismo que una persona pueda usar el resultado o que el proceso sea repetible. | Pide el caso de entrada y la condición que se quiso resolver. |
+| [T06 · p. 10 · Qué se pretende demostrar](https://gooddany-ux.github.io/tomos/06.html#p10) | La escala de evidencia va desde localizar una fuente hasta observar una prueba y comprobar utilidad con usuarios. Cada nivel responde una afirmación más concreta. | Comprueba que la evidencia sea adecuada a la afirmación y al alcance de la entrega. |
+| [T06 · p. 16 · Resultados, mediciones y límites](https://gooddany-ux.github.io/tomos/06.html#p16) | Las pruebas aisladas de paso bloqueado permiten medir si una corrección cambia el espacio disponible. Ampliar la afirmación exige un caso del flujo real. | Compara el ancho libre antes y después con el mismo mobiliario, sin reducir la capacidad solicitada. |
+| [T06 · p. 36 · Prueba con usuarios](https://gooddany-ux.github.io/tomos/06.html#p36) | Una validación profesional requiere una tarea definida, participantes y un criterio observable. El tiempo por sí solo no mide calidad de la solución. | Registra las correcciones y el nivel de ayuda necesarios para obtener un resultado utilizable. |
+| [T06 · p. 52 · Método de observación](https://gooddany-ux.github.io/tomos/06.html#p52) | La base de observación contrasta una afirmación de diseño con el comportamiento que debería medirse. Un protocolo propuesto aún necesita observaciones. | Define el dato que refutaría la hipótesis y distingue lo medido de lo esperado. |
+| [T06 · p. 73 · Revisiones y antecedentes](https://gooddany-ux.github.io/tomos/06.html#p73) | En una comparación histórica pueden variar la gráfica, el caso y la ayuda recibida. Las diferencias entre ediciones deben quedar separadas de los cambios de criterio. | Reutiliza un caso comparable y revisa si mejoró la salida que se pretendía modificar. |
+| [T06 · p. 127 · Fuentes anteriores](https://gooddany-ux.github.io/tomos/06.html#p127) | Los documentos de apoyo identifican el corte y el tipo de respaldo. Una fuente citada puede justificar la regla sin demostrar que el producto la use. | Vincula la referencia con una prueba o conserva la ejecución por comprobar. |
+| [T06 · p. 130 · Pruebas sobre vivienda y exterior](https://gooddany-ux.github.io/tomos/06.html#p130) | Los estudios verifican por separado la medición del retiro y el uso de la zona seleccionada por el paso de jardín. La reapertura permite comprobar la continuidad del dato. | Sigue el identificador y las coordenadas de la zona desde el estudio hasta la consulta de paisaje. |
+| [T07 · p. 4 · Vocabulario y fuentes](https://gooddany-ux.github.io/tomos/07.html#p1) | La biblioteca puede aportar una referencia de distribución, una pieza utilizable o un material. Cada recurso sigue una ruta distinta hasta llegar al modelo. | Señala en la escena qué se usó y de qué registro salió. |
+| [T07 · p. 10 · Lectores de los datos](https://gooddany-ux.github.io/tomos/07.html#p10) | Los índices organizan planos, casos, mobiliario y fachadas. La búsqueda devuelve opciones que después pueden pasar a diseño, dibujo o visualización. | Distingue una coincidencia de búsqueda de una pieza colocada y guardada. |
+| [T07 · p. 17 · Recursos, referencias y soporte](https://gooddany-ux.github.io/tomos/07.html#p16) | Frente, fondo y otros datos del sitio sirven para filtrar antecedentes de partido. Una referencia se adapta al proyecto según las restricciones que éste conserve. | Compara dos predios con el mismo programa y señala qué decisión geométrica cambió. |
+| [T07 · p. 20 · Uso y resguardo](https://gooddany-ux.github.io/tomos/07.html#p20) | Los datos de acceso al sistema, el encargo del despacho y los contactos del inmueble tienen finalidades distintas. Relacionar registros no demuestra que exista una gestión comercial completa. | Identifica primero el rol y evita propagar información personal a una salida pública. |
+| [T07 · p. 23 · Procedencia y memoria](https://gooddany-ux.github.io/tomos/07.html#p23) | Un paquete conserva procedencia, responsable y evidencia de su integración. La memoria de un proyecto y la de una conversación tienen ámbitos distintos. | Verifica la revisión y el comprobante que enlazan una propuesta con la instalación. |
+| [T07 · p. 42 · Inventarios anteriores](https://gooddany-ux.github.io/tomos/07.html#p42) | Una biblioteca cambia con la conversión y revisión de sus recursos. Varias variantes, miniaturas o archivos de la misma pieza pueden alterar el recuento. | Separa referencias, archivos convertidos, piezas listas y colocaciones observadas. |
+| [T07 · p. 55 · Referencia editorial](https://gooddany-ux.github.io/tomos/07.html#p55) | Glosarios, fuentes y antecedentes permiten rastrear la procedencia de una definición. Para explicar su efecto hay que localizar al lector del dato. | Busca el concepto en el catálogo de elementos y su salida en una vista. |
+| [T08 · p. 4 · Cómo leer una medida](https://gooddany-ux.github.io/tomos/08.html#p1) | Un mismo recinto puede proporcionar datos de área, paso, luz y relación con los espacios vecinos. Cada medida necesita indicar qué geometría y actividad se observaron. | Elige una variable y registra su unidad, nivel, alternativa y fuente. |
+| [T08 · p. 10 · Mapa de ejes](https://gooddany-ux.github.io/tomos/08.html#p10) | La estrella de variables agrupa familias. El tamaño de un eje refleja la estructura del catálogo y no la calidad lograda por una planta. | Separa la cantidad de variables definidas de las disponibles en la alternativa. |
+| [T08 · p. 11 · Del catálogo a la medición](https://gooddany-ux.github.io/tomos/08.html#p11) | Las medidas activas dependen de la fase y de lo que esté presente en cada opción. Dos candidatos pueden ofrecer cobertura diferente bajo el mismo encabezado. | Antes de ordenar, identifica qué se midió en ambos, qué no aplica y qué quedó sin dato. |
+| [T08 · p. 13 · Profundidad y fachada](https://gooddany-ux.github.io/tomos/08.html#p13) | El perfil refinado registra planos de frente y profundidad. Su valor se interpreta junto con la fuente y la revisión donde se midió. | Relaciona el desfase en planta con la sombra y la profundidad que aparecen en fachada. |
+| [T08 · p. 14 · Primer tramo del catálogo](https://gooddany-ux.github.io/tomos/08.html#p14) | Las primeras fichas permiten reconocer el código del criterio, el dato utilizado y las condiciones de lectura. Una etiqueta normativa no establece por sí sola la regla de un predio. | Comprueba la fuente vigente y la medida real antes de interpretar una condición como satisfecha. |
+| [T08 · p. 50 · Segundo tramo del catálogo](https://gooddany-ux.github.io/tomos/08.html#p50) | En la segunda parte conviven medidores de cercanía y de forma. La longitud del trayecto y la complejidad de un relieve describen propiedades diferentes. | Verifica unidad, orientación de la preferencia y disponibilidad en la fase que se está comparando. |
+| [T08 · p. 86 · Antecedentes de los medidores](https://gooddany-ux.github.io/tomos/08.html#p86) | Una ficha anterior conserva su significado en el corte donde se definió. La forma de calcular o leer un valor puede haber cambiado. | Contrasta el código, la medición y el efecto sobre la decisión de la versión revisada. |
+| [T09 · p. 4 · Punto de vista del cliente](https://gooddany-ux.github.io/tomos/09.html#p1) | La lectura de mercado parte de una tarea que un despacho o un cliente necesita resolver. Conviene fijar la pieza que se entregaría y quién la revisaría. | Compara la necesidad expresada con la salida que hoy puede enseñarse. |
+| [T09 · p. 10 · Segmentos y propuesta de valor](https://gooddany-ux.github.io/tomos/09.html#p10) | La propuesta de valor cambia si el comprador busca explorar un anteproyecto, coordinar una obra o revisar un expediente. | Describe la tarea recurrente, el resultado que espera el usuario y su alternativa actual. |
+| [T09 · p. 17 · Demanda y unidad de análisis](https://gooddany-ux.github.io/tomos/09.html#p14) | Un recuento de trámites informa sobre actividad del mercado. Para estimar cuántos clientes contratarían el servicio hacen falta entrevistas, casos y seguimiento. | Evita contar varias gestiones del mismo inmueble como compradores distintos. |
+| [T09 · p. 19 · Directorio y alcance territorial](https://gooddany-ux.github.io/tomos/09.html#p19) | El directorio geográfico organiza referencias de productos y servicios por lugar. Su utilidad depende de que se entienda qué resuelve cada alternativa. | Contrasta una tarea equivalente, la cobertura territorial y el resultado que se puede comprobar. |
+| [T09 · p. 42 · Posicionamiento y alternativas](https://gooddany-ux.github.io/tomos/09.html#p42) | Una comparación útil pregunta si el producto puede resolver de modo repetible una parte concreta del trabajo que ya se hace. | Compara el mismo encargo, la ayuda recibida, los archivos resultantes y la necesidad de corrección. |
+| [T09 · p. 57 · Investigación anterior](https://gooddany-ux.github.io/tomos/09.html#p57) | Los estudios anteriores conservan hipótesis y referencias que cambian con el mercado. Las capacidades y condiciones comerciales deben fecharse. | Distingue una referencia de mercado de una prueba directa del servicio. |
+| [T09 · p. 74 · Referencias de edición](https://gooddany-ux.github.io/tomos/09.html#p74) | La referencia editorial identifica qué ámbito territorial y qué tipo de solución se estudiaban en esa edición. | Antes de reutilizar un argumento, comprueba si el problema del cliente sigue siendo el mismo. |
+| [T10 · p. 4 · Marco de lectura](https://gooddany-ux.github.io/tomos/10.html#p1) | La vista empresarial separa el valor de una entrega, el esfuerzo de producirla y el costo de mantener el servicio. | Identifica quién atiende cambios, durante cuánto tiempo y con qué recursos. |
+| [T10 · p. 10 · Producto e ingresos](https://gooddany-ux.github.io/tomos/10.html#p10) | El precio supuesto, el número de clientes y el periodo activo permiten construir escenarios de ingresos. Un escenario requiere contrastarse con cobros reales. | Separa los importes contratados, facturados, cobrados y previstos. |
+| [T10 · p. 21 · Piloto y condiciones de operación](https://gooddany-ux.github.io/tomos/10.html#p21) | Un piloto mide la operación de un servicio acotado antes de proyectarlo a más despachos. Debe incluir soporte y trabajo humano que todavía sea necesario. | Registra la dedicación por caso y la causa de cada intervención. |
+| [T10 · p. 26 · Recursos y costo por expediente](https://gooddany-ux.github.io/tomos/10.html#p26) | La disponibilidad de caja depende del calendario de entradas y salidas. La necesidad de capital y los ingresos estimados para un año responden a preguntas diferentes. | Comprueba el periodo más exigente y las hipótesis de cobro antes de presentar un escenario. |
+| [T10 · p. 34 · Evolución de la oferta](https://gooddany-ux.github.io/tomos/10.html#p34) | Para pasar de establecimientos posibles a clientes de pago hay que observar captación, adopción, continuidad y costo de atención. | Identifica en qué paso se observó una operación y en cuál se conserva un supuesto. |
+| [T10 · p. 69 · Antecedentes y escenarios](https://gooddany-ux.github.io/tomos/10.html#p69) | Los escenarios anteriores muestran cómo evolucionó la oferta. Un cambio de alcance altera las horas de revisión y la capacidad de atender proyectos. | Recalcula el esfuerzo para la oferta vigente y conserva el caso histórico fechado. |
+| [T10 · p. 96 · Procedencia del estudio](https://gooddany-ux.github.io/tomos/10.html#p96) | El origen de cada escenario ayuda a distinguir una hipótesis de inversión de una observación operativa. | Relaciona la estimación con un piloto, un periodo y una unidad de servicio verificables. |
+| [T12 · p. 4 · Orientación para el revisor](https://gooddany-ux.github.io/tomos/12.html#p1) | Una demostración ante un revisor gana claridad si permite ubicar un elemento en planta, corte y modelo y conocer su procedencia. | Prepara una pregunta profesional y el archivo que permite responderla. |
+| [T12 · p. 10 · Alcance y responsabilidad](https://gooddany-ux.github.io/tomos/12.html#p10) | El sistema puede preparar un expediente para revisión. La elección del profesional, sus observaciones, la corrección y los actos profesionales se documentan de forma independiente. | Comprueba quién revisó qué versión y dónde quedó la respuesta a las observaciones. |
+| [T12 · p. 13 · Sesión con profesionales](https://gooddany-ux.github.io/tomos/12.html#p13) | La sesión con un colegio busca obtener observaciones sobre el proceso y la utilidad de las salidas. Mostrar el producto no implica que la institución lo avale. | Registra qué pudo comprobar la audiencia, qué pidió corregir y cómo se dará seguimiento. |
+| [T12 · p. 18 · Piloto y colaboración](https://gooddany-ux.github.io/tomos/12.html#p18) | La colaboración profesional empieza por un caso delimitado, funciones claras y resultados que se puedan contrastar. | Separa al organizador de la sesión, al revisor del expediente y al responsable del servicio. |
+| [T12 · p. 24 · Documento de trabajo](https://gooddany-ux.github.io/tomos/12.html#p24) | Un documento de trabajo ordena alcance, responsabilidades y entregas para conversar con el participante. Su estado debe permitir distinguir borrador y acuerdo formalizado. | Coteja los términos aceptados con los materiales que se pueden compartir. |
+| [T12 · p. 27 · Comprobación del beneficio](https://gooddany-ux.github.io/tomos/12.html#p27) | Para medir un beneficio se compara una tarea conocida antes y después de usar CC. Se registra ayuda, tiempo de revisión, correcciones y recurrencia. | Incluye la intervención del equipo que preparó la demostración al estimar el ahorro. |
+| [T12 · p. 28 · Fuentes del material](https://gooddany-ux.github.io/tomos/12.html#p28) | La referencia de origen permite reconocer para qué audiencia se preparó la demostración y qué se pretendía validar. | Distingue una sesión informativa de un piloto observado y de una adopción recurrente. |
+| [T13 · p. 4 · Audiencia y propósito](https://gooddany-ux.github.io/tomos/13.html#p1) | El mensaje parte del trabajo concreto que necesita resolver la audiencia. Una imagen contextualiza el caso y el documento reabierto sostiene la afirmación. | Prepara una demostración breve que permita comprobar lo que se promete. |
+| [T13 · p. 10 · Captación y oferta](https://gooddany-ux.github.io/tomos/13.html#p10) | El primer contacto identifica una necesidad, muestra un caso pertinente y propone un piloto con un resultado acotado. | Registra qué problema se acordó resolver y quién decide si el resultado fue útil. |
+| [T13 · p. 14 · Demostración y seguimiento](https://gooddany-ux.github.io/tomos/13.html#p14) | El seguimiento conserva el paso alcanzado desde calificar el encargo hasta demostrar, cotizar y revisar continuidad. | Ubica por qué se detuvo una oportunidad antes de atribuir el resultado al producto. |
+| [T13 · p. 16 · Qué se puede comunicar](https://gooddany-ux.github.io/tomos/13.html#p16) | Una comunicación verificable vincula cada afirmación con una pieza que se puede mostrar y un límite de alcance. | Comprueba si el resultado requirió intervención, si fue un estudio y si está autorizado para mostrarse. |
+| [T13 · p. 22 · Mensajes y continuidad](https://gooddany-ux.github.io/tomos/13.html#p22) | Un mismo caso puede requerir una explicación breve para un cliente y una revisión técnica para un despacho. Las evidencias conservan su alcance en ambos mensajes. | Distingue interés inicial, reunión, prueba, contratación y renovación. |
+| [T13 · p. 25 · Guiones y materiales anteriores](https://gooddany-ux.github.io/tomos/13.html#p25) | Los guiones anteriores preservan ejemplos de presentación. Al reutilizarlos conviene revisar la fecha, las capacidades disponibles y los permisos de las piezas. | Actualiza sólo los argumentos que tienen respaldo en la edición correspondiente. |
+| [T13 · p. 35 · Referencia de origen](https://gooddany-ux.github.io/tomos/13.html#p35) | El cierre editorial devuelve la atención al siguiente paso comercial. Un contacto se convierte en aprendizaje cuando se registra qué hizo el destinatario tras la demostración. | Relaciona cada seguimiento con una acción verificable y el resultado acordado. |
+
+[Consultar la colección](https://gooddany-ux.github.io/coleccion.html)
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+
+**Páginas relacionadas**
+
+- [L28 · Catálogo documental](https://gooddany-ux.github.io/lectura/catalogo-documental.html)
+- [Los 13 tomos](https://gooddany-ux.github.io/coleccion.html)
+- [Las 75 lecturas del Atlas](https://gooddany-ux.github.io/resumen.html)
+
+##### [E31 · Qué versión corresponde a cada vocabulario](https://gooddany-ux.github.io/indice.html#apoyo-e31)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La numeración pertenece a colecciones diferentes. El nombre de un objeto de construcción, el tipo de un espacio y la orden para moverlo tienen fuentes distintas. Tomar la versión propia de cada una.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Glosario general | La edición localizada es V13 final, del 3 de diciembre de 2026. Se declara sin instalar. Las 80 claves troncales están en E32. No se acreditó un número decimal posterior para esta serie. |
+| Áreas y definiciones | El catálogo MZE-R04 cita la ratificación del glosario de áreas v3.1 el 18 de diciembre. Conserva el criterio de usar V13 para el significado y este catálogo para el tipo de local. La confirmación de grupos y espacios no extiende la aprobación a todas sus características. |
+| Diccionario del agente | AGX-R01 define seis nociones, cinco familias y diez relaciones. Se localizó la prueba que compara claves con el intérprete. Esa comparación no acredita que el archivo se lea automáticamente en cada encargo. |
+| Otros repertorios | CA-R01 reúne 35 términos de cultura arquitectónica y R187 registra 55 términos de órdenes. El diccionario complementario mencionado por el glosario general queda por comprobar. |
+
+**Ejemplo**
+
+«Puerta» remite al elemento TRM-022. «Dormitorio» remite a la ficha recamara. «Mueve la puerta» requiere identificar una instancia y la transformación. No se puede ordenar estos vocabularios por el mayor número de versión.
+
+**Qué comprobar**
+
+Contrastar edición, definición, lectura por el intérprete y resultado en el programa. Si dos lectores discrepan, conservar la frase original y comprobar el caso antes de unificarlo.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+
+**Páginas relacionadas**
+
+- [T07 · Bibliotecas, datos y conocimiento](https://gooddany-ux.github.io/tomos/07.html)
+
+##### [E32 · Glosario V13 · 80 términos troncales](https://gooddany-ux.github.io/indice.html#apoyo-e32)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El ID y la referencia de sección proceden de V13 final. La última columna propone una pregunta de lectura para el equipo. Cada ID identifica un concepto. Las piezas concretas del proyecto tienen su propia identidad.
+
+| ID y concepto | Sección V13 | Qué conviene distinguir |
+|---|---|---|
+| TRM-001 · Terreno natural | 57 | Distinguir la superficie del sitio antes de cortes y rellenos de la rasante propuesta. |
+| TRM-002 · Desplante | 18, 31, 57 | Precisar qué elemento inicia y desde qué plano se da su nivel. |
+| TRM-003 · Cepa | 57 | Identificar excavación, recorrido y sección. No confundir el hueco con su relleno. |
+| TRM-004 · Plantilla | 24, 31 | Aclarar si se habla de la capa de preparación o de una plantilla para dibujar. |
+| TRM-005 · Zapata aislada | 31 | Vincular el apoyo identificado con su cimentación y su nivel de arranque. |
+| TRM-006 · Zapata corrida | 31 | Vincular el tramo continuo con su eje y los apoyos que recibe. |
+| TRM-007 · Cimiento de piedra (mampostería) | 21, 31, 48 | Indicar función y material. Una apariencia pétrea no identifica la cimentación. |
+| TRM-008 · Losa de desplante | 18, 21, 31 | Separar la pieza de cimentación del firme y de la capa de acabado. |
+| TRM-009 · Firme | 18, 24 | Identificar la base de piso, el apoyo y la función declarada en el proyecto. |
+| TRM-010 · Renivelación | 24 | Precisar el cambio de cota entre las dos superficies que une. |
+| TRM-011 · Muro de carga | 10, 48 | Distinguir soporte de carga vertical de resistencia lateral. Ver la función declarada. |
+| TRM-012 · Muro divisorio | 10, 48 | Registrar la división de recintos. La proximidad a una losa no determina su función. |
+| TRM-013 · Núcleo del muro | 10, 43 | Separar el cuerpo del muro de lo que se aplica a cada cara. |
+| TRM-014 · Aplanado / repellado | 19, 10 | Precisar soporte y cara. Distinguir la capa de regularización del acabado final. |
+| TRM-015 · Estuco (acabado) | Estuco, 48 | Vincular el acabado con la cara y la especificación del material. |
+| TRM-016 · Castillo | 10 | Distinguir el elemento de confinamiento del muro de una columna independiente. |
+| TRM-017 · Dala o cadena de cerramiento | 10 | Indicar eje y función de amarre o cerramiento. Localizar el tramo respecto del vano. |
+| TRM-018 · Cadena de desplante | 49, 74 | Diferenciar la cadena de arranque de una cadena superior de cerramiento. |
+| TRM-019 · Dintel | 13 | Localizar la pieza que salva el vano y sus apoyos laterales. |
+| TRM-020 · Aparejo soga / tizón | 47, 48 | Identificar la orientación y disposición de las unidades del muro. |
+| TRM-021 · Vano | 13, 17, 43, 74 | Separar el hueco bruto de la hoja, el marco y el claro útil de paso. |
+| TRM-022 · Puerta | 13, 61 | Vincular la puerta a su vano y revisar hoja, giro, herrajes y paso. |
+| TRM-023 · Ventana | 13, 59, 61 | Vincular el cerramiento con el hueco, la parte practicable y la vista. |
+| TRM-024 · Jamba | 13 | Distinguir los lados del hueco del marco que se coloca en él. |
+| TRM-025 · Antepecho | 13 | Indicar desde qué piso se mide hasta la parte inferior de la abertura. |
+| TRM-026 · Umbral | 19, 28 | Precisar el cambio de piso o pieza en el paso y sus dos niveles. |
+| TRM-027 · Sardinel | 19, 28 | Identificar borde y función de contención respecto del acabado inmediato. |
+| TRM-028 · Barandal | 17 | Localizar el borde protegido, la altura de referencia y la continuidad del tramo. |
+| TRM-029 · Losa | 18, 71 | Identificar el elemento horizontal y distinguirlo de su acabado inferior. |
+| TRM-030 · Cubierta | 18 | Definir lo que protege el espacio, sus límites y la superficie que cubre. |
+| TRM-031 · Entrepiso | 43, 48 | Relacionar el conjunto entre dos niveles y desglosar las capas que se miden. |
+| TRM-032 · Azotea y terraza | 19, 43 | Distinguir el techo accesible para mantenimiento de la terraza destinada a estancia. |
+| TRM-033 · Pretil | 32, 47 | Localizar la prolongación sobre cubierta y el borde que corresponde. |
+| TRM-034 · Peralte | 24 | Aclarar si se habla de altura de pieza, espesor de losa o subida de escalón. |
+| TRM-035 · Canto / contorno de la losa | 25 | Distinguir la cara del borde de la línea que delimita la losa en planta. |
+| TRM-036 · Marquesina | 19, 24 | Precisar la parte que cubre el acceso, el vuelo y su relación con el soporte. |
+| TRM-037 · Plafón / plafón falso | 18, 21 | Distinguir acabado inferior, falso plafón y soporte. Revisar el encuentro en corte. |
+| TRM-038 · NLA / NLB | 51, 70 | NLA nombra el lecho alto y NLB el lecho bajo. Identificar la pieza de referencia. |
+| TRM-039 · NPT | 35, 70 | NPT identifica el piso terminado. Conservar la diferencia frente al lecho alto. |
+| TRM-040 · Escalón (huella y peralte) | 33, 48 | Medir huella en el sentido del paso y peralte entre dos niveles consecutivos. |
+| TRM-041 · Rampa | 17, 33 | Precisar uso, desnivel, longitud del recorrido, pendiente y descansos. |
+| TRM-042 · Columna | 31, 48 | Vincular el elemento vertical a su eje, nivel y función asignada. |
+| TRM-043 · Trabe | 31, 48 | Ubicar la pieza alargada y sus apoyos. Distinguirla de la cadena de un muro. |
+| TRM-044 · Pórtico | 29, 84 | Diferenciar el marco estructural del acceso arquitectónico cubierto. |
+| TRM-045 · Portal | 29 | Precisar si se trata del acceso o del espacio cubierto continuo de una fachada. |
+| TRM-046 · Junta de desligue | 58, 82 | Identificar qué piezas separa la junta y cómo se resuelve el encuentro. |
+| TRM-047 · Acero de refuerzo | 58 | Conservar pieza receptora, identificación y detalle del armado indicado. |
+| TRM-048 · Armex / castillo electrosoldado | 58 | Diferenciar el producto de refuerzo de la pieza terminada y de su especificación. |
+| TRM-049 · Recubrimiento (concreto) | 58 | Aclarar que se mide desde la superficie del concreto hasta el acero. |
+| TRM-050 · Concreto f'c | 58 | Identificar la propiedad de resistencia indicada y su unidad en el documento. |
+| TRM-051 · Revenimiento | 58 | Distinguir la medición en estado fresco de la resistencia especificada. |
+| TRM-052 · Hidráulica (agua fría) | 34, 60 | Registrar red, suministro, punto de consumo y sentido de alimentación. |
+| TRM-053 · Drenaje | 60, 74 | Distinguir red de desalojo, tramo, sentido de descarga y destino. |
+| TRM-054 · BAN / BAG / BAP | 34, 51, 60 | Distinguir aguas negras, grises y pluviales. Identificar la red de cada bajante. |
+| TRM-055 · Registro | 34 | Separar la pieza de inspección de una anotación o registro administrativo. |
+| TRM-056 · Cisterna | 34 | Identificar almacenamiento, ubicación y conexiones a la red de agua. |
+| TRM-057 · Tinaco | 34 | Identificar el depósito y el nivel de servicio. Su ficha no agrega un cuarto. |
+| TRM-058 · Centro de carga | 34, 60 | Diferenciar el tablero de los circuitos que distribuye. |
+| TRM-059 · Circuito | 60 | Identificar el origen, protección y receptores en la documentación del proyecto. |
+| TRM-060 · Piso | 18, 24 | Precisar si se trata de una planta del edificio, superficie o acabado. |
+| TRM-061 · Textura | 10, 43 | Separar el mapa visual del material especificado, su escala y orientación. |
+| TRM-062 · Pintura / color | 10, 55, 59 | Distinguir referencia de color del sistema de pintura y su soporte. |
+| TRM-063 · Impermeabilizante | 32, 77 | Identificar capa, soporte, extensión, encuentros y registro de mantenimiento. |
+| TRM-064 · Eje | 35 | Relacionar la línea de referencia con los elementos que localiza. |
+| TRM-065 · Cota | 35 | Precisar puntos medidos, unidad y si es distancia, elevación o dimensión. |
+| TRM-066 · Nivel (NPT, NLA, NLB) | 35, 51, 70 | Registrar el plano o altura de referencia y la pieza a la que corresponde. |
+| TRM-067 · Banco de nivel | 57, 72 | Identificar el punto físico estable desde el cual se comparan las elevaciones. |
+| TRM-068 · Lindero | 62, 71 | Distinguir límite físico visible del límite de propiedad documentado. |
+| TRM-069 · Alineamiento | 62 | Relacionar la referencia urbana con el frente y los datos del predio. |
+| TRM-070 · Contratrabe | 31, 73, 74 | Identificar el elemento de cimentación y su vínculo con otros apoyos. |
+| TRM-071 · Crujía / claro libre | 47, 52 | Separar la distancia entre ejes de la medida libre entre las caras terminadas. |
+| TRM-072 · Chaflán y entortado | 32, 73 | Distinguir el remate inclinado del encuentro de la capa que forma pendientes. |
+| TRM-073 · Gotero / botaguas | 32, 73 | Precisar qué borde desvía el agua y en qué pieza se resuelve. |
+| TRM-074 · Zoclo | 41, 73 | Registrar la protección inferior de un muro y su encuentro con el piso. |
+| TRM-075 · Cancelería y vidrio | 59, 61, 73 | Diferenciar perfilería, paño de vidrio y componentes móviles del conjunto. |
+| TRM-076 · Bajante y columna de ventilación | 34, 60 | Distinguir conducción de descarga y ventilación de la red. |
+| TRM-077 · Acometida y tierra física | 34, 40, 73 | Separar la conexión al suministro de la puesta a tierra indicada. |
+| TRM-078 · COS y CUS | 62 | Distinguir ocupación del suelo y aprovechamiento acumulado. Consultar fuente local. |
+| TRM-079 · Servidumbre / restricción de predio | 62 | Identificar la zona afectada, el documento de origen y su aplicación al predio. |
+| TRM-080 · Partida / precio unitario | 55, 73, 79 | Separar la agrupación de trabajos, la cantidad medida y el precio por unidad. |
+
+**Cómo aplicarlo**
+
+Lea la sección citada antes de aplicar una regla. V13 distingue decisiones del despacho de propuestas sin confirmar. Esta guía no convierte una propuesta en especificación técnica.
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+
+
+
+##### [E33 · Del término a un local identificable](https://gooddany-ux.github.io/indice.html#apoyo-e33)
+
+**Discrepancias y límites** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+El glosario nombra un concepto. El catálogo de áreas decide a qué tipo pertenece. El programa conserva cuántos espacios se piden y el proyecto identifica dónde quedó cada uno.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Primero, la expresión | Conservar la frase original. Normalizar para buscar sólo después. Revisar si contiene negación, condición, disyunción, cantidad, nivel, identidad o relación. «Sin puerta directa» excluye una conexión y puede conservar ambos locales. |
+| Después, el sentido | El catálogo reconoce tipos y equivalencias y conserva exclusiones expresas. E12 muestra las formas registradas. Las 12 expresiones de exclusión o redirección y las ocho formas con atributo se detallan a continuación. |
+| Programa y planta | Unir palabras que señalan el mismo referente. Mantener separadas instancias pedidas por cantidad, nivel o independencia. En usos compartidos verificar ambos equipamientos y medir una sola vez la superficie común. |
+| Límite encontrado | «Patio de servicio» puede remitir al lavado en el catálogo y conservarse como patio en una lectura que omita el glosario. Deben distinguirse actividad, exterior y cubierta. Su interpretación en todos los accesos queda por comprobar. |
+
+###### Seis zonas de configuración
+
+El catálogo de áreas contiene diez grupos funcionales y 34 fichas. La clasificación de configuración asigna otra etiqueta a 24 de esas fichas. Sirve para leer juntas las relaciones de uso, sin crear habitaciones adicionales.
+
+| Zona | Claves de la configuración | Lectura para el proyecto |
+|---|---|---|
+| Distribución · 3 | recibidor, circulacion, escalera | Atiende entradas, orienta y conecta en un nivel o entre niveles. |
+| Social · 4 | sala, comedor, sala comedor, medio bano | Recibe visitantes y reúne a los habitantes. Revisar el paso al jardín. |
+| Semiprivada · 2 | estudio, estancia | Equilibra acceso, concentración y resguardo visual. |
+| Privada · 5 | recamara, bano completo, bano principal, vestidor, cuarto blancos | Revisar quién puede entrar, qué se ve desde fuera y cómo se usa el baño. |
+| Funcionamiento · 7 | cochera, cocina, cuarto lavado, alacena despensa, cuarto limpieza, bodega, area tendido | Resuelve tareas, abasto, mantenimiento y llegada del vehículo. |
+| Recreación · 3 | jardin, patio, terraza | Relaciona interior y exterior. Confirmar acceso, cubierta y privacidad. |
+
+Ejemplo. El medio baño figura en la zona social y el baño completo en la privada. Esta clasificación no crea otro sanitario ni decide su puerta. Revisar el uso y el contexto cuando una ficha no tenga zona asignada.
+
+**Ejemplo**
+
+«Garage para dos autos con franja descubierta y patio de servicio» plantea una cochera de dos plazas y una función de servicio diferenciada. Queda por precisar si el lavado se resuelve al aire libre o bajo techo.
+
+**Qué comprobar**
+
+Enviar la frase por Inicio y por la entrada de programa con el mismo contexto. Verificar tipo, cantidad, equipamiento, exterior y cubierta. Mantener la prueba que impide fusionar el patio de servicio con la cochera.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+
+
+
+##### [E34 · Pruebas de significado para el encargo](https://gooddany-ux.github.io/indice.html#apoyo-e34)
+
+**Caso de lectura** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Casos editoriales para comparar los lectores. Se preserva el sentido del encargo y se indica qué podría distinguir un resultado correcto de un error. La tabla no registra ejecuciones aprobadas.
+
+| Expresión | Lectura que se busca | Caso de contraste |
+|---|---|---|
+| recámara o dormitorio | Un referente si describe la misma petición. | Mantener cantidad y perfil. Si hay dos destinos o la frase es ambigua, confirmar. |
+| dos dormitorios en PA | Dos instancias de recamara en planta alta. | Dos ID diferentes, ambos con acceso y uso. |
+| dos recámaras, una principal | Una de las dos tiene un perfil distinto. | No añadir una tercera por repetir el tipo. |
+| baño de visitas | Medio baño en el catálogo. | Verificar lavabo y sanitario. Con regadera cambia la función. |
+| baño de visitas con regadera | Baño completo como expresión completa. | Evitar una coincidencia anterior con «baño de visitas». |
+| sala-comedor | Un ámbito puede resolver dos funciones. | Verificar asientos, mesa y paso. No sumar dos veces el mismo espacio. |
+| sala y estancia familiar | Fichas sala y estancia si se piden por separado. | Revisar si el encargo exige dos ámbitos o admite compartir. |
+| estudio flexible | estudio con carácter flexible. | Aclarar qué uso alterno debe admitir y si necesita privacidad. |
+| desayunador | comedor con carácter diario. | Confirmar si se pide además del comedor formal. |
+| cubo de luz o patio central | Un patio si se describe un único hueco. | Revisar su continuidad en planta alta y cubierta. |
+| patio de servicio | El tipo remite a cuarto de lavado. | Separar el uso de su condición cubierta o descubierta. Revisar la diferencia de E33. |
+| patio trasero | El catálogo lo dirige a jardin. | Confirmar pavimento, vegetación y ubicación real. El nombre no impone césped. |
+| doble altura cubierta | Una relación vertical entre niveles. | No tratarla automáticamente como patio al aire libre. |
+| franja de la cochera | Parte del mismo uso si la referencia es única. | Mantener capacidad y separar la cobertura de cada parte. |
+| otro estacionamiento independiente | Nueva instancia si fue pedida de forma expresa. | No sumar sus metros a la primera cochera. |
+| sin zaguán | Exclusión del elemento pedido en negativo. | Conservar el acceso peatonal. No introducir un pórtico sólo por sinonimia. |
+| sin puerta directa entre cocina y sala | Restricción de comunicación, no de existencia. | Ambos locales deben permanecer si son parte del encargo. |
+| comedor con vista al jardín | Relación visual. | Comprobar línea de vista y obstáculos. Salir al jardín exige además una ruta. |
+| jardinera, tinaco o ducto | Elementos con ficha propia. | Conservar sus identidades sin inventar tres habitaciones. |
+| plafón exterior | Acabado bajo una pieza identificada. | Relacionar con soporte y vista de sección. No inferir una losa por el nombre. |
+| parteluz | Puede ser una pieza de sombra o parte del cancel. | Precisar protección solar o división del vano antes de modelar. |
+
+**Cómo aplicarlo**
+
+Antes de adoptar una equivalencia, contrastar el texto, la ficha del programa y el resultado reabierto. Si el significado cambia el proyecto y sigue sin resolverse, solicitar la aclaración precisa.
+
+**Aplicación en el proyecto**
+
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+
+
+
+##### [E35 · Excepciones y atributos de área](https://gooddany-ux.github.io/indice.html#apoyo-e35)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Reproducción de las formas normalizadas del catálogo MZE-R04. Una excepción cambia o detiene la identificación de tipo. Un atributo conserva una característica adicional de la petición.
+
+| Regla | Expresión normalizada | Resultado de la ficha |
+|---|---|---|
+| Excepción | patio de servicio | cuarto lavado |
+| Excepción | patio trasero | jardin |
+| Excepción | patio delantero | jardin |
+| Excepción | patio posterior | jardin |
+| Excepción | jardin exterior | jardin |
+| Excepción | doble altura | Sin asignación de local por esta expresión |
+| Excepción | vacio interior | Sin asignación de local por esta expresión |
+| Excepción | azotea | Sin asignación de local por esta expresión |
+| Excepción | azotea tecnica | Sin asignación de local por esta expresión |
+| Excepción | cubierta tecnica | Sin asignación de local por esta expresión |
+| Excepción | servicio | Sin asignación de local por esta expresión |
+| Excepción | area | Sin asignación de local por esta expresión |
+| Atributo | desayunador | comedor · caracter = diario |
+| Atributo | cuarto flexible | recamara · caracter = flexible |
+| Atributo | cuarto adicional | recamara · caracter = flexible |
+| Atributo | estudio flexible | estudio · caracter = flexible |
+| Atributo | terraza posterior | terraza · ubicacion = posterior |
+| Atributo | zaguan | porche · cerramiento = semiabierto |
+| Atributo | escalinata | escalera · ubicacion = exterior |
+| Atributo | terraza de servicio | terraza · caracter = servicio |
+
+**Cómo aplicarlo**
+
+Sin asignación significa que la expresión aislada no identifica un nuevo local en esta tabla. Puede seguir siendo una condición de volumen, de cubierta o de programa. La identidad se comprueba en el expediente.
+
+**Aplicación en el proyecto**
+
+- [1.6 · Desarrollo del programa arquitectónico](https://gooddany-ux.github.io/indice.html#cap-1-6)
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+
+
+
+##### [E36 · Libros PDF por materia](https://gooddany-ux.github.io/indice.html#apoyo-e36)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La biblioteca de documentos permite consultar materias distintas. Elige el campo de estudio, identifica la obra y comprueba el pasaje original. Un mismo título puede aparecer en varios índices.
+
+| Sección | Aplicación de lectura |
+|---|---|
+| 01 · Construcción y estructuras | Encuentros, piezas, secuencia de ejecución y detalles. |
+| 02 · Interiorismo y mobiliario | Dimensiones, conjuntos, uso y composición interior. |
+| 03 · Paisaje | Vegetación, espacios abiertos, límites y recorridos. |
+| 04 · Clima y energía | Orientación, confort, clima y desempeño. |
+| 05 · Urbanismo e infraestructura | Sitio, redes públicas y relación con la ciudad. |
+| 06 · Estándares de referencia | Datos de consulta que requieren edición y ámbito. |
+| 07 · Forma y tipologías | Partido, proporciones y organización por género. |
+| 08 · Diagramas y representación | Relaciones espaciales, comunicación y gráfica. |
+| 09 · Teoría y monografías | Autor, contexto y lectura crítica de precedentes. |
+| 10 · Atlas y diccionarios | Terminología e identificación de sistemas. |
+| 11 · Complementos | Material auxiliar según la pregunta del proyecto. |
+| 12 · Arquitectura generativa | Métodos de generación y comparación de variantes. |
+
+**Cómo aplicarlo**
+
+La existencia del documento en una colección no acredita que se haya usado para decidir la planta, un material o una especificación.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#cap-2-3)
+
+**Páginas relacionadas**
+
+- [L27 · Conocimiento en PDF](https://gooddany-ux.github.io/lectura/pdf-conocimiento.html)
+
+##### [E37 · Fuentes de plantas, fachada y composición](https://gooddany-ux.github.io/indice.html#apoyo-e37)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Las fuentes de plantas y fachadas se clasifican por el tipo de decisión que pueden orientar. Conservar la geometría y condiciones del predio actual como referencia de comparación.
+
+| Referencia | Estado de la ficha | Aplicación |
+|---|---|---|
+| ResPlan | integrada | Corpus geométrico de referencia para plantas y recintos. |
+| Precedentes y familias ResPlan | integrada | Familias derivadas del mismo corpus. No sumar plantas. |
+| Patrones de la biblioteca | integrada | Rasgos agregados de distintas procedencias. |
+| Modified Swiss Dwellings JSON | descargada | Geometría de edificios y departamentos. |
+| Aurinkolahti Helsinki | descargada sin lector | Tipologías y superficies sin geometría de planta. |
+| CMP Facade Database | descargada | Imágenes de referencia de fachadas. |
+| SFC-A68 | descargada | Conjunto registrado para estudio de patrones. |
+| Bibliotecas adquiridas | registro local | Plantas, interiores, fachadas y otros recursos adquiridos. |
+| Registro interno de plantas indexadas | registro local | Registro del sistema. Verificar si el origen ya está contado. |
+| Referencias documentales R20 | referencia local | Índices documentales para recuperar pasajes. |
+| Referencias abiertas para patrones | registro local | Fichas abiertas de disponibilidad individual. |
+| Swiss Dwellings v3.0.0 | confirmar tamano | Colección de departamentos y simulaciones. |
+| Modified Swiss Dwellings v2 | confirmar tamano | Otra presentación de un corpus suizo. Verificar solapamiento. |
+| Floorplan Isovist Dataset | confirmar tamano | Referencia para el análisis de campo visual. |
+| Façade-to-Archetype | confirmar tamano | Referencia de fachadas agrupadas por arquetipo. |
+| CubiCasa5K | excluido | Conjunto excluido según el registro. |
+| HouseExpo | excluido | Conjunto excluido según el registro. |
+| Burkina Faso's Housing Typologies | excluido | Tabla tipológica, sin geometría de planta. |
+| Descriptores y familias derivados de ResPlan | registro local | Reglas de procedencia de los descriptores del corpus. |
+| Patrones de composición y fachadas | registro local | Casos y criterios de composición. |
+| Acomodos y mobiliario | registro local | Acomodos de recintos y mobiliario. |
+| Catálogos de fachadas | registro local | Lenguajes, comparativas y preconfiguraciones de fachada. |
+| Plantas y programas de referencia | registro local | Casas tipo, programas y referencias de partido. |
+| Snapshots de verificación de fachada y planta | referencia local | Dos ejemplos de prueba para geometría y vanos. |
+
+**Cómo aplicarlo**
+
+La presencia de una ficha descargada o excluida no prueba que sus datos alimenten al generador. No sumar el registro, la geometría original y sus derivados como si fueran proyectos distintos.
+
+**Aplicación en el proyecto**
+
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+
+
+##### [E38 · Qué se puede aprender de las plantas](https://gooddany-ux.github.io/indice.html#apoyo-e38)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La pregunta de diseño define qué antecedente es comparable. Una vivienda entre medianeras y un departamento en esquina pueden proporcionar ejemplos útiles para preguntas distintas.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| ResPlan | Referencias de plantas y espacios que permiten estudiar proporciones, patrones de acceso y proximidad. Comprobar la correspondencia de escala, uso y tipo de predio. |
+| Buscador | El buscador puede proporcionar señales sobre distribución. La ruta de partidos de programa puede consultar esas referencias en un estudio. Conservar la consulta, filtros e identificador de la planta empleada. |
+| Otros conjuntos | Modified Swiss Dwellings y Aurinkolahti aportan ejemplos de vivienda y departamentos. Conviene separar la lógica de una unidad de la circulación colectiva del edificio. |
+| Casos del despacho | Una referencia de proyecto conserva restricciones y soluciones del encargo donde se produjo. Su uso depende de autorización y de la correspondencia con el nuevo terreno. |
+
+**Ejemplo**
+
+En un predio alargado se compara un esquema de dos franjas con una planta que se abre a un patio. En un terreno ancho se revisan otras opciones. La forma del terreno permite proponer, no garantiza un partido ganador.
+
+**Qué comprobar**
+
+Comparar con el mismo programa. Registrar qué cambió en acceso, salida al jardín, desembarco, profundidad y superficie cubierta. Para atribuir influencia al precedente, rastrear el cambio real.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+
+
+##### [E39 · Diagramas de espacios y fragmentos](https://gooddany-ux.github.io/indice.html#apoyo-e39)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Un diagrama conserva relaciones que se pueden buscar en plantas de distinta forma. El registro TE-R02 distingue cinco conjuntos con funciones diferentes.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Diagramas | Describen una organización y sus relaciones. Son ejemplos el núcleo central de convivencia o las recámaras en dos extremos. El catálogo contiene un subconjunto TMX sujeto a un ajuste de lectura. |
+| Fragmentos y uniones | Un fragmento permite estudiar una parte, como la llegada desde la cochera. Una unión describe cómo se conecta con el resto del partido. Son unidades de consulta diferentes. |
+| Fichas de espacio | Relacionan uso, proporción, equipo y adyacencias. Sus restricciones pertenecen al esquema de referencia. No sustituyen los 34 tipos de áreas del catálogo residencial. |
+| Referencias volumétricas | Permiten consultar la dimensión vertical. Verificar vacío, continuidad del patio y relación con la fachada sobre el modelo real. Una arista dibujada no acredita que exista vano. |
+
+**Ejemplo**
+
+Una casa patio puede incluir zaguán en la referencia. Si el encargo lo excluye, conservar la idea del patio sólo cuando pueda resolverse un acceso compatible.
+
+**Qué comprobar**
+
+Identificar diagrama, roles, relaciones obligatorias, preferidas y prohibidas. Contrastar el grafo con geometría y vanos de la candidata antes de atribuir cumplimiento.
+
+**Aplicación en el proyecto**
+
+- [1.7 · Enciclopedia de espacios y relaciones arquitectónicas](https://gooddany-ux.github.io/indice.html#cap-1-7)
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+
+
+
+##### [E40 · Librerías adquiridas y archivos de SketchUp](https://gooddany-ux.github.io/indice.html#apoyo-e40)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Las bibliotecas reúnen imágenes, archivos de modelado y recursos para preparar escenas. Cada uno necesita una comprobación diferente.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Referencias de diseño | Las colecciones adquiridas permiten contrastar familias de mobiliario, composición e interiores. Una imagen por sí sola no demuestra una medida o un derecho de distribución. |
+| Inventario de archivos | Puede haber originales, modelos para intercambio, vistas y texturas del mismo artículo. Mantener la referencia común evita contar cada archivo como un mueble. |
+| SketchUp | Una pieza de SketchUp requiere revisar unidad, caja envolvente, pivote, frente y origen. Antes de usarla, contrastar escala y apoyos en el modelo de destino. |
+| Uso en proyecto | Distinguir estudio de referencia, modelo fuente, copia convertida, material e instancia. Conservar procedencia y condiciones de uso antes de entregar archivos editables a terceros. |
+
+**Ejemplo**
+
+Una imagen de una sala permite identificar cómo se relacionan los sillones. Antes de usarla para dimensionar el cuarto se requieren las medidas de cada pieza y el espacio real que ocupa cuando se usa.
+
+**Qué comprobar**
+
+Abrir la ficha y localizar el archivo correcto. Revisar unidades, orientación, textura, geometría y permiso. Confirmar la instancia en la escena vinculada a la revisión.
+
+**Aplicación en el proyecto**
+
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+
+
+##### [E41 · Muebles que pueden llegar al modelo](https://gooddany-ux.github.io/indice.html#apoyo-e41)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La ficha de un mueble puede ser una referencia, una pieza pendiente de conversión, un modelo preparado o un recurso descartado. Para llevarlo al proyecto se necesita una comprobación en contexto.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Identificar | Elegir la pieza, su capacidad y su tamaño. Una fotografía sirve para reconocer el tipo de mueble, pero no fija las medidas. |
+| Situar | Verificar apoyo, anclaje, altura, orientación y frente de uso. Una silla retirada ocupa más espacio operativo que una guardada. |
+| Coordinar | Contrastar puertas, cajones, personas y recorrido. Si cambia el tamaño, volver a medir el grupo y los recintos contiguos. |
+| Entregar | Verificar que el objeto elegido se conserve en planta, modelo y escena. Si se usó un sustituto, registrar la diferencia. |
+
+**Ejemplo**
+
+Una mesa de seis plazas puede verse correcta con las sillas recogidas. Retirarlas para comprobar si se conserva la salida al jardín.
+
+**Qué comprobar**
+
+Contrastar una silla o sofá del diseño con su artículo y malla. Verificar que el cambio de aspecto no reduzca ficticiamente la pieza ni desplace su frente.
+
+**Aplicación en el proyecto**
+
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+- [1.8 · Mobiliario, ergonomía y comportamiento humano](https://gooddany-ux.github.io/indice.html#cap-1-8)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+**Páginas relacionadas**
+
+- [L66 · Entorno e interiorismo](https://gooddany-ux.github.io/lectura/entorno-sol-interiorismo.html)
+
+##### [E42 · Base Central Caballero y datos de origen](https://gooddany-ux.github.io/indice.html#apoyo-e42)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La Base Central Caballero es una fuente de antecedentes. La base operativa del presupuesto debe permitir reconstruir qué dato se utilizó, con qué unidad y para qué fecha y alcance.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Origen | Identificar concepto, documento de procedencia, unidad, fecha, zona, especificaciones y condiciones de compra. |
+| Equivalencias | Dos nombres cercanos pueden ocultar diferencias de medida, calidad, rendimiento o alcance del suministro. |
+| Validación | Una observación histórica puede justificar una referencia. Confirmar vigencia antes de usarla para cotizar o contratar. |
+| Vinculación | Seguir la clave del concepto al insumo, la partida y el elemento que produjo la cantidad. Separar proveedor de mano de obra e instalación. |
+
+**Ejemplo**
+
+Una puerta comprada completa y una puerta fabricada en obra requieren desgloses distintos. Evitar cobrar dos veces herrajes o montaje incluidos en el suministro.
+
+**Qué comprobar**
+
+Cotejar la unidad y la procedencia del importe indicado. Cuando no exista precio verificable, conservar la cantidad medida y el costo pendiente.
+
+**Aplicación en el proyecto**
+
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+
+**Páginas relacionadas**
+
+- [L22 · Precios, bibliotecas y normativa](https://gooddany-ux.github.io/lectura/precios-bibliotecas-leyes.html)
+- [L41 · Tiendas, distribuidores y marcas](https://gooddany-ux.github.io/lectura/tiendas-marcas.html)
+
+##### [E43 · De la base de trabajo al presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e43)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+La base de trabajo distingue conceptos, insumos, observaciones y análisis de precios unitarios. Las cifras de referencia del Atlas describen el inventario del corte y no certifican el valor de una cotización.
+
+| Unidad contada | Cantidad | Cómo interpretarla |
+|---|---|---|
+| Conceptos totales | 5,426 | 3,645 entradas de tabulador y 1,781 conceptos de CC. Verificar el ámbito de cada fuente. |
+| Conceptos CC | 1,781 | 1,776 activos y 5 referencias documentales sin homologar. Un concepto activo todavía puede carecer de un precio utilizable. |
+| Insumos | 173 | Material, oficio u otra entrada con unidad. No equivale al número de cotizaciones disponibles. |
+| Registros de precio de insumo | 188 | Una misma clave admite varios antecedentes. Comprobar qué fecha y fuente se utilizan. |
+| Líneas de APU | 716 | Se relacionan con 121 claves distintas en la tabla apu. Una clave puede necesitar varias líneas. |
+| APU de referencia | 207 | Entradas en una tabla distinta. Evitar sumarlas a las anteriores como si todas fueran análisis vigentes sin solapamiento. |
+| Observaciones | 6,676 | Antecedentes vinculados a conceptos. Requieren contexto de fecha, alcance y unidad antes de comparar. |
+
+**Cómo aplicarlo**
+
+Distinguir análisis de precios unitarios, promedio deducido, referencia y ausencia de precio. Comprobar cuál se utilizó para cada partida.
+
+**Aplicación en el proyecto**
+
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
+
+**Páginas relacionadas**
+
+- [Costos, cantidades y programación](https://gooddany-ux.github.io/areas/costos-programa.html)
+
+##### [E44 · De los metros del plano a la compra](https://gooddany-ux.github.io/indice.html#apoyo-e44)
+
+**Guía de uso y comprobación** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Ejemplo didáctico. La pieza y su unidad deben mantener el mismo significado desde la medición hasta la recepción en obra. La elección de un precio o proveedor exige evidencia propia.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Medir | Un paño rectangular de 4.00 × 2.70 m tiene 10.80 m². Si la regla del concepto descuenta una abertura de 1.20 × 1.00 m, quedan 9.60 m² de esa cara. Registrar aparte los remates que correspondan. |
+| Analizar | Vincular los 9.60 m² con la clave, el acabado, la cara del muro y la unidad. Distinguir lo elaborado en obra de la ventana prefabricada por pieza. Confirmar si su importe incluye instalación. |
+| Comprar | Si una presentación cubre 2.00 m² por caja, 9.60 m² requieren cinco cajas completas antes de añadir una merma documentada. Quedan 0.40 m² nominales por redondeo. El cómputo geométrico sigue siendo de 9.60 m². |
+| Supervisar | Conservar cantidad pedida, recibida, instalada y sobrante. Relacionar evidencia con el paño y la fecha. Una fotografía ayuda a revisar, pero por sí sola no determina toda la cantidad ejecutada. |
+
+**Ejemplo**
+
+Una ampliación de la ventana puede reducir el acabado del muro y aumentar el costo de la pieza. Se deben actualizar ambas partidas y conservar la comparación entre revisiones.
+
+**Qué comprobar**
+
+Cotejar cantidades, redondeos, procedencia del precio y alcance por unidad. Antes de emitir al cliente, distinguir estimación de cotización y de costo realmente ejecutado.
+
+**Aplicación en el proyecto**
+
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+- [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#cap-3-10)
+
+**Páginas relacionadas**
+
+- [L42 · Trazabilidad de productos](https://gooddany-ux.github.io/lectura/sku-trazabilidad.html)
+
+##### [E45 · Qué biblioteca consultar primero](https://gooddany-ux.github.io/indice.html#apoyo-e45)
+
+**Referencia documental** · [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e)
+
+Elegir el recurso a partir de la pregunta. Cada fila abre una ficha de esta misma enciclopedia. Para atribuir un cambio al sistema se necesita seguir el dato hasta una decisión y un resultado concreto.
+
+| Necesito entender | Primera consulta | Qué debo recuperar |
+|---|---|---|
+| [Una palabra de obra](https://gooddany-ux.github.io/indice.html#apoyo-e32) | E32 · Glosario V13 | ID de concepto, ámbito y sección original. |
+| [El nombre de un local](https://gooddany-ux.github.io/indice.html#apoyo-e12) | E12 · Nombres y ámbito | Tipo, cantidad, atributos y excepciones. |
+| [La función, el mobiliario y la superficie](https://gooddany-ux.github.io/indice.html#apoyo-e13) | E13 · Fichas de uso | Equipo, relación, nivel y condición que se evita. E14 conserva los intervalos. |
+| [El conocimiento de CC](https://gooddany-ux.github.io/indice.html#apoyo-e16) | E16 · Maestra y Viva | Bloque, procedencia, fecha, huella y estado de lectura. |
+| [Un libro o un PDF](https://gooddany-ux.github.io/indice.html#apoyo-e36) | E36 · Materias | Edición y página. Ver E20 y E21 para títulos y referencias. |
+| [Un patrón de planta](https://gooddany-ux.github.io/indice.html#apoyo-e38) | E38 · Plantas | Origen, escala y vínculo con el partido en estudio. |
+| [Un conjunto de relaciones](https://gooddany-ux.github.io/indice.html#apoyo-e39) | E39 · Diagramas | Roles y adyacencias verificables sobre la planta. |
+| [Una colección SketchUp](https://gooddany-ux.github.io/indice.html#apoyo-e40) | E40 · Recursos | Formato, procedencia y disponibilidad de conversión. |
+| [Una pieza para el proyecto](https://gooddany-ux.github.io/indice.html#apoyo-e41) | E41 · Mobiliario | ID, medidas, archivo y verificación en la escena. |
+| [Una base de presupuesto](https://gooddany-ux.github.io/indice.html#apoyo-e42) | E42 · Base Caballero | Concepto de origen y correspondencia con la base de trabajo E43. |
+| [El resultado de una obra](https://gooddany-ux.github.io/indice.html#apoyo-e22) | E22 · Biblioteca del proyecto | Revisión, elemento y documento que se entregó. |
+
+**Cómo aplicarlo**
+
+Una fuente puede estar identificada, indexada, leída, seleccionada o aplicada. Para saber hasta qué punto llegó, comprobar el último paso que tenga evidencia.
+
+[Guía pública de lectura](https://gooddany-ux.github.io/cc-arquitectura-publico.md)
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+
+**Páginas relacionadas**
+
+- [L25 · Biblioteca integral](https://gooddany-ux.github.io/lectura/biblioteca-unica.html)
+- [Los 13 tomos](https://gooddany-ux.github.io/coleccion.html)
+- [T07 · Bibliotecas, datos y conocimiento](https://gooddany-ux.github.io/tomos/07.html)
+
 #### [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
 
 ¿Qué conecta la entrada del usuario con el resultado que se guarda? Sigue un dato desde la interfaz hasta la función que lo transforma y el documento que lo consume. Identifica qué sucede si se interrumpe la solicitud y se vuelve a abrir.
@@ -11948,6 +17521,292 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/desarrollo.html#recorrido) · [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08) · [10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10) · [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · [T02](https://gooddany-ux.github.io/tomos/02.html) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [F02](https://gooddany-ux.github.io/auditoria.html#estado-F02)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se usa
+
+- **Ruta de información** · Seguir la solicitud desde su entrada al coordinador y al cálculo que transforma los datos.
+- **Contratos** · Documentar el identificador, unidad, procedencia, alcance y respuesta esperada entre dos funciones.
+- **Persistencia y consumidor** · Comprobar que el resultado se guarda, se recupera y produce una diferencia observable en el visor, plano o presupuesto.
+- **Recuperación** · Conservar el último paso válido y el motivo de interrupción. Evitar repetir operaciones terminadas o mezclar revisiones.
+
+##### Uso en las tres megaetapas
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1) · Seguir el mensaje del usuario hasta los campos del encargo y sus identificadores.
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6) · Comprobar que un cambio de geometría llega al cálculo de las especialidades afectadas.
+- [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13) · Verificar que un cambio autorizado se propaga a los documentos de obra sin borrar la historia.
+
+##### [F1 · Cómo seguir un dato entre módulos](https://gooddany-ux.github.io/indice.html#apoyo-f1)
+
+**Guía de uso y comprobación** · [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
+
+Un recorrido se comprueba siguiendo la misma identidad a través de las funciones que transforman, guardan y utilizan un dato.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Entrada y coordinación | Identificar el canal, el tipo de solicitud y la revisión de origen. Anotar qué validación determina la siguiente operación y qué datos deben preservarse. |
+| Cálculo | Localizar al responsable del modelo o de la especialidad. Describir los argumentos, las unidades, los supuestos y los motivos por los que puede rechazar la entrada. |
+| Persistencia | Determinar qué resultado se guarda y con qué revisión. Separar memoria temporal, índice de consulta, expediente y archivo de entrega. |
+| Consumidor | Identificar la pantalla, plano, cálculo o pedido que recibe el cambio. Abrir la salida y comprobar su efecto frente a la condición inicial. |
+
+**Ejemplo**
+
+Una petición de recámara abajo se conserva en el programa. Si la planta la sitúa arriba, el primer punto a investigar está entre reparto, geometría y adopción. Si el modelo es correcto y el plano falla, revisar el publicador.
+
+**Qué comprobar**
+
+Conservar el ejemplo mínimo, la versión, el ID, el resultado de cada paso y la primera diferencia comprobada. Un símbolo de código por sí solo deja pendiente al consumidor.
+
+**Aplicación en el proyecto**
+
+- [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#cap-2-1)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#cap-3-16)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**Páginas relacionadas**
+
+- [L43 · Ejecución local y herramientas](https://gooddany-ux.github.io/lectura/entorno-local.html)
+- [T02 · Ingeniería de software e integraciones](https://gooddany-ux.github.io/tomos/02.html)
+
+**En el ciclo automático**
+
+- [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08)
+
+##### [F2 · Las 13 áreas técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f2)
+
+**Referencia documental** · [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
+
+Mapa funcional del Atlas. La organización por áreas facilita localizar al responsable de un cambio y sus dependencias. Es diferente del organigrama de agentes y del catálogo de habitaciones.
+
+| Área | Qué resuelve | Ejemplo para localizar la función |
+|---|---|---|
+| [NUC · Núcleo y expediente](https://gooddany-ux.github.io/sistema.html#area-nuc) | Mantener una referencia común para las versiones, las medidas y los archivos de un proyecto. | Si se mueve una puerta, la planta, el modelo y el presupuesto deben poder señalar la misma puerta y la misma revisión. |
+| [ORQ · Ciclo y coordinación](https://gooddany-ux.github.io/sistema.html#area-orq) | Traducir lo solicitado en operaciones, conservar lo válido y saber dónde quedó el trabajo. | Retomar una solicitud permite distinguir entre una alternativa comparada, una adoptada y la falta de una solución. |
+| [ENT · Visor, voz y control de versiones](https://gooddany-ux.github.io/sistema.html#area-ent) | Hacer visibles el encargo, el avance y los límites del resultado a quien tiene que revisarlo. | Una vista de seguimiento se puede quedar sin eventos. El estado debe indicar qué dato recibió y qué sigue pendiente. |
+| [SIT · Terreno, clima y paisaje](https://gooddany-ux.github.io/sistema.html#area-sit) | Relacionar la huella de la casa con la pendiente, el acceso, el sol y los exteriores que se quieren conservar. | Desde el comedor puede verse un jardín sin que exista una salida. La revisión contrasta el vano, el recorrido y el desnivel. |
+| [NOR · Normativa y seguridad](https://gooddany-ux.github.io/sistema.html#area-nor) | Identificar la fuente territorial aplicable, el dato que falta y la persona a quien corresponde comprobarlo. | Una condición de zona ayuda a investigar el predio. La validez para el lote requiere evidencia de ubicación, vigencia y alcance. |
+| [CER · Criterios, conocimiento y aprendizaje](https://gooddany-ux.github.io/sistema.html#area-cer) | Relacionar antecedentes, preferencias y mediciones con una decisión que se pueda explicar. | Que exista un ejemplo de patio en la biblioteca deja abierta una pregunta. ¿Qué cambió en la distribución por usarlo? |
+| [DIS · Diseño arquitectónico](https://gooddany-ux.github.io/sistema.html#area-dis) | Comparar distribuciones habitables, su relación vertical y el volumen que forman en el exterior. | El paso al jardín se revisa con el comedor ocupado. Un cambio de mesa obliga a volver a medir el espacio vecino. |
+| [EST · Estructura y cimentación](https://gooddany-ux.github.io/sistema.html#area-est) | Leer apoyos, niveles y trayectorias de carga junto con muros, vanos y alturas utilizables. | Una trabe puede ser compatible con el claro estructural y reducir la altura libre del acceso. El conflicto se comprueba en corte. |
+| [MEP · Instalaciones y servicios](https://gooddany-ux.github.io/sistema.html#area-mep) | Cruzar equipos, redes, registros y sus zonas de mantenimiento con los espacios reales. | Mover un baño modifica bajantes y pasos de losa. Importan también las posibilidades de inspección y reparación. |
+| [CON · Construcción y oficios](https://gooddany-ux.github.io/sistema.html#area-con) | Vincular cada elemento del proyecto con las dimensiones, el material y el oficio que lo construye. | El hueco de albañilería, la medida del cancel y el espacio de montaje son tres comprobaciones distintas. |
+| [PLA · Planos e intercambio](https://gooddany-ux.github.io/sistema.html#area-pla) | Expresar una revisión del modelo en vistas, láminas y archivos que puedan volver a abrirse. | El PDF muestra lo diagramado. Para entregar también el editable hay que abrir cada formato y comparar escala, capas y geometría. |
+| [REN · Modelo 3D y visualización](https://gooddany-ux.github.io/sistema.html#area-ren) | Explicar la propuesta espacial con una escena rastreable, iluminación, materiales y cámaras. | Una buena imagen de fachada debe conservar las aberturas y espesores de la revisión, incluso después del retoque. |
+| [OBR · Costos, obra y seguimiento](https://gooddany-ux.github.io/sistema.html#area-obr) | Seguir una decisión del modelo hasta las cantidades, la ejecución, la entrega y el uso del inmueble. | Una partida programada se convierte en avance registrado cuando se aporta evidencia del trabajo y se vincula a la ubicación correspondiente. |
+
+[Mapa del sistema](https://gooddany-ux.github.io/sistema.html)
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
+
+**Páginas relacionadas**
+
+- [L01 · Mapa del sistema](https://gooddany-ux.github.io/lectura/mapa.html)
+- [L14 · Las 13 áreas de consulta](https://gooddany-ux.github.io/lectura/organizacion-areas.html)
+- [Quién hace qué](https://gooddany-ux.github.io/sistema.html)
+- [T05 · Referencia técnica, módulos y pruebas](https://gooddany-ux.github.io/tomos/05.html)
+
+##### [F3 · Las 74 especialidades técnicas](https://gooddany-ux.github.io/indice.html#apoyo-f3)
+
+**Referencia documental** · [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
+
+Leer de izquierda a derecha. El resultado es el que interesa hallar. El último campo indica cómo verificarlo en el caso concreto. El ID abre la referencia del área en el Atlas.
+
+| ID y especialidad | Entrada y salida esperada | Cómo comprobarlo |
+|---|---|---|
+| [NUC-GEN · Expediente, geometría y revisiones](https://gooddany-ux.github.io/sistema.html#tema-nuc-gen) | Identidad del proyecto, unidades, niveles y estado guardado. Modelo de referencia para abrir, comparar y publicar. | Reabrir una revisión y cotejar el identificador de un muro con el de sus vistas. |
+| [ORQ-ARR · Inicio y versión activa](https://gooddany-ux.github.io/sistema.html#tema-orq-arr) | Instalación de referencia y sesión que recibe la orden. Versión de trabajo para el visor y los conectores. | Comparar la versión de la sesión abierta con la referencia instalada tras un cambio. |
+| [ORQ-ORD · Órdenes sobre el proyecto](https://gooddany-ux.github.io/sistema.html#tema-orq-ord) | Petición, destinatario, alcance y revisión inicial. Operación identificable y resultado que puede consultarse. | Distinguir un reintento de la corrección de un dato y comprobar que el primero no cree otro proyecto. |
+| [ORQ-CIC · Ciclo automático](https://gooddany-ux.github.io/sistema.html#tema-orq-cic) | Programa, recursos disponibles y requisitos de entrega. Etapas con evidencia, esperas y resultado por revisión. | Comprobar si al terminar quedó una planta adoptada o sólo una lista de propuestas. |
+| [ENT-VIS · Visor y seguimiento](https://gooddany-ux.github.io/sistema.html#tema-ent-vis) | Eventos disponibles, proyecto y etapa. Vista de avance y resultado que puede abrir el proyectista. | Cotejar la última etapa informada con el archivo de esa revisión y mostrar si el proceso se detuvo. |
+| [ENT-VOZ · Voz y diálogo con Jarvis](https://gooddany-ux.github.io/sistema.html#tema-ent-voz) | Petición hablada, datos ya confirmados y rectificación del usuario. Instrucción revisable para el mismo encargo. | Comparar el significado de una corrección por voz con su equivalente escrita antes de modificar el modelo. |
+| [ENT-GOB · Pruebas y gobierno del producto](https://gooddany-ux.github.io/sistema.html#tema-ent-gob) | Alcance del cambio, componentes y pruebas afectadas. Resultado de comprobación y registro de lo que se instaló. | Seguir el cambio desde la prueba hasta la versión que lo consume y conservar el alcance exacto del ensayo. |
+| [ENT-CLI · Carpeta y presentación al cliente](https://gooddany-ux.github.io/sistema.html#tema-ent-cli) | Revisión, piezas del encargo y permisos de cada destinatario. Selección de láminas, vistas y documentos para revisar o entregar. | Abrir la carpeta entregada y confirmar que no mezcla estudios internos con la emisión para el cliente. |
+| [S-TOP · Topografía y plataformas](https://gooddany-ux.github.io/sistema.html#tema-s-top) | Polígono, cotas, accesos, referencia de nivel y procedencia del levantamiento. Base del emplazamiento y terreno para plantas, cortes y alzados. | Cotejar la cota de acceso en el corte con la banqueta y distinguir un dato medido de uno supuesto. |
+| [PJ · Jardines y vegetación](https://gooddany-ux.github.io/sistema.html#tema-pj) | Espacios descubiertos, vistas, rutas, asoleamiento y uso solicitado. Relación entre jardín, patio, ventanas y espacios habitados. | Comparar la vista desde la sala con la posibilidad de llegar desde el comedor sin atravesar el estacionamiento. |
+| [PJ-AGUA · Albercas y espejos de agua](https://gooddany-ux.github.io/sistema.html#tema-pj-agua) | Uso, contorno, profundidad, desniveles y acceso para mantenimiento. Reserva paisajística con bordes y servicios que verificar. | Revisar que la pieza no invada un paso, un acceso técnico ni la descarga de la cubierta. |
+| [S-SOL · Trayectoria del sol](https://gooddany-ux.github.io/sistema.html#tema-s-sol) | Norte del predio, fecha, hora, volumen propio y obstáculos del entorno. Comparación de sombra y exposición de fachadas y patios. | Contrastar dos orientaciones con iguales fechas y distinguir el estudio solar de la iluminación artística. |
+| [N-FED · Referencias federales](https://gooddany-ux.github.io/sistema.html#tema-n-fed) | Uso, tipo de intervención y posibles afectaciones. Fuentes que el responsable debe revisar para el emplazamiento. | Distinguir un indicio de afectación de una determinación específica para el terreno. |
+| [N-EST · Referencias estatales](https://gooddany-ux.github.io/sistema.html#tema-n-est) | Entidad, vigencia, materia y fuente territorial. Ámbito de consulta estatal con faltantes visibles. | Verificar que existe una fuente aplicable y que la consulta conserva su fecha. Mantener pendiente lo no localizado. |
+| [N-MUN · Reglas municipales y predio](https://gooddany-ux.github.io/sistema.html#tema-n-mun) | Ubicación, zona declarada, superficie y documentos urbanísticos. Parámetros para contrastar la implantación propuesta. | Comprobar el origen de las restricciones, la superficie usada como denominador y los datos aún por confirmar. |
+| [PC · Protección civil y riesgos](https://gooddany-ux.github.io/sistema.html#tema-pc) | Destino del edificio, ocupación, entorno y antecedentes de riesgo. Cuestiones de evacuación y riesgo territorial para revisión especializada. | Comprobar si el recorrido desemboca en una salida y si el antecedente territorial cubre efectivamente la parcela. |
+| [NOR-GEN · Aplicabilidad y procedencia](https://gooddany-ux.github.io/sistema.html#tema-nor-gen) | Requisitos del encargo, uso, jurisdicción y fuentes. Lista de verificaciones por responsable y trámite. | Separar lo que se puede medir en el plano de lo que necesita un documento externo o una firma. |
+| [C-JUE · Comparación y juicio de diseño](https://gooddany-ux.github.io/sistema.html#tema-c-jue) | Alternativas para el mismo encargo y mediciones disponibles. Motivos de preferencia, descarte o falta de decisión. | Comprobar que dos opciones se comparan con los mismos criterios y que la preferida quedó realmente adoptada. |
+| [C-APR · Aprendizaje y correcciones](https://gooddany-ux.github.io/sistema.html#tema-c-apr) | Preferencias expresas, observaciones y antecedentes de corrección. Criterios reutilizables con un origen localizable. | Identificar dónde se volvió a leer una decisión y qué resultado cambió al usarla. |
+| [C-MEM · Memoria del proyecto](https://gooddany-ux.github.io/sistema.html#tema-c-mem) | Revisión, hechos confirmados y decisiones del encargo. Contexto para retomar la intervención sin duplicar datos. | Retomar una corrección y comprobar que la versión superada no vuelve como requisito vigente. |
+| [C-AGE · Dirección y especialistas](https://gooddany-ux.github.io/sistema.html#tema-c-age) | Tarea, especialidad, información de entrada y alcance de cada responsable. Propuesta coordinada con las disciplinas a las que afecta. | Seguir una modificación de escalera desde arquitectura hasta estructura y dibujo. |
+| [C-CRE · Ideación y alternativas](https://gooddany-ux.github.io/sistema.html#tema-c-cre) | Intención del cliente, terreno, relaciones y referencias de partido. Variantes de organización para comparar por uso y sitio. | Mostrar qué relación espacial cambia entre dos opciones y por qué tendría valor para los habitantes. |
+| [C-TRA · Identidad y atención al encargo](https://gooddany-ux.github.io/sistema.html#tema-c-tra) | Criterios del despacho y prioridades del proyecto. Preferencias relevantes para una decisión concreta. | Aislar una preferencia y confirmar si intervino antes de elegir, sin desplazar los requisitos obligatorios. |
+| [CER-CON · Bibliotecas y conocimiento](https://gooddany-ux.github.io/sistema.html#tema-cer-con) | Obras de referencia, fichas, vocabulario, imágenes y metadatos. Referencia utilizable por un lector identificado. | Seguir un dato desde la biblioteca hasta el cálculo o el dibujo y marcar si sólo está catalogado. |
+| [DIS-RES · Vivienda y programa doméstico](https://gooddany-ux.github.io/sistema.html#tema-dis-res) | Habitantes, rutinas, necesidades, niveles y medidas útiles del predio. Distribución residencial por zonas pública, privada y de servicio. | Recorrer una visita, la vida familiar y el servicio sin duplicar ambientes que cumplen la misma función. |
+| [DIS-SOL · Distribución en planta y altura](https://gooddany-ux.github.io/sistema.html#tema-dis-sol) | Relaciones obligatorias, superficie, límites del lote y núcleos verticales. Opciones geométricas que se pueden contrastar en ambos niveles. | Revisar por qué se descartó cada opción y si el hueco de la escalera coincide en planta y sección. |
+| [DIS-ESP · Espacio, percepción y escaleras](https://gooddany-ux.github.io/sistema.html#tema-dis-esp) | Ancho útil, altura, privacidad y conexión entre recintos. Pasos, llegadas y vistas que influyen en el partido. | Comprobar si la puerta de una recámara invade el desembarco y si desde la entrada se ve una zona privada. |
+| [DIS-FOR · Fachada, volumen y cubierta](https://gooddany-ux.github.io/sistema.html#tema-dis-for) | Distribución adoptada, vanos, orientaciones y niveles. Frentes, retranqueos y vacíos que corresponden a recintos reales. | Cotejar balcón, acceso y ventanas con el alzado y la planta. Identificar qué decisión llegó a la fachada. |
+| [DIS-INT · Interiorismo y acabados](https://gooddany-ux.github.io/sistema.html#tema-dis-int) | Uso, estilo, soporte físico y condiciones de iluminación. Propuesta de materiales, piezas fijas y elementos decorativos. | Revisar que un plafón tenga soporte y ubicación congruentes y que las cortinas no bloqueen una apertura. |
+| [DIS-MOB · Mobiliario móvil y maniobra](https://gooddany-ux.github.io/sistema.html#tema-dis-mob) | Medida, giro y frente de cada mesa, silla, cama o sofá. Huella ocupada y espacio necesario para usar cada pieza. | Retirar las sillas, abrir la puerta y volver a medir el recorrido manteniendo el número de plazas pedido. |
+| [DIS-INS · Equipos y mobiliario de instalación](https://gooddany-ux.github.io/sistema.html#tema-dis-ins) | Dimensiones, apoyos y conexiones de bombas, calentadores, depósitos y equipos de clima. Reserva del volumen y del espacio de servicio. | Comprobar el apoyo, el acceso de sustitución y el encuentro con tuberías o circulaciones. |
+| [DIS-EXT · Mobiliario exterior](https://gooddany-ux.github.io/sistema.html#tema-dis-ext) | Límites del predio, recorrido peatonal, superficie y piezas de jardín o terraza. Colocación exterior relacionada con fachadas y caminos. | Verificar frente y fondo de cada pieza dentro del lindero y el paso que queda junto al acceso. |
+| [DIS-PRO · Prototipos y casas de referencia](https://gooddany-ux.github.io/sistema.html#tema-dis-pro) | Programa comparable, frente, fondo y procedencia de la referencia. Punto de partida identificado para el diseño. | Distinguir la referencia inicial de una planta evaluada y comprobar qué requisitos específicos conserva. |
+| [EST-GEN · Coordinación estructural](https://gooddany-ux.github.io/sistema.html#tema-est-gen) | Plantas, ejes, niveles, cargas y sistema resistente previsto. Esquema de apoyos y conflictos para revisión del especialista. | Seguir una línea de carga hasta la cimentación y señalar qué datos siguen abiertos. |
+| [E-CIM · Cimentación](https://gooddany-ux.github.io/sistema.html#tema-e-cim) | Terreno, estudio del suelo, ejes y reacciones de apoyo disponibles. Condiciones de desplante para contrastar con el proyecto. | Distinguir datos de suelo documentados de hipótesis y comprobar el encuentro con registros y linderos. |
+| [E-COL · Columnas y castillos](https://gooddany-ux.github.io/sistema.html#tema-e-col) | Malla estructural, muros y vanos por nivel. Posición de elementos verticales y relación con los espacios libres. | Superponer niveles y comprobar que la columna no invade un acceso ni se confunde con un refuerzo de muro. |
+| [E-LOS · Losas y huecos](https://gooddany-ux.github.io/sistema.html#tema-e-los) | Luces, espesores, escalera, ductos y vacíos. Contorno de entrepiso y reservas que pasan al corte. | Cotejar la proyección del hueco sobre los peldaños y distinguir un patio abierto de un recinto cubierto. |
+| [E-TRA · Trabes y vigas](https://gooddany-ux.github.io/sistema.html#tema-e-tra) | Apoyos, claros, peraltes y niveles de piso terminado. Encuentros horizontales y altura libre resultante. | Medir bajo la trabe del acceso manteniendo la trayectoria del vehículo y los acabados previstos. |
+| [E-MAR · Marcos y rigidez](https://gooddany-ux.github.io/sistema.html#tema-e-mar) | Ejes estructurales, relaciones entre elementos y condiciones de apoyo. Modelo de análisis para revisión de continuidad y desplazamientos. | Distinguir un encuentro dibujado de la conexión utilizada en el cálculo y confirmar los supuestos de rigidez. |
+| [E-ACE · Estructura metálica](https://gooddany-ux.github.io/sistema.html#tema-e-ace) | Perfiles, uniones, cargas y restricciones de montaje. Piezas y conexiones para el cálculo y el taller. | Separar el perfil de proyecto de la conexión detallada y señalar quién revisa el ensamble. |
+| [E-ANA · Análisis y cálculo estructural](https://gooddany-ux.github.io/sistema.html#tema-e-ana) | Geometría analítica, materiales, apoyos, acciones y combinación de cargas. Resultados de análisis vinculados a un modelo específico. | Cotejar unidades, apoyos y elementos del archivo enviado con la respuesta recibida y la revisión consultada. |
+| [E-MAM · Muros de mampostería](https://gooddany-ux.github.io/sistema.html#tema-e-mam) | Geometría del muro, huecos, materiales, apoyos y refuerzo. Datos del paño resistente para revisión estructural. | Localizar la evidencia de resistencia y refuerzo antes de atribuir capacidad resistente a un muro arquitectónico. |
+| [MEP-GEN · Coordinación de instalaciones](https://gooddany-ux.github.io/sistema.html#tema-mep-gen) | Recintos, niveles, equipos y trazados de todas las redes. Pasos y reservas compatibles con arquitectura y estructura. | Superponer redes, detectar choques y conservar el acceso al registro después de coordinar. |
+| [IH · Agua y fontanería](https://gooddany-ux.github.io/sistema.html#tema-ih) | Puntos de consumo, fuente, equipo y niveles. Recorridos de agua y sitios de alimentación. | Seguir un aparato hasta el suministro y ubicar llaves y equipos con acceso para revisión. |
+| [IS · Drenaje sanitario](https://gooddany-ux.github.io/sistema.html#tema-is) | Aparatos, bajantes, registros y cotas. Continuidad de la descarga entre niveles y salida del predio. | Contrastar las zonas húmedas apiladas con el espacio real de la bajante y los pasos de losa. |
+| [IP · Desalojo pluvial](https://gooddany-ux.github.io/sistema.html#tema-ip) | Paños de cubierta, pendientes, captación y destino del agua. Trayectoria de descarga desde cada superficie expuesta. | Comprobar que una terraza o un patio no pierdan la salida del agua al mover el volumen superior. |
+| [IG · Gas](https://gooddany-ux.github.io/sistema.html#tema-ig) | Equipos previstos, ubicación del suministro y datos del especialista. Zonas que requieren coordinación de la instalación. | Revisar si el trazado está documentado y diferenciar las reservas espaciales de un proyecto de gas validado. |
+| [IE · Instalación eléctrica](https://gooddany-ux.github.io/sistema.html#tema-ie) | Usos, aparatos, luminarias, demanda y tableros. Puntos y circuitos que deben coordinarse con el amueblado. | Comprobar que la posición y altura de un contacto sean utilizables con el mueble instalado. |
+| [AA · Climatización y ventilación](https://gooddany-ux.github.io/sistema.html#tema-aa) | Ocupación, aberturas, clima y equipos propuestos. Necesidades de renovación de aire y reserva de equipos o ductos. | Revisar la salida al exterior del baño y distinguir un hueco en planta de una ventilación efectiva. |
+| [IEP · Voz, datos e internet](https://gooddany-ux.github.io/sistema.html#tema-iep) | Puestos de uso, equipos activos y canalizaciones. Puntos de conexión y recorridos hasta el equipo de red. | Comprobar accesibilidad del registro y cobertura del espacio de trabajo solicitado. |
+| [DOM · Domótica y controles](https://gooddany-ux.github.io/sistema.html#tema-dom) | Acciones solicitadas, escenas de uso, sensores y actuadores. Relación entre mando, equipo y efecto esperado. | Identificar el control manual, la condición de activación y la prueba de respuesta en sitio. |
+| [PCI · Protección contra incendio](https://gooddany-ux.github.io/sistema.html#tema-pci) | Uso, ocupación, recorridos y criterios del especialista. Requerimientos de coordinación sujetos a revisión. | Conservar como pendiente la disciplina sin evidencia suficiente y separar una ruta de evacuación de un sistema completo. |
+| [AL · Albañilería y trazo](https://gooddany-ux.github.io/sistema.html#tema-al) | Ejes, paños, espesores, niveles y huecos. Cotas de ejecución y encuentros para el trazo en obra. | Cotejar el vano de obra negra con el espesor terminado, la carpintería y los pasos de redes. |
+| [AC · Acabados y recubrimientos](https://gooddany-ux.github.io/sistema.html#tema-ac) | Sustrato, recinto, pieza, escala de colocación y acabado final. Especificaciones y áreas para suministro e instalación. | Contrastar el área neta, los huecos y el cambio de material en cada transición. |
+| [CP · Carpintería y mobiliario fijo](https://gooddany-ux.github.io/sistema.html#tema-cp) | Huecos, frentes, espesores, apoyos y herrajes. Puertas, clósets, cocinas y detalles de taller. | Abrir hojas y cajones en el modelo y comprobar cómo se sujeta la pieza al soporte. |
+| [HE · Herrería y protección de bordes](https://gooddany-ux.github.io/sistema.html#tema-he) | Escalera, vacío, niveles, perfiles, anclajes y aperturas. Barandales, portones y otras piezas para fabricación. | Comprobar tramos expuestos y continuidad de la protección sin bloquear el paso ni el giro. |
+| [AV · Aluminio, cancelería y vidrio](https://gooddany-ux.github.io/sistema.html#tema-av) | Vano terminado, modulación, tipo de apertura y material. Cuadro de canceles relacionado con cada fachada. | Descontar marcos para comprobar la apertura útil y cotejar la posición en planta, alzado y 3D. |
+| [PLA-DIB · Plantas, cortes, fachadas y cotas](https://gooddany-ux.github.io/sistema.html#tema-pla-dib) | Geometría de la revisión, nivel de corte, visibilidad y escala. Vistas relacionadas por elemento, ejes y niveles. | Cotejar las líneas cortadas, proyectadas y visibles en la escalera de ambas plantas y en el corte. |
+| [PLA-CAL · Calidad gráfica](https://gooddany-ux.github.io/sistema.html#tema-pla-cal) | Escala de salida, tipo de elemento, textos y símbolos. Jerarquía de plumas, rótulos y líneas legibles. | Revisar a tamaño de impresión los textos sobrepuestos, cotas, ejes y elementos de fondo. |
+| [LAM · Láminas, cuadros y cajetín](https://gooddany-ux.github.io/sistema.html#tema-lam) | Formato de hoja, vistas, escalas, identificación y revisión. Índice y composición de cada lámina del juego. | Comprobar si caben las vistas en doble carta, se mantiene la escala y se conserva la revisión en el cajetín. |
+| [F-PDF · Documento PDF](https://gooddany-ux.github.io/sistema.html#tema-f-pdf) | Láminas compuestas y parámetros de publicación. Archivo para revisar, imprimir y compartir según destino. | Reabrir el archivo final y verificar hojas, rotulación, tamaño físico y legibilidad de cotas. |
+| [F-DWG · Editables DXF y DWG](https://gooddany-ux.github.io/sistema.html#tema-f-dwg) | Entidades, unidades, capas y disponibilidad del conversor. Juego editable solicitado, identificado por formato y lámina. | Abrir los dos formatos por separado y verificar geometría. Una conversión pendiente impide contar el DWG como entregado. |
+| [F-IFC · Modelo BIM, IFC e incidencias BCF](https://gooddany-ux.github.io/sistema.html#tema-f-ifc) | Identidad de objetos, niveles, propiedades y geometría. Modelo de intercambio o incidencia referida a un objeto. | Importar el archivo en el destino y comprobar si se reconocen el mismo elemento, nivel y unidad. |
+| [F-PTE · Intercambio con herramientas de diseño](https://gooddany-ux.github.io/sistema.html#tema-f-pte) | Programa de origen y destino, formato y versión. Puente de intercambio con sus límites de edición. | Probar una pieza en la aplicación de destino antes de afirmar compatibilidad con Archicad, Revit, Rhino o SketchUp. |
+| [R-ESC · Escena y modelado 3D](https://gooddany-ux.github.io/sistema.html#tema-r-esc) | Modelo, vanos, niveles, vacíos, objetos y revisión. Escena editable y vistas de comprobación. | Reabrir la escena y comparar la escalera, el patio y los vanos con la planta y el corte. |
+| [R-MAT · Materiales y texturas](https://gooddany-ux.github.io/sistema.html#tema-r-mat) | Producto, superficie, escala real, relieve y mapas disponibles. Material visual asociado al elemento correcto. | Cotejar el tamaño de la junta y el sentido de la veta en la escena frente a la pieza especificada. |
+| [R-CFG · Preparación de la imagen](https://gooddany-ux.github.io/sistema.html#tema-r-cfg) | Encuadre, resolución, muestras, recursos y objetivo visual. Previa o imagen de salida identificada por escena y cámara. | Comprobar con una previa que se cargaron los recursos y registrar si el trabajo terminó o sigue en cola. |
+| [R-LUZ · Luz natural y artificial](https://gooddany-ux.github.io/sistema.html#tema-r-luz) | Aberturas, sol, luminarias, exposición y entorno. Escenas comparables de día y de noche. | Mantener el encuadre y comprobar cómo cambia la lectura del espacio al modificar sólo la luz. |
+| [R-CAM · Cámara y encuadre](https://gooddany-ux.github.io/sistema.html#tema-r-cam) | Altura, punto de vista, objetivo y revisión del proyecto. Perspectiva que explica el acceso o una relación interior. | Confirmar la misma cámara antes y después del retoque. Separar el encuadre de una alteración de volumen. |
+| [R-CAL · Control del render](https://gooddany-ux.github.io/sistema.html#tema-r-cal) | Imagen nativa, modelo, referencias y superficies críticas. Lista de diferencias de geometría, material o iluminación. | Contrastar la silueta, los reflejos y los encuentros con la escena original antes de aprobar la imagen. |
+| [R-POS · Posproducción](https://gooddany-ux.github.io/sistema.html#tema-r-pos) | Imagen base, cámara, máscaras y correcciones solicitadas. Versión ajustada y su original para comparación. | Superponer las dos versiones y localizar cambios de huecos, textos o vidrio que alteren la propuesta. |
+| [OBR-COS · Cantidades y presupuesto](https://gooddany-ux.github.io/sistema.html#tema-obr-cos) | Elementos medidos, conceptos, precios con fecha y partidas sin cotizar. Presupuesto con cantidades y conceptos pendientes. | Rastrear una partida a su geometría, unidad y fuente de precio. Exponer los faltantes en el total. |
+| [OBR-PRG · Programa, ejecución y operación](https://gooddany-ux.github.io/sistema.html#tema-obr-prg) | Secuencia prevista, cantidades, registros de campo y cambios autorizados. Avance por actividad, diferencias, cierre y tareas futuras. | Separar lo programado de lo comprobado en obra y revisar que la fecha de entrega sustente el mantenimiento. |
+| [OBR-FAB · Fabricación, compras y suministros](https://gooddany-ux.github.io/sistema.html#tema-obr-fab) | Especificación, catálogo, cantidades y destino del material. Requisición diferenciada por materia prima, pieza y colocación. | Evitar sumar otra vez los insumos ya incluidos en un prefabricado y cotejar la entrega con su partida. |
+
+[Mapa del sistema](https://gooddany-ux.github.io/sistema.html)
+
+**Aplicación en el proyecto**
+
+- [2.3 · Física, estabilidad y constructibilidad](https://gooddany-ux.github.io/indice.html#cap-2-3)
+- [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#cap-2-4)
+- [2.5 · Ingeniería de instalaciones](https://gooddany-ux.github.io/indice.html#cap-2-5)
+- [2.13 · Programación y planeación de la construcción](https://gooddany-ux.github.io/indice.html#cap-2-13)
+- [3.3 · Secuencia completa de construcción](https://gooddany-ux.github.io/indice.html#cap-3-3)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#cap-3-4)
+
+**Páginas relacionadas**
+
+- [L14 · Las 13 áreas de consulta](https://gooddany-ux.github.io/lectura/organizacion-areas.html)
+- [Quién hace qué](https://gooddany-ux.github.io/sistema.html)
+
+**En el ciclo automático**
+
+- [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07)
+- [14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14)
+- [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17)
+
+##### [F4 · Archivos, entradas y definiciones](https://gooddany-ux.github.io/indice.html#apoyo-f4)
+
+**Guía de uso y comprobación** · [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
+
+El manifiesto del producto contiene 1,682 registros de módulos y 3,048 de datos. Cinco rutas se repiten entre grupos, por lo que se cuentan 4,725 rutas únicas. El Atlas agrupa 1,456 entradas localizables.
+
+| Grupo de entrada | Cantidad |
+|---|---|
+| Interfaz del visor | 364 |
+| Modelado y visualización | 333 |
+| Funciones del motor de render | 308 |
+| Órdenes del expediente | 194 |
+| Comandos locales | 124 |
+| Servicio local MCP | 117 |
+| Operaciones especializadas de render | 14 |
+| Consultas de motores | 2 |
+
+**Cómo aplicarlo**
+
+El análisis de código del Atlas contó 39,572 definiciones con nombre en Python y JavaScript. Se incluyen métodos y funciones internas. Ese censo, las 1,456 entradas y las capacidades comprobadas son medidas diferentes.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L07 · Volumen de la instalación](https://gooddany-ux.github.io/lectura/peso-real.html)
+- [L73 · Del censo a una capacidad](https://gooddany-ux.github.io/lectura/censo-modulos.html)
+
+##### [F5 · Cuánto ocupa cada conjunto](https://gooddany-ux.github.io/indice.html#apoyo-f5)
+
+**Guía de uso y comprobación** · [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
+
+Inventario de referencia del Atlas, consultado el 20 de diciembre de 2026. La suma incluye recursos y archivos de trabajo. Las rutas y los tamaños lógicos no representan el tamaño de una instalación limpia.
+
+| Grupo dentro de la raíz | Archivos | GiB |
+|---|---|---|
+| Bibliotecas y recursos externos | 50,385 | 100.997 |
+| Ensayos, desarrollo y trabajo | 1,693,956 | 94.480 |
+| Modelos, herramientas de IA y voz | 131,697 | 55.169 |
+| Repositorio local del producto | 101,459 | 46.976 |
+| Proyectos y archivo de proyectos | 4,376 | 18.664 |
+| Historial de código, registros y caché | 133,081 | 15.592 |
+| Memoria e historial del asistente | 13,978 | 9.566 |
+| Respaldos y archivo del sistema | 17,580 | 6.783 |
+| Entregas, consulta y documentación | 4,391 | 4.377 |
+| Otras carpetas y archivos locales | 3,259 | 0.597 |
+
+**Cómo aplicarlo**
+
+El manifiesto de 4,725 rutas ocupa 113.40 MiB y está contenido en el conjunto. El espacio total incluye recursos, modelos, trabajo y expedientes. Es una medición histórica y no predice el tamaño de una instalación limpia.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L07 · Volumen de la instalación](https://gooddany-ux.github.io/lectura/peso-real.html)
+- [Quién hace qué](https://gooddany-ux.github.io/sistema.html)
+
+##### [F6 · Contratos, errores y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-f6)
+
+**Guía de uso y comprobación** · [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f)
+
+Un contrato indica lo que necesita una operación y lo que puede prometer al consumidor. Para cada salida debe poder aclararse qué ocurrió cuando faltó un dato.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Identidad y unidades | Conservar ID de expediente, revisión, nivel, objeto, origen y unidad. Una anchura de vano en metros debe tener referencia clara a cara, eje o claro terminado. |
+| Estados de salida | Distinguir cálculo con valor cero, dato ausente, situación inaplicable y error de ejecución. Identificar la causa antes de intentar corregir. |
+| Reanudación | Localizar la última operación confirmada. Comprobar si escribió o sólo propuso y si repetirla duplicaría una partida, una revisión o una entrega. |
+| Verificación | Cambiar una entrada controlada y revisar el dato guardado y los consumidores directos. Probar también una entrada sin cambios para detectar operaciones duplicadas. |
+
+**Ejemplo**
+
+Si una exportación se interrumpe después del PDF, revisar el índice de entregables y el archivo ya emitido. El DWG puede seguir pendiente aunque la revisión permanezca íntegra.
+
+**Qué comprobar**
+
+Reabrir el archivo, comprobar su identificación, distinguir salida válida y pendiente y registrar quién debe resolver el fallo.
+
+**Aplicación en el proyecto**
+
+- [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
+- [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
 
 #### [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
 
@@ -11957,6 +17816,837 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se usa
+
+- **Inicio** · Mostrar qué se entendió del mensaje y qué dato sigue faltando para avanzar.
+- **Proyectos** · Distinguir el expediente, sus revisiones y los documentos recibidos de las salidas generadas.
+- **Seguimiento** · Mostrar la última operación registrada, los bloqueos y las alternativas. Evitar expresar avance con un porcentaje sin base.
+- **Visor y MCP** · Cotejar la revisión que abre cada interfaz. Una candidata visible todavía puede estar pendiente de adopción.
+
+##### Uso en las tres megaetapas
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1) · Comprobar en Inicio qué se interpretó y cuál es el proyecto que se va a abrir.
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8) · En el visor, localizar el juego emitido de la revisión elegida y abrir cada formato anunciado.
+- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6) · Relacionar la captura de campo con el elemento y su fecha antes de usarla como evidencia.
+
+##### [G1 · Canales de entrada y consulta](https://gooddany-ux.github.io/indice.html#apoyo-g1)
+
+**Guía de uso y comprobación** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Repertorio de medios y apoyos que pueden intervenir en un encargo. El canal describe cómo se interactúa. El expediente identifica el proyecto y la revisión que se consultan.
+
+- Interfaz principal.
+- Área de proyectos.
+- Visor arquitectónico.
+- Conversación con el arquitecto virtual.
+- Entrada mediante MCP.
+- Interpretación mediante lenguaje natural.
+
+###### Qué observar al cambiar de interfaz
+
+| Canal | Comprobación |
+|---|---|
+| Inicio y Proyectos | Expediente y revisión seleccionados. Verificar que el proyecto recuperado sea el previsto. |
+| Visor | Proyecto, planta visible, fecha de la salida y diferencias con la revisión guardada. |
+| MCP | Raíz, versión del proceso y alcance de la herramienta consultada. |
+| Voz o Jarvis | Mensaje interpretado, confirmación de cambios y registro de la instrucción recibida. |
+| Campo | Fecha, vista, ubicación, elemento y autor de la observación. |
+
+**Cómo aplicarlo**
+
+El texto de la conversación, el proceso conectado y los archivos de la instalación pueden pertenecer a cortes diferentes. Confirmar cada uno.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+
+
+
+##### [G2 · Seguimiento automático y vista compacta](https://gooddany-ux.github.io/indice.html#apoyo-g2)
+
+**Guía de uso y comprobación** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Criterio de lectura de una ejecución. La vista completa debe permitir investigar el trabajo. La compacta debe resumir el mismo registro cuando los dos consumidores están conectados.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Cabecera | Identificar el encargo, revisión, fase actual, última señal y estado. Diferenciar preparado, en marcha, esperando un dato, detenido y terminado. |
+| Vista de diseño | Mostrar semilla, zonificación, boceto y comparación sólo cuando la operación haya dejado geometría o una vista asociada. Marcar los pasos sin dibujo disponible. |
+| Elección | Explicar qué alternativa se prefiere y por qué, qué la bloquea y cuál se guardó. Mostrar la razón de un descarte y conservar el enlace al último resultado válido. |
+| Salida | Vincular los planos y la escena con la revisión adoptada. En render distinguir escena preparada, trabajo en cola, avance informado, archivo generado y archivo revisado. |
+
+**Ejemplo**
+
+Si hay cuatro alternativas y falta completar su evaluación, la pantalla puede informar «4 generadas, evaluación pendiente». El porcentaje global requiere una base definida. Sin ella es mejor indicar la última acción comprobada.
+
+**Qué comprobar**
+
+Cotejar los eventos de una ejecución conocida con ambas vistas. Señalar huecos, diferencias o retrasos. Esta ficha describe cómo verificar la interfaz, sin certificar que todos los eventos se produzcan hoy.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+
+
+
+##### [G3 · Las cinco vistas de seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g3)
+
+**Guía de uso y comprobación** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Los cinco grupos de seguimiento permiten revisar un encargo desde el estudio hasta la entrega. Las imágenes disponibles dependen del detalle que cada proceso haya registrado.
+
+| Vista | Qué sigue | Evidencia necesaria |
+|---|---|---|
+| [Diseño](https://gooddany-ux.github.io/ciclo.html#seguimiento-1) | Sigue las propuestas, las rondas y el motivo de elección o descarte. El detalle depende de los eventos que produjo ese encargo. | Contrastar la preferida con el registro de adopción. Si sólo hay estudio, mantenerlo identificado. |
+| [Proyecto arquitectónico](https://gooddany-ux.github.io/ciclo.html#seguimiento-2) | Agrupa el desarrollo de la arquitectura y sus resultados gráficos. Puede incluir una etapa de ensayo y esperas en trabajos de imagen. | Identificar el archivo, la revisión y el último evento que aporta evidencia del resultado. |
+| [Puerta de continuidad](https://gooddany-ux.github.io/ciclo.html#seguimiento-3) | Separa el proyecto del trabajo técnico. Según el objetivo puede haber espera, autorización previa, decisión posterior o temporizador habilitado. | Leer por qué avanzó. El vencimiento de una espera habilitada para continuar no es aprobación profesional. |
+| [Técnica y documentos](https://gooddany-ux.github.io/ciclo.html#seguimiento-4) | Reúne las especialidades y publicaciones incluidas en el alcance. La pantalla puede abreviarla como Técnica. | Revisar cada resultado y su condición de cierre. Una fase general puede ocultar un cálculo o una pieza pendiente. |
+| [Entrega](https://gooddany-ux.github.io/ciclo.html#seguimiento-5) | Reúne el índice, el estado de las piezas esperadas y las próximas acciones. | Reabrir el paquete de la misma revisión e identificar qué aceptó cada persona y qué sigue pendiente. |
+
+**Cómo aplicarlo**
+
+Revisar la fecha de la última señal y el identificador del trabajo antes de interpretar una imagen como actividad actual.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+**En el ciclo automático**
+
+- [11 · Preparar 3D, renders y presentación](https://gooddany-ux.github.io/ciclo.html#etapa-11)
+
+##### [G4 · Cómo se relacionan las distintas numeraciones](https://gooddany-ux.github.io/indice.html#apoyo-g4)
+
+**Guía de uso y comprobación** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Cada clasificación responde a una pregunta. Las cifras no representan estaciones consecutivas que deban sumarse.
+
+| Clasificación | Qué organiza |
+|---|---|
+| 3 megaetapas y IV | El trabajo del proyecto y un apartado de consulta común. IV puede abrirse en cualquier momento. |
+| 21 pasos | Secuencia documental del encargo a la posventa. Un cambio puede devolver el trabajo a un paso anterior. |
+| 6 actos de interfaz | Encargo · Terreno · Diseño · Ejecutivo · Costo y obra · Entrega. |
+| 10 modos de trabajo | Encargo · Sitio y normativa · Partido y distribución · Volumetría y fachadas · Interiores y acabados · Planos y licencia · Ingenierías · Imagen y render · Costo y obra · Entregar. |
+| 7 disciplinas | Reparto de responsabilidades del Director. El detalle se consulta en B3. |
+| 8 momentos creativos | leer la entrada, concebir, armar y corregir, juicio integral, rondas, adoptar la mejor, desarrollar la opción, preparar las vistas. |
+| 7 hitos | Plan de comprobación del diseño. Ver I para la evidencia y para el caso de 8 × 18 m. |
+| 11 dimensiones BIM | Clasificación interna de información vinculada al proyecto. El alcance de cada dimensión se verifica en H. |
+
+**Cómo aplicarlo**
+
+El número de una disciplina no determina el número de un modo o de un paso. Para cruzarlos, elegir la decisión y seguir la pieza que aparece en el proyecto.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+
+
+##### [G5 · Qué conviene revisar después de un cambio](https://gooddany-ux.github.io/indice.html#apoyo-g5)
+
+**Guía de uso y comprobación** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La columna derecha señala otros ámbitos que conviene volver a revisar. La tabla orienta el análisis de impacto. La ejecución automática de cada enlace requiere una prueba específica.
+
+| Cambio en | Revisión relacionada |
+|---|---|
+| Sitio y normativa | Partido y distribución, Volumetría y fachadas, Planos y licencia. |
+| Partido y distribución | Volumetría y fachadas, Interiores y acabados, Planos y licencia, Ingenierías, Costo y obra. |
+| Volumetría y fachadas | Interiores y acabados, Planos y licencia, Ingenierías, Imagen y render, Costo y obra. |
+| Interiores y acabados | Planos y licencia, Imagen y render, Costo y obra. |
+| Planos y licencia | Ingenierías, Costo y obra, Entregar. |
+| Ingenierías | Planos y licencia, Costo y obra. |
+| Imagen y render | Entregar. |
+| Costo y obra | Entregar. |
+
+**Cómo aplicarlo**
+
+Si cambia el frente del predio, revisar accesos, partido, composición de fachada y planos. Después comprobar los documentos y costos afectados por la nueva geometría.
+
+**Aplicación en el proyecto**
+
+- [2.5 · Ingeniería de instalaciones](https://gooddany-ux.github.io/indice.html#cap-2-5)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+- [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13)
+
+**En el ciclo automático**
+
+- [08 · Coordinar, evaluar y corregir](https://gooddany-ux.github.io/ciclo.html#etapa-08)
+- [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19)
+
+##### [G6 · Inicio, visores y ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g6)
+
+**Guía de uso y comprobación** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Para trabajar se entra por Inicio y se abre un proyecto. Para ver qué está haciendo el motor, se consulta el seguimiento del mismo encargo. La columna de la izquierda enlaza cada explicación. Las rutas son relativas al visor local.
+
+| Quiero… | Dónde buscar | Cómo leerlo |
+|---|---|---|
+| [Ver el recorrido](https://gooddany-ux.github.io/indice.html#apoyo-g26) | G26 · Mapa del ciclo | Llegar al seguimiento sin iniciar otra ejecución. Para comparar controles, ver G24. |
+| [Abrir o crear](https://gooddany-ux.github.io/indice.html#apoyo-g7) | G7 · Inicio y Proyectos | Distinguir lanzador nuevo y tradicional, ubicación del proyecto y revisión. |
+| [Usar la casa como centro](https://gooddany-ux.github.io/indice.html#apoyo-g8) | G8 · Compacta, Clásica y 2027 | Dos entradas desde Inicio y dos presentaciones dentro de la interfaz 2027. |
+| [Entender el carril](https://gooddany-ux.github.io/indice.html#apoyo-g9) | G9 · Seis momentos | Qué presenta cada momento y cómo cambia el rótulo de entrega. |
+| [Entender los botones](https://gooddany-ux.github.io/indice.html#apoyo-g10) | G10 · Pasos P0–P9 | Diez atajos del visor tradicional y su diferencia con los modos de trabajo. |
+| [Seguir el ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11) | G11 · Seguimiento automático | Observar encargo y corrida por separado. ¿Está trabajando o muestra el último estado? |
+| [Ver la planta evolucionar](https://gooddany-ux.github.io/indice.html#apoyo-g12) | G12 · Idea, zonas y dibujo | Distinguir esquemas disponibles, comparaciones y salida de render. |
+| [Saber qué se eligió](https://gooddany-ux.github.io/indice.html#apoyo-g13) | G13 · Selección y adopción | Cruzar resultado de ronda, evento de adopción y registro guardado. |
+| [Consultar o intervenir](https://gooddany-ux.github.io/indice.html#apoyo-g14) | G14 · Monitor de la interfaz nueva | Reconocer cuándo un botón solicita trabajo o solicita detenerlo. |
+| [Buscar otro visor](https://gooddany-ux.github.io/indice.html#apoyo-g15) | G15 · Paneles y documentos | Planos, fuentes, ingenierías, 3D, cliente, campo y colaboración. |
+| [Reconocer una pantalla](https://gooddany-ux.github.io/indice.html#apoyo-g20) | G20 · Inventario de interfaces | Localizar archivos de interfaz, vistas de apoyo, plantillas y pruebas. |
+| [Auditar su desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-g21) | G21 · De la fuente a la pantalla | Seguir el dato, la actualización y el control de una misma revisión. |
+
+**Cómo aplicarlo**
+
+Si sólo se desea observar el ciclo, abrir G11. Si se busca el monitor con órdenes para el agente, revisar G14. Cambiar la forma de presentar el proyecto no genera otra propuesta.
+
+[Interfaz del ciclo](https://gooddany-ux.github.io/ciclo.html#interfaz)
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [L54 · Pilotos, interfaz y ayudas](https://gooddany-ux.github.io/lectura/pilotos-y-ayuda.html)
+- [Cómo funciona CC](https://gooddany-ux.github.io/funcionamiento.html)
+- [T04 · Uso, interfaz y lectura de planos](https://gooddany-ux.github.io/tomos/04.html)
+
+##### [G7 · Inicio y el área de proyectos](https://gooddany-ux.github.io/indice.html#apoyo-g7)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La dirección raíz decide qué abrir según el estado del visor. Al llegar sin proyecto ofrece el lanzador de la Compacta. Con un proyecto disponible lleva a la pantalla de trabajo. Una elección explícita de interfaz cambia ese recorrido.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Inicio nuevo | En la pantalla de Inicio, «Abrir» conduce a la Compacta, «Clásica» abre el visor tradicional y «Más» reúne accesos a 3D, Cantidades, Variantes y Decisiones. |
+| Nuevo encargo | «Empezar una casa» recoge nombre, frente, fondo, desnivel de banqueta a firme, alturas libres de PB y PA, recámaras, estilo y programa. Contrastar los valores iniciales con el encargo antes de crear el proyecto. |
+| Inicio tradicional | Reúne proyectos y vías para empezar desde un terreno, un plano, un croquis, un proyecto previo o una casa tipo. Planos, 3D y Cantidades son vistas del proyecto. |
+| Continuidad | Al cambiar de pantalla, conservar la identidad del proyecto. Comprobar qué se pidió crear, qué expediente se abrió y qué revisión corresponde a la última acción. Los pendientes pertenecen a su caso. |
+
+**Ejemplo**
+
+Se abre una casa de dos niveles ya iniciada. Desde la tarjeta se consulta Cantidades y se regresa a planta. Comprobar que el nombre y la revisión siguen correspondiendo a esa casa antes de comparar superficies.
+
+**Qué comprobar**
+
+Distinguir el estado de la pantalla, el proyecto que responde en el servidor y el archivo guardado. La existencia de un botón de creación no acredita un anteproyecto terminado.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**En el ciclo automático**
+
+- [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01)
+
+##### [G8 · Compacta, Clásica y presentación 2027](https://gooddany-ux.github.io/indice.html#apoyo-g8)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La Compacta y la Clásica son dos puertas desde Inicio. La familia tradicional admite la presentación 2027 con dos caras, Taller y Casa Viva. Por eso se pueden reconocer tres experiencias de uso sin que haya tres botones equivalentes.
+
+| Nombre | Acceso programado | Qué cambia y qué comparte |
+|---|---|---|
+| Compacta | «Abrir» desde Inicio. | El proyecto se ve con carril de momentos, tarjeta de tarea y Jarvis. Utiliza el lienzo existente en un marco. El montaje examinado declara inactivo su propio mando 3D. |
+| Clásica | «Clásica» desde Inicio o desde Compacta. | Presentación tradicional. Conserva herramientas y accesos a las vistas del mismo proyecto. En Ajustes se puede alternar con la presentación 2027. |
+| Taller | En la presentación 2027, elegir la cara «Taller». | Cara predeterminada de 2027. Ordena herramientas y paneles en torno al espacio de trabajo. |
+| Casa Viva | En el mismo selector, elegir «Casa Viva». | La casa ocupa el centro. Pulso reúne costo, paso, avance y revisión cuando existen datos. Herramientas recupera la cinta. |
+| Densidad de 2027 | En 2027, el control «Compacta / Completa» regula cuánto se muestra. | La densidad de herramientas es distinta de abrir la aplicación Compacta. Taller y Casa Viva comparten proyecto. |
+| Vistas del proyecto | Planos, 3D y Cantidades en el Inicio tradicional. | Cambian el contenido consultado. La vista 3D tradicional es una vía distinta del mando deshabilitado dentro de la Compacta. |
+
+**Cómo aplicarlo**
+
+Separar el acceso al proyecto, la presentación de las herramientas y la vista elegida. Las opciones que aparecen dependen de la sesión y del contexto.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+
+
+##### [G9 · El carril de seis momentos](https://gooddany-ux.github.io/indice.html#apoyo-g9)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Dos componentes comparten esta secuencia con una diferencia visible al inicio. Se reproducen sus rótulos. El carril presenta información del proceso y su posición no constituye una aprobación.
+
+| Compacta actual | Otro rótulo del flujo | Qué se examina |
+|---|---|---|
+| 1 · Cuéntame tu casa | Tu terreno y tu familia | Leer el encargo, el programa, los niveles, la ubicación y el desnivel. |
+| 2 · Tu casa toma forma | Mismo rótulo | Revisar el partido, volados, distribución, muebles y jardín. |
+| 3 · Se comprueba sola | Mismo rótulo | Consultar las revisiones del sistema constructivo, estructura, normativa, instalaciones, cortes y fachadas. |
+| 4 · Así se vive | Mismo rótulo | Examinar la escena y la imagen de la propuesta. |
+| 5 · Decisiones | Mismo rótulo | Distinguir asuntos por resolver de las decisiones guardadas en el expediente. |
+| 6 · Lista para tu DRO | Mismo rótulo | Revisar el estado del paquete, presupuesto y carátula. En alcance sólo arquitectónico puede decir «Entrega arquitectónica». |
+
+**Cómo aplicarlo**
+
+«Lista para tu DRO» identifica la consulta del paquete. La revisión y firma profesional requieren un acto independiente. Los seis actos generales del Atlas se consultan en G4.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+
+
+##### [G10 · Diez accesos opcionales del visor](https://gooddany-ux.github.io/indice.html#apoyo-g10)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La barra opcional del visor tradicional agrupa diez atajos. La disponibilidad de esa barra depende del modo y de su activación. Estos accesos son distintos de los 21 pasos del ciclo.
+
+| Clave | Rótulo | Destino o tarea |
+|---|---|---|
+| P0 | Inicio | Abrir proyectos, ejemplos o encargo. |
+| P1 | Terreno | Consultar ubicación, municipio, tipología del terreno y zona. |
+| P2 | Empezar | Iniciar el desarrollo del encargo residencial. |
+| P3 | Plano | Pasar a plantas, fachadas, cortes o láminas. |
+| P4 | Datos | Examinar lo que falta y los datos por confirmar. |
+| P5 | Revisar | Consultar la revisión del proyecto y el proceso. |
+| P6 | Resultados | Leer cumplimientos y pendientes en su contexto. |
+| P7 | Alternativas | Revisar variantes de organización y distribución. |
+| P8 | 3D | Abrir la representación tridimensional cuando está disponible. |
+| P9 | Entregables | Localizar cantidades, presupuesto, láminas y carpeta de salida. |
+
+**Cómo aplicarlo**
+
+La barra P0–P9 se contrasta con el selector de herramientas, la tarjeta del momento y la fase registrada. Un botón para ver entregables puede existir antes de que se haya emitido el primer PDF.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+
+
+
+##### [G11 · Seguimiento automático del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g11)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La ventana se titula «Seguimiento automático». Es la consulta prevista para observar el avance del motor. Puede abrirse aparte mientras se conserva el proyecto en su visor.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Desde la interfaz | Cuando la tarjeta de la Compacta recibe el registro con carpeta, ofrece «Ver seguimiento en vivo». Abre otra pestaña. En Inicio tradicional también existe «Ver seguimiento». El acceso depende del estado disponible. |
+| Qué se está siguiendo | Seleccionar la carpeta para seguir el proyecto o indicar el identificador del encargo automático para su vista concreta. Distinguir la corrida elegida de una posterior. No mezclar carpeta e ID de encargo en la misma consulta. |
+| Qué se actualiza | La página consulta el servicio correspondiente y vuelve a pedir datos aproximadamente dos segundos después de la respuesta mientras está visible. Si falta una señal, la imagen puede corresponder al último registro disponible. |
+| Cómo leer el avance | El porcentaje se basa en acciones verificables de un plan de la misma corrida. En un encargo se pueden contar etapas concluidas y etapas con pendientes. Sin plan o medición válidos se conserva «sin dato». |
+
+**Ejemplo**
+
+Una corrida puede mostrar ocho acciones de diez y dejar abierta la revisión de la escalera. Ese 80 % sólo expresa acciones terminadas. Para el tiempo restante se necesita una estimación propia.
+
+**Qué comprobar**
+
+Comparar encargo, corrida, última señal y revisión. Si la ejecución terminó o se detuvo, conservar su último estado. La ventana de seguimiento por sí sola no abre, modifica ni adopta un dibujo.
+
+[Seguimiento y proceso](https://gooddany-ux.github.io/ciclo.html#interfaz)
+
+**Aplicación en el proyecto**
+
+- [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [Del encargo a la operación](https://gooddany-ux.github.io/ciclo.html)
+
+**En el ciclo automático**
+
+- [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06)
+
+##### [G12 · Cómo aparece el diseño en el seguimiento](https://gooddany-ux.github.io/indice.html#apoyo-g12)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La pantalla puede mostrar una imagen o una explicación cuando la ejecución registró datos compatibles. Estas son las diferencias que interesa observar desde la primera idea hasta el render.
+
+| Momento | Qué puede mostrarse | Qué queda por comprobar |
+|---|---|---|
+| Encargo e idea | Identidad, acción actual, plazo registrado y descripción de alternativas disponibles. | Si el encargo no dejó un plan de alternativas, no deducir una idea geométrica de una frase. |
+| Zonificación | Esquema por nivel con las zonas que dejó el estudio. El servicio puede generar una comparación a la misma escala. | Verificar niveles, nombres, geometría y procedencia. Un esquema preliminar todavía no representa muros terminados. |
+| Comparación | Hasta dos alternativas. Si no hay preferencia registrada, se pueden presentar dos ejemplos disponibles sin clasificarlos. | Si falta el dibujo de una finalista identificada, indicarlo. No sustituirla por una distinta y llamarla finalista. |
+| Búsqueda y armado | Última vista registrada por el proceso cuando existe una referencia de dibujo válida. | El seguimiento no reproduce cada cálculo interno ni garantiza una imagen para cada operación. |
+| Planta y sección | Relacionar la vista identificada con el nivel y la revisión. Consultar después el juego emitido. | Comparar hueco de escalera, losas y vanos de esa revisión. Una captura anterior puede quedar superada. |
+| Render | Ficha del trabajo y vistas de imagen disponibles para ese trabajo. Pueden mostrarse resultados de proceso y de posproducción. | Verificar qué archivo existe, cuándo se generó y si corresponde a la misma cámara y revisión. |
+
+**Cómo aplicarlo**
+
+Cuando no exista una imagen atribuible a la corrida, indicar qué información falta. Una imagen anterior sólo acredita el momento en que se generó.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+
+
+##### [G13 · Preferida, elegida y guardada](https://gooddany-ux.github.io/indice.html#apoyo-g13)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Para responder «¿qué casa eligió?» se deben leer dos tipos de evidencia. La calificación de una ronda explica una preferencia. La adopción requiere una coincidencia con lo que se guardó en el modelo.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Propuestas | Consultar la ronda, qué se pudo construir como candidata, los errores y los motivos de descarte. «Sin propuesta apta» y «sin selección todavía» describen situaciones distintas. |
+| Preferencia | La selección de la ronda puede señalar una propuesta preferida. Comprobar qué criterio la distinguió de la otra candidata. Un resultado sin criterio registrado queda pendiente de explicar. |
+| Adopción | El seguimiento contrasta la decisión con la opción y la ronda de la variante guardada. Si el registro falta o los dos datos no coinciden, mantener la adopción por comprobar. Revisiones posteriores pueden cambiar el modelo. |
+| Casa tipo | Si una ruta cambia a una casa tipo por plazo, el seguimiento identifica la sustitución. La casa tipo no debe contarse como vencedora de la ronda original. La validación profesional sigue separada. |
+
+**Ejemplo**
+
+La ronda señala B, el registro guarda A o pertenece a otra ronda. El estado correcto es adopción sin comprobar. Localizar el encuentro entre selección y guardado antes de emitir plantas como si fueran de B.
+
+**Qué comprobar**
+
+Para cerrar el estudio de 8 × 18 m se necesita la identidad de la solución, sus plantas y un corte de la misma revisión que permitan comprobar el encargo. Ver D17 e I4.
+
+**Aplicación en el proyecto**
+
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+
+**Páginas relacionadas**
+
+- [L03 · Tiempos y decisiones](https://gooddany-ux.github.io/lectura/tiempos.html)
+- [Del encargo a la operación](https://gooddany-ux.github.io/ciclo.html)
+
+**En el ciclo automático**
+
+- [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06)
+
+##### [G14 · Monitor de la interfaz nueva](https://gooddany-ux.github.io/indice.html#apoyo-g14)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+El Monitor se identifica como vista previa. Tiene datos y mandos propios. Desde Inicio y desde la Compacta, el enlace de seguimiento examinado conduce a la consulta de sólo lectura.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Consulta | Muestra cabecera, aviso, estado, ciclo, acción del momento, plan, eventos, mapa y pie. El mapa se consulta al abrir su apartado. Los datos proceden de los adaptadores del visor. |
+| Observación | El estado rápido y el proceso vivo aportan lecturas diferentes. Si la fuente falla o está incompleta, distinguir el fallo de lectura del estado de la operación. |
+| Intervención | Cuando los mandos están habilitados, «Continuar» puede solicitar trabajo hasta borrador coordinado. «Detener» cuenta con confirmación y se relaciona con el proceso que está en curso. |
+| Regreso | Los enlaces permiten regresar al lanzador, la Clásica o la Compacta. Antes de continuar verificar proyecto, operación y resultado del último pedido para evitar una repetición. |
+
+**Ejemplo**
+
+Si sólo se quiere observar el cálculo iniciado por otra persona, consultar el seguimiento G11. Pulsar «Continuar» en esta pantalla puede cambiar el estado del trabajo.
+
+**Qué comprobar**
+
+Comprobar por separado acceso por menú, carga de datos y ejecución de una orden. Aquí se verificaron rutas y controles en el código. No se enviaron órdenes ni se detuvo un proceso.
+
+**Aplicación en el proyecto**
+
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+
+
+##### [G15 · Qué otra ventana conviene abrir](https://gooddany-ux.github.io/indice.html#apoyo-g15)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Hay pantallas para consultar fuentes, trabajar sobre un proyecto, revisar una entrega y registrar la obra. El acceso depende del contexto. Las opciones asociadas a una revisión no se deben interpretar fuera de ella.
+
+| Necesidad | Ir a… | Qué se debe conservar |
+|---|---|---|
+| [Ver un plano emitido](https://gooddany-ux.github.io/indice.html#apoyo-g16) | G16 · Documentos y paneles | Nombre, formato, unidad y escala del archivo, proyecto y versión. |
+| [Explorar recursos](https://gooddany-ux.github.io/indice.html#apoyo-g17) | G17 · Fuentes y fachada | Autoría, referencia, restricciones de uso y correspondencia con la propuesta. |
+| [Reconocer el modelo](https://gooddany-ux.github.io/indice.html#apoyo-g18) | G18 · 3D y presentación | Revisión, geometría, elemento consultado y alcance de edición. |
+| [Consultar la obra](https://gooddany-ux.github.io/indice.html#apoyo-g19) | G19 · Visor de campo y colaboración | Fase, frente de trabajo, rol, registro y responsable que confirma. |
+| [Encontrar el archivo](https://gooddany-ux.github.io/indice.html#apoyo-g20) | G20 · Páginas y plantillas | Separar página navegable, recurso que genera otra página, visor de apoyo y ensayo. |
+| [Entender el desarrollo](https://gooddany-ux.github.io/indice.html#apoyo-g21) | G21 · Cómo se construye la vista | Distinguir el motor, el servidor, la interfaz y la evidencia de uso. |
+| [Ubicar la tarjeta del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g22) | G22 · Tu casa | Comprobar en qué visor aparece y si está habilitada. |
+| [Pedir trabajo](https://gooddany-ux.github.io/indice.html#apoyo-g23) | G23 · Desarrollar vivienda | Distinguir ver el plan, comenzar una corrida, ver el proceso y contestar una misión. |
+| [Sólo observar](https://gooddany-ux.github.io/indice.html#apoyo-g24) | G24 · Comparar los controles | Elegir qué consultar sin iniciar otra ejecución. |
+| [Revisar la evidencia](https://gooddany-ux.github.io/indice.html#apoyo-g25) | G25 · Pruebas y límites | Qué se comprueba en las fuentes y qué queda por observar en la computadora. |
+
+**Cómo aplicarlo**
+
+El nombre de una pantalla no prueba que se haya abierto para una vivienda concreta. Para una vista con imágenes, comprobar qué revisión originó cada archivo.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+
+
+##### [G16 · Documentos, consulta técnica y costos](https://gooddany-ux.github.io/indice.html#apoyo-g16)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Un plano emitido, el cálculo que lo origina y una partida del presupuesto se revisan en lugares distintos. Para cotejarlos, conservar el mismo expediente, la revisión y el elemento.
+
+| Pantalla | Qué permite revisar | Ejemplo de comprobación |
+|---|---|---|
+| Documentos · PDF | El visor PDF usa un lector local. Navegar por hojas, buscar, acercar, girar e inspeccionar cotas. | Antes de medir, cotejar una longitud conocida. Verificar el tamaño de papel y si se ajustó la escala al imprimir en doble carta. |
+| Documentos · CAD | Presenta DXF por capas. La vista DWG depende de su conversión previa a DXF. | Confirmar que abrió la lámina prevista y que conserva unidades y capas. Una previsualización no prueba que se haya entregado un DWG editable. |
+| Reglamentos | Consulta de fuentes con el contexto territorial disponible. | Cotejar municipio, zona, uso, autoridad y fecha. Una referencia por municipio no determina una afectación parcela por parcela. |
+| Panel eléctrico | Datos eléctricos que el proyecto puede entregar al panel. | Identificar circuito, carga y nivel. Una pantalla sin datos exige revisar el origen del cálculo y la revisión consultada. |
+| Presupuesto | Acceso a la base de trabajo y a las operaciones de presupuesto disponibles. | Seguir una partida desde la medida del elemento hasta unidad, cantidad y precio, con vigencia y fuente. Consultar E43. |
+| Cotizador | Consulta de costos y referencia documental cuando corresponde. | Reconocer el alcance de la cotización, el documento asociado y la diferencia entre dato histórico y oferta vigente. |
+
+**Cómo aplicarlo**
+
+Un acceso visible permite buscar datos. Cotejar el archivo emitido y la evidencia del cálculo que lo produjo.
+
+**Aplicación en el proyecto**
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+
+
+
+##### [G17 · Bibliotecas y taller de fachadas](https://gooddany-ux.github.io/indice.html#apoyo-g17)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Los nombres parecidos designan trabajos distintos. Si la pregunta es cómo se resolvió una fachada, iniciar en la referencia, seguir la propuesta y comprobar el objeto del modelo que la incorpora.
+
+| Ventana | Acceso local y contenido | Qué evidencia buscar |
+|---|---|---|
+| Conocimiento | Consulta de la biblioteca central. | Documento, clave y procedencia que sustentan una respuesta. Para vocabulario, consultar E31–E35. |
+| Maestra | Conocimiento reunido a partir de fuentes. | Comparar la versión del índice con el recurso actual antes de atribuirle vigencia. |
+| Muebles | Recursos de mobiliario consultables por disciplina. | Seleccionar una silla y verificar su medida, orientación, escala y espacio de uso. La miniatura sólo permite identificarla. |
+| Biblioteca Viva | Materiales y recursos visuales. | Identificar el conjunto de mapas del material y su aplicación, incluida la escala en la escena. |
+| Referencias | Precedentes para estudiar decisiones arquitectónicas. | Anotar qué relación sugiere el ejemplo y por qué sirve o se descarta según este predio. |
+| Diseño de fachadas | Taller que puede consultar datos de fachada y usar una vista 3D. | Seguir el balcón al nivel, vano y muro de su revisión. Distinguir una alternativa de su incorporación a la casa. |
+| Fotomontajes | Lectura y preparación de vistas de referencia. | Distinguir la fotografía original, las líneas de fuga y la propuesta. Contrastar escala con medidas conocidas. |
+
+**Cómo aplicarlo**
+
+Cuando se use una referencia de diseño, comprobar dónde influyó en la revisión elegida y qué parte llegó al modelo.
+
+**Aplicación en el proyecto**
+
+- [1.10 · Patrones de distribución arquitectónica](https://gooddany-ux.github.io/indice.html#cap-1-10)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+
+
+
+##### [G18 · Planta, modelo, presentación y móvil](https://gooddany-ux.github.io/indice.html#apoyo-g18)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Una casa puede aparecer en varios medios. Identificar para quién se preparó cada vista y cuáles operaciones permite evita tratar una presentación congelada como si fuera el expediente editable.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Planta y 3D | El visor de edición vincula elementos de planta y del modelo mediante su identidad. Seleccionar un muro debe permitir reconocerlo en la otra vista. Revisar su vano y su altura en la misma revisión. |
+| Presentar | La vista Presentar prepara el proyecto abierto. La presentación para cliente usa una salida distinta. Aclarar si se recibió una escena editable o un archivo destinado a consulta. |
+| Móvil y lentes | El visor móvil sirve una escena de la revisión en red local. La preparación incluye GLB y una alternativa USDZ para dispositivos compatibles. La experiencia en celular, iPhone o Meta Quest depende del archivo, del navegador y del equipo. |
+| Archivo de entrega | Las plantillas de entrega preparan archivos de visualización para el cliente. Identificar fecha y revisión. Si cambia la casa, comprobar si hace falta volver a generar la salida. |
+
+**Ejemplo**
+
+Una puerta cambia de sentido. Buscar el mismo ID en planta y 3D, comparar después el archivo de cliente y comprobar si la presentación todavía enseña la posición anterior.
+
+**Qué comprobar**
+
+Reabrir la entrega en el receptor, anotar si se mantiene la escala y si se puede seleccionar o sólo mirar. Compatibilidad móvil, experiencia inmersiva y actualización en la sesión del cliente quedan por comprobar en dispositivo.
+
+**Aplicación en el proyecto**
+
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [L49 · IA, comunicación y posproducción](https://gooddany-ux.github.io/lectura/gemini-comunicador-postpro.html)
+- [Escena, render, VR y AR](https://gooddany-ux.github.io/areas/visualizacion.html)
+
+##### [G19 · Campo, realidad aumentada y colaboración](https://gooddany-ux.github.io/indice.html#apoyo-g19)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La consulta de obra usa una selección de datos por fase y por responsabilidad. La presentación de ventas y la comprobación de avance tienen destinatarios y alcances diferentes.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Ver | El visor de campo puede presentar trazo, cimentación, instalaciones, estructura, muros, losas, espacios y acabados. Distinguir la maqueta en una mesa de la superposición en sitio. La escala aparente no acredita un replanteo. |
+| Capturar | El acceso de captura permite proponer fotos, avances, notas y levantamientos para revisión. Identificar zona, elemento, fecha, unidad y referencia del proyecto antes de relacionarlos con cantidades. |
+| Residente | El responsable puede contrastar el registro con el programa y el presupuesto y confirmar lo pendiente. Una foto sin medición o dictamen no resuelve por sí sola la cantidad, la calidad ni el pago. |
+| Colaborar | La sesión de colaboración local y el acceso al visor completo en red son vías diferentes. Distinguir la propuesta de un participante de la decisión del director. El acceso de red del visor completo es optativo. |
+
+**Ejemplo**
+
+Un contratista fotografía un muro terminado. La ficha vincula evidencia y fase. El residente compara longitud y altura contra la partida y confirma qué avance corresponde. La fecha de la foto se conserva aparte de la fecha de aceptación.
+
+**Qué comprobar**
+
+Comprobar por separado los permisos para ver, capturar y confirmar. La disponibilidad en un equipo y la ejecución en el sitio de obra requieren evidencia propia.
+
+**Aplicación en el proyecto**
+
+- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6)
+- [3.7 · Realidad aumentada, realidad mixta y supervisión visual](https://gooddany-ux.github.io/indice.html#cap-3-7)
+
+**Páginas relacionadas**
+
+- [L44 · Imágenes y video](https://gooddany-ux.github.io/lectura/opencv-alcance.html)
+
+**En el ciclo automático**
+
+- [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18)
+
+##### [G20 · 27 páginas y plantillas del visor](https://gooddany-ux.github.io/indice.html#apoyo-g20)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Se identificaron 27 archivos de presentación en el corte examinado. Incluyen páginas de uso cotidiano, plantillas para generar entregas, material de apoyo y pantallas de prueba. También hay paneles construidos por la propia aplicación.
+
+| Familia | Identificación | Finalidad |
+|---|---|---|
+| Bibliotecas | Imagen de propuesta | Apoyo para capturar una vista del modelo. |
+| Bibliotecas | Biblioteca Maestra | Consulta de conocimiento reunido. |
+| Bibliotecas | Muebles | Exploración del catálogo de recursos. |
+| Bibliotecas | Biblioteca Viva | Exploración de materiales y recursos. |
+| Bibliotecas | Fachadas | Taller de diseño y gramática visual. |
+| Bibliotecas | Fotomontajes | Apoyo a la composición visual. |
+| Bibliotecas | Precedentes | Consulta de referencias de diseño. |
+| Visor | Casa para cliente | Plantilla de una entrega en 3D. |
+| Visor | Casa en HTML | Plantilla para preparar una salida. |
+| Visor | Móvil | Consulta de la escena en un dispositivo. |
+| Visor | Cliente | Presentación en modo cliente. |
+| Visor | Colaboración | Interacción en la sesión local compartida. |
+| Visor | Conocimiento | Consulta de la biblioteca central. |
+| Visor | Cotizador | Consulta del documento y su alcance. |
+| Visor | Documentos | Visualización de PDF y CAD. |
+| Presentación | Presentar | Presentación del proyecto abierto. |
+| Visor | Inicio tradicional | Lanzador tradicional de proyectos. |
+| Visor | Seguimiento automático | Consulta del encargo o de la corrida. |
+| Visor | Obra | Consulta y captura según el rol. |
+| Visor | Panel eléctrico | Revisión de datos de la instalación. |
+| Visor | Presupuesto | Área de costos y partidas. |
+| Visor | Reglamentos | Consulta de fuentes normativas. |
+| Interfaz | Catálogo de interfaz | Muestrario de componentes gráficos. |
+| Interfaz | Prueba de Compacta | Pantalla de comprobación de la interfaz. |
+| Interfaz | Inicio nuevo | Lanzador de la aplicación Compacta. |
+| Interfaz | Monitor | Vista previa con controles de trabajo. |
+| Interfaz | Compacta | Pantalla con el lienzo del proyecto. |
+
+**Cómo aplicarlo**
+
+Dos accesos pueden conducir al mismo proyecto. Una plantilla de salida, una página de prueba y una ventana de trabajo cumplen funciones distintas.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+
+
+##### [G21 · Cómo se desarrolla una interfaz de CC](https://gooddany-ux.github.io/indice.html#apoyo-g21)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Antes de programar otra pantalla, localizar quién genera el dato, cómo se sirve al proyecto correcto, qué componente lo presenta y qué efecto tiene cada control. Una misma operación puede estar visible en varios lugares.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Entrada | El servidor resuelve la entrada según el proyecto. El lanzador y el selector de interfaz llevan al espacio correspondiente. Los módulos de pantalla eligen vistas, paneles y familias de controles. |
+| Información | El motor guarda eventos, opciones y revisiones. Un lector selecciona el encargo, la carpeta o la corrida. Los adaptadores transportan los datos y los componentes representan lo disponible, lo pendiente o la ausencia de lectura. |
+| Interacción | Para modificar algo, la pantalla debe transmitir la orden al responsable del proyecto. Distinguir una consulta de una orden y conservar su recibo. Un clic aceptado no demuestra que la operación concluyó. |
+| Verificación | Comprobar la etiqueta de la sesión, abrir la misma revisión, seguir el dato antes y después del cambio y volver a abrir el resultado. Registrar cualquier conflicto entre lo que se ve y el objeto guardado. |
+
+**Ejemplo**
+
+Una alternativa resulta preferida. Si no hay evidencia de que la vivienda la adoptó, la leyenda debe conservar ese límite en el monitor y en la presentación. Resolver la discrepancia en la fuente que la produce.
+
+**Qué comprobar**
+
+Para una corrección, comprobar el lector sin señal, el proyecto equivocado, el retorno del servidor y la vista final. Conservar el monitor de consulta separado de los botones que ejecutan trabajo.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+
+
+##### [G22 · Avance del ciclo en la tarjeta «Tu casa»](https://gooddany-ux.github.io/indice.html#apoyo-g22)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+«Avance del ciclo automático» identifica una tarjeta del panel «Tu casa». Es distinta del enlace de la Compacta nueva y de la ventana de seguimiento. Su presencia depende del modo y de una opción específica.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Dónde aparece | Se ancla a la franja del visor. Requiere el modo Compacta de esa barra y una opción del ciclo que viene apagada por omisión. Por ello puede haber una corrida sin esa tarjeta. |
+| Qué muestra | Agrupa los pasos disponibles en seis momentos posibles. Ofrece los pasos hechos, la operación actual o la siguiente y «Ver cómo se comprobó» con detalle, duración y miniatura cuando existen. |
+| Qué se puede hacer | «Continuar» utiliza el botón existente de Desarrollar vivienda. «Detener» llama al control de detención del proyecto. No conviene pulsarlos para comprobar si se está actualizando la imagen. |
+| Qué puede acompañarla | «Cuéntame tu casa» comparte la opción del ciclo. Las tarjetas «Ver cómo se comporta» y «Obra y calendario» tienen condiciones propias. La barra de diez accesos de G10 también se habilita por separado. |
+
+**Ejemplo**
+
+Si se ve la casa y falta la tarjeta, distinguir qué interfaz se abrió y si el panel está habilitado. Para observar el proyecto, usar «Ver seguimiento en vivo» cuando se ofrezca, o el acceso de Seguimiento automático.
+
+**Qué comprobar**
+
+Distinguir un fallo de lectura de la ausencia de pasos registrados. Verificar la preferencia efectiva en cada sesión.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+
+
+
+##### [G23 · Iniciar el trabajo y examinar el proceso](https://gooddany-ux.github.io/indice.html#apoyo-g23)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La vista de actividad y el control de desarrollo comparten proyecto. Para saber si ya existe una ejecución, consultar su estado antes de enviar una orden. El nombre del proyecto por sí solo no distingue dos corridas.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Desarrollar vivienda | El panel permite «Ver plan», «Iniciar o continuar» y «Actualizar avance». La vista de plan solicita una previsión sin aplicar. Iniciar o continuar sí pide al motor trabajo hasta borrador coordinado. |
+| Proceso | El botón «Proceso» y la franja de actividad abren el detalle. El visor consulta el proceso vivo, los recibos y la línea de tiempo. Se puede pedir una detención. Que se haya pedido no demuestra que el proceso ya paró. |
+| Misiones | Este panel recoge el estado de una misión y, si corresponde, la pregunta que debe resolver el responsable. Responder, avanzar y cancelar son acciones del operador. Identificar la misión antes de actuar. |
+| Seguimiento de escritorio | El lanzador puede abrir «CC Arquitectura · Seguimiento» en una ventana secundaria. Consulta la identidad del visor y la correspondencia del encargo o la corrida. La ventana usa el mismo seguimiento que el navegador. |
+
+**Ejemplo**
+
+Para saber si el motor sigue distribuyendo recámaras, observar la corrida y su última señal. Para investigar cuándo cambió una puerta, revisar el recibo y las revisiones en Proceso. Para desarrollar el encargo, usar la orden de vivienda sólo si corresponde.
+
+**Qué comprobar**
+
+Verificar el proyecto de la respuesta, la orden y el estado guardado. Antes de continuar, comprobar que no haya otra solicitud en curso. El alcance «borrador coordinado» deja la revisión profesional abierta.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+
+
+
+##### [G24 · Qué usar para seguir el ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g24)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Para ver qué ocurre sin pedir trabajo, la entrada principal es Seguimiento automático. Este cuadro compara los controles que se pueden confundir. Selecciona la primera columna para volver al apartado correspondiente.
+
+| Lugar | Qué muestra | Qué cambia si se usa |
+|---|---|---|
+| [Inicio · G7](https://gooddany-ux.github.io/indice.html#apoyo-g7) | En el Inicio tradicional aparece «Ver seguimiento» si el proyecto aporta el estado. Puede haber una acción para seguir en segundo plano. | Abrir el enlace lleva a la consulta. El panel de origen tiene sus propios controles, incluidos los de detención. |
+| [Compacta · G11](https://gooddany-ux.github.io/indice.html#apoyo-g11) | La tarjeta puede ofrecer «Ver seguimiento en vivo» una vez identificada la carpeta. | El enlace abre una pestaña de seguimiento. Consultarlo no pone a trabajar al motor. |
+| [Seguimiento automático · G11](https://gooddany-ux.github.io/indice.html#apoyo-g11) | En pestaña o ventana secundaria. Corrida, estado, actividad e imágenes disponibles. Admite consulta por encargo. | Sólo lectura. Elige qué seguir. «Volver a lo más reciente» cambia la vista después de consultar un fotograma anterior. |
+| [Tu casa · G22](https://gooddany-ux.github.io/indice.html#apoyo-g22) | Tarjeta opcional de avance, con momentos y pasos terminados. | Puede llamar a Desarrollar vivienda o solicitar una detención. Su ausencia no indica que el ciclo esté detenido. |
+| [Proceso · G23](https://gooddany-ux.github.io/indice.html#apoyo-g23) | Operación, recibos y revisiones del proyecto en el visor. | Permite examinar la historia y pedir una detención. Revisar la última señal antes de actuar. |
+| [Desarrollar vivienda · G23](https://gooddany-ux.github.io/indice.html#apoyo-g23) | Plan del trabajo, estado de una solicitud y avance recuperado. | «Ver plan» y «Actualizar avance» son diferentes de «Iniciar o continuar». Esta última es la orden para trabajar. |
+| [Monitor · G14](https://gooddany-ux.github.io/indice.html#apoyo-g14) | Vista previa de interfaz con estado, detalles y órdenes disponibles. | Puede solicitar trabajo y detenerlo. No confundir el nombre corto «Monitor» con la ventana de lectura. |
+
+**Cómo aplicarlo**
+
+Una sola casa puede tener muchas corridas. Para asociar el dibujo a la acción son necesarios el proyecto, la corrida, la hora del último dato y la revisión guardada.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [2.10 · Modelado tridimensional, visualización y renderizado](https://gooddany-ux.github.io/indice.html#cap-2-10)
+
+
+
+##### [G25 · Qué se comprobó sobre las pantallas](https://gooddany-ux.github.io/indice.html#apoyo-g25)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+La revisión documental permite identificar archivos presentes, condiciones de montaje, mensajes, fuentes de datos y controles. La disponibilidad en una sesión abierta requiere comprobar esa sesión. Los casos de prueba indicados son referencias para replicar el examen.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Identidad | El lanzador de seguimiento contrasta la versión y la identidad del visor antes y después de la consulta. Si la sesión cambia durante la comprobación, debe verificarse de nuevo. La etiqueta del archivo instalado y la del proceso son datos distintos. |
+| Encargo | Puede existir antes de que haya carpeta. Una pregunta, un registro histórico o un estado incierto no acreditan que se esté calculando en ese momento. El recorrido por encargo contempla porcentaje sin dato. |
+| Corrida | El porcentaje requiere un plan inequívoco con acciones interpretables. Hay casos de prueba para eventos repetidos, corridas intercaladas, bloqueo, plan incompleto y fin con pendientes. No usar un 100 % de acciones como aprobación. |
+| Pantalla | Para comprobar una sesión, abrir la misma corrida por el acceso adecuado, cotejar la hora, revisar la secuencia disponible y verificar el resultado en la revisión reabierta. No iniciar de nuevo para reconstruir el dato que falta. |
+
+**Ejemplo**
+
+Si dos ventanas difieren, revisar primero si una muestra un encargo y la otra una corrida. Después comparar hora y revisión. Si hay una planta preferida, buscar la prueba de adopción descrita en G13.
+
+**Qué comprobar**
+
+Las pruebas descritas son criterios de contraste. Confirmar en el proyecto concreto la identidad de la sesión, las opciones disponibles y los dibujos producidos por la revisión elegida.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [L59 · Guía del uso a la evidencia](https://gooddany-ux.github.io/lectura/guia-tematica.html)
+
+##### [G26 · Cómo llegar al seguimiento del ciclo automático](https://gooddany-ux.github.io/indice.html#apoyo-g26)
+
+**Lectura de la interfaz** · [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g)
+
+Si la casa ya se está calculando, sigue el trabajo existente. Comprueba primero el nombre del proyecto y la corrida. Elige una de estas vías según la pantalla que tengas abierta.
+
+| Acceso | Dónde entrar | Condición |
+|---|---|---|
+| [Inicio tradicional](https://gooddany-ux.github.io/indice.html#apoyo-g7) | Ver seguimiento | Aparece en el avance cuando se dispone del registro del proyecto. |
+| [Compacta](https://gooddany-ux.github.io/indice.html#apoyo-g11) | Ver seguimiento en vivo | Se ofrece en la tarjeta cuando hay una carpeta identificada. |
+| [Escritorio](https://gooddany-ux.github.io/indice.html#apoyo-g23) | Ventana secundaria | El lanzador comprueba el visor y solicita el seguimiento del encargo o la corrida. |
+
+###### Seguimiento automático
+
+La misma consulta en pestaña o ventana. Se abre por proyecto o por encargo.
+
+| Qué consultar | Cómo interpretarlo |
+|---|---|
+| [Qué está haciendo](https://gooddany-ux.github.io/indice.html#apoyo-g11) | Leer la última señal y la fase. Una ventana abierta puede conservar el último estado de una corrida detenida. |
+| [Qué ha dibujado](https://gooddany-ux.github.io/indice.html#apoyo-g12) | Revisar las imágenes disponibles de la búsqueda, la zonificación y la comparación. Puede faltar una imagen. |
+| [Qué quedó en el modelo](https://gooddany-ux.github.io/indice.html#apoyo-g13) | Separar la preferida, la decisión y la adopción guardada. Confirmar la revisión de la planta y el corte. |
+
+El porcentaje indica acciones terminadas de un plan comprobable. La consulta por encargo puede mostrar etapas sin porcentaje. Para conocer el tiempo restante hace falta una estimación independiente.
+
+###### Otras ventanas con controles
+
+| Panel | Qué puede cambiar |
+|---|---|
+| [Tu casa](https://gooddany-ux.github.io/indice.html#apoyo-g22) | Tarjeta del ciclo opcional. «Continuar» abre el control de vivienda. «Detener» pide una detención. |
+| [Proceso y vivienda](https://gooddany-ux.github.io/indice.html#apoyo-g23) | Consultar actividad y recibos. En Desarrollar vivienda, «Iniciar o continuar» sí solicita trabajo. |
+| [Monitor](https://gooddany-ux.github.io/indice.html#apoyo-g14) | Vista previa. Ofrece órdenes cuando están disponibles. Su existencia no acredita un botón en Inicio. |
+
+**Cómo aplicarlo**
+
+Si ya hay una ejecución en curso, consúltala antes de pedir otra. En G24 se comparan los mandos de cada vista.
+
+[Diagrama del ciclo y sus pantallas](https://gooddany-ux.github.io/ciclo.html#interfaz)
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+
+**Páginas relacionadas**
+
+- [L54 · Pilotos, interfaz y ayudas](https://gooddany-ux.github.io/lectura/pilotos-y-ayuda.html)
+- [Del encargo a la operación](https://gooddany-ux.github.io/ciclo.html)
+- [Cómo funciona CC](https://gooddany-ux.github.io/funcionamiento.html)
+- [T04 · Uso, interfaz y lectura de planos](https://gooddany-ux.github.io/tomos/04.html)
+
 #### [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
 
 ¿Qué información llega al programa de destino? Abre el intercambio en el receptor acordado, busca el mismo objeto y coteja unidades, niveles, propiedades y pérdidas. Documenta el alcance de lectura y edición demostrado.
@@ -11964,6 +18654,844 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/construccion.html#intercambio) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10) · [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19) · [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21) · [T02](https://gooddany-ux.github.io/tomos/02.html) · [T05](https://gooddany-ux.github.io/tomos/05.html) · [F36](https://gooddany-ux.github.io/auditoria.html#estado-F36) · [F37](https://gooddany-ux.github.io/auditoria.html#estado-F37)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se usa
+
+- **Destino del intercambio** · Acordar aplicación receptora, archivo de trabajo, versión de formato y usos que se requieren.
+- **Preparación de la entrega** · Comprobar origen, unidades, pisos, clases, materiales, propiedades y vínculos de identificadores.
+- **Reapertura** · Localizar en el receptor un muro, su puerta y el nivel correspondiente. Contrastar cantidades y posiciones.
+- **Pérdidas de transferencia** · Registrar geometrías simplificadas, atributos ausentes y capacidad de edición. La ida y vuelta requiere una prueba propia.
+
+##### Uso en las tres megaetapas
+
+- [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#cap-1-11) · Comprobar que escalera, descansos y hueco de losa comparten nivel e identidad.
+- [2.9 · Metodología BIM de 1D a 11D](https://gooddany-ux.github.io/indice.html#cap-2-9) · Reabrir el objeto en el receptor y revisar unidades, propiedades y capacidad de edición.
+- [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#cap-3-16) · Conciliar el elemento ejecutado con la revisión final conforme a obra.
+
+##### [H1 · Tipo, ejemplar y representación](https://gooddany-ux.github.io/indice.html#apoyo-h1)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+El catálogo explica qué puede representar una clase de elemento. Una instancia señala cuál existe en un proyecto. Una vista lo muestra de acuerdo con su orientación y el plano de corte.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Tipo de catálogo | Un tipo de ventana define una familia y una función. Su presencia en la lista no acredita que se insertó en una vivienda. |
+| Instancia | La ventana V-03 de este ejemplo tiene ubicación, nivel, dimensiones y muro anfitrión. Una ventana del mismo tipo en otra habitación conserva su propio ID. |
+| Vistas | En planta importa la posición del corte. En alzado, la cara y la oclusión. En una perspectiva, el encuadre y el material. Las tres vistas deben remitir a la misma geometría. |
+| Cambio | Si se ensancha el vano, comprobar dintel, vidrio, acabado, alzado, despiece y partida. Si el objeto se sustituye, conservar la correspondencia de las revisiones. |
+
+**Ejemplo**
+
+Un paño de 4.00 × 2.70 m tiene 10.80 m². Un vano de 1.20 × 1.50 m descuenta 1.80 m². Quedan 9.00 m² en esa cara, antes de retornos y del criterio de medición de la partida.
+
+**Qué comprobar**
+
+Contrastar ID y caras en planta, alzado, cuadro de vanos y medición. El ejemplo aritmético no sustituye la medición de un muro real.
+
+**Aplicación en el proyecto**
+
+- [1.11 · Diseño multinivel y circulación vertical](https://gooddany-ux.github.io/indice.html#cap-1-11)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+- [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#cap-2-1)
+- [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#cap-2-4)
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+- [3.2 · Preparación del terreno y replanteo](https://gooddany-ux.github.io/indice.html#cap-3-2)
+- [3.14 · Terminación de la obra](https://gooddany-ux.github.io/indice.html#cap-3-14)
+- [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#cap-3-16)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+
+**Páginas relacionadas**
+
+- [L68 · Soportes y vínculos verticales](https://gooddany-ux.github.io/lectura/apoyo-vertical.html)
+- [Datos, BIM e interoperabilidad](https://gooddany-ux.github.io/areas/datos-bim.html)
+- [Qué se dibuja y cómo](https://gooddany-ux.github.io/elementos.html)
+
+**En el ciclo automático**
+
+- [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07)
+- [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13)
+- [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19)
+
+##### [H2 · Familias de construcción](https://gooddany-ux.github.io/indice.html#apoyo-h2)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Referencia resumida de los conjuntos que se coordinan al modelar. La clasificación siguiente desarrolla el catálogo completo de tipos.
+
+El catálogo de CC contiene 391 tipos. El cuadro sintetiza familias constructivas y las fichas por identificador se reúnen en IV · H.
+
+| Familia | Elementos representativos |
+|---|---|
+| Terreno | Superficies, plataformas, excavaciones y rellenos. |
+| Cimentación | Zapatas, contratrabes, losas de cimentación y elementos de apoyo. |
+| Estructura | Columnas, vigas, trabes, castillos y cerramientos. |
+| Albañilería | Muros, divisiones, pretiles, muretes y vanos. |
+| Horizontales | Losas, firmes, pisos, cubiertas y plafones. |
+| Circulación vertical | Escaleras, rampas, descansos y elevadores. |
+| Aberturas | Puertas, ventanas, cancelería y portones. |
+| Acabados | Aplanados, recubrimientos, pintura e impermeabilización. |
+| Instalaciones | Equipos, tuberías, conexiones, registros y salidas. |
+| Mobiliario fijo | Cocinas, clósets, muebles de baño y carpintería. |
+| Exteriores | Bardas, jardinería, pavimentos y equipamiento. |
+
+Cada elemento tendría información sobre sus dimensiones, función, representación gráfica, relación con otros elementos, materiales, proceso constructivo y cuantificación.
+
+**Cómo aplicarlo**
+
+La siguiente consulta agrupa los tipos del catálogo en 22 familias. Seleccionar una fila permite consultar su descripción en el Atlas.
+
+**Aplicación en el proyecto**
+
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+- [3.3 · Secuencia completa de construcción](https://gooddany-ux.github.io/indice.html#cap-3-3)
+
+**Páginas relacionadas**
+
+- [L39 · Propiedades físicas](https://gooddany-ux.github.io/lectura/fisica-alcance.html)
+- [Estructuras y cimentación](https://gooddany-ux.github.io/areas/estructuras.html)
+
+##### [H3 · Índice de las 22 familias](https://gooddany-ux.github.io/indice.html#apoyo-h3)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Lista de familias del catálogo con su número de tipos. Para buscar una pieza en el modelo hacen falta además el expediente, la revisión y el identificador del ejemplar.
+
+| Familia | Grupo | Tipos |
+|---|---|---|
+| [Composición volumétrica y espacios](https://gooddany-ux.github.io/elementos.html#familia-composicion) | Volumen y espacio | 28 |
+| [Locales y espacios](https://gooddany-ux.github.io/elementos.html#familia-espacio) | Volumen y espacio | 15 |
+| [Muros y divisiones](https://gooddany-ux.github.io/elementos.html#familia-muro) | Envolvente | 32 |
+| [Estructura y cimentación](https://gooddany-ux.github.io/elementos.html#familia-estructura) | Estructura | 28 |
+| [Puertas, ventanas y vanos](https://gooddany-ux.github.io/elementos.html#familia-vano) | Huecos y luz | 26 |
+| [Luz cenital y natural](https://gooddany-ux.github.io/elementos.html#familia-luz_natural) | Huecos y luz | 5 |
+| [Cubiertas y azoteas](https://gooddany-ux.github.io/elementos.html#familia-cubierta) | Envolvente | 14 |
+| [Elementos de fachada](https://gooddany-ux.github.io/elementos.html#familia-fachada) | Envolvente | 21 |
+| [Escaleras, rampas y circulación vertical](https://gooddany-ux.github.io/elementos.html#familia-escalera) | Circulación | 16 |
+| [Barandales y protecciones](https://gooddany-ux.github.io/elementos.html#familia-barandal) | Circulación | 5 |
+| [Paisajismo, agua y vida exterior](https://gooddany-ux.github.io/elementos.html#familia-paisajismo) | Exterior y agua | 26 |
+| [Iluminación arquitectónica](https://gooddany-ux.github.io/elementos.html#familia-iluminacion) | Huecos y luz | 19 |
+| [Carpintería](https://gooddany-ux.github.io/elementos.html#familia-carpinteria) | Interiorismo | 18 |
+| [Aluminio y vidrio](https://gooddany-ux.github.io/elementos.html#familia-aluminio_vidrio) | Envolvente | 9 |
+| [Herrería](https://gooddany-ux.github.io/elementos.html#familia-herreria) | Interiorismo | 9 |
+| [Albañilería y obra negra](https://gooddany-ux.github.io/elementos.html#familia-albanileria) | Estructura | 9 |
+| [Acabados y recubrimientos](https://gooddany-ux.github.io/elementos.html#familia-acabado) | Interiorismo | 15 |
+| [Mobiliario y equipo](https://gooddany-ux.github.io/elementos.html#familia-mobiliario) | Interiorismo | 35 |
+| [Instalaciones](https://gooddany-ux.github.io/elementos.html#familia-instalacion) | Instalaciones | 25 |
+| [Instalaciones especiales (opcionales)](https://gooddany-ux.github.io/elementos.html#familia-especial) | Instalaciones | 12 |
+| [Elementos de dibujo y documentación](https://gooddany-ux.github.io/elementos.html#familia-documentacion) | Documentación y organización | 15 |
+| [Organización del modelo](https://gooddany-ux.github.io/elementos.html#familia-organizacion) | Documentación y organización | 9 |
+
+**Aplicación en el proyecto**
+
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+- [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#cap-3-4)
+
+**Páginas relacionadas**
+
+- [Qué se dibuja y cómo](https://gooddany-ux.github.io/elementos.html)
+
+##### [H4 · Catálogo de 391 tipos de elemento](https://gooddany-ux.github.io/indice.html#apoyo-h4)
+
+**Referencia documental** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+391 tipos agrupados en 22 familias. Una ficha identifica un tipo de catálogo. Para comprobar su empleo, buscar una instancia y su ID en un proyecto.
+
+| ID y elemento | Familia | Función de referencia | Catálogo |
+|---|---|---|---|
+| [COMP-L · Esquema en L](https://gooddany-ux.github.io/elementos.html#COMP-L) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-U · Esquema en U con patio central](https://gooddany-ux.github.io/elementos.html#COMP-U) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-H · Pabellones en H](https://gooddany-ux.github.io/elementos.html#COMP-H) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-ESC · Esquema escalonado por terreno](https://gooddany-ux.github.io/elementos.html#COMP-ESC) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-SUS · Prisma con sustracción](https://gooddany-ux.github.io/elementos.html#COMP-SUS) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-RECT · Volumen rectangular (caja)](https://gooddany-ux.github.io/elementos.html#COMP-RECT) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [COMP-DESF · Desfase volumétrico de planta alta](https://gooddany-ux.github.io/elementos.html#COMP-DESF) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-VOLHAB · Volado habitable](https://gooddany-ux.github.io/elementos.html#COMP-VOLHAB) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-DOBLE · Doble altura](https://gooddany-ux.github.io/elementos.html#COMP-DOBLE) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-MEZZ · Mezzanine](https://gooddany-ux.github.io/elementos.html#COMP-MEZZ) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-HUND · Sala hundida](https://gooddany-ux.github.io/elementos.html#COMP-HUND) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-MEDIO · Medio nivel (split level)](https://gooddany-ux.github.io/elementos.html#COMP-MEDIO) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-ELEV · Plataforma elevada](https://gooddany-ux.github.io/elementos.html#COMP-ELEV) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-ALTPROP · Altura libre propia por local](https://gooddany-ux.github.io/elementos.html#COMP-ALTPROP) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-PATIO · Patio de luz](https://gooddany-ux.github.io/elementos.html#COMP-PATIO) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [COMP-PUENTE · Puente o pasarela acristalada](https://gooddany-ux.github.io/elementos.html#COMP-PUENTE) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-PORT · Pórtico de acceso](https://gooddany-ux.github.io/elementos.html#COMP-PORT) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-ZAG · Zaguán](https://gooddany-ux.github.io/elementos.html#COMP-ZAG) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [COMP-TERR · Terraza](https://gooddany-ux.github.io/elementos.html#COMP-TERR) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [COMP-BALC · Balcón](https://gooddany-ux.github.io/elementos.html#COMP-BALC) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [COMP-ROOF · Roof garden](https://gooddany-ux.github.io/elementos.html#COMP-ROOF) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-OBLIC · Volumen no ortogonal](https://gooddany-ux.github.io/elementos.html#COMP-OBLIC) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-CURVO · Volumen curvo](https://gooddany-ux.github.io/elementos.html#COMP-CURVO) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-CASCARON · Cascarón o lámina curva](https://gooddany-ux.github.io/elementos.html#COMP-CASCARON) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-FORMA-LIBRE · Forma libre (morph)](https://gooddany-ux.github.io/elementos.html#COMP-FORMA-LIBRE) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | En desarrollo |
+| [COMP-MASA · Masa conceptual](https://gooddany-ux.github.io/elementos.html#COMP-MASA) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [COMP-BUHARDILLA · Buhardilla](https://gooddany-ux.github.io/elementos.html#COMP-BUHARDILLA) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Pendiente |
+| [COMP-ATRIO · Atrio](https://gooddany-ux.github.io/elementos.html#COMP-ATRIO) | Composición volumétrica y espacios | ordena el volumen y la masa de la casa | Parcial |
+| [ESP-LOCAL · Local o recinto](https://gooddany-ux.github.io/elementos.html#ESP-LOCAL) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-DIV · Dividir un espacio](https://gooddany-ux.github.io/elementos.html#ESP-DIV) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-SUITE · Suite de recámara](https://gooddany-ux.github.io/elementos.html#ESP-SUITE) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-PASO · Paso abierto entre locales](https://gooddany-ux.github.io/elementos.html#ESP-PASO) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-VEST · Vestidor](https://gooddany-ux.github.io/elementos.html#ESP-VEST) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-COCH · Cochera](https://gooddany-ux.github.io/elementos.html#ESP-COCH) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-CUARTO-MAQ · Cuarto de máquinas](https://gooddany-ux.github.io/elementos.html#ESP-CUARTO-MAQ) | Locales y espacios | aloja una actividad o uso | En desarrollo |
+| [ESP-SITE · Site o cuarto de telecomunicaciones](https://gooddany-ux.github.io/elementos.html#ESP-SITE) | Locales y espacios | aloja una actividad o uso | En desarrollo |
+| [ESP-NIVEL · Nivel o piso](https://gooddany-ux.github.io/elementos.html#ESP-NIVEL) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-SOTANO · Sótano o semisótano](https://gooddany-ux.github.io/elementos.html#ESP-SOTANO) | Locales y espacios | aloja una actividad o uso | Pendiente |
+| [ESP-AREA · Área de cálculo (COS, CUS, área libre)](https://gooddany-ux.github.io/elementos.html#ESP-AREA) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-CAJON · Cajón de estacionamiento](https://gooddany-ux.github.io/elementos.html#ESP-CAJON) | Locales y espacios | aloja una actividad o uso | Parcial |
+| [ESP-CIRC · Circulación o pasillo](https://gooddany-ux.github.io/elementos.html#ESP-CIRC) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-SERV · Patio de servicio](https://gooddany-ux.github.io/elementos.html#ESP-SERV) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [ESP-BODEGA · Bodega](https://gooddany-ux.github.io/elementos.html#ESP-BODEGA) | Locales y espacios | aloja una actividad o uso | Disponible |
+| [MUR-TAB · Muro de tabique rojo recocido](https://gooddany-ux.github.io/elementos.html#MUR-TAB) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-BLOCK · Muro de block de concreto](https://gooddany-ux.github.io/elementos.html#MUR-BLOCK) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-NOVA · Muro de Novablock](https://gooddany-ux.github.io/elementos.html#MUR-NOVA) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-TABIMAX · Muro de Tabimax](https://gooddany-ux.github.io/elementos.html#MUR-TABIMAX) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-TABICON · Muro de tabicón](https://gooddany-ux.github.io/elementos.html#MUR-TABICON) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-CONC · Muro de concreto armado](https://gooddany-ux.github.io/elementos.html#MUR-CONC) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-RIG · Muro de rigidez](https://gooddany-ux.github.io/elementos.html#MUR-RIG) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-TIZON · Muro a tizón](https://gooddany-ux.github.io/elementos.html#MUR-TIZON) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-MACHON · Machón de concreto](https://gooddany-ux.github.io/elementos.html#MUR-MACHON) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-NUEVO · Muro](https://gooddany-ux.github.io/elementos.html#MUR-NUEVO) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-EDIT · Editar, mover o estirar muro](https://gooddany-ux.github.io/elementos.html#MUR-EDIT) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-ALT · Altura de muro](https://gooddany-ux.github.io/elementos.html#MUR-ALT) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-TABLA · Muro de tablaroca](https://gooddany-ux.github.io/elementos.html#MUR-TABLA) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-FALSO · Muro falso](https://gooddany-ux.github.io/elementos.html#MUR-FALSO) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-CRIS · Muro de cristal templado](https://gooddany-ux.github.io/elementos.html#MUR-CRIS) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-CEL · Celosía](https://gooddany-ux.github.io/elementos.html#MUR-CEL) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-BARDA · Barda perimetral o colindancia](https://gooddany-ux.github.io/elementos.html#MUR-BARDA) | Muros y divisiones | separa, cierra o carga entre espacios | Parcial |
+| [MUR-PRETIL · Pretil](https://gooddany-ux.github.io/elementos.html#MUR-PRETIL) | Muros y divisiones | separa, cierra o carga entre espacios | Disponible |
+| [MUR-CONT · Muro de contención](https://gooddany-ux.github.io/elementos.html#MUR-CONT) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-PIEDRA · Muro de piedra](https://gooddany-ux.github.io/elementos.html#MUR-PIEDRA) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-ADOBE · Muro de adobe](https://gooddany-ux.github.io/elementos.html#MUR-ADOBE) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-TAPIAL · Muro de tierra apisonada](https://gooddany-ux.github.io/elementos.html#MUR-TAPIAL) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-OBLIC · Muro oblicuo](https://gooddany-ux.github.io/elementos.html#MUR-OBLIC) | Muros y divisiones | separa, cierra o carga entre espacios | En desarrollo |
+| [MUR-CURVO · Muro curvo](https://gooddany-ux.github.io/elementos.html#MUR-CURVO) | Muros y divisiones | separa, cierra o carga entre espacios | En desarrollo |
+| [MUR-VERDE · Muro verde o jardín vertical](https://gooddany-ux.github.io/elementos.html#MUR-VERDE) | Muros y divisiones | separa, cierra o carga entre espacios | En desarrollo |
+| [MUR-LLORON · Muro llorón](https://gooddany-ux.github.io/elementos.html#MUR-LLORON) | Muros y divisiones | separa, cierra o carga entre espacios | En desarrollo |
+| [MUR-APILADO · Muro apilado (dos sistemas en altura)](https://gooddany-ux.github.io/elementos.html#MUR-APILADO) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-MULTICAPA · Muro multicapa](https://gooddany-ux.github.io/elementos.html#MUR-MULTICAPA) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-REMATE · Remate de muro](https://gooddany-ux.github.io/elementos.html#MUR-REMATE) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-ENTRECALLE · Entrecalle o junta decorativa](https://gooddany-ux.github.io/elementos.html#MUR-ENTRECALLE) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [MUR-NICHO · Nicho](https://gooddany-ux.github.io/elementos.html#MUR-NICHO) | Muros y divisiones | separa, cierra o carga entre espacios | En desarrollo |
+| [MUR-PANEL · Muro de panel prefabricado](https://gooddany-ux.github.io/elementos.html#MUR-PANEL) | Muros y divisiones | separa, cierra o carga entre espacios | Pendiente |
+| [EST-ZAP-AIS · Zapata aislada](https://gooddany-ux.github.io/elementos.html#EST-ZAP-AIS) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-ZAP-COR · Zapata corrida](https://gooddany-ux.github.io/elementos.html#EST-ZAP-COR) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-PIEDRA · Cimiento de piedra braza](https://gooddany-ux.github.io/elementos.html#EST-PIEDRA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-CTRABE · Contratrabe](https://gooddany-ux.github.io/elementos.html#EST-CTRABE) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Parcial |
+| [EST-LOSACIM · Losa de cimentación](https://gooddany-ux.github.io/elementos.html#EST-LOSACIM) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-PILOTE · Pilote o pila](https://gooddany-ux.github.io/elementos.html#EST-PILOTE) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-DALAD · Dala de desplante](https://gooddany-ux.github.io/elementos.html#EST-DALAD) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-CAST · Castillo](https://gooddany-ux.github.io/elementos.html#EST-CAST) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-DALA · Dala o cerramiento](https://gooddany-ux.github.io/elementos.html#EST-DALA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-COL · Columna de concreto](https://gooddany-ux.github.io/elementos.html#EST-COL) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-COLAC · Columna o poste de acero](https://gooddany-ux.github.io/elementos.html#EST-COLAC) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-TRABE · Trabe de concreto](https://gooddany-ux.github.io/elementos.html#EST-TRABE) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-IPR · Viga de acero IPR](https://gooddany-ux.github.io/elementos.html#EST-IPR) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Parcial |
+| [EST-LOSA · Losa maciza](https://gooddany-ux.github.io/elementos.html#EST-LOSA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-RETIC · Losa reticular](https://gooddany-ux.github.io/elementos.html#EST-RETIC) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-VIGBOV · Losa de vigueta y bovedilla](https://gooddany-ux.github.io/elementos.html#EST-VIGBOV) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-LOSACERO · Losacero](https://gooddany-ux.github.io/elementos.html#EST-LOSACERO) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-FIRME · Firme de concreto](https://gooddany-ux.github.io/elementos.html#EST-FIRME) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-CARTELA · Cartela o ménsula](https://gooddany-ux.github.io/elementos.html#EST-CARTELA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | En desarrollo |
+| [EST-JUNTA · Junta constructiva](https://gooddany-ux.github.io/elementos.html#EST-JUNTA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-DIAGONAL · Contraventeo o diagonal](https://gooddany-ux.github.io/elementos.html#EST-DIAGONAL) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-ARMADURA · Armadura](https://gooddany-ux.github.io/elementos.html#EST-ARMADURA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-POLIN · Polín o larguero](https://gooddany-ux.github.io/elementos.html#EST-POLIN) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-PLACA · Placa base y anclas](https://gooddany-ux.github.io/elementos.html#EST-PLACA) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Pendiente |
+| [EST-ARMADO · Armado de refuerzo](https://gooddany-ux.github.io/elementos.html#EST-ARMADO) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Parcial |
+| [EST-EJE · Eje estructural](https://gooddany-ux.github.io/elementos.html#EST-EJE) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Disponible |
+| [EST-VOLADIZO · Trabe en voladizo](https://gooddany-ux.github.io/elementos.html#EST-VOLADIZO) | Estructura y cimentación | recibe y baja las cargas a la cimentación | En desarrollo |
+| [EST-LOSA-INCL · Losa inclinada](https://gooddany-ux.github.io/elementos.html#EST-LOSA-INCL) | Estructura y cimentación | recibe y baja las cargas a la cimentación | Parcial |
+| [VAN-PTA · Puerta abatible](https://gooddany-ux.github.io/elementos.html#VAN-PTA) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-PTA-COR · Puerta corrediza](https://gooddany-ux.github.io/elementos.html#VAN-PTA-COR) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-PTA-DOB · Puerta doble](https://gooddany-ux.github.io/elementos.html#VAN-PTA-DOB) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-BOLSILLO · Puerta o cancel en bolsillo](https://gooddany-ux.github.io/elementos.html#VAN-BOLSILLO) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-PLEG · Cancel plegable](https://gooddany-ux.github.io/elementos.html#VAN-PLEG) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-PIVOT · Puerta pivotante de gran formato](https://gooddany-ux.github.io/elementos.html#VAN-PIVOT) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-ACCESO · Puerta principal](https://gooddany-ux.github.io/elementos.html#VAN-ACCESO) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-PORTON · Portón o puerta de cochera](https://gooddany-ux.github.io/elementos.html#VAN-PORTON) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-VEN · Ventana corrediza](https://gooddany-ux.github.io/elementos.html#VAN-VEN) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-VEN-FIJA · Ventana fija](https://gooddany-ux.github.io/elementos.html#VAN-VEN-FIJA) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-VEN-PROY · Ventana proyectante](https://gooddany-ux.github.io/elementos.html#VAN-VEN-PROY) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-ESQ · Ventana en esquina sin poste](https://gooddany-ux.github.io/elementos.html#VAN-ESQ) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-TRON · Tronera o ventana alta (clerestorio)](https://gooddany-ux.github.io/elementos.html#VAN-TRON) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-DOBLE · Ventanal de doble altura](https://gooddany-ux.github.io/elementos.html#VAN-DOBLE) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-PISO-TECHO · Ventanal de piso a techo](https://gooddany-ux.github.io/elementos.html#VAN-PISO-TECHO) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-CIRC · Ojo de buey](https://gooddany-ux.github.io/elementos.html#VAN-CIRC) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | En desarrollo |
+| [VAN-ARCO · Vano en arco](https://gooddany-ux.github.io/elementos.html#VAN-ARCO) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Pendiente |
+| [VAN-CAMBIAR · Cambiar o mover un vano](https://gooddany-ux.github.io/elementos.html#VAN-CAMBIAR) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-GIRAR · Girar puerta](https://gooddany-ux.github.io/elementos.html#VAN-GIRAR) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Disponible |
+| [VAN-MOSQ · Mosquitero](https://gooddany-ux.github.io/elementos.html#VAN-MOSQ) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Pendiente |
+| [VAN-CONTRAV · Contraventana o postigo](https://gooddany-ux.github.io/elementos.html#VAN-CONTRAV) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Pendiente |
+| [VAN-HUECO · Hueco en muro o losa](https://gooddany-ux.github.io/elementos.html#VAN-HUECO) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-DUCTO · Ducto vertical](https://gooddany-ux.github.io/elementos.html#VAN-DUCTO) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-PORTICO-VID · Puerta de cristal templado](https://gooddany-ux.github.io/elementos.html#VAN-PORTICO-VID) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-GUILLOTINA · Ventana de guillotina](https://gooddany-ux.github.io/elementos.html#VAN-GUILLOTINA) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Parcial |
+| [VAN-PERSIANA-ALU · Ventana con persiana integrada](https://gooddany-ux.github.io/elementos.html#VAN-PERSIANA-ALU) | Puertas, ventanas y vanos | comunica, ilumina o ventila a través de un muro | Pendiente |
+| [LUZ-DOMO · Domo](https://gooddany-ux.github.io/elementos.html#LUZ-DOMO) | Luz cenital y natural | lleva luz cenital al interior | Disponible |
+| [LUZ-DOMO-LIN · Domo lineal bañador de muro](https://gooddany-ux.github.io/elementos.html#LUZ-DOMO-LIN) | Luz cenital y natural | lleva luz cenital al interior | En desarrollo |
+| [LUZ-PERG-CRIS · Pergolado de cristal sobre vigas](https://gooddany-ux.github.io/elementos.html#LUZ-PERG-CRIS) | Luz cenital y natural | lleva luz cenital al interior | En desarrollo |
+| [LUZ-LINTERN · Linternilla](https://gooddany-ux.github.io/elementos.html#LUZ-LINTERN) | Luz cenital y natural | lleva luz cenital al interior | En desarrollo |
+| [LUZ-TUBO · Tubo de luz solar](https://gooddany-ux.github.io/elementos.html#LUZ-TUBO) | Luz cenital y natural | lleva luz cenital al interior | En desarrollo |
+| [CUB-PLANA · Azotea plana](https://gooddany-ux.github.io/elementos.html#CUB-PLANA) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Disponible |
+| [CUB-AGUAS · Cubierta inclinada a una, dos o cuatro aguas](https://gooddany-ux.github.io/elementos.html#CUB-AGUAS) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Disponible |
+| [CUB-ALERO · Alero](https://gooddany-ux.github.io/elementos.html#CUB-ALERO) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Parcial |
+| [CUB-CANALON · Canalón y bajada pluvial](https://gooddany-ux.github.io/elementos.html#CUB-CANALON) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Disponible |
+| [CUB-LIMAHOYA · Limahoya y limatesa](https://gooddany-ux.github.io/elementos.html#CUB-LIMAHOYA) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | En desarrollo |
+| [CUB-MARIP · Cubierta mariposa](https://gooddany-ux.github.io/elementos.html#CUB-MARIP) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Pendiente |
+| [CUB-BOVEDA · Bóveda](https://gooddany-ux.github.io/elementos.html#CUB-BOVEDA) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Pendiente |
+| [CUB-VERDE · Cubierta verde](https://gooddany-ux.github.io/elementos.html#CUB-VERDE) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | En desarrollo |
+| [CUB-IMPER · Impermeabilización](https://gooddany-ux.github.io/elementos.html#CUB-IMPER) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Parcial |
+| [CUB-PENDIENTE · Pendiente de azotea y relleno](https://gooddany-ux.github.io/elementos.html#CUB-PENDIENTE) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Parcial |
+| [CUB-IMPOSTA · Imposta o faldón](https://gooddany-ux.github.io/elementos.html#CUB-IMPOSTA) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Parcial |
+| [CUB-PLAFON-EXT · Plafón exterior de alero](https://gooddany-ux.github.io/elementos.html#CUB-PLAFON-EXT) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | En desarrollo |
+| [CUB-TRAGALUZ-POLI · Cubierta de policarbonato](https://gooddany-ux.github.io/elementos.html#CUB-TRAGALUZ-POLI) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Pendiente |
+| [CUB-PRETIL-REMATE · Remate de pretil](https://gooddany-ux.github.io/elementos.html#CUB-PRETIL-REMATE) | Cubiertas y azoteas | cierra y protege por arriba y desaloja el agua | Pendiente |
+| [FAC-VOLADO · Volado (losa en cantiléver)](https://gooddany-ux.github.io/elementos.html#FAC-VOLADO) | Elementos de fachada | compone y protege la cara exterior | Parcial |
+| [FAC-MARCO-L · Marco arquitectónico en L invertida](https://gooddany-ux.github.io/elementos.html#FAC-MARCO-L) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-MARCO-U · Marco envolvente en U](https://gooddany-ux.github.io/elementos.html#FAC-MARCO-U) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-CARTELA · Cartela o pantalla vertical](https://gooddany-ux.github.io/elementos.html#FAC-CARTELA) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-CEL · Celosía de fachada (segunda piel)](https://gooddany-ux.github.io/elementos.html#FAC-CEL) | Elementos de fachada | compone y protege la cara exterior | Disponible |
+| [FAC-QUIEBRA · Quiebrasol](https://gooddany-ux.github.io/elementos.html#FAC-QUIEBRA) | Elementos de fachada | compone y protege la cara exterior | Disponible |
+| [FAC-JARD · Jardinera arquitectónica](https://gooddany-ux.github.io/elementos.html#FAC-JARD) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-PERG · Pérgola](https://gooddany-ux.github.io/elementos.html#FAC-PERG) | Elementos de fachada | compone y protege la cara exterior | Disponible |
+| [FAC-REMETIDO · Remetimiento de planta baja](https://gooddany-ux.github.io/elementos.html#FAC-REMETIDO) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-ZOC · Zoclo o rodapié de fachada](https://gooddany-ux.github.io/elementos.html#FAC-ZOC) | Elementos de fachada | compone y protege la cara exterior | Pendiente |
+| [FAC-CORNISA · Cornisa o moldura](https://gooddany-ux.github.io/elementos.html#FAC-CORNISA) | Elementos de fachada | compone y protege la cara exterior | Pendiente |
+| [FAC-GOTERO · Gotero](https://gooddany-ux.github.io/elementos.html#FAC-GOTERO) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-REJA · Reja o protección de ventana](https://gooddany-ux.github.io/elementos.html#FAC-REJA) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-TOLDO · Toldo o marquesina](https://gooddany-ux.github.io/elementos.html#FAC-TOLDO) | Elementos de fachada | compone y protege la cara exterior | Pendiente |
+| [FAC-CHIMENEA · Chimenea](https://gooddany-ux.github.io/elementos.html#FAC-CHIMENEA) | Elementos de fachada | compone y protege la cara exterior | Pendiente |
+| [FAC-PROPUESTA · Propuesta de fachadas](https://gooddany-ux.github.io/elementos.html#FAC-PROPUESTA) | Elementos de fachada | compone y protege la cara exterior | Disponible |
+| [FAC-PIEL-METAL · Piel metálica](https://gooddany-ux.github.io/elementos.html#FAC-PIEL-METAL) | Elementos de fachada | compone y protege la cara exterior | Disponible |
+| [FAC-REVESTIMIENTO · Revestimiento ventilado](https://gooddany-ux.github.io/elementos.html#FAC-REVESTIMIENTO) | Elementos de fachada | compone y protege la cara exterior | Pendiente |
+| [FAC-BALCON-FRANCES · Balcón francés](https://gooddany-ux.github.io/elementos.html#FAC-BALCON-FRANCES) | Elementos de fachada | compone y protege la cara exterior | Parcial |
+| [FAC-ENREDADERA · Enredadera o muro trepador](https://gooddany-ux.github.io/elementos.html#FAC-ENREDADERA) | Elementos de fachada | compone y protege la cara exterior | En desarrollo |
+| [FAC-ROTULO · Número oficial y rótulo](https://gooddany-ux.github.io/elementos.html#FAC-ROTULO) | Elementos de fachada | compone y protege la cara exterior | Pendiente |
+| [ESC-RECTA · Escalera recta](https://gooddany-ux.github.io/elementos.html#ESC-RECTA) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-L · Escalera en L](https://gooddany-ux.github.io/elementos.html#ESC-L) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-U · Escalera en U](https://gooddany-ux.github.io/elementos.html#ESC-U) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-METAL · Escalera metálica](https://gooddany-ux.github.io/elementos.html#ESC-METAL) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-VOLADA · Escalera de huellas voladas](https://gooddany-ux.github.io/elementos.html#ESC-VOLADA) | Escaleras, rampas y circulación vertical | comunica niveles | Parcial |
+| [ESC-MONO · Escalera de zanca central](https://gooddany-ux.github.io/elementos.html#ESC-MONO) | Escaleras, rampas y circulación vertical | comunica niveles | En desarrollo |
+| [ESC-HELI · Escalera helicoidal](https://gooddany-ux.github.io/elementos.html#ESC-HELI) | Escaleras, rampas y circulación vertical | comunica niveles | En desarrollo |
+| [ESC-BANCA · Escalera con plataforma o banca](https://gooddany-ux.github.io/elementos.html#ESC-BANCA) | Escaleras, rampas y circulación vertical | comunica niveles | En desarrollo |
+| [ESC-MARINA · Escalera marina](https://gooddany-ux.github.io/elementos.html#ESC-MARINA) | Escaleras, rampas y circulación vertical | comunica niveles | Pendiente |
+| [ESC-RAMPA · Rampa](https://gooddany-ux.github.io/elementos.html#ESC-RAMPA) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-ELEV · Elevador](https://gooddany-ux.github.io/elementos.html#ESC-ELEV) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-HUECO · Hueco de escalera](https://gooddany-ux.github.io/elementos.html#ESC-HUECO) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-ESCALON · Escalón o peldaño suelto](https://gooddany-ux.github.io/elementos.html#ESC-ESCALON) | Escaleras, rampas y circulación vertical | comunica niveles | Pendiente |
+| [ESC-TRAMO · Tramo y descanso](https://gooddany-ux.github.io/elementos.html#ESC-TRAMO) | Escaleras, rampas y circulación vertical | comunica niveles | Disponible |
+| [ESC-PASARELA · Pasarela o puente interior](https://gooddany-ux.github.io/elementos.html#ESC-PASARELA) | Escaleras, rampas y circulación vertical | comunica niveles | En desarrollo |
+| [ESC-ESCAL-EXT · Escalinata exterior](https://gooddany-ux.github.io/elementos.html#ESC-ESCAL-EXT) | Escaleras, rampas y circulación vertical | comunica niveles | Pendiente |
+| [BAR-CRIS · Barandal de cristal templado](https://gooddany-ux.github.io/elementos.html#BAR-CRIS) | Barandales y protecciones | protege contra caídas en bordes y escaleras | Disponible |
+| [BAR-TUB · Barandal tubular](https://gooddany-ux.github.io/elementos.html#BAR-TUB) | Barandales y protecciones | protege contra caídas en bordes y escaleras | Disponible |
+| [BAR-BALA · Barandal de balaustres](https://gooddany-ux.github.io/elementos.html#BAR-BALA) | Barandales y protecciones | protege contra caídas en bordes y escaleras | Disponible |
+| [BAR-CABLE · Barandal de cable](https://gooddany-ux.github.io/elementos.html#BAR-CABLE) | Barandales y protecciones | protege contra caídas en bordes y escaleras | Disponible |
+| [BAR-PASAM · Pasamanos](https://gooddany-ux.github.io/elementos.html#BAR-PASAM) | Barandales y protecciones | protege contra caídas en bordes y escaleras | Parcial |
+| [PAI-ESPEJO · Espejo de agua](https://gooddany-ux.github.io/elementos.html#PAI-ESPEJO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-HUELLAS · Huellas flotantes](https://gooddany-ux.github.io/elementos.html#PAI-HUELLAS) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-ALBERCA · Alberca](https://gooddany-ux.github.io/elementos.html#PAI-ALBERCA) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-CARRIL · Carril de nado](https://gooddany-ux.github.io/elementos.html#PAI-CARRIL) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-JACUZZI · Jacuzzi o chapoteadero](https://gooddany-ux.github.io/elementos.html#PAI-JACUZZI) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-FOGATERO · Fogatero hundido](https://gooddany-ux.github.io/elementos.html#PAI-FOGATERO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-ASADOR · Terraza gourmet con asador](https://gooddany-ux.github.io/elementos.html#PAI-ASADOR) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Parcial |
+| [PAI-ANDADOR · Andador](https://gooddany-ux.github.io/elementos.html#PAI-ANDADOR) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Parcial |
+| [PAI-JARDINERA · Jardinera de piso](https://gooddany-ux.github.io/elementos.html#PAI-JARDINERA) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Parcial |
+| [PAI-AREAVERDE · Área verde y pasto](https://gooddany-ux.github.io/elementos.html#PAI-AREAVERDE) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Disponible |
+| [PAI-ARBOL · Árbol, arbusto y especie vegetal](https://gooddany-ux.github.io/elementos.html#PAI-ARBOL) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Disponible |
+| [PAI-DECK · Deck de madera](https://gooddany-ux.github.io/elementos.html#PAI-DECK) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-PAV · Pavimento exterior](https://gooddany-ux.github.io/elementos.html#PAI-PAV) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Parcial |
+| [PAI-RIEGO · Riego automático](https://gooddany-ux.github.io/elementos.html#PAI-RIEGO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Pendiente |
+| [PAI-CISTERNA-PLU · Captación pluvial](https://gooddany-ux.github.io/elementos.html#PAI-CISTERNA-PLU) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Pendiente |
+| [PAI-JARDIN-SECO · Jardín seco o zen](https://gooddany-ux.github.io/elementos.html#PAI-JARDIN-SECO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-HUERTO · Huerto](https://gooddany-ux.github.io/elementos.html#PAI-HUERTO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Pendiente |
+| [PAI-CANCHA · Cancha o área de juegos](https://gooddany-ux.github.io/elementos.html#PAI-CANCHA) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Pendiente |
+| [PAI-REF · Referencias de jardín](https://gooddany-ux.github.io/elementos.html#PAI-REF) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Disponible |
+| [PAI-TERRENO · Terreno y topografía](https://gooddany-ux.github.io/elementos.html#PAI-TERRENO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Parcial |
+| [PAI-PLATAFORMA · Plataforma de terreno](https://gooddany-ux.github.io/elementos.html#PAI-PLATAFORMA) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-TALUD · Talud](https://gooddany-ux.github.io/elementos.html#PAI-TALUD) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | En desarrollo |
+| [PAI-BOLARDO · Bolardo y mobiliario urbano](https://gooddany-ux.github.io/elementos.html#PAI-BOLARDO) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Parcial |
+| [PAI-REJILLA · Rejilla pluvial o trinchera](https://gooddany-ux.github.io/elementos.html#PAI-REJILLA) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Disponible |
+| [PAI-BARDA-VERDE · Seto o barda verde](https://gooddany-ux.github.io/elementos.html#PAI-BARDA-VERDE) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Disponible |
+| [PAI-GAVION · Gavión](https://gooddany-ux.github.io/elementos.html#PAI-GAVION) | Paisajismo, agua y vida exterior | acondiciona el exterior con vegetación, agua y pavimentos | Pendiente |
+| [ILU-CAJILLO · Cajillo perimetral con tira LED](https://gooddany-ux.github.io/elementos.html#ILU-CAJILLO) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-BANADOR · Bañador de muro](https://gooddany-ux.github.io/elementos.html#ILU-BANADOR) | Iluminación arquitectónica | ilumina y acentúa espacios | En desarrollo |
+| [ILU-PERFIL · Perfil LED lineal empotrado](https://gooddany-ux.github.io/elementos.html#ILU-PERFIL) | Iluminación arquitectónica | ilumina y acentúa espacios | En desarrollo |
+| [ILU-TIRA · Tira LED en perfil](https://gooddany-ux.github.io/elementos.html#ILU-TIRA) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-EMP · Luminaria empotrada](https://gooddany-ux.github.io/elementos.html#ILU-EMP) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-PLAFON · Luminaria de plafón](https://gooddany-ux.github.io/elementos.html#ILU-PLAFON) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-ARB · Arbotante](https://gooddany-ux.github.io/elementos.html#ILU-ARB) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-COLG · Lámpara colgante](https://gooddany-ux.github.io/elementos.html#ILU-COLG) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-ESCALON · Luz de escalón o huella](https://gooddany-ux.github.io/elementos.html#ILU-ESCALON) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-PISO · Luz de piso empotrada](https://gooddany-ux.github.io/elementos.html#ILU-PISO) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-RIEL · Riel con spots](https://gooddany-ux.github.io/elementos.html#ILU-RIEL) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-BALIZA · Baliza de jardín](https://gooddany-ux.github.io/elementos.html#ILU-BALIZA) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-POSTE · Poste de jardín](https://gooddany-ux.github.io/elementos.html#ILU-POSTE) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-REFL · Reflector exterior](https://gooddany-ux.github.io/elementos.html#ILU-REFL) | Iluminación arquitectónica | ilumina y acentúa espacios | Disponible |
+| [ILU-SUMERG · Luz sumergible](https://gooddany-ux.github.io/elementos.html#ILU-SUMERG) | Iluminación arquitectónica | ilumina y acentúa espacios | En desarrollo |
+| [ILU-IES · Perfil fotométrico IES](https://gooddany-ux.github.io/elementos.html#ILU-IES) | Iluminación arquitectónica | ilumina y acentúa espacios | En desarrollo |
+| [ILU-ESCENAS · Escenas de iluminación y atenuación](https://gooddany-ux.github.io/elementos.html#ILU-ESCENAS) | Iluminación arquitectónica | ilumina y acentúa espacios | En desarrollo |
+| [ILU-CIRCUITO · Circuito y apagador de escena](https://gooddany-ux.github.io/elementos.html#ILU-CIRCUITO) | Iluminación arquitectónica | ilumina y acentúa espacios | Parcial |
+| [ILU-SENSOR · Sensor de presencia](https://gooddany-ux.github.io/elementos.html#ILU-SENSOR) | Iluminación arquitectónica | ilumina y acentúa espacios | Pendiente |
+| [CAR-COCINA · Cocina integral](https://gooddany-ux.github.io/elementos.html#CAR-COCINA) | Carpintería | equipa y reviste con madera | Parcial |
+| [CAR-ISLA · Isla de cocina](https://gooddany-ux.github.io/elementos.html#CAR-ISLA) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-CASCADA · Isla en cascada](https://gooddany-ux.github.io/elementos.html#CAR-CASCADA) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [CAR-CLOSET · Clóset](https://gooddany-ux.github.io/elementos.html#CAR-CLOSET) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-VESTIDOR · Vestidor a medida](https://gooddany-ux.github.io/elementos.html#CAR-VESTIDOR) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [CAR-LAMBRIN · Lambrín alistonado](https://gooddany-ux.github.io/elementos.html#CAR-LAMBRIN) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [CAR-PUERTA · Puerta de madera](https://gooddany-ux.github.io/elementos.html#CAR-PUERTA) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-TV · Mueble de televisión o muro de TV](https://gooddany-ux.github.io/elementos.html#CAR-TV) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-LIBRERO · Librero](https://gooddany-ux.github.io/elementos.html#CAR-LIBRERO) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-TOCADOR · Tocador o mueble de baño](https://gooddany-ux.github.io/elementos.html#CAR-TOCADOR) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-ESCALON-MAD · Huella de madera](https://gooddany-ux.github.io/elementos.html#CAR-ESCALON-MAD) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [CAR-DUELA · Duela o piso de madera](https://gooddany-ux.github.io/elementos.html#CAR-DUELA) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-PLAFON-MAD · Plafón de madera](https://gooddany-ux.github.io/elementos.html#CAR-PLAFON-MAD) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [CAR-CAVA · Cava](https://gooddany-ux.github.io/elementos.html#CAR-CAVA) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-PUERTA-CLOSET · Puerta de clóset](https://gooddany-ux.github.io/elementos.html#CAR-PUERTA-CLOSET) | Carpintería | equipa y reviste con madera | Parcial |
+| [CAR-CABECERA · Cabecera o muro de cama](https://gooddany-ux.github.io/elementos.html#CAR-CABECERA) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [CAR-CELOSIA-MAD · Celosía de madera interior](https://gooddany-ux.github.io/elementos.html#CAR-CELOSIA-MAD) | Carpintería | equipa y reviste con madera | Disponible |
+| [CAR-ESTANTE-FLOT · Repisa flotante](https://gooddany-ux.github.io/elementos.html#CAR-ESTANTE-FLOT) | Carpintería | equipa y reviste con madera | En desarrollo |
+| [ALU-CANCEL-BANO · Cancel de baño](https://gooddany-ux.github.io/elementos.html#ALU-CANCEL-BANO) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | En desarrollo |
+| [ALU-ESPEJO · Espejo](https://gooddany-ux.github.io/elementos.html#ALU-ESPEJO) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | Disponible |
+| [ALU-FACHADA · Fachada integral de vidrio](https://gooddany-ux.github.io/elementos.html#ALU-FACHADA) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | En desarrollo |
+| [ALU-PERSIANA · Persiana o cortina](https://gooddany-ux.github.io/elementos.html#ALU-PERSIANA) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | Parcial |
+| [ALU-VIDRIO · Vidrio especial](https://gooddany-ux.github.io/elementos.html#ALU-VIDRIO) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | Parcial |
+| [ALU-SERIE · Serie de cancelería](https://gooddany-ux.github.io/elementos.html#ALU-SERIE) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | En desarrollo |
+| [ALU-MONTANTE · Montante y travesaño](https://gooddany-ux.github.io/elementos.html#ALU-MONTANTE) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | En desarrollo |
+| [ALU-PANEL · Panel de muro cortina](https://gooddany-ux.github.io/elementos.html#ALU-PANEL) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | En desarrollo |
+| [ALU-BARANDAL-VID · Barandal de vidrio sin poste](https://gooddany-ux.github.io/elementos.html#ALU-BARANDAL-VID) | Aluminio y vidrio | cierra vanos con cancelería y vidrio | Disponible |
+| [HER-PORTON · Portón](https://gooddany-ux.github.io/elementos.html#HER-PORTON) | Herrería | protege, cierra o sostiene con acero | En desarrollo |
+| [HER-ESCALERA · Escalera de herrería](https://gooddany-ux.github.io/elementos.html#HER-ESCALERA) | Herrería | protege, cierra o sostiene con acero | Disponible |
+| [HER-PROT · Protecciones](https://gooddany-ux.github.io/elementos.html#HER-PROT) | Herrería | protege, cierra o sostiene con acero | En desarrollo |
+| [HER-PERGOLA · Pérgola metálica](https://gooddany-ux.github.io/elementos.html#HER-PERGOLA) | Herrería | protege, cierra o sostiene con acero | Disponible |
+| [HER-CELOSIA · Celosía metálica](https://gooddany-ux.github.io/elementos.html#HER-CELOSIA) | Herrería | protege, cierra o sostiene con acero | Disponible |
+| [HER-TEJABAN · Tejabán metálico](https://gooddany-ux.github.io/elementos.html#HER-TEJABAN) | Herrería | protege, cierra o sostiene con acero | Pendiente |
+| [HER-ESCOTILLA · Escotilla o registro de azotea](https://gooddany-ux.github.io/elementos.html#HER-ESCOTILLA) | Herrería | protege, cierra o sostiene con acero | Pendiente |
+| [HER-JAULA-AC · Jaula o protección de equipos](https://gooddany-ux.github.io/elementos.html#HER-JAULA-AC) | Herrería | protege, cierra o sostiene con acero | Pendiente |
+| [HER-TENDEDERO · Tendedero](https://gooddany-ux.github.io/elementos.html#HER-TENDEDERO) | Herrería | protege, cierra o sostiene con acero | Disponible |
+| [ALB-FIRME · Firme](https://gooddany-ux.github.io/elementos.html#ALB-FIRME) | Albañilería y obra negra | completa la obra negra y sus remates | Disponible |
+| [ALB-REGISTRO · Registro sanitario](https://gooddany-ux.github.io/elementos.html#ALB-REGISTRO) | Albañilería y obra negra | completa la obra negra y sus remates | Disponible |
+| [ALB-BANCA · Banca de obra](https://gooddany-ux.github.io/elementos.html#ALB-BANCA) | Albañilería y obra negra | completa la obra negra y sus remates | Pendiente |
+| [ALB-REPISON · Repisón o alféizar](https://gooddany-ux.github.io/elementos.html#ALB-REPISON) | Albañilería y obra negra | completa la obra negra y sus remates | Pendiente |
+| [ALB-CHAFLAN · Chaflán y media caña](https://gooddany-ux.github.io/elementos.html#ALB-CHAFLAN) | Albañilería y obra negra | completa la obra negra y sus remates | Pendiente |
+| [ALB-APLANADO · Aplanado](https://gooddany-ux.github.io/elementos.html#ALB-APLANADO) | Albañilería y obra negra | completa la obra negra y sus remates | Disponible |
+| [ALB-ESCALON · Escalón de albañilería](https://gooddany-ux.github.io/elementos.html#ALB-ESCALON) | Albañilería y obra negra | completa la obra negra y sus remates | Pendiente |
+| [ALB-MESETA · Meseta o barra de concreto](https://gooddany-ux.github.io/elementos.html#ALB-MESETA) | Albañilería y obra negra | completa la obra negra y sus remates | En desarrollo |
+| [ALB-BASE-TINACO · Base de tinaco o equipo](https://gooddany-ux.github.io/elementos.html#ALB-BASE-TINACO) | Albañilería y obra negra | completa la obra negra y sus remates | Pendiente |
+| [ACA-MURO · Acabado de muro](https://gooddany-ux.github.io/elementos.html#ACA-MURO) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-LOCAL · Acabado por local](https://gooddany-ux.github.io/elementos.html#ACA-LOCAL) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-CANTO · Acabado de canto](https://gooddany-ux.github.io/elementos.html#ACA-CANTO) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-PARCIAL · Acabado parcial por cara](https://gooddany-ux.github.io/elementos.html#ACA-PARCIAL) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-PIEDRA · Piedra laja o cantera](https://gooddany-ux.github.io/elementos.html#ACA-PIEDRA) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-LADRILLO · Ladrillo aparente](https://gooddany-ux.github.io/elementos.html#ACA-LADRILLO) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-CONCRETO · Concreto aparente](https://gooddany-ux.github.io/elementos.html#ACA-CONCRETO) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-CHUKUM · Chukum](https://gooddany-ux.github.io/elementos.html#ACA-CHUKUM) | Acabados y recubrimientos | reviste y da el material final | Pendiente |
+| [ACA-MICRO · Microcemento](https://gooddany-ux.github.io/elementos.html#ACA-MICRO) | Acabados y recubrimientos | reviste y da el material final | Pendiente |
+| [ACA-AZULEJO · Azulejo y porcelanato](https://gooddany-ux.github.io/elementos.html#ACA-AZULEJO) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-ZOCLO · Zoclo](https://gooddany-ux.github.io/elementos.html#ACA-ZOCLO) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-PLAFON · Plafón](https://gooddany-ux.github.io/elementos.html#ACA-PLAFON) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-PINTURA · Pintura](https://gooddany-ux.github.io/elementos.html#ACA-PINTURA) | Acabados y recubrimientos | reviste y da el material final | Disponible |
+| [ACA-TAPIZ · Papel tapiz](https://gooddany-ux.github.io/elementos.html#ACA-TAPIZ) | Acabados y recubrimientos | reviste y da el material final | Pendiente |
+| [ACA-RESINA · Piso de resina o epóxico](https://gooddany-ux.github.io/elementos.html#ACA-RESINA) | Acabados y recubrimientos | reviste y da el material final | Pendiente |
+| [MOB-01 · Sofá](https://gooddany-ux.github.io/elementos.html#MOB-01) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-02 · Sofá en l](https://gooddany-ux.github.io/elementos.html#MOB-02) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-03 · Sillón](https://gooddany-ux.github.io/elementos.html#MOB-03) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-04 · Mesa de centro](https://gooddany-ux.github.io/elementos.html#MOB-04) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-05 · Comedor](https://gooddany-ux.github.io/elementos.html#MOB-05) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-06 · Silla](https://gooddany-ux.github.io/elementos.html#MOB-06) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-07 · Cama](https://gooddany-ux.github.io/elementos.html#MOB-07) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-08 · Buró](https://gooddany-ux.github.io/elementos.html#MOB-08) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-09 · Cómoda](https://gooddany-ux.github.io/elementos.html#MOB-09) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-10 · Escritorio](https://gooddany-ux.github.io/elementos.html#MOB-10) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-11 · Trinchador](https://gooddany-ux.github.io/elementos.html#MOB-11) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-12 · Consola](https://gooddany-ux.github.io/elementos.html#MOB-12) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-13 · Refrigerador](https://gooddany-ux.github.io/elementos.html#MOB-13) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-14 · Estufa](https://gooddany-ux.github.io/elementos.html#MOB-14) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-15 · Tarja](https://gooddany-ux.github.io/elementos.html#MOB-15) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-16 · Lavadora](https://gooddany-ux.github.io/elementos.html#MOB-16) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-17 · Secadora](https://gooddany-ux.github.io/elementos.html#MOB-17) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-18 · Lavadero](https://gooddany-ux.github.io/elementos.html#MOB-18) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-19 · Calentador](https://gooddany-ux.github.io/elementos.html#MOB-19) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-20 · Inodoro](https://gooddany-ux.github.io/elementos.html#MOB-20) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-21 · Lavabo](https://gooddany-ux.github.io/elementos.html#MOB-21) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-22 · Regadera](https://gooddany-ux.github.io/elementos.html#MOB-22) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-23 · Tina](https://gooddany-ux.github.io/elementos.html#MOB-23) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-24 · Tumbona](https://gooddany-ux.github.io/elementos.html#MOB-24) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-25 · Sombrilla de jardín](https://gooddany-ux.github.io/elementos.html#MOB-25) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-26 · Maceta](https://gooddany-ux.github.io/elementos.html#MOB-26) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-27 · Auto](https://gooddany-ux.github.io/elementos.html#MOB-27) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-28 · Alfombra](https://gooddany-ux.github.io/elementos.html#MOB-28) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-29 · Banca](https://gooddany-ux.github.io/elementos.html#MOB-29) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-30 · Rack de almacenaje](https://gooddany-ux.github.io/elementos.html#MOB-30) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-AMUEBLAR · Amueblar con criterio](https://gooddany-ux.github.io/elementos.html#MOB-AMUEBLAR) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-IMPORT · Mueble importado](https://gooddany-ux.github.io/elementos.html#MOB-IMPORT) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-ESCRIT · Escritorio](https://gooddany-ux.github.io/elementos.html#MOB-ESCRIT) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-COMEDOR-EXT · Comedor exterior](https://gooddany-ux.github.io/elementos.html#MOB-COMEDOR-EXT) | Mobiliario y equipo | equipa el espacio para su uso | Disponible |
+| [MOB-HAMACA · Hamaca](https://gooddany-ux.github.io/elementos.html#MOB-HAMACA) | Mobiliario y equipo | equipa el espacio para su uso | En desarrollo |
+| [INS-CONTACTO · Contacto](https://gooddany-ux.github.io/elementos.html#INS-CONTACTO) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-APAG · Apagador](https://gooddany-ux.github.io/elementos.html#INS-APAG) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-CC · Centro de carga](https://gooddany-ux.github.io/elementos.html#INS-CC) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-AA · Aire acondicionado](https://gooddany-ux.github.io/elementos.html#INS-AA) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-CARGADOR · Cargador de auto eléctrico](https://gooddany-ux.github.io/elementos.html#INS-CARGADOR) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-FV · Paneles solares fotovoltaicos](https://gooddany-ux.github.io/elementos.html#INS-FV) | Instalaciones | abastece, desaloja o distribuye un servicio | Pendiente |
+| [INS-TINACO · Tinaco](https://gooddany-ux.github.io/elementos.html#INS-TINACO) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-CISTERNA · Cisterna](https://gooddany-ux.github.io/elementos.html#INS-CISTERNA) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-CALENT · Calentador o boiler](https://gooddany-ux.github.io/elementos.html#INS-CALENT) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-CALSOLAR · Calentador solar](https://gooddany-ux.github.io/elementos.html#INS-CALSOLAR) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-BOMBA · Bomba o presurizador](https://gooddany-ux.github.io/elementos.html#INS-BOMBA) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-TUB · Tubería](https://gooddany-ux.github.io/elementos.html#INS-TUB) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-COLADERA · Coladera](https://gooddany-ux.github.io/elementos.html#INS-COLADERA) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-BAP · Bajada de agua pluvial](https://gooddany-ux.github.io/elementos.html#INS-BAP) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-GAS · Tanque estacionario y toma de gas](https://gooddany-ux.github.io/elementos.html#INS-GAS) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-EXTRACTOR · Extractor](https://gooddany-ux.github.io/elementos.html#INS-EXTRACTOR) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-BIODIG · Biodigestor o fosa séptica](https://gooddany-ux.github.io/elementos.html#INS-BIODIG) | Instalaciones | abastece, desaloja o distribuye un servicio | Pendiente |
+| [INS-PLANTA-TRAT · Tratamiento de aguas grises](https://gooddany-ux.github.io/elementos.html#INS-PLANTA-TRAT) | Instalaciones | abastece, desaloja o distribuye un servicio | Pendiente |
+| [INS-PROPUESTA · Propuesta de instalaciones](https://gooddany-ux.github.io/elementos.html#INS-PROPUESTA) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-CRUCE · Cruce de instalación con estructura](https://gooddany-ux.github.io/elementos.html#INS-CRUCE) | Instalaciones | abastece, desaloja o distribuye un servicio | En desarrollo |
+| [INS-DUCTO-AIRE · Ducto de aire](https://gooddany-ux.github.io/elementos.html#INS-DUCTO-AIRE) | Instalaciones | abastece, desaloja o distribuye un servicio | Pendiente |
+| [INS-CHAROLA · Charola eléctrica](https://gooddany-ux.github.io/elementos.html#INS-CHAROLA) | Instalaciones | abastece, desaloja o distribuye un servicio | Pendiente |
+| [INS-MEDIDOR · Medidor de agua y de luz](https://gooddany-ux.github.io/elementos.html#INS-MEDIDOR) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [INS-PARARRAYOS · Pararrayos](https://gooddany-ux.github.io/elementos.html#INS-PARARRAYOS) | Instalaciones | abastece, desaloja o distribuye un servicio | Pendiente |
+| [INS-HIDRONEU · Equipo hidroneumático](https://gooddany-ux.github.io/elementos.html#INS-HIDRONEU) | Instalaciones | abastece, desaloja o distribuye un servicio | Disponible |
+| [ESPC-DATOS · Voz y datos](https://gooddany-ux.github.io/elementos.html#ESPC-DATOS) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Disponible |
+| [ESPC-TV · Televisión](https://gooddany-ux.github.io/elementos.html#ESPC-TV) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Disponible |
+| [ESPC-INTERFON · Interfón y videoportero](https://gooddany-ux.github.io/elementos.html#ESPC-INTERFON) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Disponible |
+| [ESPC-CCTV · Cámaras de seguridad](https://gooddany-ux.github.io/elementos.html#ESPC-CCTV) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | En desarrollo |
+| [ESPC-DOMOTICA · Domótica](https://gooddany-ux.github.io/elementos.html#ESPC-DOMOTICA) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | En desarrollo |
+| [ESPC-SITE · Rack y site](https://gooddany-ux.github.io/elementos.html#ESPC-SITE) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | En desarrollo |
+| [ESPC-ALARMA · Alarma y sensores](https://gooddany-ux.github.io/elementos.html#ESPC-ALARMA) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | En desarrollo |
+| [ESPC-SONIDO · Sonido ambiental](https://gooddany-ux.github.io/elementos.html#ESPC-SONIDO) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | En desarrollo |
+| [ESPC-WIFI · Repetidor wifi](https://gooddany-ux.github.io/elementos.html#ESPC-WIFI) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Disponible |
+| [ESPC-RIEGO · Control de riego](https://gooddany-ux.github.io/elementos.html#ESPC-RIEGO) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Pendiente |
+| [ESPC-ACCESO · Control de acceso](https://gooddany-ux.github.io/elementos.html#ESPC-ACCESO) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Disponible |
+| [ESPC-PERSIANA-MOT · Persianas motorizadas](https://gooddany-ux.github.io/elementos.html#ESPC-PERSIANA-MOT) | Instalaciones especiales (opcionales) | añade un sistema o equipo especial | Disponible |
+| [DOC-COTA · Cota](https://gooddany-ux.github.io/elementos.html#DOC-COTA) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-COTA-COND · Cota conducida](https://gooddany-ux.github.io/elementos.html#DOC-COTA-COND) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-CORTE · Corte](https://gooddany-ux.github.io/elementos.html#DOC-CORTE) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-FACHADA · Fachada o alzado](https://gooddany-ux.github.io/elementos.html#DOC-FACHADA) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-ALZ-INT · Alzado interior](https://gooddany-ux.github.io/elementos.html#DOC-ALZ-INT) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Pendiente |
+| [DOC-DETALLE · Detalle constructivo](https://gooddany-ux.github.io/elementos.html#DOC-DETALLE) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Parcial |
+| [DOC-ETIQUETA · Etiqueta](https://gooddany-ux.github.io/elementos.html#DOC-ETIQUETA) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-TABLA · Tabla o cuantificación](https://gooddany-ux.github.io/elementos.html#DOC-TABLA) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-RELLENO · Relleno o achurado](https://gooddany-ux.github.io/elementos.html#DOC-RELLENO) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-TEXTO · Texto o nota](https://gooddany-ux.github.io/elementos.html#DOC-TEXTO) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Parcial |
+| [DOC-NIVEL · Nivel de piso (NPT, NPS)](https://gooddany-ux.github.io/elementos.html#DOC-NIVEL) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-LAMINA · Lámina](https://gooddany-ux.github.io/elementos.html#DOC-LAMINA) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-CAJETIN · Cajetín y cuadro de datos](https://gooddany-ux.github.io/elementos.html#DOC-CAJETIN) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-NORTE · Norte y croquis de localización](https://gooddany-ux.github.io/elementos.html#DOC-NORTE) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Disponible |
+| [DOC-MARCA-CAMBIO · Marca de cambio](https://gooddany-ux.github.io/elementos.html#DOC-MARCA-CAMBIO) | Elementos de dibujo y documentación | explica y acota el proyecto en las láminas | Pendiente |
+| [ORG-CONJUNTO · Conjunto o grupo](https://gooddany-ux.github.io/elementos.html#ORG-CONJUNTO) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Parcial |
+| [ORG-MODULO · Módulo repetido](https://gooddany-ux.github.io/elementos.html#ORG-MODULO) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Parcial |
+| [ORG-FASE · Fases de obra existente, demolición y obra nueva](https://gooddany-ux.github.io/elementos.html#ORG-FASE) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Disponible |
+| [ORG-VARIANTE · Opción de diseño o variante](https://gooddany-ux.github.io/elementos.html#ORG-VARIANTE) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Parcial |
+| [ORG-CAPA · Capa o categoría](https://gooddany-ux.github.io/elementos.html#ORG-CAPA) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Disponible |
+| [ORG-CLASIF · Clasificación del elemento](https://gooddany-ux.github.io/elementos.html#ORG-CLASIF) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Parcial |
+| [ORG-VINCULO · Vínculo con archivo externo (IFC, Revit, Archicad)](https://gooddany-ux.github.io/elementos.html#ORG-VINCULO) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | En desarrollo |
+| [ORG-PROPIEDAD · Propiedad personalizada](https://gooddany-ux.github.io/elementos.html#ORG-PROPIEDAD) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | Parcial |
+| [ORG-ELEM-LIBRE · Elemento libre (lo que proponga el cerebro creativo)](https://gooddany-ux.github.io/elementos.html#ORG-ELEM-LIBRE) | Organización del modelo | ordena el modelo en niveles, ejes, fases o capas | En desarrollo |
+
+[Abrir el catálogo de elementos](https://gooddany-ux.github.io/elementos.html)
+
+**Aplicación en el proyecto**
+
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+- [2.5 · Ingeniería de instalaciones](https://gooddany-ux.github.io/indice.html#cap-2-5)
+- [3.3 · Secuencia completa de construcción](https://gooddany-ux.github.io/indice.html#cap-3-3)
+
+**Páginas relacionadas**
+
+- [L40 · Materiales y aplicaciones](https://gooddany-ux.github.io/lectura/materiales-catalogados.html)
+- [Materialidad, color y física](https://gooddany-ux.github.io/areas/materialidad-fisica.html)
+- [Qué se dibuja y cómo](https://gooddany-ux.github.io/elementos.html)
+
+##### [H5 · Perfil gráfico y lectura del dibujo](https://gooddany-ux.github.io/indice.html#apoyo-h5)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Primero determinar qué geometría se corta, se ve, se proyecta o se oculta. A continuación asignar la representación según el uso del plano.
+
+###### Lenguaje gráfico
+
+- Espesores de línea.
+- Jerarquías gráficas.
+- Tipos de línea.
+- Colores.
+- Capas.
+- Tramas.
+- Patrones de materiales.
+- Tipografías.
+- Escalas.
+- Cotas.
+- Ejes.
+- Niveles.
+- Simbología.
+- Norte.
+- Referencias de corte.
+- Llamadas de detalle.
+- Nomenclaturas.
+- Notas.
+- Cuadros de datos.
+
+###### Ejemplo de lectura entre vistas
+
+Seguir un eje desde la planta baja hasta la planta alta. Seccionar la escalera en el mismo sistema de niveles. Distinguir los peldaños visibles de los proyectados y comprobar la abertura de la losa superior.
+
+**Cómo aplicarlo**
+
+En la prueba impresa, revisar ejes, jerarquía, escala, rotulación, cotas y referencias de detalle. Conservar el tamaño físico de la hoja y la escala de la vista.
+
+**Aplicación en el proyecto**
+
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+
+**Páginas relacionadas**
+
+- [L62 · Plumas y tipos de línea](https://gooddany-ux.github.io/lectura/plumas-trazos.html)
+- [Qué se dibuja y cómo](https://gooddany-ux.github.io/elementos.html)
+
+**En el ciclo automático**
+
+- [09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09)
+
+##### [H6 · Líneas y espesores de referencia](https://gooddany-ux.github.io/indice.html#apoyo-h6)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Quince usos del perfil gráfico descrito en el Atlas. Los espesores se reproducen en milímetros. La columna de segmentos conserva la secuencia disponible. Comprobar el perfil de la lámina que se emite.
+
+| Línea | Espesor | Segmentos | Aplicación |
+|---|---|---|---|
+| Corte | 0.4 mm | — | contorno de lo cortado en un detalle de concreto, mampostería o piedra |
+| Contorno | 0.25 mm | — | contorno visto o secundario (firme, plantilla, piso) |
+| Proyección | 0.13 mm | 1.2, 0.8 | lo que queda oculto o atrás (dado en la piedra) |
+| Armado | 0.35 mm | — | varillas longitudinales vistas a lo largo |
+| Estribo | 0.25 mm | — | anillos y estribos (alambrón) y sus ganchos |
+| Achurado | 0.09 mm | — | relleno de concreto, plantilla, relleno compactado y terreno |
+| Trama de muro | 0.09 mm | — | achurado de mampostería a 45° |
+| Cota | 0.13 mm | — | línea de cota y líneas de extensión |
+| Marca de cota | 0.25 mm | — | marca oblicua a 45° en los extremos de la cota |
+| Referencia | 0.13 mm | — | línea de llamada de una especificación |
+| Ruptura | 0.13 mm | — | línea de corte (zigzag) de un elemento que sigue |
+| Terreno | 0.25 mm | — | nivel de terreno o de desplante |
+| Eje | 0.13 mm | 4.0, 0.8, 0.6, 0.8 | eje |
+| Apertura del vano | 0.09 mm | 1.0, 0.7 | líneas de proyección y de abatimiento de puertas y ventanas (hacia dónde abre o se proyecta), más delgadas que el marco |
+| Flecha del vano | 0.13 mm | — | flechita del sentido en que corre una hoja corrediza o se proyecta una ventana |
+
+**Cómo aplicarlo**
+
+Si se pide impresión en doble carta, volver a revisar la legibilidad, las cotas y la escala en una hoja de 11 × 17 pulgadas. Un cambio de tamaño de hoja puede exigir recomponer las vistas.
+
+**Aplicación en el proyecto**
+
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+
+**Páginas relacionadas**
+
+- [L62 · Plumas y tipos de línea](https://gooddany-ux.github.io/lectura/plumas-trazos.html)
+- [Planos técnicos y representación](https://gooddany-ux.github.io/areas/planos.html)
+
+##### [H7 · Familias de documentos técnicos](https://gooddany-ux.github.io/indice.html#apoyo-h7)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Esta agrupación parte de lo que necesita cada destinatario. El siguiente catálogo de control distingue las familias según sus comprobaciones gráficas y técnicas.
+
+| Grupo documental | Entregables principales |
+|---|---|
+| Topografía | Levantamientos, curvas de nivel, perfiles y plataformas. |
+| Arquitectura | Plantas, cortes, fachadas, azoteas y conjunto. |
+| Albañilería | Muros, vanos, dimensiones, niveles y desplantes. |
+| Replanteo | Ejes, coordenadas, referencias y trazos. |
+| Cimentación | Planos, especificaciones y detalles correspondientes. |
+| Estructura | Columnas, trabes, losas, armados y detalles. |
+| Instalaciones | Planos y diagramas por especialidad. |
+| Acabados | Pisos, muros, plafones y recubrimientos. |
+| Carpintería | Puertas, cocinas, clósets y mobiliario fijo. |
+| Herrería y cancelería | Ventanas, barandales, portones y despieces. |
+| Detalles constructivos | Encuentros, secciones y soluciones particulares. |
+| Interiorismo | Distribución, iluminación, mobiliario y acabados. |
+| Paisajismo | Vegetación, pavimentos, exteriores y equipamiento. |
+| Ingeniería | Memorias, cálculos y especificaciones. |
+
+**Cómo aplicarlo**
+
+Una familia documental puede necesitar varias vistas, láminas o archivos. Inventariar el número real por revisión y comprobar los formatos de salida.
+
+**Aplicación en el proyecto**
+
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+
+**Páginas relacionadas**
+
+- [L50 · Plantas, cortes y alzados](https://gooddany-ux.github.io/lectura/dibujo-plantas-alzados.html)
+- [Instalaciones e ingenierías de servicio](https://gooddany-ux.github.io/areas/instalaciones.html)
+- [Planos técnicos: áreas y datos que necesitan](https://gooddany-ux.github.io/planos.html)
+
+**En el ciclo automático**
+
+- [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15)
+
+##### [H8 · Controles de las 16 familias de planos](https://gooddany-ux.github.io/indice.html#apoyo-h8)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Estas 16 familias del Atlas describen controles de lectura. La selección y el número de láminas dependen del proyecto.
+
+| Familia | Contenido a comprobar | Alcance de la revisión |
+|---|---|---|
+| [Plantas arquitectónicas](https://gooddany-ux.github.io/planos.html#arquitectonico) | Revisión y nivel, Muros, espacios y vanos, Cotas y niveles, Mobiliario y despejes, Nombres y áreas, Escala y cajetín, Hallazgos y aprobación aplicable. | Representación de arquitectura, la habitabilidad y la aceptación deben revisarse sobre el caso. |
+| [Cortes y fachadas](https://gooddany-ux.github.io/planos.html#cortes) | Línea de corte o orientación, Niveles y alturas, Espesores y huecos, Relación entre niveles, Materialidad declarada, Cotas y escala, Referencia de revisión. | No inferir dimensiones nuevas de una imagen de referencia. |
+| [Azoteas y pendientes](https://gooddany-ux.github.io/planos.html#azoteas) | Contorno y niveles, Pendientes declaradas, Bajadas y desagües, Pretiles y huecos, Impermeabilización, Coordinación con estructura, Leyenda y escala. | Una flecha de pendiente no prueba capacidad de desalojo o detalle constructivo completo. |
+| [Planta de cimentación](https://gooddany-ux.github.io/planos.html#cimentacion) | Suelo y supuestos, Cargas y apoyos, Dimensiones y materiales, Ejes y cotas, Cruces de instalaciones, Detalles y referencias, Memoria vigente, Revisión del especialista. | No declarar solución segura sin datos de suelo, alcance del cálculo y revisión. |
+| [Losas y estructura por nivel](https://gooddany-ux.github.io/planos.html#losas) | Sistema y tablero, Apoyos y claros, Cargas y materiales, Huecos y pasos, Secciones y armado, Relación entre niveles, Resultados vigentes, Revisión profesional. | Datos dibujados y elementos calculados deben distinguirse. |
+| [Detalles estructurales](https://gooddany-ux.github.io/planos.html#detalles-estructura) | Elemento y clave, Sección y materiales, Acero o componente, Anclajes y encuentros, Recubrimiento y condiciones, Referencia de cálculo, Escala o sin escala indicada. | Un detalle de catálogo no valida por sí solo el elemento del caso. |
+| [Instalación hidráulica AF/AC](https://gooddany-ux.github.io/planos.html#hidraulico) | Puntos de consumo, Fuente y equipos, Red AF/AC, Diámetros y materiales, Cotas y recorridos, Condiciones de suministro, Isométrico y símbolos, Cantidades y revisión. | El dibujo no sustituye las condiciones hidráulicas necesarias. |
+| [Drenaje y ventilación sanitaria](https://gooddany-ux.github.io/planos.html#sanitario) | Muebles y descargas, Conectividad, Diámetros y materiales, Pendientes y cotas, Registros y ventilación, Cruces y salida, Isométrico y leyenda. | No asumir cotas de arrastre a partir de altura de símbolo. |
+| [Desalojo pluvial](https://gooddany-ux.github.io/planos.html#pluvial) | Superficies aportantes, Pendientes, Bajadas y puntos de captación, Diámetros y materiales, Destino de descarga, Cruces y cotas, Fuente de cálculo. | No confundir superficie de cubierta con capacidad de la red. |
+| [Alumbrado y controles](https://gooddany-ux.github.io/planos.html#alumbrado) | Uso y área del local, Luminarias y potencias, Criterio de iluminación, Controles y circuitos, Cuadro de luminarias, Coordinación con plafones, Escala y símbolos. | Prototipo de luminaria y estimación de lúmenes no son una fotometría completa. |
+| [Contactos, fuerza y cuadros eléctricos](https://gooddany-ux.github.io/planos.html#fuerza) | Cargas y equipos, Servicio y tensión, Circuitos y fases, Conductores y canalizaciones, Protecciones, Caída de tensión, Cuadro de cargas y tierras, Revisión aplicable. | No declarar cumplimiento normativo universal sin cotejar datos y resultados. |
+| [Representación de gas](https://gooddany-ux.github.io/planos.html#gas) | Suministro y equipos, Trazado declarado, Material y dimensiones, Válvulas y reguladores, Ventilación y seguridad, Cruces, Leyenda y revisión. | La representación IG existe, no se acreditó aquí cálculo integral de gas. |
+| [Voz y datos](https://gooddany-ux.github.io/planos.html#datos) | Puntos y equipos, Canalizaciones, Recorridos, Símbolos y claves, Relación con energía, Escala y revisión. | Representar IV no acredita diseño integral de telecomunicaciones. |
+| [Acabados e interiorismo](https://gooddany-ux.github.io/planos.html#acabados) | Local y superficie, Clave de material, Formato y colocación, Color y textura, Cuadros y muestras, Unidades y cantidades, Producto confirmado o pendiente. | Apariencia, producto y precio deben conservar sus fuentes distintas. |
+| [Carpintería, cancelería y herrería](https://gooddany-ux.github.io/planos.html#carpinteria) | Elemento y clave, Dimensiones verificadas, Material y acabado, Herrajes o sistema, Encuentros y operación, Referencia a planta, Cédula y revisión. | No certificar fabricación ni vidrio resistente por una imagen o tipología. |
+| [Sitio, exteriores y paisajismo](https://gooddany-ux.github.io/planos.html#exteriores) | Lindero y niveles, Accesos y recorridos, Superficies y materiales, Vegetación y amenidades, Drenaje y servicios, Relación con banqueta, Cotas y revisión. | Contacto visual no acredita transición construible ni accesibilidad resuelta. |
+
+[Ver los planos](https://gooddany-ux.github.io/planos.html)
+
+**Aplicación en el proyecto**
+
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7)
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [L15 · Ingenierías y planos técnicos](https://gooddany-ux.github.io/lectura/ingenierias-planos.html)
+- [L63 · Cotas y ejes](https://gooddany-ux.github.io/lectura/cotas-ejes-automaticos.html)
+- [L67 · Comprobaciones de representación](https://gooddany-ux.github.io/lectura/fuentes-relaciones.html)
+- [Planos técnicos y representación](https://gooddany-ux.github.io/areas/planos.html)
+- [Planos técnicos: áreas y datos que necesitan](https://gooddany-ux.github.io/planos.html)
+
+**En el ciclo automático**
+
+- [09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09)
+
+##### [H9 · La convención BIM de CC](https://gooddany-ux.github.io/indice.html#apoyo-h9)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+Índice de dimensiones utilizado por CC. La correspondencia con cada aplicación o entrega debe aclararse en el encargo.
+
+| Dimensión | Información que explicaría |
+|---|---|
+| 1D | Idea, propósito y necesidades. |
+| 2D | Representación y documentación gráfica. |
+| 3D | Modelo geométrico e información espacial. |
+| 4D | Tiempo y programación. |
+| 5D | Cantidades, costos y presupuesto. |
+| 6D | Desempeño y sustentabilidad. |
+| 7D | Operación y mantenimiento. |
+| 8D | Seguridad y prevención. |
+| 9D | Lean Construction y optimización. |
+| 10D | Industrialización y prefabricación. |
+| 11D | Integración transversal del conocimiento y la información según el modelo de CC. |
+
+La numeración y el sentido de las once dimensiones corresponden a la convención interna de CC. Ver el alcance documental de cada dimensión en IV · H.
+
+**Cómo aplicarlo**
+
+Para auditar una dimensión, identificar datos de entrada, lector, resultado y consumidor. Por ejemplo, una actividad sólo demuestra vínculo con el modelo si puede relacionarse con sus objetos y su revisión.
+
+**Aplicación en el proyecto**
+
+- [2.9 · Metodología BIM de 1D a 11D](https://gooddany-ux.github.io/indice.html#cap-2-9)
+
+**En el ciclo automático**
+
+- [10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10)
+
+##### [H10 · Alcance comprobable de 1D a 11D](https://gooddany-ux.github.io/indice.html#apoyo-h10)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+La convención de CC distingue el dato registrado del uso demostrado. Hay que contrastar el proyecto y la salida de destino para cada encargo.
+
+| Dimensión | Alcance del Atlas | Comprobación |
+|---|---|---|
+| [1D · Idea, sitio y programa](https://gooddany-ux.github.io/desarrollo.html#bim-1d) | En el registro de revisiones | Conservar qué requisito originó un recinto y cómo se identifica. |
+| [2D · Documentación](https://gooddany-ux.github.io/desarrollo.html#bim-2d) | En el registro de revisiones | Comparar la última revisión con la escala y los identificadores del juego. |
+| [3D · Modelo geométrico](https://gooddany-ux.github.io/desarrollo.html#bim-3d) | En el registro de revisiones | Reabrir el modelo y localizar el mismo hueco en sección y 3D. |
+| [4D · Tiempo](https://gooddany-ux.github.io/desarrollo.html#bim-4d) | En el registro de revisiones | Separar el plazo previsto de un avance registrado. |
+| [5D · Costo](https://gooddany-ux.github.io/desarrollo.html#bim-5d) | En el registro de revisiones | Seguir una cantidad hasta su geometría y una tarifa hasta su fuente. |
+| [6D · Sostenibilidad](https://gooddany-ux.github.io/desarrollo.html#bim-6d) | En el registro de revisiones | Revisar clima, supuestos, periodo y método. Un cálculo aislado tiene alcance limitado. |
+| [7D · Operación](https://gooddany-ux.github.io/desarrollo.html#bim-7d) | En el registro de revisiones | Partir de la entrega real y cotejar los registros posteriores del equipo. |
+| [8D · Seguridad en obra](https://gooddany-ux.github.io/desarrollo.html#bim-8d) | En el registro de revisiones | Exigir la evidencia que corresponda en campo y la revisión profesional. |
+| [9D · Construcción sin pérdidas](https://gooddany-ux.github.io/desarrollo.html#bim-9d) | Pendiente en el catálogo | Queda por demostrar un ciclo medido de restricciones, compromisos y mejora. |
+| [10D · Industrialización](https://gooddany-ux.github.io/desarrollo.html#bim-10d) | Pendiente en el catálogo | Un despiece puntual aporta una parte. Falta verificar el circuito completo de fabricación y montaje. |
+| [11D · IA y coordinación](https://gooddany-ux.github.io/desarrollo.html#bim-11d) | Parcial y transversal | Identificar qué hizo un agente, qué calculó un motor y qué decisión tomó la persona. |
+
+**Aplicación en el proyecto**
+
+- [2.9 · Metodología BIM de 1D a 11D](https://gooddany-ux.github.io/indice.html#cap-2-9)
+- [2.13 · Programación y planeación de la construcción](https://gooddany-ux.github.io/indice.html#cap-2-13)
+- [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#cap-3-12)
+- [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#cap-3-16)
+
+**Páginas relacionadas**
+
+- [L11 · Dimensiones BIM](https://gooddany-ux.github.io/lectura/bim-detallado.html)
+- [Datos, BIM e interoperabilidad](https://gooddany-ux.github.io/areas/datos-bim.html)
+- [T08 · Catálogo de variables y medidores](https://gooddany-ux.github.io/tomos/08.html)
+
+**En el ciclo automático**
+
+- [10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10)
+- [14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14)
+
+##### [H11 · Formato, utilidad y comprobación](https://gooddany-ux.github.io/indice.html#apoyo-h11)
+
+**Guía de uso y comprobación** · [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h)
+
+El archivo se verifica por su contenido y por la aplicación que lo recibe. La lista orienta el control del entregable acordado. La disponibilidad se confirma por revisión.
+
+| Salida | Uso acordado | Comprobación mínima |
+|---|---|---|
+| PDF | Revisión visual e impresión. | Abrir todas las hojas. Verificar tamaño, orientación, escalas, fuentes, capas visibles y revisión. |
+| DXF | Intercambio de dibujo editable. | Comprobar unidades, capas, cotas, bloques, escala y una medida conocida en el receptor. |
+| DWG | Dibujo de trabajo solicitado por el destinatario. | Identificar el convertidor o generador, su versión y el archivo que se consiguió reabrir. Si sólo hay DXF, conservar pendiente el DWG. |
+| IFC | Coordinación e intercambio de objetos. | Contrastar nivel, tipo, ID, origen, unidades, relaciones y propiedades en el receptor. |
+| GLB | Vista tridimensional compacta. | Comparar mallas y materiales visibles. La edición paramétrica requiere otra comprobación. |
+| Modelo editable | Desarrollo, revisión y cambios. | Reabrir escena y recursos, verificar dependencias, escala, cámaras y qué objetos se pueden editar. |
+| Imagen o recorrido | Presentación de una vista concreta. | Cotejar encuadre, vanos, materiales y postproducción con la misma cámara. |
+| Hoja de cálculo | Cantidades, análisis de precios y costo. | Revisar unidad, fuente, fecha, operaciones y vínculo al concepto o elemento. |
+
+**Cómo aplicarlo**
+
+Un manifiesto por destinatario debe distinguir lo emitido, lo que requiere conversión y lo pendiente. El profesional identifica lo revisado o autorizado.
+
+**Aplicación en el proyecto**
+
+- [2.8 · Catálogo de planos y documentos técnicos](https://gooddany-ux.github.io/indice.html#cap-2-8)
+- [2.9 · Metodología BIM de 1D a 11D](https://gooddany-ux.github.io/indice.html#cap-2-9)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.7 · Realidad aumentada, realidad mixta y supervisión visual](https://gooddany-ux.github.io/indice.html#cap-3-7)
+- [3.16 · Proyecto conforme a lo construido · As Built](https://gooddany-ux.github.io/indice.html#cap-3-16)
+- [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#cap-3-20)
+
+**Páginas relacionadas**
+
+- [L09 · Capacidades y entregables](https://gooddany-ux.github.io/lectura/capacidades-detalladas.html)
+- [L23 · Intercambio de archivos](https://gooddany-ux.github.io/lectura/interoperabilidad-detalle.html)
+- [Datos, BIM e interoperabilidad](https://gooddany-ux.github.io/areas/datos-bim.html)
+
+**En el ciclo automático**
+
+- [09 · Publicar planos técnicos y de oficio](https://gooddany-ux.github.io/ciclo.html#etapa-09)
+- [10 · Exportar y validar intercambio BIM](https://gooddany-ux.github.io/ciclo.html#etapa-10)
+- [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16)
 
 #### [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
 
@@ -11973,6 +19501,408 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
 
+##### Cómo se usa
+
+- **Pregunta de prueba** · Formular la afirmación exacta y la evidencia que podría refutarla. Distinguir dato de entrada y resultado observado.
+- **Alcance demostrado** · Separar código existente, prueba en copia, instalación, activación, recorrido real y aprobación humana.
+- **Fallo reproducible** · Registrar versión, caso, condición inicial, diferencia observada y responsable de atenderla.
+- **Cierre del hallazgo** · Comprobar el caso corregido y un caso distinto, revisar el consumidor y conservar la evidencia de la nueva revisión.
+
+##### Uso en las tres megaetapas
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14) · Distinguir lo que se dibujó, lo que se midió y la propuesta adoptada. Registrar los rechazos.
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15) · Reabrir los archivos y comprobar que pertenecen a la misma revisión y a su destinatario.
+- [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15) · Vincular prueba, medición, responsable y acta de recepción con cada elemento.
+
+##### [I1 · De una función escrita a un resultado comprobado](https://gooddany-ux.github.io/indice.html#apoyo-i1)
+
+**Guía de uso y comprobación** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Cada afirmación tiene un alcance. Una función puede estar instalada y tener solamente una prueba aislada. Conviene guardar las dos condiciones.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Desarrollado | Identificar función, datos de entrada, destino y revisión del código. Una declaración de intención o una captura no bastan para localizar la implementación. |
+| Probado en copia | Registrar caso, versión de la copia, condiciones y resultado. Establecer qué se sustituyó o quedó fuera del ensayo. |
+| Instalado y activo | Para instalación, contrastar el recibo y el manifiesto. Para activación, verificar proceso, configuración, ruta y condiciones de entrada. Un servidor anterior puede conservar otra versión. |
+| Validado en el flujo real | Reproducir la solicitud en su canal efectivo y seguir el cálculo, persistencia, consumo y salida reabierta. Especificar lo que sigue sujeto a decisión profesional. |
+
+**Ejemplo**
+
+Caso 8 × 18 m. El corte del Plan Único registra 6 de 7 hitos. Dos ensayos en copia generaron alternativas, pero falta una planta adoptada y reabierta que resuelva el encargo en planta y corte.
+
+**Qué comprobar**
+
+Registrar el ID elegido, el reparto por nivel, la recámara inferior, la ruta comedor–cocina, la escalera, el corte y la revisión de salida. Si faltan, conservar el hito 7 por comprobar.
+
+**Aplicación en el proyecto**
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+- [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [L13 · Evidencia de las capacidades](https://gooddany-ux.github.io/lectura/evidencia-capacidades.html)
+- [L53 · Funciones verificables](https://gooddany-ux.github.io/lectura/atlas-visual.html)
+- [L59 · Guía del uso a la evidencia](https://gooddany-ux.github.io/lectura/guia-tematica.html)
+- [L73 · Del censo a una capacidad](https://gooddany-ux.github.io/lectura/censo-modulos.html)
+
+**En el ciclo automático**
+
+- [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16)
+
+##### [I2 · Los 25 campos de la ficha maestra](https://gooddany-ux.github.io/indice.html#apoyo-i2)
+
+**Referencia documental** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Usar estas 25 preguntas para describir una función de cualquier etapa. Si falta un dato, identificar quién puede confirmarlo y qué decisión depende de él.
+
+| Campo | Pregunta de control |
+|---|---|
+| 01. Identidad | ¿Cómo se llama y cuál es su identificador? |
+| 02. Definición | ¿Qué es? |
+| 03. Propósito | ¿Para qué sirve? |
+| 04. Momento | ¿En qué etapa interviene? |
+| 05. Responsable | ¿Quién lo ejecuta? |
+| 06. Entrada | ¿Qué información recibe? |
+| 07. Procedencia | ¿De dónde obtiene los datos? |
+| 08. Variables | ¿Qué parámetros utiliza? |
+| 09. Matemáticas | ¿Qué calcula y con qué unidades? |
+| 10. Restricciones | ¿Qué condiciones debe respetar? |
+| 11. Funcionamiento | ¿Cómo realiza su trabajo? |
+| 12. Dependencias | ¿Qué otros componentes necesita? |
+| 13. Relaciones | ¿Qué otros componentes lo utilizan? |
+| 14. Decisión | ¿Qué puede modificar o determinar? |
+| 15. Persistencia | ¿Dónde conserva el resultado y su revisión? |
+| 16. Representación | ¿Cómo se muestra en pantalla, plano o modelo? |
+| 17. Salida | ¿Qué produce? |
+| 18. Formato | ¿En qué tipo de archivo? |
+| 19. Destinatario | ¿Quién utiliza el resultado? |
+| 20. Ejemplo | ¿Cómo funciona en un caso concreto? |
+| 21. Limitaciones | ¿Qué todavía no puede resolver? |
+| 22. Errores | ¿Qué problemas conocidos tiene? |
+| 23. Evidencia | ¿Qué comprobaciones respaldan su funcionamiento? |
+| 24. Estado | ¿Está desarrollado, instalado, activado o probado? |
+| 25. Continuidad | ¿Cuál es la siguiente comprobación o mejora pendiente? |
+
+**Cómo aplicarlo**
+
+Aplicación sugerida. Seguir el mismo identificador desde la solicitud hasta la salida reabierta y comprobar qué decisión se tomó.
+
+**Aplicación en el proyecto**
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#cap-2-1)
+- [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
+
+
+
+##### [I3 · Estados y alcance de una capacidad](https://gooddany-ux.github.io/indice.html#apoyo-i3)
+
+**Guía de uso y comprobación** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Registrar el estado por revisión, fecha y caso. Una función puede estar instalada y conservar una validación integral pendiente.
+
+| Estado | Evidencia que describe |
+|---|---|
+| Validado en el flujo real | Se comprobó el recorrido y su resultado en las condiciones indicadas. |
+| Instalado y activo | Está incorporado y habilitado en la versión comprobada. |
+| Probado en copia | Existe una comprobación aislada. |
+| Desarrollado | Se identificó la implementación. |
+| Parcial | Resuelve una parte del objetivo. |
+| Por comprobar | Falta evidencia suficiente. |
+| Desconectado | Se confirmó una falta de integración necesaria. |
+| Error comprobado | Existe un fallo reproducible. |
+| Propuesto | Es una capacidad prevista para desarrollo. |
+| Retirado | Se desactivó o sustituyó deliberadamente. |
+
+**Cómo aplicarlo**
+
+Ejemplo del corte IM-01. En la casa de 8 × 18 m se produjeron alternativas. Para acreditar la adopción faltaba identificar la planta guardada y verificar el encargo en planta y corte.
+
+**Aplicación en el proyecto**
+
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+
+**Páginas relacionadas**
+
+- [L06 · Alcances de la edición R277](https://gooddany-ux.github.io/lectura/alcances.html)
+- [L58 · Cómo leer el corte R14](https://gooddany-ux.github.io/lectura/fuentes-atlas.html)
+
+##### [I4 · Los siete hitos del Plan Único](https://gooddany-ux.github.io/indice.html#apoyo-i4)
+
+**Evidencia por caso** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Corte de 20 dic 2026. El indicador 6 de 7 corresponde al plan, con distintos grados de evidencia. La aprobación del encargo completo sigue condicionada a la revisión adoptada y sus pruebas.
+
+| Hito y estado | Evidencia registrada | Siguiente comprobación |
+|---|---|---|
+| [1 · Frase → guion y estrategia · Instalado · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-1) | La prueba de lectura conserva tres recámaras en total cuando se precisa que una va abajo. La entrada puede guardar la estrategia con el encargo. | Reabrir el mismo encargo y comprobar que el generador recibe la estrategia y mantiene la corrección. |
+| [2 · Guion → criterio de diseño · Instalado · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-2) | El comparador distingue una vista por ventana, una salida directa por puerta y una ruta que cruza otro espacio. | Cambiar solo «ver el patio» por «salir al patio» y comprobar en la planta reabierta que existe una puerta y un paso libre. |
+| [3 · Criterio → alternativa · Probado en copia · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-3) | El filtro instalado detecta si falta la recámara de planta baja. En copia se armaron tres variantes con esa recámara. Una todavía dejó la sala sin ventana. | Comprobar que la corrección nace en el generador instalado y persiste al armar la planta sin perder otra condición. |
+| [4 · Alternativa → armado, volumen y fachada · Instalado · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-4) | En el estudio del 16 de diciembre, la fachada leyó la forma y los desfases del mismo boceto. El estudio opcional del frente está apagado por defecto. | Variar el frente y verificar en la opción elegida qué cambió en la planta, los vanos y el alzado de esa revisión. |
+| [5 · Reparto por niveles · Instalado · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-5) | El estudio del 16 de diciembre ensayó dos franjas en terrenos profundos sin imponerlas en los cuadrados o anchos. Hay pruebas del reparto y del hueco de escalera. | Seguir el acceso hasta el arranque, subir y llegar al pasillo superior. Cotejar el mismo hueco en las dos plantas y el corte. |
+| [6 · Revisión de modelo → planos, GLB y render · Instalado · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-6) | En un proyecto anterior se verificaron planos PDF y DXF, modelo GLB y renders. Los planos procedían de una revisión anterior a la del modelo y las imágenes. | Reabrir el juego completo de una misma revisión adoptada y cotejar niveles, escalera, muros y vanos entre planos, 3D y render. |
+| [7 · Demostrar el 8×18 · Por comprobar · 2026-12-20](https://gooddany-ux.github.io/#plan-unico-diseno-hito-7) | Los dos ensayos en copia generaron alternativas. Una opción omitía la recámara inferior. Otra la incluía, pero dejó sin resolver el comedor y el acceso a la cocina. Las plantas y los cortes son borradores. | Identificar la planta elegida, reabrir su revisión desde Inicio y acreditar las comprobaciones en planta y corte. |
+
+[Tablero del Plan Único con fecha y evidencia de cada hito](https://gooddany-ux.github.io/#plan-unico-diseno)
+
+**Aplicación en el proyecto**
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [1.9 · El proceso creativo del arquitecto virtual](https://gooddany-ux.github.io/indice.html#cap-1-9)
+
+**Páginas relacionadas**
+
+- [Del código al resultado](https://gooddany-ux.github.io/auditoria.html)
+- [T06 · Evidencia, tesis y validación profesional](https://gooddany-ux.github.io/tomos/06.html)
+
+**En el ciclo automático**
+
+- [05 · Buscar y comparar alternativas](https://gooddany-ux.github.io/ciclo.html#etapa-05)
+
+##### [I5 · Las 43 funciones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i5)
+
+**Evidencia por caso** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Registro editorial del Atlas a 20 dic 2026. El texto de evidencia delimita exactamente el caso. El último campo indica qué sigue abierto. Una medición aislada no certifica una entrega integral.
+
+| Función y alcance | Qué se observó | Qué falta confirmar |
+|---|---|---|
+| [F01 · Entender una corrección del cliente · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-encargo) | La prueba de lectura conserva la última corrección explícita y evita agregar una cuarta recámara. | Comprobar que la distribución y el cuadro de áreas conserven todas las condiciones de la ficha. |
+| [F02 · Retomar o repetir un encargo · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-repetir) | El ingreso protege un encargo activo. Tras una detención registrada, una solicitud nueva puede abrir otro estudio y conservar el anterior. | Al reabrir, distinguir el estudio anterior del nuevo. Un nombre dado por el usuario que ya existe requiere resolver la coincidencia. |
+| [F03 · El nivel del terreno en cortes y alzados · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-terreno) | El lector del esquema actual exige la fuente para esa cota. El nivel de piso terminado por sí solo resulta insuficiente. | Contrastar el supuesto con el levantamiento y revisar que la lámina explique qué se midió y qué falta confirmar. |
+| [F04 · Recámara en planta baja · Estudio en copia](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-recamara) | En el estudio se observaron alternativas que llegaron a la comparación pero incumplían la condición de planta baja. | Generar una opción que satisfaga el requisito junto con luz, accesos y el resto del programa. Verificar después su adopción. |
+| [F05 · Preferencias entre plantas aptas · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-prioridades) | El cotejo publicado documenta un cambio de orden entre opciones aptas al variar la prioridad del encargo. | Repetir la comparación en otro terreno y conservar las restricciones obligatorias en ambos casos. |
+| [F06 · Cómo leer el avance de un encargo · Observado en el visor](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-avance) | En la consulta del 20 de diciembre el visor reconoció un objetivo detenido. Conservó sus etapas y dejó el porcentaje sin valor. | Observar otra ejecución completa desde el ingreso. El avance de una tarea interna no permite calcular cuánto falta para entregar la casa. |
+| [F07 · Del boceto a la comparación por nivel · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-vistas) | Las pruebas distinguen bocetos históricos y vigentes, y comparan alternativas a la misma escala. Si falta una vista se indica el faltante. | Observar la secuencia completa al diseñar una vivienda nueva. Cada etapa depende de los dibujos y eventos que el programa haya guardado. |
+| [F08 · Preferida, adoptada o casa tipo · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-eleccion) | Las pruebas distinguen descarte, preferencia, ausencia de adopción y prototipo de respaldo. Con datos suficientes se puede consultar el criterio de comparación. | Reabrir la revisión adoptada y cotejar las láminas. La aprobación profesional queda a cargo del responsable. |
+| [F09 · Qué muestra el seguimiento del render · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-render) | La lectura distingue una pasada intermedia, la imagen final y la posproducción disponible. Una pasada puede aparecer mientras sigue el cálculo. | Confirmar la cámara y la revisión de la imagen final frente al modelo. El porcentaje de muestras describe solo el render. |
+| [F10 · Resultado de la vivienda de 8 × 18 m · Estudio en copia](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-cierre) | Las dos ejecuciones de estudio registraron propuestas y filtros. Ninguna llegó a guardar una opción adoptada ni a emitir la entrega final. | Cerrar una alternativa apta y reabrir sus plantas, cortes, fachada, modelo y láminas de una misma revisión. |
+| [F11 · Cómo intervienen las plantas de referencia · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-patrones) | El lector comprueba la compatibilidad y puede descartar una referencia inaplicable. El cotejo actual dejó pendiente confirmar la parte que influye en la decisión. | Comparar las mismas opciones con y sin la referencia y comprobar qué decisión de planta cambió realmente. |
+| [F12 · Ver el patio y poder salir al patio · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-relaciones) | La comparación coteja las relaciones de la ficha asociada al estudio. Un ancho desconocido o una vista probable quedan señalados para revisión. | Mostrar la abertura en la planta reabierta y contrastar la vista desde el punto de uso. |
+| [F13 · Rutas de visita, familia y servicio · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-rutas) | El selector recibe los incumplimientos, pide una corrección cuando está disponible y vuelve a medir. Si faltan datos, indica qué recorrido falta comprobar. | Confirmar que la revisión elegida conserva el paso útil, el destino y los espacios que cada persona debe evitar. |
+| [F14 · Un mueble bloquea la única salida · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-reacomodo) | En pruebas se liberó una salida bloqueada por mobiliario automático. Una pieza fijada por el arquitecto se conservó y el conflicto siguió visible. | Si persiste el bloqueo, revisar la abertura o la distribución. Esta corrección de muebles conserva los muros y las puertas. |
+| [F15 · Qué metros cuadrados se pueden aprovechar mejor · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-superficie) | Se probó el cálculo por local y el orden de las opciones por superficie sobrante. Al faltar mobiliario o entradas, la medida tiene límites explícitos. | Comprobar que reducir la superficie conserve el programa y la circulación. La medición por sí sola no transforma el excedente en jardín. |
+| [F16 · Una franja de acceso entre la calle y la casa · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-jardines) | El lector usa los límites del jardín para revisar el recorrido y conserva su uso exterior en el proyecto. Una reserva de paso todavía puede carecer de piso o pendiente definidos. | Verificar el trazado, la continuidad y la pendiente del camino construido entre calle y puerta, con el vehículo en su lugar. |
+| [F17 · De la banqueta a la puerta con el auto estacionado · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-acceso) | Se probaron un paso libre, un acceso compartido y un automóvil que obstruye la llegada. El segundo cálculo queda anotado para comparar. | Comprobar en la planta elegida el paso con el vehículo real y la puerta abierta. La medición adicional no modifica por sí sola el orden de las opciones. |
+| [F18 · Qué se ve al entrar a la casa · Medición aislada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-privacidad) | La medición distingue una llegada hacia la sala de otra hacia el baño. Si falta la entrada, indica que el dato está ausente. Al armar una candidata se anota el resultado disponible. Las pruebas separan esa anotación de la puntuación. | Comparar dos accesos en la misma vivienda. Reabrir la anotación de cada alternativa y comprobar qué se ve en la planta guardada. Una decisión de selección requeriría una regla adicional y su prueba. |
+| [F19 · Cuántas personas pueden usar la mesa · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-comedor) | La evaluación comparte el criterio de conteo de plazas y distingue una mesa arrimada de otra accesible por ambos lados. | Cotejar las sillas dibujadas y medir el paso al jardín con las sillas retiradas y ocupadas. |
+| [F20 · Muebles empotrados y continuidad del zoclo · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-fijos) | La prueba comprueba que el catálogo alimenta las reglas de asignación y de corte de acabados. También revisa la tolerancia al ajustar el modelo de biblioteca. | Cotejar el mueble elegido, su apoyo y el tramo de zoclo en la misma revisión de planta y modelo. |
+| [F21 · Una vivienda de dos niveles necesita escalera · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-escalera) | Cuando el control detecta la ausencia, el selector descarta la alternativa aunque otras cualidades le den una buena calificación. | Revisar por separado el enlace físico. Si el control no logra medir, la ausencia de un aviso tampoco acredita que la escalera funcione. |
+| [F22 · Arranque, hueco de losa y desembarco · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-enlace) | La revisión de acomodo recibe los conflictos de enlace. Una escalera heredada sin datos suficientes puede quedar sin comprobar. | Cotejar el corte publicado con las dos plantas y verificar el recorrido hasta el distribuidor. Esta revisión por sí sola no rediseña la escalera. |
+| [F23 · Un descanso que no conecta con el pasillo · Estudio en copia](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-desembarco) | La prueba en copia identificó la falta de salida hacia los pasillos como causa para orientar el replanteo. | Acreditar la incorporación de esa corrección concreta y comprobar el replanteo adoptado en planta alta y corte. |
+| [F24 · Altura libre bajo la trabe de la cochera · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-cochera) | La ruta exige una alternativa que pase su revisión y vuelve a comprobar la sección. Puede informar que no hubo una variante útil. | Revisar el claro a lo largo de la trayectoria del vehículo y someter la solución estructural al profesional responsable. |
+| [F25 · El patio de luz entre dos niveles · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-patio) | El armado distingue patio abierto y recinto cubierto. Las pruebas documentan el hueco y la relación con sus vanos. | Cotejar planta y corte de la misma revisión y medir la iluminación y la ventilación efectivas del espacio. |
+| [F26 · El frente que propone la planta · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-frente) | El estudio de la variante puede guardar criterios para ubicar el acceso, tratar los vanos y resguardar la privacidad. | Demostrar que se usaron esos criterios al generar el alzado elegido y comprobar las vistas reales desde la calle. |
+| [F27 · Profundidad de marcos y abocinados · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-relieve) | En propuestas comparables cambiaron espesores del abocinado y se conservaron los vanos. Este ajuste funciona por separado del estudio de frente. | Comprobar qué propuesta se adoptó y que el alzado, el modelo y la imagen final representen el mismo relieve. |
+| [F28 · Alinear baños y bajantes entre niveles · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-constructibilidad) | El coordinador también puede revisar apoyos, claros y pasos de instalaciones. Sus avisos y el criterio de comparación llegan por dos mecanismos independientes. | Identificar en la propuesta elegida los puntos que se revisaron, las correcciones realizadas y las comprobaciones técnicas que siguen abiertas. |
+| [F29 · Del modelo a las fuerzas en la estructura · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-calculo) | La lectura del programa identifica el envío y el regreso de los datos. Si falta el motor o el archivo de resultados, esta ruta informa el fallo. | Revisar las hipótesis y comprobar que el cálculo pertenece a los elementos y la revisión que se van a documentar. Se requiere validación profesional. |
+| [F30 · Volver a acomodar las piezas del baño · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-bano) | La prueba identificó el baño que necesitaba el ajuste y dejó fuera una recámara. Se comprobó cuándo se pide la corrección. | Reabrir el resultado y volver a medir las tres piezas, la puerta y el paso. Detectar el conflicto es solo el primer paso. |
+| [F31 · Baño sin ventana ni domo · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-extraccion) | En el caso de prueba se reabrió la propuesta y se comprobó que el símbolo persistía sin duplicarse. | El proyecto de instalaciones aún debe resolver equipo, caudal, ducto y descarga al exterior. |
+| [F32 · Lavado con cubierta libre o bajo otra planta · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-lavado) | En el caso bajo planta alta se comprobó la propuesta de luminaria y extractor. Para una cubierta libre se verificó la solicitud de apertura. | Cotejar el hueco final en losa y corte cuando proceda y revisar el desempeño de la solución elegida. |
+| [F33 · Cuánto terreno se permite ocupar · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-ocupacion) | El control distingue un caso pendiente de dictamen de un incumplimiento. En ese supuesto, permite continuar la comparación y conserva el pendiente. | Confirmar la zona y el criterio aplicable antes de dar por resuelta la revisión del predio. El avance en diseño no otorga una licencia. |
+| [F34 · Acomodar las vistas en doble carta o 90 × 60 cm · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-laminas) | Las pruebas del acomodador verifican escalas, alineación y ocupación de las hojas. La doble carta mide 11 × 17 pulgadas. | Reabrir el PDF final, comprobar que las cotas sean legibles y cotejar la impresión a tamaño real. El juego para licencia tiene su propio recorrido. |
+| [F35 · Revisar el PDF que se acaba de generar · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-papel) | Se probaron plantas a escalas distintas y hojas con vacíos. El informe puede devolver avisos o indicar que la revisión no estuvo disponible. | Revisar cada hallazgo. La existencia de un PDF por sí sola no garantiza una buena impresión. |
+| [F36 · PDF, DXF y conversión a DWG · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-editables) | La conversión depende de una herramienta compatible y puede terminar después del PDF. Los DXF se conservan si la conversión queda pendiente. | Verificar el archivo solicitado, abrirlo y comparar claves, escala y revisión con la entrega en PDF. |
+| [F37 · Qué archivos se pueden entregar a cada persona · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-destino) | Se probaron archivos modificados, revisiones anteriores y autorizaciones distintas. El informe explica los motivos de inclusión y exclusión. | Confirmar que el paquete real aporta todos esos datos y que el resultado de la consulta se aplicó al preparar la entrega. |
+| [F38 · Carpeta del cliente y revisión del DRO · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-dro) | El estado para revisión del Director Responsable de Obra (DRO) se obtiene del manifiesto de entrega. La referencia de un directorio no designa al profesional. | Confirmar la jurisdicción, el registro y la vigencia del profesional elegido. Su revisión, firma y el trámite siguen siendo pasos independientes. |
+| [F39 · Un presupuesto con partidas por cotizar · En el código](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-presupuesto) | La salida conserva el estado de precios, las partidas sin cotizar y las referencias usadas para que puedan revisarse. | Completar los precios y confirmar unidades, fecha y alcance antes de tomar el importe como cotización del proyecto. |
+| [F40 · Materiales, prefabricados y suministros del cliente · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-compras) | La prueba comprueba la clasificación. La entrega prepara dos listas CSV y un resumen en JSON por revisión. Quedan visibles artículos por elegir o cotizar. | Verificar cantidades, productos y cotizaciones con proveedores. Generar las listas no realiza pedidos. |
+| [F41 · Del programa de obra al avance registrado · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-obra) | Se probaron capturas por nivel, registros coincidentes y datos en conflicto. Sin evidencia de avance se mantiene la vista de lo programado. | Confirmar en sitio la cantidad ejecutada y resolver discrepancias. Una fotografía por sí sola no determina el porcentaje de obra. |
+| [F42 · Cambios de obra, modelo y finiquito · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-cambios) | Se verificaron órdenes autorizadas, rechazadas y marcas de actualización. El cálculo del saldo y las modificaciones al modelo tienen controles distintos. | Comprobar en sitio lo construido y registrar la recepción. Resolver las marcas registradas solo acredita esos cambios. |
+| [F43 · Garantías y próxima visita de mantenimiento · Prueba acotada](https://gooddany-ux.github.io/lectura/atlas-visual.html#f-operacion) | Se probaron casos sin fecha y con tareas registradas. La salida puede preparar manual del propietario, tablero y libro de activos según los formatos disponibles. | Cotejar fichas de proveedores, fechas y archivos del inmueble entregado. Si falta la entrega real, los vencimientos quedan abiertos. |
+
+[Abrir el registro de pruebas](https://gooddany-ux.github.io/auditoria.html)
+
+**Aplicación en el proyecto**
+
+- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [L13 · Evidencia de las capacidades](https://gooddany-ux.github.io/lectura/evidencia-capacidades.html)
+- [L17 · Evidencia de ingeniería y dibujo](https://gooddany-ux.github.io/lectura/fuentes-ingenierias.html)
+- [L53 · Funciones verificables](https://gooddany-ux.github.io/lectura/atlas-visual.html)
+- [Del código al resultado](https://gooddany-ux.github.io/auditoria.html)
+- [Las 75 lecturas del Atlas](https://gooddany-ux.github.io/resumen.html)
+
+**En el ciclo automático**
+
+- [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15)
+
+##### [I6 · Las 40 conexiones revisadas](https://gooddany-ux.github.io/indice.html#apoyo-i6)
+
+**Evidencia por caso** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+La clave C permite consultar quién recibe la información y qué comprobación se propuso. Un vínculo observado en la fuente se distingue de una ejecución completa.
+
+| Conexión | Rastro localizado | Comprobación |
+|---|---|---|
+| [C01 · Identidad y criterios del despacho · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c01) | Hay una consulta independiente para recopilar las características propias del despacho. | Ver en qué decisiones de proyecto se consulta esa ficha. |
+| [C02 · Ajuste de un modelo local · Proceso separado](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c02) | La preparación de un ajuste genera una orden para un programa auxiliar. | Comprobar que el programa terminó y que una revisión autorizada usó el resultado. |
+| [C03 · Revisión de ambientes interiores · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c03) | El trabajo de interiores está registrado para examinar expedientes si se habilita la tarea. | Identificar el ambiente revisado y el informe que recibe el diseñador. |
+| [C04 · Revisión de paquetes de cambios · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c04) | El verificador carga por archivo una parte del revisor para leer datos de la instalación. | Distinguir la lectura de datos de una revisión completa del paquete. |
+| [C05 · Avance y estimaciones · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c05) | La revisión por expediente se localiza por nombre en las tareas de obra. | Cotejar avance registrado, estimación obtenida y periodo de la obra. |
+| [C06 · Preparación de referencias de planta · Ruta identificada](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c06) | La secuencia de trabajos incluye una entrada para preparar referencias de plantas. | Conservar el resultado y comprobar quién lo utilizó al comparar alternativas. |
+| [C07 · Inventario de datos · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c07) | El inventario se puede consultar por separado del diseño de la vivienda. | Comprobar la fecha y el alcance de su informe cuando se use para una revisión. |
+| [C08 · Contraste de color de la interfaz · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c08) | Existe una comprobación independiente de contraste del tema visual. | Comprobar que el tema evaluado sea el que se muestra en la pantalla revisada. |
+| [C09 · Coordinación entre especialidades · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c09) | Existe una revisión por expediente que se carga por nombre cuando corresponde. | Comprobar en un modelo la detección del conflicto y la respuesta del responsable. |
+| [C10 · Modulación de un muro cortina · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c10) | Hay operaciones para dividir paneles, mover líneas y obtener cantidades. No se localizó qué paso las pide en una fachada. | Generar una fachada que requiera este sistema y seguir sus paneles hasta el modelo y el despiece. |
+| [C11 · Comprobación de formatos · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c11) | La tarea de revisión documental selecciona un lector para el formato requerido. | Reabrir un documento y contrastar sus campos con la revisión del proyecto. |
+| [C12 · Datos del modelo para documentos · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c12) | Hay una revisión registrada de los datos que el modelo aporta a los documentos. | Relacionar un dato real con la hoja emitida y su versión. |
+| [C13 · Selección del nivel de análisis · Ruta identificada](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c13) | La preparación de un caso de diseño consulta el nivel de precisión que le corresponde. | Identificar la decisión tomada con esa precisión y el resultado guardado. |
+| [C14 · Ensayo de un paquete de cambios · Enlace parcial](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c14) | El revisor dispone de una opción de ensayo. La lectura del paquete no demuestra que se pidiera el ensayo. | Verificar el resultado de ese ensayo cuando el cambio lo necesite. |
+| [C15 · Intercambio de datos entre etapas · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c15) | Hay un comprobador independiente para los contratos de intercambio. | Aplicarlo al cambio revisado y conservar el resultado por etapa. |
+| [C16 · Efectos al cargar componentes · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c16) | Es posible comparar los efectos de cargar un componente con una referencia previa. | Identificar qué revisión se comparó y qué efectos nuevos se observaron. |
+| [C17 · Inventario de opciones del sistema · Enlace parcial](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c17) | El inventario de identidad consulta opciones declaradas. Una opción registrada puede estar apagada. | Comparar la opción declarada con la que realmente se usó en una ejecución. |
+| [C18 · Detalle del dibujo según la escala · Enlace parcial](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c18) | La muestra gráfica consulta las reglas de detalle por escala. | Comprobar dos láminas emitidas del mismo elemento a escalas distintas. |
+| [C19 · Revisión de nudos de concreto · Ruta identificada](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c19) | La revisión sísmica enlaza con la comprobación de los nudos y su resultado final. | Verificar qué elementos se calcularon y dónde quedó documentado el resultado revisado. |
+| [C20 · Revisión de costos por expediente · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c20) | La revisión de obra y costos figura entre las tareas que se seleccionan por nombre. | Comparar las cantidades leídas con el presupuesto de la misma revisión. |
+| [C21 · Observación de luz directa · Enlace parcial](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c21) | Hay una relación entre el preparador de la escena y las comprobaciones de sol y punto de vista. | Verificar el origen de la cámara, la orientación y los resultados de una vivienda específica. |
+| [C22 · Preparar el estudio de sol y vistas · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c22) | Se localizó la revisión por expediente que prepara este estudio cuando corresponde. | Comprobar el estudio ejecutado y si sus observaciones cambiaron el diseño. |
+| [C23 · Cálculo estructural externo · Proceso separado](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c23) | La solicitud de cálculo usa un proceso separado. El resultado vuelve al lector del modelo. | Acreditar las entradas, el cálculo terminado y la revisión técnica de sus resultados. |
+| [C24 · Publicación de PDF con el primer generador · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c24) | El publicador resuelve el generador por nombre al preparar el documento. | Comprobar con qué generador se creó el PDF y cómo se ve una vez reabierto. |
+| [C25 · Publicación y lectura vectorial de PDF · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c25) | Un segundo generador se selecciona por nombre. También hay una llamada para abrir contenido vectorial. | Verificar qué recurso se usó para la lámina y cotejar texto, capas y escala. |
+| [C26 · Reparto de tareas de cálculo · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c26) | Hay un gestor de tareas y tiempos de espera. El rastreo no encontró una solicitud del ciclo principal a ese gestor. | Comprobar si el trabajo se deriva a este componente o a otro sistema de ejecución. |
+| [C27 · Preparación de precios de referencia · Enlace parcial](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c27) | El cotizador puede preparar una copia de trabajo y registrar un precio propuesto. | Comprobar quién lo revisó y en qué presupuesto se usó el precio autorizado. |
+| [C28 · Adaptadores de cálculo remoto · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c28) | Se encontraron adaptadores. El inventario no acredita que una tarea se haya enviado a un proveedor. | Identificar qué ruta se autorizó y preservar el cálculo local cuando así se pidió. |
+| [C29 · Revisión de dependencias del programa · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c29) | Hay una utilidad independiente para revisar cómo se comunican componentes del sistema. | Validar la relación que cambia y conservar una revisión antes y después. |
+| [C30 · Mueble basado en una fotografía · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c30) | Existe una rutina para interpretar medidas y rasgos de una referencia. Falta probar su uso desde un encargo. | Seguir una pieza identificada desde la referencia hasta su posición en la planta y el modelo. |
+| [C31 · Preparación de ejemplos de lenguaje · Utilidad independiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c31) | La preparación de ejemplos tiene una entrada separada del diseño. | Comprobar la procedencia y la evaluación del conjunto antes de atribuirle una mejora. |
+| [C32 · Lectura de documentos en PDF · Enlace parcial](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c32) | El sistema documental deriva la lectura de un archivo al lector de sus formatos. | Probar un documento de la revisión elegida y cotejar que conserva datos y firmas donde corresponda. |
+| [C33 · Generación de documentos editables · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c33) | Hay un generador de documentos editables. Falta localizar la acción que lo entrega con el proyecto. | Solicitar el archivo, reabrirlo y cotejar sus campos con el modelo. |
+| [C34 · Producción de mobiliario faltante · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c34) | El taller contempla solicitar, producir y aprobar piezas. No se acreditó su ejecución automática ante un mueble ausente. | Identificar el pedido, la pieza aceptada y el lugar que ocupa al reabrir el modelo. |
+| [C35 · Ingreso de piezas al taller 3D · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c35) | Existen métodos para recibir una pieza desde imagen o escaneo. El proceso que los solicita requiere comprobación. | Comprobar escala, dimensiones y procedencia de una pieza antes de incorporarla a la biblioteca. |
+| [C36 · Revisión de una imagen renderizada · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c36) | La revisión visual por expediente figura entre las tareas que se localizan por nombre. | Confirmar que se examinó la imagen final y que corresponde a la cámara y la revisión elegidas. |
+| [C37 · Reglas urbanas anteriores sin respaldo · Retirada](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c37) | La ruta quedó retirada por falta de fuente. Los parámetros del predio tienen otra vía de consulta. | Conservar la retirada y comprobar la zona con una referencia vigente. |
+| [C38 · Intimidad en la entrada de la casa · Uso por comprobar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c38) | El armado de alternativas ya llama a la medición de privacidad. La guarda como anotación si hay datos. Su influencia en la elección sigue por comprobar. | Comparar dos accesos y comprobar la vista en la alternativa elegida y reabierta. Identificar por separado si la decisión usó la anotación. |
+| [C39 · Comparación de zonas húmedas entre niveles · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c39) | El comparador descubre los criterios disponibles y puede medir la superposición de zonas húmedas. | Cotejar una comparación concreta y el efecto real del criterio en su orden. |
+| [C40 · Avisos sobre la secuencia constructiva · Selección por nombre](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#c40) | El coordinador busca revisiones especializadas y puede incorporar sus observaciones al informe. | Confirmar que el estudio produjo un aviso y registrar cómo se atendió. |
+
+[Consultar las comprobaciones](https://gooddany-ux.github.io/auditoria.html)
+
+**Aplicación en el proyecto**
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [2.6 · Coordinación de especialidades](https://gooddany-ux.github.io/indice.html#cap-2-6)
+
+**Páginas relacionadas**
+
+- [L36 · Conexiones y hallazgos](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html)
+- [L75 · Estado de integración](https://gooddany-ux.github.io/lectura/estado-instalacion.html)
+- [Del código al resultado](https://gooddany-ux.github.io/auditoria.html)
+- [T05 · Referencia técnica, módulos y pruebas](https://gooddany-ux.github.io/tomos/05.html)
+
+##### [I7 · Cómo clasificar los hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i7)
+
+**Discrepancias y límites** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Estas siete clases evitan contar una ausencia de datos, una limitación de alcance y un defecto reproducible como si tuvieran el mismo efecto.
+
+| Clase | Cómo interpretarla | Referencias |
+|---|---|---|
+| Resultado incompleto | El resultado quedó por debajo de lo solicitado. Se necesita revisar el producto de la ejecución. | H01, H02 |
+| Estudio en copia | La observación corresponde a una prueba separada. Falta demostrar el comportamiento en el recorrido de uso. | H05 |
+| Anotada sin puntuar | El cálculo se incorpora a la alternativa. La regla de elección todavía no utiliza esa señal. | H03 |
+| Activación opcional | El resultado depende de una opción. Comprueba el escenario de uso antes de tratarlo como un fallo. | H04 |
+| Verificación pendiente | La observación necesita una prueba adicional, una salida reabierta o datos de otra etapa. | H06, H07, H08, H09, H10, H16 |
+| Retirada intencional | Se apartó una referencia por decisión expresa. Su ausencia por sí sola no justifica recuperarla. | H11 |
+| Aclarado | Se identificó otra vía de uso o el indicador admite esa situación. Conserva la explicación al revisar el aviso. | H12, H13, H14, H15 |
+
+**Cómo aplicarlo**
+
+Registrar la observación, el efecto sobre la entrega y el próximo contraste. Cerrar el hallazgo sólo cuando se pueda reabrir el resultado corregido.
+
+**Aplicación en el proyecto**
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L75 · Estado de integración](https://gooddany-ux.github.io/lectura/estado-instalacion.html)
+
+##### [I8 · Los 16 hallazgos del corte](https://gooddany-ux.github.io/indice.html#apoyo-i8)
+
+**Discrepancias y límites** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Registro histórico del Atlas. Las fichas describen situaciones de distinto alcance. El contraste del índice de la biblioteca se identifica por separado en E18.
+
+| Hallazgo y clase | Qué ocurrió | Cómo se verifica |
+|---|---|---|
+| [H01 · El estudio terminó sin planta adoptada · Resultado incompleto](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h01) | En el caso de 8 × 18 m se compararon alternativas en dos ejecuciones de estudio. Ninguna quedó adoptada. | Repetir el encargo, registrar la razón de cada descarte y reabrir la opción aceptada y sus planos bajo la misma revisión. |
+| [H02 · Hay alternativas sin la recámara solicitada abajo · Resultado incompleto](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h02) | El filtro detectó propuestas que no incluían la recámara de planta baja dentro del total pedido. | Conservar la cantidad pedida, ubicar una abajo y comprobar accesos, iluminación y privacidad en las dos plantas antes de adoptar. |
+| [H03 · ¿Influye la privacidad de la entrada en la elección de planta? · Anotada sin puntuar](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h03) | Al armar una candidata, CC mide por defecto la vista de llegada y guarda el resultado disponible en la alternativa. La anotación se puede desactivar. En esta edición no modifica la puntuación ni descarta la planta. | Contrastar dos accesos con la misma distribución. Cotejar la anotación, la vista en planta y el motivo documentado de la elección. |
+| [H04 · El estudio de fachada derivado de la planta está apagado por defecto · Apagada por defecto](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h04) | Existe una opción para estudiar el frente según la calle, la escalera y las estancias. El tratamiento de marcos y relieves sigue otra ruta. | Contrastar el mismo encargo con y sin esa opción. Seguir los vanos y el acceso desde la planta elegida hasta el alzado y el modelo. |
+| [H05 · El descanso de la escalera puede quedar sin salida · Solo en copia](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h05) | En una prueba en copia se identificó el desembarco cerrado hacia el distribuidor. La mejora del diagnóstico se acreditó en esa copia. | Probar el replanteo en una revisión nueva y seguir el paso desde el último peldaño hasta el pasillo en planta y corte. |
+| [H06 · Mover los muebles puede dejar la puerta igual de estrecha · Verificación pendiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h06) | Si falla un recorrido, CC intenta reacomodar los muebles. Para modificar el vano se necesita permiso y una acción que ejecute el ajuste. La llamada revisada no le entrega esa acción. | Probar un caso cuyo único obstáculo sea el vano. Verificar que se cambia y se vuelve a medir, o que queda como replanteo pendiente sin adoptar. |
+| [H07 · El control de destinatarios necesita datos de la entrega · Verificación pendiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h07) | El verificador revisa la versión del contenido y los permisos por destinatario. La carpeta ordinaria examinada no aporta por sí sola todos los datos que exige esa consulta. | Preparar los paquetes de una misma revisión y comprobar que cada uno excluye una pieza caduca, alterada o sin autorización. |
+| [H08 · Una solución propuesta aún necesita comprobación física · Verificación pendiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h08) | En lavado se comprobó una solicitud de domo en cubierta libre y la alternativa de luminaria y extracción bajo otro nivel. | Reabrir el modelo y el corte, localizar el hueco o la descarga y cotejar el resultado con el proyecto de instalaciones. |
+| [H09 · El seguimiento depende de lo que se guardó en cada etapa · Verificación pendiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h09) | Se probaron los dibujos y la comparación de opciones con datos disponibles. La consulta local del corte mostró una ejecución detenida y sin porcentaje global. | Seguir un encargo de principio a fin, verificar cada dibujo por etapa y nivel y cotejar los tiempos con el registro del proceso. |
+| [H10 · Un PDF terminado puede tener el DWG pendiente · Verificación pendiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h10) | La producción de láminas permite separar el PDF, los DXF y la conversión posterior a DWG. | Abrir cada archivo solicitado y cotejar número de lámina, revisión, escala y contenido. Conservar la causa si falta el conversor. |
+| [H11 · Una referencia antigua de uso del suelo se retiró a propósito · Retirada intencional](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h11) | La revisión confirmó que una ruta anterior de zonas y retiros quedó fuera de uso porque sus datos carecían de fuente acreditada. | Conservar la retirada. Comprobar los parámetros urbanos por la vía vigente, con municipio, zona y fuente aplicable al predio. |
+| [H12 · El porcentaje vacío puede ser correcto · Aclarado](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h12) | En el visor local se observó que un objetivo ya detenido conserva sus etapas y omite un porcentaje que solo correspondía a una tarea interna. | Comprobación realizada en el caso detenido. Para extenderla al proceso en movimiento, véase H09. |
+| [H13 · El generador de PDF se elige al publicar · Aclarado](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h13) | El inventario automático no ve una llamada fija a cada alternativa. El publicador selecciona el generador por nombre cuando prepara el documento. | Se localizó el punto de selección. Para acreditar una entrega, conservar el PDF reabierto y su revisión de escala y contenido. |
+| [H14 · El cálculo estructural puede abrir otro proceso · Aclarado](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h14) | La revisión encontró la instrucción que prepara el modelo y solicita el cálculo a un programa separado. El mapa de funciones internas no sigue ese salto. | Conexión localizada en el código. Para acreditar el cálculo de una obra, revisar entradas, resultado e incorporación al modelo con el responsable técnico. |
+| [H15 · La revisión constructiva se encuentra por su función · Aclarado](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h15) | El comparador busca criterios registrados y el coordinador reúne revisiones especializadas. Se localizaron tanto los lectores como los dos registros de constructibilidad. | Para acreditar su efecto en una vivienda, identificar la propuesta revisada, el aviso emitido y la decisión que tomó su responsable. |
+| [H16 · Falta volver a acreditar el uso de patrones de planta · Verificación pendiente](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html#h16) | La comparación lee patrones de referencia cuando los datos son compatibles. El control de correspondencia detectó que la parte que decide ha cambiado desde la revisión anterior. | Contrastar el origen de los patrones, la lectura y la decisión sobre el mismo conjunto de alternativas. Registrar si el orden cambia y explicar por qué. |
+
+[Ver hallazgos en Auditoría](https://gooddany-ux.github.io/auditoria.html)
+
+**Aplicación en el proyecto**
+
+- [1.14 · Simulación y evaluación del proyecto](https://gooddany-ux.github.io/indice.html#cap-1-14)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L05 · Mejoras y deuda pendiente](https://gooddany-ux.github.io/lectura/mejoras.html)
+- [L36 · Conexiones y hallazgos](https://gooddany-ux.github.io/lectura/conexiones-auditadas.html)
+- [Del código al resultado](https://gooddany-ux.github.io/auditoria.html)
+- [Las 75 lecturas del Atlas](https://gooddany-ux.github.io/resumen.html)
+- [T06 · Evidencia, tesis y validación profesional](https://gooddany-ux.github.io/tomos/06.html)
+
+##### [I9 · Evidencia de control y entrega de obra](https://gooddany-ux.github.io/indice.html#apoyo-i9)
+
+**Guía de uso y comprobación** · [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i)
+
+Avance medido, cambio autorizado y recepción son afirmaciones distintas. El cuadro relaciona tres casos acotados del Atlas con el documento de campo que falta.
+
+| Función | Evidencia disponible | Comprobación que continúa pendiente |
+|---|---|---|
+| [F41. Seguimiento del avance](https://gooddany-ux.github.io/auditoria.html#estado-F41) | Pruebas de capturas por nivel, registros coincidentes y datos en conflicto. | Confirmar cantidades ejecutadas físicamente y resolver discrepancias en sitio. |
+| [F42. Cambios de obra y finiquito](https://gooddany-ux.github.io/auditoria.html#estado-F42) | Pruebas de órdenes autorizadas y rechazadas, y marcas de actualización. | Verificar lo construido y registrar su recepción. |
+| [F43. Garantías y mantenimiento](https://gooddany-ux.github.io/auditoria.html#estado-F43) | Pruebas con tareas registradas, fechas faltantes y preparación de documentos de operación. | Contrastar garantías, proveedores, fechas y archivos de una vivienda realmente entregada. |
+
+**Cómo aplicarlo**
+
+Una tarea programada, una inspección y un acta de recepción tienen efectos distintos. Para conocer el estado de la obra deben leerse junto con sus fechas, los elementos afectados y los responsables.
+
+**Aplicación en el proyecto**
+
+- [3.8 · Control del avance físico](https://gooddany-ux.github.io/indice.html#cap-3-8)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+- [3.14 · Terminación de la obra](https://gooddany-ux.github.io/indice.html#cap-3-14)
+- [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+- [3.21 · Posventa, mantenimiento y vida útil](https://gooddany-ux.github.io/indice.html#cap-3-21)
+- [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
+
+**En el ciclo automático**
+
+- [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18)
+- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
+
 #### [J · Desarrollo y mantenimiento del programa](https://gooddany-ux.github.io/indice.html#cap-j)
 
 ¿Cuándo se puede atribuir una mejora a la versión que se usa? Relaciona versión, cambio, pruebas, instalación y proceso efectivo. Verifica que la interfaz que consulta el usuario esté leyendo la revisión correspondiente.
@@ -11980,6 +19910,111 @@ La evidencia se limita al caso indicado. Cualquier uso adicional queda por compr
 [Ampliar](https://gooddany-ux.github.io/desarrollo.html#versiones) · [01 · Entender y registrar el encargo](https://gooddany-ux.github.io/ciclo.html#etapa-01) · [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16) · [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21) · [T02](https://gooddany-ux.github.io/tomos/02.html) · [T05](https://gooddany-ux.github.io/tomos/05.html)
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
+
+##### Cómo se usa
+
+- **Versión efectiva** · Distinguir la versión del programa, el proceso que está en ejecución, la revisión del proyecto y la fecha de emisión.
+- **Validación de un cambio** · Relacionar defecto y prueba con el paquete que lo corrige. Separar desarrollo, copia de prueba e instalación.
+- **Nueva comprobación** · Reabrir la salida afectada con la versión efectiva y registrar las diferencias relevantes para el encargo.
+- **Continuidad de trabajo** · Dejar responsables, incidencias y siguiente acción en el registro de trabajo. Verificar la recuperación antes de cerrar.
+
+##### Uso en las tres megaetapas
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1) · Identificar la versión que recibió el mensaje y el código que interpreta las correcciones.
+- [2.7 · Cómo dibuja CC Arquitectura](https://gooddany-ux.github.io/indice.html#cap-2-7) · Localizar la revisión del publicador que produjo la lámina y su prueba de lectura.
+- [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13) · Si hay una modificación, reanudar desde el último resultado confirmado y avisar qué juego cambió.
+
+##### [J1 · Cuándo cambia cada versión](https://gooddany-ux.github.io/indice.html#apoyo-j1)
+
+**Método de trabajo** · [J · Desarrollo y mantenimiento del programa](https://gooddany-ux.github.io/indice.html#cap-j)
+
+Un expediente y un programa evolucionan a ritmos distintos. La fecha de una conversación o de un PDF tampoco acredita por sí sola la revisión que atiende una orden.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Versión del programa | Una corrección pasa de desarrollo a instalación cuando se comprueban el paquete, la base, los resultados de las pruebas pertinentes y el recibo. Registrar el alcance de la nueva versión. |
+| Proceso activo | Comparar la versión declarada al arrancar con la instalada y con la ruta efectiva. Verificar por separado visor y cada cliente conectado. Reiniciar una ventana no demuestra qué proceso atiende la siguiente orden. |
+| Revisión del proyecto | Una modificación de geometría, programa o selección necesita su propia identidad en el expediente. Mantener el vínculo con el estado anterior y la razón del cambio. |
+| Emisión y documentos | La revisión entregada, la edición de la enciclopedia y el corte de los tomos se identifican por separado. La actualización de un texto sólo cambia ese documento. |
+
+**Ejemplo**
+
+El producto puede leer un expediente anterior y emitir un nuevo juego de planos. Para reconstruir el resultado, anotar versión del programa, revisión de proyecto, fecha de emisión y archivos reabiertos.
+
+**Qué comprobar**
+
+Comprobar tres identidades por separado. ¿Qué código está disponible? ¿Qué proceso respondió? ¿Qué revisión quedó guardada y abrió el destinatario?
+
+**Aplicación en el proyecto**
+
+- [2.1 · Consolidación del modelo arquitectónico](https://gooddany-ux.github.io/indice.html#cap-2-1)
+- [3.13 · Órdenes de cambio y modificaciones durante la obra](https://gooddany-ux.github.io/indice.html#cap-3-13)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+
+**Páginas relacionadas**
+
+- [L24 · Historia del desarrollo](https://gooddany-ux.github.io/lectura/historia-evidencia-uso.html)
+- [L51 · Evolución de R13 a R277](https://gooddany-ux.github.io/lectura/actualidad-r277.html)
+- [Del código a la evidencia](https://gooddany-ux.github.io/desarrollo.html)
+
+##### [J2 · Relevo, instalación y recuperación](https://gooddany-ux.github.io/indice.html#apoyo-j2)
+
+**Método de trabajo** · [J · Desarrollo y mantenimiento del programa](https://gooddany-ux.github.io/indice.html#cap-j)
+
+El mismo cambio debe conservar una ficha desde el hallazgo hasta la entrega. Así otro responsable puede retomar el trabajo sin repetir pruebas cuyo alcance sigue vigente.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Iniciar | Registrar objetivo, base, archivos reservados, responsable, caso reproducible y resultado esperado. Verificar si el problema ya tiene dueño o solución. |
+| Intervenir | Enlazar el cambio y los datos probados. Conservar por separado fallos, intentos de corrección y pruebas que faltan. Reutilizar evidencia sólo si coinciden versión, datos y alcance. |
+| Instalar | Identificar al responsable con turno de instalación, respaldo, prueba por impacto, sello y recibo. Una entrega en cola conserva su estado hasta que se compruebe la instalación. |
+| Recuperar | Si hubo interrupción, leer el último paso confirmado y verificar qué quedó escrito. Determinar si corresponde retomar, reparar o revertir. Registrar el resultado antes de ceder. |
+
+**Ejemplo**
+
+Una corrección del lector de «patio de servicio» puede estar lista en copia. El segundo responsable comprueba la base, evita duplicar el trabajo y contrasta la entrada con el programa que recibe el generador.
+
+**Qué comprobar**
+
+Una ficha debe permitir saber qué cambió, dónde está la diferencia, qué prueba sigue vigente, quién conserva el turno y cuál es la siguiente acción precisa.
+
+**Aplicación en el proyecto**
+
+- [3.5 · Bitácora digital y registro diario](https://gooddany-ux.github.io/indice.html#cap-3-5)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**Páginas relacionadas**
+
+- [L05 · Mejoras y deuda pendiente](https://gooddany-ux.github.io/lectura/mejoras.html)
+- [L37 · Registro y continuidad](https://gooddany-ux.github.io/lectura/registro-central.html)
+- [Del código a la evidencia](https://gooddany-ux.github.io/desarrollo.html)
+
+**En el ciclo automático**
+
+- [21 · Operar, mantener y retroalimentar](https://gooddany-ux.github.io/ciclo.html#etapa-21)
+
+##### [J3 · Ocho pasos de desarrollo del producto](https://gooddany-ux.github.io/indice.html#apoyo-j3)
+
+**Método de trabajo** · [J · Desarrollo y mantenimiento del programa](https://gooddany-ux.github.io/indice.html#cap-j)
+
+Esta secuencia corresponde al mantenimiento de CC. Los 21 pasos de proyecto siguen siendo el recorrido del inmueble.
+
+| Acción | Qué se hace | Criterio |
+|---|---|---|
+| [1 · Registrar](https://gooddany-ux.github.io/desarrollo.html#paso-01) | Documentar el resultado inesperado | Conservar el encargo mínimo que lo reproduce, el resultado esperado, el obtenido y la versión. Una observación queda abierta mientras se identifica su causa. |
+| [2 · Localizar](https://gooddany-ux.github.io/desarrollo.html#paso-02) | Seguir la entrada y el lector | Rastrear el dato desde la interfaz hasta el cálculo, la revisión guardada y quien produce el archivo. Una búsqueda sin coincidencias puede omitir una llamada indirecta. |
+| [3 · Proponer](https://gooddany-ux.github.io/desarrollo.html#paso-03) | Definir la corrección y su prueba | Acordar qué condición debe cambiar y qué comportamientos han de conservarse. Identificar la responsabilidad del componente y los casos de comparación. |
+| [4 · Desarrollar](https://gooddany-ux.github.io/desarrollo.html#paso-04) | Trabajar sobre la base identificada | Aislar el cambio, conservar la posibilidad de reversa y comprobar que el defecto aparecía antes. La solución debe llegar a sus consumidores. |
+| [5 · Comprobar](https://gooddany-ux.github.io/desarrollo.html#paso-05) | Aplicar pruebas por impacto | Revisar las áreas afectadas y sus dependencias. Conservar el alcance, el resultado y las excepciones. Una prueba en copia sólo describe esa copia. |
+| [6 · Instalar](https://gooddany-ux.github.io/desarrollo.html#paso-06) | Verificar el paquete que quedó en uso | El instalador contrasta la base, aplica el cambio y registra la versión. Se cotejan manifiesto y procesos que atienden al usuario. Una sesión anterior puede seguir cargando otra edición. |
+| [7 · Usar](https://gooddany-ux.github.io/desarrollo.html#paso-07) | Volver al encargo original | Repetir el caso pertinente en la edición instalada. Verificar la decisión y reabrir lo generado. Si un paso requiere intervención humana, registrar el acto antes de cerrar. |
+| [8 · Documentar](https://gooddany-ux.github.io/desarrollo.html#paso-08) | Actualizar lo que se puede afirmar | Relacionar el resultado con la ficha, el tomo y la explicación pública. Conservar pendientes, evidencia y fecha de cada caso sin trasladar información privada al Atlas. |
+
+**Aplicación en el proyecto**
+
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
 
 #### [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
 
@@ -11989,6 +20024,260 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
 Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 
+##### Cómo se usa
+
+- **Propuesta de servicio** · Delimitar qué compra el cliente, qué requiere a otros profesionales y qué formato conservará al cierre.
+- **Cobertura** · Comparar lo ofrecido con el manifiesto por destino. Separar una muestra comercial de un proyecto recibido y aceptado.
+- **Recursos y costo** · Diferenciar costo de desarrollar el programa, honorarios del servicio y presupuesto estimado de la obra.
+- **Demostración** · Preparar una muestra sin datos privados que explique resultado, restricciones, evidencias y condiciones de uso.
+
+##### Uso en las tres megaetapas
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2) · Acordar qué necesita el cliente y qué se podrá demostrar al terminar el anteproyecto.
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15) · Relacionar alcance, responsable, revisión y archivos con cada paquete prometido.
+- [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19) · Identificar la cobertura de la garantía entregada y quién atiende cada incidencia posterior.
+
+##### [K1 · Qué vende la empresa y qué entrega](https://gooddany-ux.github.io/indice.html#apoyo-k1)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+Los componentes técnicos se entienden mejor al relacionarlos con un usuario, una necesidad y una pieza entregable. El compromiso comercial debe poder comprobarse contra esa pieza.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Propietario | Necesita comprender espacios, costo, decisiones pendientes y alcance contratado. Preparar una lectura clara de la distribución y de la revisión que se le entrega. |
+| Arquitecto o ingeniero | Necesita continuar el trabajo. Acordar qué archivos son editables, qué geometría conservan y qué información necesita revisión de especialidad. |
+| Responsable de obra | Necesita el proyecto vigente, instrucciones, cantidades, cambios autorizados y criterios de aceptación. Identificar el juego que sustituye al anterior. |
+| Dirección e inversión | Mostrar casos reproducibles, alcance validado, tiempos, incidencias y limitaciones. Separar estimaciones de costos, pagos confirmados, avance técnico y validación comercial. |
+
+**Ejemplo**
+
+Un piloto puede comprometer la entrega de plantas y un modelo editable. Si sólo se dispone de una visualización, informar qué parte se pudo revisar y dejar la edición pendiente.
+
+**Qué comprobar**
+
+Seguir la oferta hasta una evidencia que el destinatario pueda abrir. Medir el tiempo útil, las correcciones y el trabajo pendiente sobre el mismo alcance.
+
+**Aplicación en el proyecto**
+
+- [1.3 · Clasificación de los géneros arquitectónicos](https://gooddany-ux.github.io/indice.html#cap-1-3)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#cap-3-20)
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+
+**Páginas relacionadas**
+
+- [Gobierno, presentación y alcance comercial](https://gooddany-ux.github.io/areas/gobierno-comercial.html)
+- [Cómo se organiza la empresa](https://gooddany-ux.github.io/empresa.html)
+- [T10 · Modelo comercial, SaaS e inversión](https://gooddany-ux.github.io/tomos/10.html)
+
+**En el ciclo automático**
+
+- [16 · Comprobar y entregar el proyecto](https://gooddany-ux.github.io/ciclo.html#etapa-16)
+
+##### [K2 · Tres costos que conviene separar](https://gooddany-ux.github.io/indice.html#apoyo-k2)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+El costo de desarrollar el software, el precio del servicio y el presupuesto de construir una obra corresponden a actividades distintas.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Desarrollo de CC | Separar dedicación declarada, infraestructura, licencias y pagos acreditados. Evitar convertir tokens o horas estimadas en pagos sin un comprobante que lo sustente. |
+| Servicio al cliente | Identificar alcance, cambios incluidos, tiempo profesional, producción de planos, coordinación y soporte. Explicar el supuesto de cada estimación. |
+| Ejecución del inmueble | Distinguir cantidades, precios de referencia, cotizaciones vigentes, compromisos, pagos y costo real. Reconciliar unidades y fechas por partida. |
+| Comparación | Usar el mismo programa y el mismo nivel de entrega. Separar tiempo de cálculo, tiempo transcurrido, revisión humana y trabajo que se repitió por errores. |
+
+**Ejemplo**
+
+Si se amplía un ventanal, medir tres efectos distintos. Puede aumentar el tiempo de rediseño, cambiar el pedido de cancelería y dejar sin cambios el costo de desarrollar CC.
+
+**Qué comprobar**
+
+En cada cifra anotar de qué presupuesto procede, moneda, fecha, fuente y si es estimación, cotización, compromiso o pago.
+
+**Aplicación en el proyecto**
+
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
+- [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#cap-3-17)
+
+**En el ciclo automático**
+
+- [12 · Medir y presupuestar](https://gooddany-ux.github.io/ciclo.html#etapa-12)
+- [19 · Conciliar modelo y cierre económico](https://gooddany-ux.github.io/ciclo.html#etapa-19)
+
+##### [K3 · Cinco ámbitos de la empresa](https://gooddany-ux.github.io/indice.html#apoyo-k3)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+La gestión de producto, el servicio y la ejecución de obra tienen responsables y evidencias distintas. El catálogo siguiente identifica 26 temas de trabajo.
+
+| Ámbito | Qué coordina |
+|---|---|
+| Dirección y producto | Definir prioridades, desarrollar, comprobar y conservar el conocimiento. |
+| Mercado y ventas | Identificar para quién se trabaja y qué puede demostrarse antes de ofrecerlo. |
+| Piloto y servicio | Pasar de una prueba con un despacho a una entrega revisable y con soporte. |
+| Costos e inversión | Separar costos del servicio, flujo de caja y recursos necesarios para crecer. |
+| Constructora Caballero | Ocho frentes de operación de una obra. Los formatos y acuerdos internos se consultan en privado. |
+
+**Cómo aplicarlo**
+
+Un encargo puede requerir sólo diseño o extenderse a coordinación y obra. El contrato y las revisiones entregadas delimitan lo que corresponde comprobar.
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+
+**Páginas relacionadas**
+
+- [Cómo se organiza la empresa](https://gooddany-ux.github.io/empresa.html)
+
+##### [K4 · Dirección y producto](https://gooddany-ux.github.io/indice.html#apoyo-k4)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+Para cada tema, identificar a quién corresponde la decisión, qué documento deja y cómo comprobar su resultado. Las filas enlazan las fichas empresariales del Atlas.
+
+| Tema y responsable | Pregunta y documento | Cómo comprobarlo |
+|---|---|---|
+| [Dirección y estrategia · Dirección de producto](https://gooddany-ux.github.io/empresa.html#tema-direccion) | ¿Qué problema vale la pena resolver primero? Encargo de referencia, alcance excluido y criterio de éxito. | Comparar la tarea anterior con la propuesta. Identificar qué decisión pudo tomar el usuario con menos incertidumbre. |
+| [Producto y desarrollo · Diseño, ingeniería y responsable de entrega](https://gooddany-ux.github.io/empresa.html#tema-producto) | ¿Cuándo pasa una mejora a la versión que se usa? Descripción del problema, diferencia comprobada y versión de destino. | Reabrir el caso desde el punto de entrada habitual y verificar la salida, además del resultado de la prueba aislada. |
+| [Investigación y diseño · Arquitectura y evaluación](https://gooddany-ux.github.io/empresa.html#tema-investigacion) | ¿Cómo se convierte una observación de arquitectura en una regla evaluable? Hipótesis, alternativa de contraste y caso que podría refutarla. | Repetir en otra planta y separar el resultado medido de la preferencia de una persona. |
+| [Información, activos y permisos · Custodia documental y responsables de proyecto](https://gooddany-ux.github.io/empresa.html#tema-datos) | ¿Qué material puede usar el equipo y qué puede mostrar? Inventario de fuentes, permisos, restricciones y destinos autorizados. | Seguir una muestra desde su origen hasta su publicación y comprobar que no se incorporó un expediente privado. |
+| [Equipo, formación y continuidad · Coordinación técnica y responsable del servicio](https://gooddany-ux.github.io/empresa.html#tema-personas) | ¿Cómo retoma otra persona el mismo trabajo? Responsable por decisión, último resultado, pendientes y siguiente comprobación. | Ensayar un relevo con el último estado y verificar que la nueva persona pueda localizar la revisión y el cambio aún pendiente. |
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [Gobierno, presentación y alcance comercial](https://gooddany-ux.github.io/areas/gobierno-comercial.html)
+
+##### [K5 · Mercado y ventas](https://gooddany-ux.github.io/indice.html#apoyo-k5)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+Para cada tema, identificar a quién corresponde la decisión, qué documento deja y cómo comprobar su resultado. Las filas enlazan las fichas empresariales del Atlas.
+
+| Tema y responsable | Pregunta y documento | Cómo comprobarlo |
+|---|---|---|
+| [Clientes y mercado · Desarrollo de negocio](https://gooddany-ux.github.io/empresa.html#tema-mercado) | ¿Qué trabajo compra el cliente y con qué frecuencia? Perfiles, tarea recurrente, unidad de análisis y fuente fechada. | Separar personas, despachos, proyectos y trámites para evitar que un expediente aparezca varias veces como cliente potencial. |
+| [Competencia y posicionamiento · Estrategia comercial y producto](https://gooddany-ux.github.io/empresa.html#tema-competencia) | ¿Con qué alternativa se compara CC Arquitectura? Matriz de funciones, límites, tiempo, soporte y costo comparable. | Pedir el mismo cambio a cada alternativa y comprobar si también se actualizan las vistas y los editables. |
+| [Oferta, servicio y suscripción · Responsable comercial y operación](https://gooddany-ux.github.io/empresa.html#tema-oferta) | ¿Qué se incluye en cada modalidad? Ficha de servicio con alcance, revisiones, exclusiones y soporte. | Comprobar con un ejemplo qué parte se hace localmente, cuál requiere intervención y qué piezas dependen de herramientas adicionales. |
+| [Marca y comunicación · Comunicación y revisión técnica](https://gooddany-ux.github.io/empresa.html#tema-publicidad) | ¿Qué puede mostrarse sin exagerar la capacidad del sistema? Pieza autorizada, procedencia, afirmación y enlace a su comprobación. | Localizar el caso detrás de cada afirmación, etiquetar lo ilustrativo y retirar datos de clientes. |
+| [Demostraciones, colegios y alianzas · Equipo de demostración y profesional invitado](https://gooddany-ux.github.io/empresa.html#tema-demostracion) | ¿Qué podría comprobar un tercero durante una sesión? Guion de prueba, archivos de ejemplo y preguntas para la revisión. | Anotar qué pudo repetir el profesional sin asistencia y qué quedó en una presentación explicada por el equipo. |
+| [De la consulta a la contratación · Atención comercial](https://gooddany-ux.github.io/empresa.html#tema-ventas) | ¿Qué diferencia una conversación de una venta? Seguimiento de contacto, propuesta, respuesta y siguiente fecha. | Calcular el paso entre etapas con el mismo grupo y periodo. Evitar contar reuniones repetidas como contratos nuevos. |
+
+**Aplicación en el proyecto**
+
+- [1.2 · Interpretación de las necesidades del cliente](https://gooddany-ux.github.io/indice.html#cap-1-2)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [L57 · Comunicar una demostración](https://gooddany-ux.github.io/lectura/brief-publicidad.html)
+- [T09 · Mercado y competencia](https://gooddany-ux.github.io/tomos/09.html)
+- [T13 · Publicidad y ventas](https://gooddany-ux.github.io/tomos/13.html)
+
+##### [K6 · Piloto y servicio](https://gooddany-ux.github.io/indice.html#apoyo-k6)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+Para cada tema, identificar a quién corresponde la decisión, qué documento deja y cómo comprobar su resultado. Las filas enlazan las fichas empresariales del Atlas.
+
+| Tema y responsable | Pregunta y documento | Cómo comprobarlo |
+|---|---|---|
+| [Piloto con un despacho · Responsable del piloto y despacho participante](https://gooddany-ux.github.io/empresa.html#tema-piloto) | ¿Qué tendría que mejorar en un proyecto comparable? Registro comparativo de alcance, duración, incidencias y archivos aceptados. | Contrastar el caso con la forma de trabajo anterior y preguntar al revisor si volvería a utilizarlo. Documentar los motivos. |
+| [Incorporación y soporte · Soporte, implementación y usuario](https://gooddany-ux.github.io/empresa.html#tema-soporte) | ¿Dónde se interrumpió el trabajo y qué se puede recuperar? Incidencia con versión, efecto para el usuario y paso reproducible. | Verificar que el usuario pueda continuar sin repetir un encargo ya recibido ni rehacer lo que sigue válido. |
+| [Revisión técnica y responsabilidad · Proyectista, especialistas y profesional elegido](https://gooddany-ux.github.io/empresa.html#tema-revision) | ¿Quién corrige, quién acepta y quién firma? Relación de documentos, revisión vigente, observaciones y responsable de cada respuesta. | Cotejar que cada observación cerrada corresponda a la misma emisión y dejar visibles los actos profesionales pendientes. |
+| [Entrega por destinatario · Coordinación documental](https://gooddany-ux.github.io/empresa.html#tema-entrega) | ¿Qué recibe el cliente, el revisor y quien construye? Relación de archivos por destino y estado de cada formato. | Reabrir cada pieza solicitada y distinguir faltante, preliminar, lista para revisión y aceptada. |
+
+**Aplicación en el proyecto**
+
+- [1.15 · Resultado y cierre de la primera megaetapa](https://gooddany-ux.github.io/indice.html#cap-1-15)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+
+**Páginas relacionadas**
+
+- [L12 · Autonomía y servicio](https://gooddany-ux.github.io/lectura/autonomia-saas.html)
+- [L57 · Comunicar una demostración](https://gooddany-ux.github.io/lectura/brief-publicidad.html)
+- [Cómo se organiza la empresa](https://gooddany-ux.github.io/empresa.html)
+- [T09 · Mercado y competencia](https://gooddany-ux.github.io/tomos/09.html)
+
+**En el ciclo automático**
+
+- [14 · Programar obra y suministros](https://gooddany-ux.github.io/ciclo.html#etapa-14)
+
+##### [K7 · Costos e inversión](https://gooddany-ux.github.io/indice.html#apoyo-k7)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+Para cada tema, identificar a quién corresponde la decisión, qué documento deja y cómo comprobar su resultado. Las filas enlazan las fichas empresariales del Atlas.
+
+| Tema y responsable | Pregunta y documento | Cómo comprobarlo |
+|---|---|---|
+| [Costos por encargo · Administración y dirección de servicio](https://gooddany-ux.github.io/empresa.html#tema-economia) | ¿Qué cuesta producir y acompañar una entrega? Costo atribuible por caso con unidad, periodo y supuestos. | Conciliar recursos utilizados y tiempo de revisión con el mismo encargo. Explicar los conceptos sin precio o sin respaldo. |
+| [Ingresos y flujo de caja · Administración y finanzas](https://gooddany-ux.github.io/empresa.html#tema-caja) | ¿Qué se ofreció, qué se facturó y qué se cobró? Escenarios y conciliación del periodo con supuestos explícitos. | Distinguir importes proyectados, comprometidos y efectivamente registrados. Evitar duplicar adelantos o confundirlos con ingresos recurrentes. |
+| [Inversión y crecimiento · Dirección, socios y responsables de evaluación](https://gooddany-ux.github.io/empresa.html#tema-inversion) | ¿Qué evidencia justificaría la siguiente etapa? Hitos verificables, supuestos de carga y riesgos pendientes. | Pedir ejemplos reabiertos, experiencia de usuarios y trazabilidad de costos. Separar una estimación del resultado observado. |
+
+**Aplicación en el proyecto**
+
+- [2.11 · Cuantificación y presupuesto](https://gooddany-ux.github.io/indice.html#cap-2-11)
+- [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
+
+**Páginas relacionadas**
+
+- [T10 · Modelo comercial, SaaS e inversión](https://gooddany-ux.github.io/tomos/10.html)
+
+##### [K8 · Constructora Caballero](https://gooddany-ux.github.io/indice.html#apoyo-k8)
+
+**Guía de uso y comprobación** · [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k)
+
+Para cada tema, identificar a quién corresponde la decisión, qué documento deja y cómo comprobar su resultado. Las filas enlazan las fichas empresariales del Atlas.
+
+| Tema y responsable | Pregunta y documento | Cómo comprobarlo |
+|---|---|---|
+| [Organización y continuidad · Dirección técnica y dirección comercial](https://gooddany-ux.github.io/empresa.html#tema-acuerdos) | ¿Quién tiene a su cargo la siguiente decisión? Matriz de atribuciones, acuerdos, suplencias y asuntos pendientes. | Tomar un cambio de alcance y seguir quién lo estudia, quién lo autoriza y quién actualiza la documentación. |
+| [Cartera y relación con clientes · Atención al cliente y responsable de proyecto](https://gooddany-ux.github.io/empresa.html#tema-cartera) | ¿Cómo pasa una consulta a ser un encargo definido? Necesidades, predio, servicio solicitado y respuesta acordada. | Confirmar que presupuesto y diseño parten de la última petición, con exclusiones y cambios visibles. |
+| [Proyecto y preparación de obra · Proyectista, presupuestos y coordinación de obra](https://gooddany-ux.github.io/empresa.html#tema-preparacion) | ¿Qué falta antes de movilizar personal y materiales? Revisión para obra, presupuesto base, programa y requisitos pendientes. | Cruzar un detalle de planta y corte con el concepto que lo paga, la compra que lo abastece y la autorización correspondiente. |
+| [Ejecución, calidad y seguridad · Residencia de obra, oficios y especialistas](https://gooddany-ux.github.io/empresa.html#tema-ejecucion) | ¿Qué se realizó realmente en el frente de trabajo? Control de avances y observaciones por actividad, fecha y lugar. | Distinguir evidencia fotográfica, medición del avance, revisión de calidad y aceptación del trabajo. |
+| [Abasto, equipo y logística · Compras, almacén y responsable de montaje](https://gooddany-ux.github.io/empresa.html#tema-compras) | ¿Qué se compra, qué se fabrica y quién lo recibe? Requisición, comparación, autorización, recepción y destino. | Conciliar cantidades entregadas con lo solicitado y registrar faltantes, sustituciones y devoluciones. |
+| [Estimaciones, pagos y cambios · Administración de obra y responsable de cobro](https://gooddany-ux.github.io/empresa.html#tema-pagos) | ¿Qué respaldo tiene cada importe de obra? Relación de partidas, cambios, estimaciones y comprobantes. | Seguir un cambio desde la solicitud hasta el presupuesto vigente y confirmar si se incorporó al cierre. |
+| [Control documental y revisión · Coordinación documental y responsables profesionales](https://gooddany-ux.github.io/empresa.html#tema-cumplimiento) | ¿Qué documento acredita cada paso del proyecto? Índice de documentos por fase, emisor, versión y estado. | Distinguir una plantilla de un documento de ese encargo y localizar la emisión que respalda el trabajo. |
+| [Entrega, garantía y mantenimiento · Responsable de entrega, servicio y propietario](https://gooddany-ux.github.io/empresa.html#tema-posventa) | ¿Qué recibe el propietario y cómo se atiende una incidencia? Registro de entrega, pendientes, fichas de activos y seguimiento del servicio. | Localizar el elemento, comprobar la fecha documentada y distinguir la atención programada de la efectivamente realizada. |
+
+**Aplicación en el proyecto**
+
+- [2.12 · Compras, suministros y fabricación](https://gooddany-ux.github.io/indice.html#cap-2-12)
+- [2.13 · Programación y planeación de la construcción](https://gooddany-ux.github.io/indice.html#cap-2-13)
+- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
+- [3.3 · Secuencia completa de construcción](https://gooddany-ux.github.io/indice.html#cap-3-3)
+- [3.4 · Dirección de oficios](https://gooddany-ux.github.io/indice.html#cap-3-4)
+- [3.8 · Control del avance físico](https://gooddany-ux.github.io/indice.html#cap-3-8)
+- [3.9 · Control económico y financiero de la obra](https://gooddany-ux.github.io/indice.html#cap-3-9)
+- [3.10 · Control de materiales y almacén](https://gooddany-ux.github.io/indice.html#cap-3-10)
+- [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#cap-3-12)
+- [3.14 · Terminación de la obra](https://gooddany-ux.github.io/indice.html#cap-3-14)
+- [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#cap-3-17)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+- [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19)
+- [3.21 · Posventa, mantenimiento y vida útil](https://gooddany-ux.github.io/indice.html#cap-3-21)
+
+**Páginas relacionadas**
+
+- [Cómo se organiza la empresa](https://gooddany-ux.github.io/empresa.html)
+- [T13 · Publicidad y ventas](https://gooddany-ux.github.io/tomos/13.html)
+
+**En el ciclo automático**
+
+- [17 · Preparar ejecución de obra](https://gooddany-ux.github.io/ciclo.html#etapa-17)
+- [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18)
+
 #### [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
 
 ¿Quién responde por cada revisión, entrega o cambio? Identifica fuente, responsable, alcance y evidencia de cada decisión. Distingue la preparación del expediente, el acto profesional, la resolución de la autoridad y la aceptación del cliente.
@@ -11996,6 +20285,162 @@ Por comprobar. Este índice no aporta una prueba directa del capítulo completo.
 [Ampliar](https://gooddany-ux.github.io/empresa.html#grupo-gobierno) · [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03) · [06 · Desarrollar y adoptar arquitectura](https://gooddany-ux.github.io/ciclo.html#etapa-06) · [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15) · [18 · Ejecutar, medir y controlar obra](https://gooddany-ux.github.io/ciclo.html#etapa-18) · [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20) · [T01](https://gooddany-ux.github.io/tomos/01.html) · [T06](https://gooddany-ux.github.io/tomos/06.html) · [T12](https://gooddany-ux.github.io/tomos/12.html) · [F38](https://gooddany-ux.github.io/auditoria.html#estado-F38)
 
 La evidencia se limita al caso indicado. Cualquier uso adicional queda por comprobar.
+
+##### Cómo se usa
+
+- **Fuentes de autoridad** · Identificar quién acredita linderos, quién informa las restricciones y quién puede resolver una duda profesional.
+- **Puntos de decisión** · Distinguir una sugerencia de diseño, una decisión del cliente y un resultado emitido por la autoridad.
+- **Control de cambios** · Guardar la condición que cambió, su procedencia, su fecha y los documentos que quedan afectados.
+- **Acceso y custodia** · Definir qué información se comparte con cada destinatario y qué datos del expediente deben conservarse en privado.
+
+##### Uso en las tres megaetapas
+
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5) · Distinguir los datos del sitio, el criterio de referencia y las restricciones que faltan por confirmar.
+- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14) · Identificar quién revisa, corrige, acepta y firma cada pieza del expediente correspondiente.
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18) · Relacionar el inmueble y la revisión final con el acta, las garantías y los pendientes que se reciben.
+
+##### [L1 · Personas y actos de responsabilidad](https://gooddany-ux.github.io/indice.html#apoyo-l1)
+
+**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+El registro de una propuesta, la aprobación de un diseño, la revisión de especialidad y la resolución de un trámite son hechos diferentes. Anotar por separado los que realmente se produjeron.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Cliente | Confirma prioridades, alcance y cambios solicitados. Indicar la revisión de la que se habla y qué parte recibió o aceptó. |
+| Arquitectura e ingeniería | Documentan criterios, supuestos y revisión de las piezas de su ámbito. Distinguir observación, corrección, comprobación y firma cuando proceda. |
+| DRO y autoridad | Separar directorio de referencia, selección, aceptación del encargo, revisión, firma y presentación. El comprobante de recepción y la resolución tienen sus propios documentos. |
+| Ejecución y posventa | Identificar quién midió, quién recibió, quién debe corregir y qué garantía se entregó. Conservar fechas y elementos concretos. |
+
+**Ejemplo**
+
+Una carpeta titulada «Lista para tu DRO» puede facilitar la revisión. Para saber si una persona aceptó y firmó el expediente hay que localizar sus actos y las piezas correspondientes.
+
+**Qué comprobar**
+
+Nunca atribuir una autorización basándose sólo en la existencia de un archivo. Registrar persona, ámbito, fecha, documento y revisión o mantenerlo por comprobar.
+
+**Aplicación en el proyecto**
+
+- [1.4 · Localización geográfica y estudio del terreno](https://gooddany-ux.github.io/indice.html#cap-1-4)
+- [1.5 · Normativa y factibilidad](https://gooddany-ux.github.io/indice.html#cap-1-5)
+- [2.4 · Ingeniería estructural](https://gooddany-ux.github.io/indice.html#cap-2-4)
+- [2.14 · Licencias, permisos y responsables profesionales](https://gooddany-ux.github.io/indice.html#cap-2-14)
+- [3.1 · Apertura de la obra](https://gooddany-ux.github.io/indice.html#cap-3-1)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+- [3.12 · Seguridad y condiciones de trabajo](https://gooddany-ux.github.io/indice.html#cap-3-12)
+- [3.15 · Pruebas y puesta en funcionamiento](https://gooddany-ux.github.io/indice.html#cap-3-15)
+- [3.17 · Cierre administrativo y económico](https://gooddany-ux.github.io/indice.html#cap-3-17)
+- [3.19 · Expediente de garantías](https://gooddany-ux.github.io/indice.html#cap-3-19)
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+
+**Páginas relacionadas**
+
+- [L21 · Obra, responsables y cliente](https://gooddany-ux.github.io/lectura/obra-roles-cliente.html)
+- [Gobierno, presentación y alcance comercial](https://gooddany-ux.github.io/areas/gobierno-comercial.html)
+- [T01 · Arquitectura general y gobierno](https://gooddany-ux.github.io/tomos/01.html)
+- [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/tomos/12.html)
+
+**En el ciclo automático**
+
+- [02 · Leer el predio y lo existente](https://gooddany-ux.github.io/ciclo.html#etapa-02)
+- [03 · Determinar factibilidad y restricciones](https://gooddany-ux.github.io/ciclo.html#etapa-03)
+- [07 · Calcular ingenierías pertinentes](https://gooddany-ux.github.io/ciclo.html#etapa-07)
+- [15 · Consolidar expediente y documentos](https://gooddany-ux.github.io/ciclo.html#etapa-15)
+- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
+
+##### [L2 · Procedencia, privacidad y permisos](https://gooddany-ux.github.io/indice.html#apoyo-l2)
+
+**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+Cada recurso de trabajo debe conservar procedencia, finalidad, destinatario y permiso de uso. Esto incluye contenido visual, modelos, planos, fuentes de datos y documentos del cliente.
+
+| Aspecto | Cómo se interpreta |
+|---|---|
+| Entrada | Identificar si el documento proviene del cliente, de una medición, de una fuente pública o de una colección del despacho. Guardar autoría, fecha y restricciones conocidas. |
+| Uso interno | Separar el recurso recibido, la copia que utiliza el proyecto y el resultado derivado. Conservar las dependencias necesarias para reabrirlo. |
+| Entrega | Revisar si el destinatario necesita el original editable, una vista o un índice. Verificar por separado los permisos para distribuir modelos, fuentes, fotografías o contenido de terceros. |
+| Auditoría | Compartir sólo la evidencia necesaria. Reservar bitácoras, datos personales, contratos, costos internos y documentación sensible al entorno autorizado. |
+
+**Ejemplo**
+
+Un mueble puede figurar en un render de presentación. La posibilidad de incluir el archivo 3D original en la entrega editable requiere revisar la autorización de uso que acompaña a ese recurso.
+
+**Qué comprobar**
+
+Contrastar el listado de archivos que se pretende entregar con el alcance acordado y los permisos efectivamente documentados.
+
+**Aplicación en el proyecto**
+
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.6 · Supervisión mediante fotografías, videos y levantamientos](https://gooddany-ux.github.io/indice.html#cap-3-6)
+- [3.20 · Manual del propietario](https://gooddany-ux.github.io/indice.html#cap-3-20)
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+
+**Páginas relacionadas**
+
+- [L31 · Origen de referencias y criterios](https://gooddany-ux.github.io/lectura/fuentes-conocimiento.html)
+- [L45 · Fuentes de materiales y ejecución](https://gooddany-ux.github.io/lectura/fuentes-materiales-local.html)
+
+**En el ciclo automático**
+
+- [13 · Vincular compras y fabricación](https://gooddany-ux.github.io/ciclo.html#etapa-13)
+
+##### [L3 · La misma pieza en las tres megaetapas](https://gooddany-ux.github.io/indice.html#apoyo-l3)
+
+**Caso de lectura** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+Ejemplo integrado. La familia pide salir al jardín desde el comedor sin levantar a las personas sentadas. Cada paso conserva el mismo requisito y determina qué evidencia falta.
+
+| Momento | Pregunta decisiva | Evidencia útil |
+|---|---|---|
+| I · Encargo | ¿Se pidió vista, paso o ambas cosas? | Frase original, capacidad de seis, nivel e identificadores de comedor y jardín. |
+| I · Diseño | ¿La puerta abre y la ruta funciona al retirar las sillas? | Planta con piezas individuales, recorridos y punto de estrechamiento. Corte del umbral. |
+| II · Coordinación | ¿Cómo se resuelve el hueco en el muro y el nivel exterior? | Planta, alzado, detalle y cotas del mismo vano. Revisión de la especialidad afectada. |
+| II · Compra | ¿Se midió una sola vez el cancel acordado? | Clave de cancel, medida, acabado, revisión y partida de suministro. |
+| III · Ejecución | ¿El claro construido coincide con el liberado? | Medición del vano, ubicación, evidencia de campo y corrección documentada si hubo diferencia. |
+| III · Entrega | ¿Qué recibe la familia y quién responde después? | Prueba de apertura, plano conforme a obra, ficha del elemento, mantenimiento y garantía aplicable. |
+| IV · Consulta | ¿De dónde salió cada dato y qué puede afirmarse? | E para el vocabulario, C para el cálculo, H para la identidad, I para la evidencia y L para los responsables. |
+
+**Cómo aplicarlo**
+
+Ejemplo de método. Estas filas no describen una obra realizada. En un expediente real, cada hecho se respalda con su revisión y documento.
+
+**Aplicación en el proyecto**
+
+- [3.18 · Entrega física de la vivienda](https://gooddany-ux.github.io/indice.html#cap-3-18)
+- [1.12 · Diseño de fachadas y volumetrías](https://gooddany-ux.github.io/indice.html#cap-1-12)
+- [2.2 · Enciclopedia de elementos constructivos](https://gooddany-ux.github.io/indice.html#cap-2-2)
+- [3.11 · Control de calidad](https://gooddany-ux.github.io/indice.html#cap-3-11)
+
+**En el ciclo automático**
+
+- [20 · Entregar el inmueble con evidencia](https://gooddany-ux.github.io/ciclo.html#etapa-20)
+
+##### [L4 · Fuentes públicas y límites de la edición](https://gooddany-ux.github.io/indice.html#apoyo-l4)
+
+**Guía de uso y comprobación** · [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l)
+
+IM-01B amplía el índice público de CC Arquitectura. La edición del Atlas es independiente de la versión del programa y del estado de un proyecto. Cada evidencia conserva su fecha y su alcance.
+
+| Capa | Qué permite afirmar |
+|---|---|
+| Índice maestro | Los 52 capítulos recorren 21 pasos. Doce temas reúnen 147 apartados de apoyo. Los identificadores originales siguen disponibles. |
+| Tomos | La guía recorre las 13 posiciones y remite a 88 lecturas de los doce tomos con desarrollo público. El tomo 11 permanece reservado. |
+| Código y vistas | Las funciones identificadas por lectura de fuentes deben contrastarse con su ejecución y con la revisión elegida. No se declara activo un control porque aparezca en una plantilla. |
+| Evidencia | Las fichas indican el caso comprobado y lo que falta. Los estados de una muestra no se proyectan sobre el programa completo. |
+| Ejemplo de diseño | La vivienda de 8 × 18 m generó alternativas sin acreditar una planta adoptada en el corte del plan. Se requiere la planta elegida y sus comprobaciones en planta y corte. |
+| Reserva | Los documentos y datos de clientes, las configuraciones, los registros operativos y el código interno quedan fuera de esta edición pública. |
+
+**Cómo aplicarlo**
+
+Para actualizar una afirmación, conservar el identificador, la evidencia anterior, la fuente nueva, el resultado observado y su fecha.
+
+**Aplicación en el proyecto**
+
+- [1.1 · Inicio del sistema y recepción del encargo](https://gooddany-ux.github.io/indice.html#cap-1-1)
+- [2.15 · Los tres grandes paquetes de entregables](https://gooddany-ux.github.io/indice.html#cap-2-15)
+- [3.22 · Retroalimentación y aprendizaje del sistema](https://gooddany-ux.github.io/indice.html#cap-3-22)
 
 ### Del comedor al jardín · ejemplo de lectura
 

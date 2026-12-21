@@ -1,6 +1,18 @@
 # CC Arquitectura · Atlas visual
 
-[Índice maestro · IM-01](https://gooddany-ux.github.io/indice.html) · Las tres megaetapas son las tres etapas fundamentales de la metodología. Los 52 capítulos recorren 21 etapas de trabajo. Las 12 consultas transversales sirven en distintos momentos. La presencia de un tema en el índice no acredita su ejecución.
+[Índice maestro · IM-01B](https://gooddany-ux.github.io/indice.html) · Tres megaetapas recorren la vida de un proyecto en 21 pasos y 52 capítulos. La parte IV reúne 12 temas de apoyo y 147 apartados que se usan durante las tres. Se puede consultar en cualquier momento.
+
+**Partes del índice maestro**
+
+[1. Encargo y diseño](https://gooddany-ux.github.io/indice.html#diseno) · [2. Coordinación y entrega](https://gooddany-ux.github.io/indice.html#coordinacion) · [3. Obra y aprendizaje](https://gooddany-ux.github.io/indice.html#obra) · [4. Apoyo transversal](https://gooddany-ux.github.io/indice.html#transversales)
+
+**Consultas frecuentes**
+
+[G26 · Seguimiento del ciclo](https://gooddany-ux.github.io/indice.html#apoyo-g26) · [G6 · Inicio y visores](https://gooddany-ux.github.io/indice.html#apoyo-g6) · [D4 · Cuatro habilidades](https://gooddany-ux.github.io/indice.html#apoyo-d4) · [D11 · Trabajo con IA](https://gooddany-ux.github.io/indice.html#apoyo-d11) · [E31 · Diccionarios](https://gooddany-ux.github.io/indice.html#apoyo-e31) · [E45 · Bibliotecas](https://gooddany-ux.github.io/indice.html#apoyo-e45) · [E11 · Áreas y mobiliario](https://gooddany-ux.github.io/indice.html#apoyo-e11) · [H4 · Elementos](https://gooddany-ux.github.io/indice.html#apoyo-h4) · [I4 · Siete hitos](https://gooddany-ux.github.io/indice.html#apoyo-i4) · [I8 · Hallazgos](https://gooddany-ux.github.io/indice.html#apoyo-i8)
+
+Los códigos de la parte IV y las referencias de evidencia se consultan por separado. Por ejemplo, F1 presenta un recorrido técnico y F01 remite a una prueba. La edición de la guía no cambia el estado probado del producto. El tomo 11 es de consulta reservada.
+
+Para citar una función, identifica la etapa, la revisión, el caso observado y el límite de la comprobación. Si falta la prueba correspondiente, indica «Por comprobar». El índice distingue 52 capítulos de proyecto y 12 temas de apoyo. Los 147 apartados dependen de esos 12 temas.
 
 > Edición documental del 20 de diciembre de 2026. El estado de una capacidad depende de la prueba y del recorrido que la utilizó. El séptimo hito del Plan Único sigue por comprobar.
 
@@ -63,4 +75,21 @@ El índice estructurado contiene el objeto atlas_integral. Conserva el alcance d
 - [T12 · DRO, colegios y demostración profesional](https://gooddany-ux.github.io/#cc-tomo-12) · Lecturas de este tema · L21, L72
 - [T13 · Publicidad y ventas](https://gooddany-ux.github.io/#cc-tomo-13) · Lecturas de este tema · L57
 
-Cada capítulo propone una pregunta y una comprobación. Los tomos orientan la lectura. Las fichas de evidencia acreditan sólo el caso y alcance que describen. Sin evidencia directa del uso que buscas, el resultado queda por comprobar. Consulta el objeto indice_maestro del JSON para cruzar las etapas, capítulos, fichas y tomos. Los apartados A–L son transversales.
+Una entrada describe la función, su aplicación y qué comprobar. El estado de cada prueba sólo corresponde al caso y la fecha documentados. Si falta evidencia del uso buscado, queda por comprobar. Consulta el objeto indice_maestro del JSON para cruzar las etapas, capítulos, fichas y tomos. Los apartados A–L son transversales.
+
+## Apoyo transversal por tema
+
+- [A · Filosofía e historia](https://gooddany-ux.github.io/indice.html#cap-a) · 3 apartados
+- [B · Cerebro y organigrama](https://gooddany-ux.github.io/indice.html#cap-b) · 6 apartados
+- [C · Arquitectura matemática](https://gooddany-ux.github.io/indice.html#cap-c) · 5 apartados
+- [D · Inteligencia artificial](https://gooddany-ux.github.io/indice.html#cap-d) · 21 apartados
+- [E · Bibliotecas y conocimiento](https://gooddany-ux.github.io/indice.html#cap-e) · 45 apartados
+- [F · Arquitectura del software](https://gooddany-ux.github.io/indice.html#cap-f) · 6 apartados
+- [G · Interfaces](https://gooddany-ux.github.io/indice.html#cap-g) · 26 apartados
+- [H · BIM e interoperabilidad](https://gooddany-ux.github.io/indice.html#cap-h) · 11 apartados
+- [I · Auditoría y validación](https://gooddany-ux.github.io/indice.html#cap-i) · 9 apartados
+- [J · Desarrollo y mantenimiento del programa](https://gooddany-ux.github.io/indice.html#cap-j) · 3 apartados
+- [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k) · 8 apartados
+- [L · Gobierno y responsabilidad](https://gooddany-ux.github.io/indice.html#cap-l) · 4 apartados
+
+El campo indice_maestro del JSON incluye capitulos, apartados y etapas. En cada capítulo, desarrollo reúne el procedimiento y las relaciones. Las referencias y los destinos de las tablas permiten volver al artículo o a la evidencia concreta. La versión pública excluye datos operativos y archivos reservados.

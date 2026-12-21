@@ -136,3 +136,17 @@ a,button,summary,input,select{touch-action:manipulation}
 .ink-plate output{margin:1.2rem 0 .6rem;font-size:.99rem;line-height:1.4;font-weight:680;color:#164b3d}
 .ink-old svg{min-width:624px;display:block;margin-inline:auto}
 .ink-old .reader-scroll{overflow:auto;max-width:100%;min-width:0}
+/* Relaciones del índice maestro, visibles sin scripts y usables con teclado. */
+nav.im-compass{box-sizing:border-box;display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 17px;font:inherit;font-size:.9rem;line-height:1.5;padding:12px 0;margin:16px 0 12px;border-block:1px solid #cfd9d0;text-align:left;letter-spacing:normal;text-transform:none}
+nav.im-compass a{display:inline-block;color:#493962;text-decoration:underline;text-decoration-color:#c4bbd2;text-underline-offset:.2em;font-size:inherit;font-weight:600;overflow-wrap:anywhere}
+nav.im-compass a:hover{text-decoration-color:currentColor;color:#233226}
+nav.im-compass a.im-base{font-weight:720;color:#164e3d;text-decoration:none}
+nav.im-compass .im-base:after{content:"  ↗";font-weight:500}
+nav.im-compass span{color:#5f5969;font-size:.79rem;font-variant-numeric:tabular-nums}
+nav.im-compass a:focus-visible{outline:3px solid #95452b;outline-offset:4px}
+nav.im-compass.im-inline{margin:3px 0 21px;padding:4px 0 12px;border-block-start:0;gap:5px 17px;font-size:.88rem}
+@media(max-width:565px){nav.im-compass{gap:6px 14px;margin-block:12px;padding-block:10px;font-size:.87rem}nav.im-compass a.im-base{width:100%}nav.im-compass a{padding-block:2px}}
+@media print{nav.im-compass{display:none}}
+.op-cover nav.im-compass span,.op-cover nav.im-compass a span{color:#e5d4a9}
+.op-cover nav.im-compass a,.op-cover nav.im-compass a:hover{color:#fff;text-decoration-color:#d5dedc}
+.op-cover nav.im-compass a:focus-visible{outline-color:#f1d79e}

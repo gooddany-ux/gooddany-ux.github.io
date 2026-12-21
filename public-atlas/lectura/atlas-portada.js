@@ -240,7 +240,10 @@
     list[active].scrollIntoView({block:'nearest'});
   }
   function renderResults(){
-    const q=normalize(input.value).replace(/^([clfht]) ?(\d{1,2})$/,(_,k,v)=>k+v.padStart(2,'0'));
+    const raw=normalize(input.value);
+    const exact=raw.replace(/^([a-l]) (\d{1,2})$/, '$1$2');
+    const support=directory.some(item=>item.key===exact && item.id.startsWith('/indice.html#apoyo-'));
+    const q=raw.replace(/^([clfht]) ?(\d{1,2})$/,(_,k,v)=>k+v.padStart(2,'0'));
     clear.hidden=!input.value;
     results.replaceChildren();
     closeResults();active=-1;
@@ -249,8 +252,9 @@
     const canonical=keys.map(k=>aliases.get(k)||k).join(' ');
     const scores=[];
     for(const item of directory){
-      if(!keys.every(k=>item.terms.includes(k)||(aliases.has(k) && item.terms.includes(aliases.get(k)))))continue;
-      const score=(item.key===q?300:0)+(item.name===q?180:item.name===canonical?140:item.name.startsWith(q)?90:item.name.includes(q)?55:0)
+      const fromIndex=support && item.key===exact && item.id.startsWith('/indice.html#apoyo-');
+      if(!fromIndex && !keys.every(k=>item.terms.includes(k)||(aliases.has(k) && item.terms.includes(aliases.get(k)))))continue;
+      const score=(fromIndex?600:0)+(item.key===q?300:0)+(item.name===q?180:item.name===canonical?140:item.name.startsWith(q)?90:item.name.includes(q)?55:0)
         +keys.reduce((n,k)=>n+(item.name.includes(aliases.get(k)||k)?10:0),0)+(item.id==='plan-unico-diseno'&&q==='8x18'?36:0);
       scores.push({item,score});
     }

@@ -174,3 +174,43 @@
  .mast .mast-in nav a{font-size:clamp(.76rem,1.92vw,.96rem)}
 }
 @media(max-width:520px){.cc-visual-hero .cc-actions.start-actions{display:grid;grid-template-columns:auto 1fr;gap:.45rem .62rem;align-items:center}.cc-visual-hero .cc-actions.start-actions a{font-size:.91rem;line-height:1.3}.cc-visual-hero .cc-actions.start-actions a:last-child{grid-column:1/-1;padding-block:4px}}
+/* Relaciones del índice maestro, visibles sin scripts y usables con teclado. */
+nav.im-compass{box-sizing:border-box;display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 17px;font:inherit;font-size:.9rem;line-height:1.5;padding:12px 0;margin:16px 0 12px;border-block:1px solid #cfd9d0;text-align:left;letter-spacing:normal;text-transform:none}
+nav.im-compass a{display:inline-block;color:#493962;text-decoration:underline;text-decoration-color:#c4bbd2;text-underline-offset:.2em;font-size:inherit;font-weight:600;overflow-wrap:anywhere}
+nav.im-compass a:hover{text-decoration-color:currentColor;color:#233226}
+nav.im-compass a.im-base{font-weight:720;color:#164e3d;text-decoration:none}
+nav.im-compass .im-base:after{content:"  ↗";font-weight:500}
+nav.im-compass span{color:#5f5969;font-size:.79rem;font-variant-numeric:tabular-nums}
+nav.im-compass a:focus-visible{outline:3px solid #95452b;outline-offset:4px}
+nav.im-compass.im-inline{margin:3px 0 21px;padding:4px 0 12px;border-block-start:0;gap:5px 17px;font-size:.88rem}
+@media(max-width:565px){nav.im-compass{gap:6px 14px;margin-block:12px;padding-block:10px;font-size:.87rem}nav.im-compass a.im-base{width:100%}nav.im-compass a{padding-block:2px}}
+@media print{nav.im-compass{display:none}}
+.op-cover nav.im-compass span,.op-cover nav.im-compass a span{color:#e5d4a9}
+.op-cover nav.im-compass a,.op-cover nav.im-compass a:hover{color:#fff;text-decoration-color:#d5dedc}
+.op-cover nav.im-compass a:focus-visible{outline-color:#f1d79e}
+/* El recorrido de una obra tiene tres etapas. La cuarta parte acompaña a todas. */
+#im-portada,#im-portada *{box-sizing:border-box}
+#im-portada{border-top:1px solid #cddad2;color:#173834;margin:22px 0 0;padding:23px 0 0}
+#im-portada .im-ph{display:flex;justify-content:space-between;align-items:baseline;gap:13px;flex-wrap:wrap;margin-bottom:17px}
+#im-portada .im-ph h2{font:530 clamp(1.8rem,2.9vw,2.52rem)/1.14 "Source Serif", Georgia,serif;letter-spacing:-.038em;text-transform:none;margin:0;color:#173834}
+#im-portada a{color:#185441;text-underline-offset:.2em;font-size:.96rem;font-weight:650}
+#im-portada .im-ph a{display:inline-flex;align-items:center;gap:10px}
+#im-portada .im-gates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#im-portada .im-gates a{position:relative;padding:17px;display:flex;flex-direction:column;justify-content:flex-start;gap:6px;border:1px solid #d2ddd2;border-radius:9px;color:#194d3c;background:#fffefa;text-decoration:none;overflow:hidden;isolation:isolate}
+#im-portada .im-gates a:nth-child(2){color:#1f5572;border-color:#c8d6db;--tint:#e0edf4}
+#im-portada .im-gates a:nth-child(3){color:#8a4623;border-color:#e3d4c6;--tint:#f1e5d5}
+#im-portada .im-gates a:nth-child(4){color:#554169;background:#f4f1f8;border-color:#d9d1df;--tint:#e6deee}
+#im-portada .im-gates a:hover,#im-portada .im-gates a:focus-visible{border-color:currentColor}
+#im-portada .im-gates a:hover b{text-decoration:underline}
+#im-portada .im-gates svg{position:absolute;top:5px;right:6px;width:102px;height:68px;stroke:currentColor;fill:none;z-index:-1;display:block;--paper:#fffefa}
+#im-portada .im-gates a:first-child svg{--tint:#e4efe6}
+#im-portada .im-gates span{display:block;font-size:.74rem;line-height:1.3;margin-bottom:30px;letter-spacing:.08em;font-weight:750;text-transform:uppercase}
+#im-portada .im-gates b{font-size:1.07rem;font-weight:675;letter-spacing:-.02em;line-height:1.26}
+#im-portada .im-gates small{font-size:.89rem;line-height:1.46;font-weight:455;color:#405550;max-width:36ch}
+#im-portada .im-picks{display:flex;gap:9px 24px;flex-wrap:wrap;margin-top:17px;padding-bottom:4px}
+#im-portada .im-picks a{font-size:.91rem;text-decoration:underline;text-decoration-color:#b7c9bf}
+#im-portada .im-picks a:hover{text-decoration-color:currentColor}
+#im-portada + #cc-recorrido{margin-top:19px}
+@media(max-width:1120px){#im-portada .im-gates{grid-template-columns:repeat(2,minmax(0,1fr))}#im-portada .im-gates a{padding:15px 98px 14px 16px}#im-portada .im-gates svg{width:91px;top:50%;transform:translateY(-50%)}#im-portada .im-gates span{margin-bottom:1px}}
+@media(max-width:720px){#im-portada .im-gates a{padding-right:14px}#im-portada .im-gates svg{width:65px;top:0;right:4px;transform:none;height:46px}#im-portada .im-gates span{margin-bottom:10px;font-size:.69rem}#im-portada .im-gates a{padding:13px}#im-portada .im-gates b{font-size:1rem}#im-portada .im-gates small{font-size:.85rem}#im-portada .im-picks{gap:8px 15px}#im-portada .im-picks a{font-size:.88rem}}
+@media(max-width:530px){#im-portada .im-gates{grid-template-columns:1fr;gap:8px}#im-portada .im-gates a{padding:12px 80px 12px 14px;gap:3px}#im-portada .im-gates svg{width:71px;height:54px;top:50%;transform:translateY(-50%)}#im-portada .im-gates span{margin:0}#im-portada .im-gates b{font-size:1.03rem}#im-portada .im-ph{gap:9px;margin-bottom:13px}#im-portada .im-gates small{font-size:.86rem}}
