@@ -18171,3 +18171,1013 @@ Ecuaciones estándar y ejemplos ficticios, expresiones del catálogo y métodos 
 **Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
 
 **Límite:** Referencia matemática del descriptor declarado; el tratamiento exacto y ponderación permanecen privados.
+
+## R05: ampliación técnica de matemáticas (170 fichas, 56 nuevas)
+
+Cálculo avanzado, física, álgebra lineal, funciones no lineales, optimización y métodos numéricos. Las fórmulas son expresiones generales vinculadas a las fuentes leídas; 31/31 comprobaciones sintéticas aisladas en métodos avanzados, no prueba integral.
+
+### Camino mínimo ponderado (Dijkstra)
+
+**Familia / tipo:** habitar / Teoría de grafos y topología
+
+**Ecuación:** d(v)=min_{(u,v)∈E}(d(u)+w(u,v))
+
+**Variables/unidades:** w: longitud de arista no negativa [m] o pasos; d: distancia mínima.
+
+**Aplicación:** Localiza el trayecto de menor coste entre recintos mediante conectividad efectiva.
+
+**Ejemplo:** Ruta A–B–C de 2+3 m frente a A–C de 8 m → 5 m.
+
+**Límite:** La arista debe representar un paso real; ruta grafo no certifica maniobra.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Asimetría relativa (Space Syntax)
+
+**Familia / tipo:** habitar / Teoría de grafos y topología
+
+**Ecuación:** RA = 2(MD−1)/(k−2)
+
+**Variables/unidades:** MD: profundidad media; k>2: nodos, grafo conectado.
+
+**Aplicación:** Relaciona integración y profundidad topológica desde un recinto.
+
+**Ejemplo:** k=5, MD=2 → RA=0.667.
+
+**Límite:** Índice descriptivo, no norma de privacidad.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Inteligibilidad mediante Pearson cuadrado
+
+**Familia / tipo:** habitar / Estadística
+
+**Ecuación:** r²=(Σ(x−x̄)(y−ȳ))²/[Σ(x−x̄)² Σ(y−ȳ)²]
+
+**Variables/unidades:** x,y: series comparables (por ejemplo grado e integración); r² en 0–1.
+
+**Aplicación:** Estudia si conectividad local e integración global varían juntas.
+
+**Ejemplo:** x=[1,2,3], y=[2,4,6] → r²=1.
+
+**Límite:** No implica causalidad ni aplica a series constantes.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Isovista como conjunto visible
+
+**Familia / tipo:** habitar / Geometría computacional
+
+**Ecuación:** I(p)={q∈Ω: segmento pq⊂Ω}; A_I=área(I)
+
+**Variables/unidades:** p: observador; Ω: dominio transitable; I: región visible; área [m²].
+
+**Aplicación:** Describe vistas desde acceso, estancia, mobiliario o circulación.
+
+**Ejemplo:** En un recinto cuadrado libre, un punto interior tiene visible toda el área geométrica.
+
+**Límite:** Referencia geométrica; la función localizada puntúa rayos, no certifica visión 3D.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Problema clásico de transporte óptimo
+
+**Familia / tipo:** habitar / Optimización discreta y programación matemática
+
+**Ecuación:** min Σ cᵢⱼxᵢⱼ; Σⱼxᵢⱼ=aᵢ; Σᵢxᵢⱼ=bⱼ; x≥0
+
+**Variables/unidades:** a,b: oferta/demanda igual total; c: coste unitario; x: flujo.
+
+**Aplicación:** Explica el transporte de masa de probabilidad entre vecindades en métricas de conectividad.
+
+**Ejemplo:** Una unidad de oferta, una de demanda, coste 2 → total 2.
+
+**Límite:** No equivale a logística real; resolver sólo sobre grafo y magnitudes definidas.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Distancia cuadrática ponderada de recorrido
+
+**Familia / tipo:** habitar / Estadística
+
+**Ecuación:** D²=Σwᵢdᵢ²/Σwᵢ
+
+**Variables/unidades:** d: distancia de recorrido [m]; w>0: ponderación; D² [m²].
+
+**Aplicación:** Penaliza separaciones largas entre usos que deben estar próximos.
+
+**Ejemplo:** Con distancias 2 y 4 m y pesos iguales, D²=10 m².
+
+**Límite:** Los pesos reales y transformación de puntuación no se publican.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Intersección de huellas de uso
+
+**Familia / tipo:** habitar / Geometría computacional
+
+**Ecuación:** A_conf=área(P_uso∩P_obstáculo)
+
+**Variables/unidades:** P: polígonos de uso y obstáculos; A_conf [m²].
+
+**Aplicación:** Detecta invasión geométrica sobre zonas requeridas para usar elementos.
+
+**Ejemplo:** Solape de un cuadrado de 1 m por 0.2 m de ancho → 0.2 m².
+
+**Límite:** No confundir conflicto de uso con colisión física ni sustituir tolerancias autorizadas.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Grado medio de conectividad
+
+**Familia / tipo:** habitar / Teoría de grafos y topología
+
+**Ecuación:** d̄=Σdeg(v)/n=2E/n
+
+**Variables/unidades:** E: aristas de grafo no dirigido; n>0: nodos.
+
+**Aplicación:** Resume densidad de conexiones en un conjunto de espacios.
+
+**Ejemplo:** 4 nodos y 5 aristas → grado medio 2.5.
+
+**Límite:** No mide por sí solo circulación accesible ni calidad.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Factor de luz diurna promedio BRE
+
+**Familia / tipo:** ambiente / Física matemática
+
+**Ecuación:** ADF≈T A_g θ M/[A_s(1−R²)]
+
+**Variables/unidades:** T: transmisión, A_g: vidrio [m²], θ: cielo visible [°], M: mantenimiento, A_s: superficies [m²], R: reflectancia.
+
+**Aplicación:** Estima luz diurna media mediante geometría, transmisión y superficies interiores.
+
+**Ejemplo:** Al duplicar el vidrio con lo demás fijo, el modelo duplica ADF.
+
+**Límite:** Método declarado en cálculo; no simulación anual ni medición de lux.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Relación profundidad de iluminación BRE
+
+**Familia / tipo:** ambiente / Álgebra y proporciones
+
+**Ecuación:** r=(L/W+L/h_w)/(2/(1−R_b))
+
+**Variables/unidades:** L: fondo, W: ancho, h_w: altura de dintel [m]; R_b: reflectancia.
+
+**Aplicación:** Relaciona alcance potencial de iluminación con fondo y vano.
+
+**Ejemplo:** Si ambos términos del numerador dan 1 y el denominador 4, r=0.5.
+
+**Límite:** Criterio de referencia, no prueba de iluminación ni normativa universal.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Fracción de cielo visible
+
+**Familia / tipo:** ambiente / Trigonometría
+
+**Ecuación:** f=sin β₂−sin β₁
+
+**Variables/unidades:** β₁,β₂: ángulos de bloqueo y apertura de cielo en un plano.
+
+**Aplicación:** Estima fracción visible con obstrucción y alero.
+
+**Ejemplo:** β₁=30°, β₂=90° → f=0.5.
+
+**Límite:** Idealiza franja en dos dimensiones; no considerar cielo negativo.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Producto escalar entre normales de vanos
+
+**Familia / tipo:** ambiente / Álgebra lineal
+
+**Ecuación:** cos θ=n₁·n₂/(norm(n₁) norm(n₂))
+
+**Variables/unidades:** n: vectores no nulos; θ: ángulo.
+
+**Aplicación:** Identifica orientaciones relativas de vanos y potencial de ventilación cruzada.
+
+**Ejemplo:** Normales perpendiculares → producto normalizado 0.
+
+**Límite:** No demuestra caudal, presión ni confort real.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Proyección de radiación sobre un plano
+
+**Familia / tipo:** ambiente / Álgebra lineal
+
+**Ecuación:** G_dir=G_DNI·max(0,n·s)
+
+**Variables/unidades:** n y s: normal y dirección solar unitarias; irradiancia [W/m²].
+
+**Aplicación:** Relaciona incidencia solar y orientación de fachada o cubierta.
+
+**Ejemplo:** DNI=500, coseno de incidencia 0.6 → 300 W/m².
+
+**Límite:** No incluye difusa, reflejo, obstáculos o pérdidas.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Ángulo horario de salida y puesta
+
+**Familia / tipo:** ambiente / Trigonometría
+
+**Ecuación:** ω_s=acos(−tan φ tan δ)
+
+**Variables/unidades:** φ: latitud, δ: declinación; ω_s en radianes.
+
+**Aplicación:** Delimita tiempo geométrico con sol para cálculo de energía.
+
+**Ejemplo:** φ=0, δ=0 → ω_s=π/2.
+
+**Límite:** Casos polares precisan dominio y recorte adecuados.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Irradiación diaria extraterrestre horizontal
+
+**Familia / tipo:** ambiente / Cálculo integral
+
+**Ecuación:** H₀=(24/π)G₀[cosφ cosδ sinω_s+ω_s sinφ sinδ]/1000
+
+**Variables/unidades:** G₀ [W/m²], ángulos en radianes; H₀ [kWh/(m²·día)].
+
+**Aplicación:** Integra irradiación geométrica diaria antes de atmósfera.
+
+**Ejemplo:** En el ecuador con δ=0, ω_s=π/2, el corchete vale 1.
+
+**Límite:** Es potencial extraterrestre, no producción de panel real.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Factor de haz en plano inclinado
+
+**Familia / tipo:** ambiente / Cálculo integral
+
+**Ecuación:** R_b≈Σ max(0,cos θᵢ) Δt / Σ cos θ_z Δt
+
+**Variables/unidades:** θᵢ: incidencia sobre plano; θ_z: ángulo cenital; Δt ponderación temporal.
+
+**Aplicación:** Compara exposición directa integrada de plano inclinado frente a horizontal.
+
+**Ejemplo:** Si ambos cosenos son iguales en toda hora iluminada, R_b=1.
+
+**Límite:** Resolución temporal, orientación y clima determinan validez.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Absortancia solar superficial
+
+**Familia / tipo:** ambiente / Física matemática
+
+**Ecuación:** α=1−ρ (superficie opaca)
+
+**Variables/unidades:** ρ: reflectancia solar; α fracción absorbida.
+
+**Aplicación:** Relaciona color o acabado con energía que absorbe una superficie.
+
+**Ejemplo:** ρ=0.7 → α=0.3.
+
+**Límite:** No equivale a emisividad térmica ni albedo de toda una fachada.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Capacidad térmica acumulada de capas
+
+**Familia / tipo:** ambiente / Física matemática
+
+**Ecuación:** C=Σρᵢ cᵢ Vᵢ
+
+**Variables/unidades:** ρ [kg/m³], c [J/(kg·K)], V [m³]; C [J/K].
+
+**Aplicación:** Caracteriza almacenamiento de energía de materiales y sistemas de envolvente.
+
+**Ejemplo:** 10 kg de material con c=800 J/(kg·K) → 8 000 J/K.
+
+**Límite:** Referencia física; el modelo real de capas tiene una discretización y datos propios.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Presión parcial de vapor a partir de saturación
+
+**Familia / tipo:** ambiente / Funciones no lineales y lógica difusa
+
+**Ecuación:** p_v=(HR/100)e_s(T); ln e_s=ΣgᵢT^(i−2)+g_log ln T
+
+**Variables/unidades:** T absoluta [K], HR [%], e_s,p_v en unidades consistentes.
+
+**Aplicación:** Relaciona humedad y temperatura para índice de confort exterior.
+
+**Ejemplo:** A HR=50 %, presión parcial es mitad de saturación a la misma T.
+
+**Límite:** Coeﬁcientes de saturación y dominio de temperatura específicos.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Polinomio multivariable de confort UTCI
+
+**Familia / tipo:** ambiente / Álgebra y proporciones
+
+**Ecuación:** UTCI=T_a+Σ c_abde T_a^a v^b (T_mrt−T_a)^d p_v^e
+
+**Variables/unidades:** T en °C, v en m/s, p_v en kPa; coeficientes del modelo.
+
+**Aplicación:** Combina viento, humedad, temperatura del aire y radiación para evaluar confort exterior.
+
+**Ejemplo:** Si T_mrt=T_a, términos con potencia d>0 desaparecen.
+
+**Límite:** Ecuación con índices de polinomio; no publicar coeficientes ni afirmar medición certificada.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Media circular axial de muros
+
+**Familia / tipo:** forma / Trigonometría
+
+**Ecuación:** θ₀ = atan2(Σ Lᵢ sin 4θᵢ,Σ Lᵢ cos 4θᵢ)/4
+
+**Variables/unidades:** Lᵢ: longitudes [m]; θᵢ: ángulos.
+
+**Aplicación:** Estima orientación dominante de familias ortogonales sin depender de rotación del lote.
+
+**Ejemplo:** Muros en 0° y 90° conducen a la misma dirección axial.
+
+**Límite:** No imponer ortogonalidad si intención y sitio requieren otra geometría.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Coherencia de orientación ortogonal
+
+**Familia / tipo:** forma / Trigonometría
+
+**Ecuación:** s=Σ Lᵢ cos⁴[2(θᵢ−θ₀)]/ΣLᵢ
+
+**Variables/unidades:** L [m], θ: ángulos; s adimensional.
+
+**Aplicación:** Mide alineación con una familia de ejes dominantes.
+
+**Ejemplo:** Si todos los muros siguen θ₀ o θ₀+90°, s=1.
+
+**Límite:** Es orientación, no calidad compositiva total.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Energía discreta de doblez en planos
+
+**Familia / tipo:** forma / Cálculo integral
+
+**Ecuación:** E_b∝Σ Lᵢ θᵢ²/√A
+
+**Variables/unidades:** L: longitud de arista [m], θ ángulo normalizado, A área [m²].
+
+**Aplicación:** Cuantifica cambios de plano en composición tridimensional de fachada.
+
+**Ejemplo:** Fachada sin quiebres → E_b=0.
+
+**Límite:** No es cálculo resistente ni penalización universal de relieve.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Curvatura media de superficie gráfica
+
+**Familia / tipo:** forma / Cálculo diferencial
+
+**Ecuación:** H=((1+z_x²)z_yy−2z_xz_yz_xy+(1+z_y²)z_xx)/(2(1+z_x²+z_y²)^(3/2))
+
+**Variables/unidades:** z(x,y): altura [m]; subíndices: derivadas parciales; H [1/m].
+
+**Aplicación:** Describe curvatura local de un relieve suave, como paso del cálculo de energía de superficie.
+
+**Ejemplo:** Si z=ax+by+c, todas segundas derivadas son cero → H=0.
+
+**Límite:** No usar en escalones como si fueran superficies suaves.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Curvatura gaussiana de una superficie gráfica
+
+**Familia / tipo:** forma / Cálculo diferencial
+
+**Ecuación:** K=(z_xx z_yy−z_xy²)/(1+z_x²+z_y²)²
+
+**Variables/unidades:** Derivadas parciales de altura; K [1/m²].
+
+**Aplicación:** Distingue comportamiento local convexo, cóncavo o de silla en la descripción geométrica.
+
+**Ejemplo:** Para un plano, K=0.
+
+**Límite:** Estimación numérica depende de malla y continuidad.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Energía de curvatura tipo Willmore
+
+**Familia / tipo:** forma / Cálculo integral
+
+**Ecuación:** W=∬Ω(H²−K)dA
+
+**Variables/unidades:** H: curvatura media [1/m], K gaussiana [1/m²], dA [m²].
+
+**Aplicación:** Mide variación de forma en un relieve continuo mediante sumatoria de diferencias finitas.
+
+**Ejemplo:** En superficie plana H=K=0 → W=0.
+
+**Límite:** No equivale a cálculo estructural; evitar discontinuidades y escalones.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Campana logarítmica de proporción
+
+**Familia / tipo:** forma / Funciones no lineales y lógica difusa
+
+**Ecuación:** s=exp(−(ln(r/r₀)/σ)²)
+
+**Variables/unidades:** r,r₀: razones positivas; σ>0 adimensional.
+
+**Aplicación:** Valora cercanía simétrica a proporciones de referencia; igual penalización por duplicar o reducir a la mitad.
+
+**Ejemplo:** r=2r₀ y r=r₀/2 dan la misma puntuación.
+
+**Límite:** No publica proporciones de despacho ni pesos.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Firma espectral normalizada de forma
+
+**Familia / tipo:** forma / Álgebra lineal
+
+**Ecuación:** λ̃ᵢ=λᵢ/λ₁; d²=Σ wᵢ(λ̃ᵢ−μ̃ᵢ)²
+
+**Variables/unidades:** λ,μ: autovalores no nulos, w: pesos genéricos.
+
+**Aplicación:** Compara aspectos topológicos de dos grafos normalizando escala espectral.
+
+**Ejemplo:** Espectros proporcionales [2,4] y [3,6] → d²=0.
+
+**Límite:** No prueba equivalencia métrica ni similitud arquitectónica completa.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Energía de interacción entre regiones
+
+**Familia / tipo:** forma / Física matemática
+
+**Ecuación:** F_int∝Σ Jᵢⱼ Lᵢⱼ
+
+**Variables/unidades:** J: coeficiente de interacción genérico; L: longitud de contacto.
+
+**Aplicación:** Ilustra la analogía de campo de fase aplicada al orden y contactos entre locales.
+
+**Ejemplo:** Si todos los coeficientes son 0, el término de interacción es 0.
+
+**Límite:** Analogía clásica; no es simulación cuántica ni fórmula interna completa.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Área poligonal por determinantes
+
+**Familia / tipo:** forma / Geometría computacional
+
+**Ecuación:** A=½ abs(Σ (xᵢyᵢ₊₁−xᵢ₊₁yᵢ))
+
+**Variables/unidades:** Coordenadas [m]; contorno simple cerrado, A [m²].
+
+**Aplicación:** Referencia matemática de cuantificación de contornos y superficies planas.
+
+**Ejemplo:** Triángulo (0,0),(4,0),(0,3) → 6 m².
+
+**Límite:** Se deben descontar huecos y atender geometrías inválidas.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Momento ideal de un voladizo
+
+**Familia / tipo:** estructura / Física matemática
+
+**Ecuación:** M=wL²/2+P L
+
+**Variables/unidades:** w: carga distribuida [N/m], L [m], P [N]; M [N·m].
+
+**Aplicación:** Ilustra verificación preliminar de solicitación de volados.
+
+**Ejemplo:** w=100 N/m, L=2 m, P=0 → 200 N·m.
+
+**Límite:** No predimensionar obra real sin cálculo profesional completo.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Peso superficial de una capa
+
+**Familia / tipo:** estructura / Física matemática
+
+**Ecuación:** m_A=ρt; q_A=ρ g t
+
+**Variables/unidades:** ρ [kg/m³], t [m], g [m/s²]; m_A [kg/m²], q_A [N/m²].
+
+**Aplicación:** Relaciona material y espesor con carga permanente superficial.
+
+**Ejemplo:** ρ=1000 kg/m³, t=0.1 m → 100 kg/m².
+
+**Límite:** Valores sintéticos, no asumir densidad de obra.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Carga tributaria de una franja
+
+**Familia / tipo:** estructura / Álgebra y proporciones
+
+**Ecuación:** w=q_A b_t
+
+**Variables/unidades:** q_A [N/m²], b_t: ancho tributario [m]; w [N/m].
+
+**Aplicación:** Traduce cargas superficiales a solicitación lineal sobre elementos.
+
+**Ejemplo:** 100 N/m² y 2 m de ancho → 200 N/m.
+
+**Límite:** Depende del sistema resistente y combinación de cargas.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Área de sección circular de barra
+
+**Familia / tipo:** estructura / Geometría computacional
+
+**Ecuación:** A_b=πd²/4
+
+**Variables/unidades:** d: diámetro [mm]; A_b [mm²].
+
+**Aplicación:** Referencia para comparar área nominal de barras de un catálogo.
+
+**Ejemplo:** d=10 mm → A≈78.54 mm².
+
+**Límite:** No sustituye fichas, norma ni cálculo del refuerzo.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Conteo discreto de elementos por área
+
+**Familia / tipo:** estructura / Álgebra y proporciones
+
+**Ecuación:** n≥ceil(A_req/A_unit)
+
+**Variables/unidades:** A_req y A_unit en mismas unidades; n entero.
+
+**Aplicación:** Ilustra el paso de un área requerida a una cantidad comercial discreta.
+
+**Ejemplo:** A_req=5, A_unit=2 → n≥3.
+
+**Límite:** Espaciamiento, recubrimiento y constructibilidad son verificaciones independientes.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Problema generalizado de autovalores modal
+
+**Familia / tipo:** estructura / Álgebra lineal
+
+**Ecuación:** Kφ=ω²Mφ
+
+**Variables/unidades:** K: matriz de rigidez; M: matriz de masa; φ modo; ω [rad/s].
+
+**Aplicación:** Describe base matemática del análisis de vibraciones y periodos.
+
+**Ejemplo:** Sistema de un grado: k=4,m=1 → ω=2 rad/s.
+
+**Límite:** Referencia del adaptador modal, no certifica modelo de proyecto ni cargas.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Caudal de escorrentía de cubierta
+
+**Familia / tipo:** hidraulica / Álgebra y proporciones
+
+**Ecuación:** Q=A·i·C/3600
+
+**Variables/unidades:** A [m²]; i [mm/h]; C en 0–1; Q [L/s].
+
+**Aplicación:** Cuantifica caudal de lluvia de una superficie captadora.
+
+**Ejemplo:** 36 m², 10 mm/h, C=1 → 0.10 L/s.
+
+**Límite:** Intensidad de diseño, coeficiente y red requieren fuente y revisión.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Balance hídrico de almacenamiento discreto
+
+**Familia / tipo:** hidraulica / Álgebra y proporciones
+
+**Ecuación:** Sₜ₊₁=min(C,max(0,Sₜ+Vₜ−Dₜ))
+
+**Variables/unidades:** S: agua almacenada; C: capacidad; V: captación; D: demanda [m³].
+
+**Aplicación:** Simula evolución de almacenamiento con disponibilidad y consumo mensual.
+
+**Ejemplo:** S=2, V=1, D=0.5, C=5 → S siguiente 2.5 m³.
+
+**Límite:** Distinguir agua efectivamente servida y desborde.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Déficit acumulado para almacenamiento (Rippl)
+
+**Familia / tipo:** hidraulica / Cálculo integral
+
+**Ecuación:** V_req=maxₜ(max_{u≤t} B(u)−B(t)); B(t)=Σ(Vᵢ−Dᵢ)
+
+**Variables/unidades:** V,D [m³/periodo]; B y V_req [m³].
+
+**Aplicación:** Calcula almacenamiento potencial a partir del déficit acumulado en ciclos de captación y demanda.
+
+**Ejemplo:** Captación [0,5], demanda [2,3] → déficit máximo 2 m³.
+
+**Límite:** Si oferta total menor que demanda, no existe solución sólo por almacenamiento.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Relación carga–presión hidrostática
+
+**Familia / tipo:** hidraulica / Física matemática
+
+**Ecuación:** p=ρgH
+
+**Variables/unidades:** ρ [kg/m³]; g [m/s²]; H [m]; p [Pa].
+
+**Aplicación:** Referencia para interpretar presión disponible equivalente a carga de agua.
+
+**Ejemplo:** ρ=1000, g≈9.81, H=1 m → 9.81 kPa.
+
+**Límite:** No incluye pérdidas de carga ni dinámica de red.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Conservación de caudal en nodo
+
+**Familia / tipo:** hidraulica / Álgebra lineal
+
+**Ecuación:** Σ Q_entrada − Σ Q_salida = Q_demanda
+
+**Variables/unidades:** Q en unidad homogénea [L/s o m³/s].
+
+**Aplicación:** Principio de conservación para interpretar reparto de caudales entre ramales.
+
+**Ejemplo:** Entran 2 L/s, sale 1 L/s y demanda 1 L/s → balance cero.
+
+**Límite:** Referencia de red; no debe interpretarse como prueba de solver hidráulico completo.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Demanda con reserva de transformador
+
+**Familia / tipo:** electrica / Álgebra y proporciones
+
+**Ecuación:** S_req=S_dem(1+r)
+
+**Variables/unidades:** S en kVA; r: reserva adimensional.
+
+**Aplicación:** Calcula requerimiento antes de seleccionar capacidad comercial.
+
+**Ejemplo:** 10 kVA y r supuesto 0.2 → 12 kVA.
+
+**Límite:** Reserva real y selección dependen de criterio y fabricante.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Capacidad energética de batería UPS
+
+**Familia / tipo:** electrica / Física matemática
+
+**Ecuación:** B_Ah=P t/(V η f)
+
+**Variables/unidades:** P [W], t [h], V [V], η eficiencia, f fracción útil; B [Ah].
+
+**Aplicación:** Relaciona autonomía deseada con capacidad teórica de banco.
+
+**Ejemplo:** P=100 W, t=1 h, V=20 V, η=f=1 → 5 Ah.
+
+**Límite:** Ejemplo ideal; fabricante, temperatura, envejecimiento y seguridad se verifican.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Corrección térmica lineal de tensión FV
+
+**Familia / tipo:** electrica / Álgebra y proporciones
+
+**Ecuación:** V(T)=V_ref[1+β(T−T_ref)]
+
+**Variables/unidades:** V [V], β [1/°C], temperaturas [°C].
+
+**Aplicación:** Estima variación de tensión de módulo con temperatura para comprobación de cadena.
+
+**Ejemplo:** V_ref=10 V, β=−0.001, ΔT=10°C → 9.9 V.
+
+**Límite:** Usar coeficientes reales de fabricante y demás límites eléctricos.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Tensión total en módulos en serie
+
+**Familia / tipo:** electrica / Álgebra y proporciones
+
+**Ecuación:** V_total=Σ Vᵢ; para iguales V_total=nV
+
+**Variables/unidades:** V [V], n: número de módulos.
+
+**Aplicación:** Comprueba tensión total de una cadena frente a equipo.
+
+**Ejemplo:** 3 módulos ideales de 10 V → 30 V.
+
+**Límite:** No configurar equipo real sin verificar normas y ficha técnica.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Corriente de ramas en paralelo
+
+**Familia / tipo:** electrica / Álgebra y proporciones
+
+**Ecuación:** I_total=Σ Iᵢ
+
+**Variables/unidades:** I [A], i: ramas equivalentes.
+
+**Aplicación:** Relaciona número de cadenas con corriente total hacia dispositivo.
+
+**Ejemplo:** 2 ramas ideales de 1 A → 2 A.
+
+**Límite:** No sustituye cálculo de protecciones, temperaturas ni normatividad.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Base local de norte y este
+
+**Familia / tipo:** sitio / Álgebra lineal
+
+**Ecuación:** n=(sin α,cos α); e=(cos α,−sin α)
+
+**Variables/unidades:** α: orientación del norte; vectores unitarios ortogonales.
+
+**Aplicación:** Convierte referencias de brújula a coordenadas del modelo.
+
+**Ejemplo:** α=0° → n=(0,1), e=(1,0).
+
+**Límite:** Conservar convención de ejes y referencia de proyecto.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Azimut por proyección en dos ejes
+
+**Familia / tipo:** sitio / Trigonometría
+
+**Ecuación:** a=atan2(v·e,v·n) mod 360°
+
+**Variables/unidades:** v: vector de dirección, e/n: base local; a [°].
+
+**Aplicación:** Interpreta orientación de fachadas y del sitio.
+
+**Ejemplo:** v=e → 90°.
+
+**Límite:** El vector debe ser válido y referirse al mismo norte.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Base ortonormal de cámara por productos cruzados
+
+**Familia / tipo:** sitio / Álgebra lineal
+
+**Ecuación:** d=normalize(t−p); r=normalize(d×u₀); u=r×d
+
+**Variables/unidades:** p: posición, t: objetivo; u₀: vertical de referencia; d,r,u vectores.
+
+**Aplicación:** Establece ejes de proyección de una cámara 3D para imágenes y renders.
+
+**Ejemplo:** Si d y u₀ son ortogonales, r también lo es respecto a ambos.
+
+**Límite:** Casos paralelos requieren convención alternativa; no calibra por sí sola una foto.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Intersección de rectas por mínimos cuadrados
+
+**Familia / tipo:** sitio / Métodos numéricos
+
+**Ecuación:** minₓ Σ (nᵢ·x−bᵢ)²; AᵀAx=Aᵀb
+
+**Variables/unidades:** x: coordenada buscada [px]; nᵢ normales de líneas; bᵢ interceptos.
+
+**Aplicación:** Estima un punto de fuga común de segmentos de perspectiva.
+
+**Ejemplo:** Rectas x=2 y y=3 → solución (2,3).
+
+**Límite:** Líneas paralelas o ruido pueden producir ajuste indeterminado.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Aproximación local de distancia geográfica
+
+**Familia / tipo:** sitio / Geometría computacional
+
+**Ecuación:** d≈√((Δφ m_φ)²+(Δλ m_λ)²)
+
+**Variables/unidades:** Δφ, Δλ [°]; m: metros por grado local; d [m].
+
+**Aplicación:** Ordena cercanía de referencias geográficas como estaciones climáticas.
+
+**Ejemplo:** Desplazamientos 3 m y 4 m → 5 m.
+
+**Límite:** Aproximación local, no geodesia global ni levantamiento topográfico.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Media y desviación estándar muestral
+
+**Familia / tipo:** evaluacion / Estadística
+
+**Ecuación:** μ=Σxᵢ/n; s=√(Σ(xᵢ−μ)²/(n−1))
+
+**Variables/unidades:** x: medida homogénea; n≥2; μ,s mismas unidades.
+
+**Aplicación:** Construye una referencia estadística de medidas previamente disponibles.
+
+**Ejemplo:** [1,2,3] → media 2, desviación muestral 1.
+
+**Límite:** El método aplica criterios de suficiencia y dispersión; no inventar muestras.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Puntuación estandarizada z
+
+**Familia / tipo:** evaluacion / Estadística
+
+**Ecuación:** z=(x−μ)/σ
+
+**Variables/unidades:** x,μ,σ: misma unidad; σ>0; z adimensional.
+
+**Aplicación:** Permite comparar variables heterogéneas contra su distribución de referencia.
+
+**Ejemplo:** x=6, μ=4, σ=2 → z=1.
+
+**Límite:** No es diagnóstico personal ni probabilidad sin modelo.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La función tiene comprobaciones sintéticas aisladas con el corte de QA de métodos avanzados.
+
+
+
+### Media geométrica ponderada
+
+**Familia / tipo:** evaluacion / Funciones no lineales y lógica difusa
+
+**Ecuación:** M₀=exp(Σwᵢ ln xᵢ/Σwᵢ)
+
+**Variables/unidades:** xᵢ positivos, wᵢ no negativos; M₀ comparte escala de x.
+
+**Aplicación:** Agrega indicadores limitando compensaciones frente al promedio aritmético.
+
+**Ejemplo:** x=0.25,1 y pesos iguales → 0.5.
+
+**Límite:** Los ceros, datos ausentes y ponderación requieren política explícita.
+
+**Evidencia:** Método matemático identificado por lectura directa de código; expresión estándar explicativa. No acredita ejecución integrada. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Restricción binaria de no solape
+
+**Familia / tipo:** evaluacion / Optimización discreta y programación matemática
+
+**Ecuación:** xᵢ+aᵢ≤xⱼ o xⱼ+aⱼ≤xᵢ o yᵢ+bᵢ≤yⱼ o yⱼ+bⱼ≤yᵢ
+
+**Variables/unidades:** Posiciones x,y y dimensiones a,b de rectángulos [m].
+
+**Aplicación:** Explica la factibilidad discreta de alternativas espaciales con recintos no superpuestos.
+
+**Ejemplo:** Dos rectángulos en contacto de borde pueden cumplir una disyunción.
+
+**Límite:** Referencia de modelo; no implica áreas útiles, puertas o adopción correcta.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+
+
+### Función objetivo de optimización y restricciones
+
+**Familia / tipo:** evaluacion / Optimización discreta y programación matemática
+
+**Ecuación:** min f(x)=Σ wᵢcᵢ(x); x∈F
+
+**Variables/unidades:** x: variables discretizadas; c: costes comparables, F: conjunto de restricciones duras.
+
+**Aplicación:** Distingue objetivo de comparación de condiciones irrenunciables del encargo y geometría.
+
+**Ejemplo:** De dos alternativas factibles, costes 3 y 5 → la primera tiene objetivo menor.
+
+**Límite:** Una ponderación no compensa una infracción dura; no publicar coeficientes internos.
+
+**Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
