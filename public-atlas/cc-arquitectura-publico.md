@@ -20747,3 +20747,8 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Objetivos y ejecución durable
 
 [Mapa de objetivos activos de CC](https://gooddany-ux.github.io/registros.html#objetivos-activos), cuatro frentes de ejecución y ocho reglas de optimización aprobadas. Son método operativo y planificación, no certificación de software en producción.
+
+
+## Modelos IA, tokenización y aprendizaje
+
+[Consultar diez fichas auditadas](https://gooddany-ux.github.io/sistema.html#ia-modelos-tokenizacion). Disponibilidad por manifiesto y tamaño, no ejecución. Probeta de tokenización previa, adaptadores candidatos y métricas pendientes.
