@@ -1,5 +1,7 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
+> **Lectura histórica, no índice actualizado.** Esta colección preserva los cortes y textos originales. Para las ampliaciones hasta R20 y la sincronización R21 del 26 de diciembre de 2026, consulte [lectura integral vigente](https://gooddany-ux.github.io/cc-arquitectura-publico.md) e [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json).
+
 [Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
 ## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)

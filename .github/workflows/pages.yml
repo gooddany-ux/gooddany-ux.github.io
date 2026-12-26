@@ -52,6 +52,7 @@ jobs:
           areas/obra-operacion.html
           areas/planos.html
           areas/visualizacion.html
+          atlas-indice-ia.json
           atlas-casa-3d.js
           atlas-catalogo.js
           atlas-mapa.js
@@ -209,7 +210,7 @@ jobs:
           vivienda-isometrica.webp
           ATLAS
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 169
+          test "$(find _pages -type f | wc -l)" -eq 170
       - uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-${{ github.run_attempt }}

@@ -1,5 +1,7 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
+**Edición documental R21 · 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+
 [Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
 ## Cómo usar esta guía
@@ -20740,7 +20742,7 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 
 
 ## Proyectos y territorio
-- [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html): nueve familias documentadas, revisiones y ensayos separados.
+- [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado): nueve familias históricas y cuatro casos adicionales; antecedentes de despacho, revisiones y ensayos separados. No equivalen a trece clientes certificados.
 - [Territorio y viabilidad](https://gooddany-ux.github.io/territorio.html): capa transversal desde ubicación y normas hasta riesgos y vínculos pendientes.
 
 

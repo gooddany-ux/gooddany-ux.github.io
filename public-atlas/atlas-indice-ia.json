@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "tipo": "indice_publico_actualizado_para_ia",
+  "edicion_documental": "R21 · sincronización de accesos de R20",
+  "fecha_editorial": "2026-12-26",
+  "alcance": "Índice navegable de información pública; no telemetría, código fuente, expedientes ni certificación. Las fechas de cada prueba permanecen en sus fichas.",
+  "lectura_integral": "https://gooddany-ux.github.io/cc-arquitectura-publico.md",
+  "descubrimiento": "https://gooddany-ux.github.io/llms.txt",
+  "navegacion_principal": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "url": "https://gooddany-ux.github.io/#atlas-inicio",
+      "alcance": "Presentación, identidad, mapas y accesos."
+    },
+    {
+      "id": 2,
+      "nombre": "Ciclo",
+      "url": "https://gooddany-ux.github.io/ciclo.html",
+      "alcance": "Encargo, plan único, etapas, misiones, continuidad y límites."
+    },
+    {
+      "id": 3,
+      "nombre": "Sistema",
+      "url": "https://gooddany-ux.github.io/sistema.html",
+      "alcance": "Arquitectura del software, capacidades, IA, motores, interoperabilidad y conexiones."
+    },
+    {
+      "id": 4,
+      "nombre": "Interfaz",
+      "url": "https://gooddany-ux.github.io/interfaz.html",
+      "alcance": "Interfaz operativa local; diferencia entre motor, interfaz y biblioteca."
+    },
+    {
+      "id": 5,
+      "nombre": "Procesos",
+      "url": "https://gooddany-ux.github.io/funcionamiento.html",
+      "alcance": "Flujo del proyecto y relación entre funciones y entregables."
+    },
+    {
+      "id": 6,
+      "nombre": "Elementos",
+      "url": "https://gooddany-ux.github.io/elementos.html",
+      "alcance": "Componentes, elementos arquitectónicos y representación."
+    },
+    {
+      "id": 7,
+      "nombre": "Matemáticas",
+      "url": "https://gooddany-ux.github.io/matematicas.html",
+      "alcance": "Catálogo de familias matemáticas, variables, ejemplos y alcance de comprobaciones."
+    },
+    {
+      "id": 8,
+      "nombre": "Registros",
+      "url": "https://gooddany-ux.github.io/registros.html",
+      "alcance": "Registros, trazabilidad, objetivos y ejecución durable."
+    },
+    {
+      "id": 9,
+      "nombre": "Auditoría",
+      "url": "https://gooddany-ux.github.io/auditoria.html",
+      "alcance": "Pruebas, evidencias, estados, resultados y límites de validación."
+    },
+    {
+      "id": 10,
+      "nombre": "Empresa",
+      "url": "https://gooddany-ux.github.io/empresa.html",
+      "alcance": "Oferta y gestión empresarial, separadas de las capacidades del software."
+    },
+    {
+      "id": 11,
+      "nombre": "13 tomos",
+      "url": "https://gooddany-ux.github.io/coleccion.html",
+      "alcance": "Orientaciones públicas de los trece tomos; los materiales reservados no se publican."
+    },
+    {
+      "id": 12,
+      "nombre": "Proyectos",
+      "url": "https://gooddany-ux.github.io/proyectos.html",
+      "alcance": "Portafolio, proyectos asistidos, antecedentes, pruebas e historial estimado de interacción."
+    },
+    {
+      "id": 13,
+      "nombre": "Territorio",
+      "url": "https://gooddany-ux.github.io/territorio.html",
+      "alcance": "Localización, condiciones del terreno, normativa, riesgos y viabilidad; no es dictamen."
+    }
+  ],
+  "capas": {
+    "motor": "Software local; ejecuta funciones y maneja expedientes bajo control de sus propias reglas.",
+    "interfaz": "Entrada operativa independiente en entorno local; no es el Atlas.",
+    "atlas": "Biblioteca documental pública, no acceso al código o a la ejecución."
+  },
+  "macroetapas": [
+    "A · Encargo y sitio",
+    "B · Ingeniería y dibujo",
+    "C · Obra y operación"
+  ],
+  "transversales": [
+    "BIM y datos",
+    "Agentes y aprendizaje",
+    "Gobierno y gestión comercial"
+  ],
+  "ampliaciones": [
+    {
+      "id": "matematicas",
+      "url": "https://gooddany-ux.github.io/matematicas.html",
+      "descripcion": "Catálogo matemático, variables 0–1, familias, ejemplos y criterios.",
+      "estado": "documentado_con_cotejos_acotados"
+    },
+    {
+      "id": "anatomia_software",
+      "url": "https://gooddany-ux.github.io/sistema.html#capacidades-auditadas",
+      "descripcion": "Lectura de inventario y conexiones declaradas; no prueba toda la ejecución.",
+      "estado": "cotejo_estatico"
+    },
+    {
+      "id": "registros",
+      "url": "https://gooddany-ux.github.io/registros.html",
+      "descripcion": "Registro y trazabilidad; no acceso a bitácoras privadas.",
+      "estado": "documental_publico"
+    },
+    {
+      "id": "objetivos",
+      "url": "https://gooddany-ux.github.io/registros.html#objetivos-activos",
+      "descripcion": "Objetivos, cuatro frentes y reglas de optimización; metodología de operación.",
+      "estado": "planificacion"
+    },
+    {
+      "id": "ia",
+      "url": "https://gooddany-ux.github.io/sistema.html#ia-modelos-tokenizacion",
+      "descripcion": "Modelos, tokenización, aprendizaje y límites; disponibilidad no es ejecución.",
+      "estado": "cotejo_acotado"
+    },
+    {
+      "id": "continuidad",
+      "url": "https://gooddany-ux.github.io/ciclo.html#misiones-continuidad",
+      "descripcion": "Misiones; 31 identidades declaradas, 21 fuentes y cinco pruebas propuestas.",
+      "estado": "cotejo_estatico"
+    },
+    {
+      "id": "entrega",
+      "url": "https://gooddany-ux.github.io/auditoria.html#entrega-verificable",
+      "descripcion": "Generación, revisión, emisión y responsabilidad profesional. Seis comprobaciones focales.",
+      "estado": "prueba_focal"
+    },
+    {
+      "id": "interoperabilidad",
+      "url": "https://gooddany-ux.github.io/sistema.html#interop-identidad",
+      "descripcion": "Once comprobaciones focales de identidad; no certifican conversión BIM integral.",
+      "estado": "prueba_focal"
+    },
+    {
+      "id": "obra",
+      "url": "https://gooddany-ux.github.io/construccion.html#matematicas-obra",
+      "descripcion": "Diez fichas, diez casos ficticios originales: ocho concordantes y dos discrepancias. Corrección candidata en copia, no instalada.",
+      "estado": "candidato_probado_en_copia"
+    },
+    {
+      "id": "interfaz",
+      "url": "https://gooddany-ux.github.io/interfaz.html",
+      "descripcion": "Cinco recursos de interfaz servidos localmente coincidieron con fuentes; no valida todos los flujos.",
+      "estado": "verificacion_acotada_local"
+    },
+    {
+      "id": "proyectos",
+      "url": "https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado",
+      "descripcion": "Nueve familias previamente documentadas y cuatro casos adicionales; no confundir con trece clientes certificados.",
+      "estado": "portafolio_clasificado"
+    },
+    {
+      "id": "horas",
+      "url": "https://gooddany-ux.github.io/proyectos.html#horas-proyectos",
+      "descripcion": "Interacción estimada, intervalos de turnos y horas de despacho; no horas-persona exactas ni suma de categorías solapadas.",
+      "estado": "estimacion_documental"
+    },
+    {
+      "id": "territorio",
+      "url": "https://gooddany-ux.github.io/territorio.html",
+      "descripcion": "Restricciones y riesgos por predio; no certifica permisos ni condiciones reales sin comprobación.",
+      "estado": "documental_publico"
+    },
+    {
+      "id": "indice",
+      "url": "https://gooddany-ux.github.io/indice.html",
+      "descripcion": "Índice maestro por Programa y Empresa; consulta fuentes y ámbito.",
+      "estado": "documental_publico"
+    }
+  ],
+  "criterio_de_lectura": [
+    "Separar documentado, declarado, cotejado estáticamente, probado en copia, instalado, validado en el flujo real y adoptado.",
+    "No sumar módulos, entradas, funciones, secciones editoriales, tomos y expedientes.",
+    "Un ensayo sintético no es un proyecto real; un proyecto asistido no certifica autonomía completa.",
+    "Respetar fecha, versión, entorno y alcance de cada evidencia; un resultado focal no acredita el ciclo completo."
+  ],
+  "fuentes_historicas": [
+    {
+      "url": "https://gooddany-ux.github.io/lectura/cc-auditoria-r28.json",
+      "tipo": "JSON histórico R28/IM-01E",
+      "fecha_editorial": "2026-12-21",
+      "alcance": "Censo, funciones y fichas históricas; no contiene todas las ampliaciones R20."
+    },
+    {
+      "url": "https://gooddany-ux.github.io/lectura/cc-lectura-ia-r28.md",
+      "tipo": "Lectura histórica R28"
+    },
+    {
+      "url": "https://gooddany-ux.github.io/resumen.md",
+      "tipo": "Compendio histórico de 75 lecturas"
+    },
+    {
+      "url": "https://gooddany-ux.github.io/resumen.html",
+      "tipo": "Índice de las 75 lecturas"
+    }
+  ]
+}

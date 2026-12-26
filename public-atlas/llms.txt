@@ -1,5 +1,7 @@
 # CC Arquitectura · Atlas visual
 
+**Edición documental R21 · 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+
 ## Identidad del producto, entrada operativa y documentación
 
 CC Arquitectura es un sistema de software local en Windows; su interfaz de operación es independiente de la biblioteca documental pública. El Atlas describe y organiza metodología, componentes, evidencias, proyectos y límites; no es el motor ni un acceso de ejecución a expedientes. La comprobación de cinco recursos de interfaz servidos localmente acredita conexión acotada, no ejecución integral. [Interfaz operativa](https://gooddany-ux.github.io/interfaz.html) · [Portafolio y ensayos](https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado) · [Historial de uso](https://gooddany-ux.github.io/proyectos.html#horas-proyectos). Distinguir expediente, revisión, prueba sintética, caso asistido, antecedente de despacho, resultado certificado y estado de instalación.
@@ -144,5 +146,5 @@ El campo indice_maestro del JSON incluye capitulos, apartados y etapas. En cada 
 
 
 ## Proyectos y territorio
-- [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html): nueve familias documentadas, revisiones y ensayos separados.
+- [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado): nueve familias históricas y cuatro casos adicionales; antecedentes de despacho, revisiones y ensayos separados. No equivalen a trece clientes certificados.
 - [Territorio y viabilidad](https://gooddany-ux.github.io/territorio.html): capa transversal desde ubicación y normas hasta riesgos y vínculos pendientes.
