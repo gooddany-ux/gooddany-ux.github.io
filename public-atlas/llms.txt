@@ -1,22 +1,22 @@
 # CC Arquitectura · Atlas visual
 
-**Edición documental R23 – 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+**Edición documental R24 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
 
-## Control de revisiones documentales por apartado – R23
+## Control de revisiones documentales por apartado - R24
 
-R23 incorpora relación capacidad, evidencia y límite, aclara estados históricos del catálogo y cruza alcances de proyectos. R22 controla ediciones; R21 sincronizó accesos. No modifica el núcleo ni acredita nueva ejecución integral.
+R24 amplía la explicación de la transición de tipo a geometría física y sus dependencias, con evidencia estática y límites. R23 mantiene matriz transversal y cotejo de catálogo. No modifica el núcleo ni acredita ejecución integral.
 
 | Apartado | Última ampliación sustantiva | Fecha de publicación | Contenido y alcance de evidencia |
 |---|---|---|---|
-| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R23 | 26 dic 2026 | Índice de capacidades, evidencia y referencias cruzadas al catálogo; R22 control editorial. Índice documental, no prueba de ejecución. |
+| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R24 | 26 dic 2026 | Índice ampliado de la relación entre tipo, contrato y geometría física. R24 incorpora cotejo estático y límites; no ejecución integral. |
 | [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R16 | 26 dic 2026 | Misiones y continuidad; R14 objetivos y coordinación. 31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente. |
 | [Sistema](https://gooddany-ux.github.io/sistema.html) | R18 | 26 dic 2026 | Identidad e interoperabilidad; R15 modelos IA y R12 capacidades. Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos. |
 | [Interfaz](https://gooddany-ux.github.io/interfaz.html) | R20 | 26 dic 2026 | Motor y expedientes locales, interfaz operativa independiente y Atlas documental. Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados. |
-| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R10 | 26 dic 2026 | 40 ejes y 575 variables; R08 rutas de datos y R09 anatomía. Catálogo, código y relaciones cotejadas con alcance acotado; no demuestra una ejecución integral. |
-| [Elementos](https://gooddany-ux.github.io/elementos.html) | R23 | 26 dic 2026 | Cotejo de 391 identificadores y 22 familias; distinción entre estado histórico y estado operativo. 391/391 identificadores coinciden, 390 nombres literales y una variante editorial. No acredita el uso funcional de cada tipo. |
-| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R19 | 26 dic 2026 | Tiempo, avance y estimación de obra; R07 14 ramas y 170 fichas; R10–R11 variables, ejes y casos. Diez casos ficticios originales R19, ocho concordantes y dos discrepancias. Candidato en copia, no instalado. |
+| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R24 | 26 dic 2026 | Vínculo a composición, sección física, escalera y dependencias verificables. Relación estática, no confirmación de uso en producción. |
+| [Elementos](https://gooddany-ux.github.io/elementos.html) | R24 | 26 dic 2026 | Composición volumétrica, sección propia de local, vacíos reales y escalera; 287 referencias de órdenes de 284 tipos. 281 referencias con nombre declarado coincidente; seis referencias históricas sin coincidencia exacta. No implica activación, defectos ni ejecución. |
+| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R24 | 26 dic 2026 | Vínculo a relaciones entre cota de piso, altura libre y techo físico. Ejemplos dimensionales ilustrativos, no ejecución ni valores normativos. |
 | [Registros](https://gooddany-ux.github.io/registros.html) | R14 | 26 dic 2026 | Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía. Método y objetivos aprobados; no es registro privado ni certificación de ejecución. |
-| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R23 | 26 dic 2026 | Matriz transversal de 13 capacidades, entradas, resultados esperados y madurez; R17 entregables. 19 destinos comprobados en la base documental; las pruebas de cada capacidad conservan su alcance. |
+| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R24 | 26 dic 2026 | Vinculación del catálogo con contratos, composición, sección y escalera. Cotejo estático R24; no se reejecutaron pruebas localizadas ni cambia H7. |
 | [Empresa](https://gooddany-ux.github.io/empresa.html) | R28 / base pública | 25 dic 2026 | Gestión, oferta y organización empresarial; navegación revisada R20. Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado. |
 | [13 tomos](https://gooddany-ux.github.io/coleccion.html) | R28 / base pública | 25 dic 2026 | Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20. Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición. |
 | [Proyectos](https://gooddany-ux.github.io/proyectos.html) | R23 | 26 dic 2026 | Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial. Relación documental, no certificación de ejecución nativa; las horas son estimadas. |
@@ -174,3 +174,45 @@ El campo indice_maestro del JSON incluye capitulos, apartados y etapas. En cada 
 ## Matriz transversal y cotejo de elementos – R23
 
 Las 13 capacidades y sus entradas, salidas esperadas, evidencia y límites están en [Auditoría](https://gooddany-ux.github.io/auditoria.html#matriz-capacidades) y en el índice JSON. [Cruce de siete grupos de proyectos](https://gooddany-ux.github.io/proyectos.html#capacidades-proyectos) por alcance documental, no atribución integral de uso nativo. [Catálogo cotejado](https://gooddany-ux.github.io/elementos.html#cotejo-catalogo-r23): 391/391 identificadores, 22 familias, 390 nombres literales y una variante editorial. Estados históricos (182 disponible, 94 en desarrollo, 68 pendiente, 47 parcial), no disponibilidad viva ni prueba de ejecución.
+
+## R24 · Composición, sección física y escalera
+
+[Ampliación detallada](https://gooddany-ux.github.io/elementos.html#seccion-composicion-r24). Cotejo estático, no prueba integral.
+
+### 1. Catálogo, contratos y funciones: tres niveles diferentes
+
+391 tipos de elemento no equivalen a 391 órdenes. Dentro del catálogo, 284 tipos remiten a 287 referencias de órdenes (algunos comparten más de una), 281 referencias corresponden a 81 nombres de orden presentes en el inventario con símbolo y huella coincidentes; seis referencias usan dos nombres históricos propuestos que no figuran con ese nombre exacto. Las seis referencias explícitas a módulos se examinaron aparte (no sumar como tipos únicos). La ausencia de una denominación no demuestra ausencia de capacidad: una variante puede estar implementada dentro de un motor común o con otro nombre. Tampoco una coincidencia estática acredita ejecución.
+Tres referencias de escaleras requieren parámetros específicos: los dos parámetros pertinentes se localizaron en la declaración de la orden actual. Se hallaron cuatro contratos concretos de sección local, doble altura y escalera, con huella coincidente. No se ejecutó una prueba de cada tipo.
+
+### 2. Composición volumétrica
+
+La geometría de un partido no es un nombre aislado. La generación de prototipos consulta la composición y obtiene celdas, contornos, bordes abiertos, puertas, ventanas y columnas; completa la propuesta con información de volumen. Las variantes escalonada y puente aparecen en el módulo, y están relacionadas con el generador de prototipos en el código. La existencia de estas rutas no acredita su activación por defecto ni que se produzca una casa adecuada. Prueba pendiente: comparar alternativas con la misma ficha y constatar planta, corte, espacios utilizables, accesos, apoyos y luces, sin reducir programa.
+
+### 3. Sección por local: nivel, desnivel y transición
+
+El nivel general del edificio no tiene que confundirse con la cota propia del piso de cada espacio. El contrato contempla piso local, sala hundida, comedor elevado y medio nivel; conserva el nivel de referencia y representa la nueva cota mediante losa y conexiones físicas. Antes de efectuar el cambio, exige cubierta/modelo de piso completos, altura libre mínima del encargo, una transición por cada puerta y examina solapes, muebles y bordes abiertos. Verifica el resultado, marca dependencias de las disciplinas afectadas y deja la revisión técnica pendiente.
+Relación geométrica elemental (ejemplo ilustrativo, no prueba ejecutada): si el techo no cambia, altura libre nueva = altura libre anterior + cota anterior del piso − cota nueva del piso. Un recinto de 3,10 m de altura con piso elevado 0,45 m deja 2,65 m antes de considerar otro cambio de cubierta. No es autorización de diseño ni valor normativo universal.
+
+### 4. Altura libre propia, plafón y cubierta física
+
+La altura libre se mide desde el piso terminado hasta el límite físico superior, no sólo a partir de un atributo textual. El contrato distingue plafón no estructural de cubierta exclusiva: comprueba material, espacio disponible, ausencia de interferencia con vanos/muebles y, si se modifica cubierta, que no esté compartida o especializada. Cota inferior del nuevo techo = cota del piso + altura libre solicitada. Modelo, cortes y otras disciplinas deben reflejar la misma revisión. Revisión de instalaciones y estructura continúa según el cambio y no se sustituye por un render.
+
+### 5. Doble altura como vacío real
+
+Un atributo de doble altura no basta. El contrato declara recortar la losa superior sobre el local, proteger bordes libres, rechazar ocupación incompatible u obstrucciones relevantes y conservar una identidad de vacío que otras representaciones puedan leer. La propuesta no dimensiona por sí misma la losa ni certifica el soporte estructural. Ejemplo de prueba: crear vacío sobre sala en copia, comprobar que está libre en corte y planta, conservar elementos no afectados, validar recorridos y devolver a Estructura el aviso que corresponda.
+
+### 6. Escalera arquitectónica, diseño y uso
+
+El contrato no se limita a altura y longitud: la declaración de escalera contiene 29 campos explícitos, con categorías de forma/tipología, medidas de huella/contrahuella, material, soporte, barandal, acabado, configuración bajo escalera y variantes especiales. Entre los ejemplos de tipología de fuente aparecen monozanca, helicoidal y escalera suspendida. Incluye banca de arranque y huellas prolongadas como parámetro, y posibles usos bajo escalera, sujetos a altura libre. No implica que cada combinación pueda desarrollarse automáticamente ni que satisfaga la normativa. Una prueba integrada exige planta y corte congruentes, recorrido, desembarco, altura libre, huella/contrahuella, paso real, apoyo y revisión profesional (especialmente H7).
+
+### 7. Cómo se registra y se prueba
+
+Cada ficha debe distinguir: intención del proyecto, entrada declarada, geometría que debe cambiar, comprobaciones y dependencias, representación esperada y límites. Una orden puede existir con parámetros sin estar ejecutada; una prueba focal no acredita el proyecto completo. Las pruebas de sección propia, composición y escaleras localizadas en fuente tienen propósitos específicos; no se reejecutaron en este corte. El estado de H7 no cambia.
+
+### 8. Cuándo participan estas capacidades en el diseño
+
+Se identificaron responsabilidades diferenciadas: el agente de arquitectura propone partidos y doble altura; el agente de modelo puede materializar desniveles, alturas propias, escaleras y rampas. Hay referencias en la interfaz, en el lenguaje natural y en los motores de generación. El cotejo no permite afirmar que estén siempre activas: el generador conserva la sección ordinaria cuando no se declara un perfil, y una ruta de exploración rápida omite las alternativas curvas de escalera. Otras rutas calculan opciones o sugerencias sin que eso equivalga a adoptarlas. La transición local puede ser escalones o rampa y debe relacionarse con puertas y cotas de piso reales.
+
+Seis comprobaciones aisladas con entradas ficticias verificaron el caso sin perfil, la aceptación de alturas explícitas y de una transición de rampa, y el rechazo de local inexistente, transición ausente y pendiente faltante. Dos comprobaciones estáticas corroboraron el condicionamiento de la rama rápida y las huellas de 18 fuentes. No se ejecutó el ciclo integral ni se verificó la geometría resultante.
+
+Objetivo de integración: que la creatividad considere estas familias cuando el encargo, su idea rectora, el género, el sitio, el programa y la accesibilidad lo justifiquen; una alternativa ordinaria sigue siendo válida. La propuesta se debe materializar en una copia, contrastar con planta, corte, recorridos, altura libre, coordinación técnica y presupuesto y registrar si se consideró, rechazó, verificó o adoptó. No agregar automáticamente una rampa o sala hundida donde no corresponde. Conexión integral pendiente de prueba; el estado de la validación de vivienda no cambia.
