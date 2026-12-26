@@ -1,22 +1,22 @@
 # CC Arquitectura · Atlas visual
 
-**Edición documental R24 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+**Edición documental R25 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
 
-## Control de revisiones documentales por apartado - R24
+## Control de revisiones documentales por apartado - R25
 
-R24 amplía la explicación de la transición de tipo a geometría física y sus dependencias, con evidencia estática y límites. R23 mantiene matriz transversal y cotejo de catálogo. No modifica el núcleo ni acredita ejecución integral.
+R25 explica el repertorio creativo y el protagonismo como preferencia flexible, no una obligación de forma. R24 documenta sección, volumen y escaleras; R23 mantiene la matriz de evidencia. No modifica el núcleo ni acredita ejecución integral.
 
 | Apartado | Última ampliación sustantiva | Fecha de publicación | Contenido y alcance de evidencia |
 |---|---|---|---|
-| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R24 | 26 dic 2026 | Índice ampliado de la relación entre tipo, contrato y geometría física. R24 incorpora cotejo estático y límites; no ejecución integral. |
+| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R25 | 26 dic 2026 | Índice del repertorio creativo, principios y directrices transversales. Cotejo estático, no resultado de una ejecución integral. |
 | [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R16 | 26 dic 2026 | Misiones y continuidad; R14 objetivos y coordinación. 31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente. |
 | [Sistema](https://gooddany-ux.github.io/sistema.html) | R18 | 26 dic 2026 | Identidad e interoperabilidad; R15 modelos IA y R12 capacidades. Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos. |
 | [Interfaz](https://gooddany-ux.github.io/interfaz.html) | R20 | 26 dic 2026 | Motor y expedientes locales, interfaz operativa independiente y Atlas documental. Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados. |
-| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R24 | 26 dic 2026 | Vínculo a composición, sección física, escalera y dependencias verificables. Relación estática, no confirmación de uso en producción. |
-| [Elementos](https://gooddany-ux.github.io/elementos.html) | R24 | 26 dic 2026 | Composición volumétrica, sección propia de local, vacíos reales y escalera; 287 referencias de órdenes de 284 tipos. 281 referencias con nombre declarado coincidente; seis referencias históricas sin coincidencia exacta. No implica activación, defectos ni ejecución. |
+| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R25 | 26 dic 2026 | Repertorio de generación conceptual, semillas paramétricas, principios y protagonismo espacial. 161 diagramas en tres grupos sin solape, 21 principios y 19 huellas cotejadas. Uso contextual pendiente de prueba. |
+| [Elementos](https://gooddany-ux.github.io/elementos.html) | R25 | 26 dic 2026 | Vínculo entre la geometría y las directrices del repertorio creativo (R24 conserva su cotejo de contratos). R25 documenta relaciones y límites; no nuevas capacidades instaladas. |
 | [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R24 | 26 dic 2026 | Vínculo a relaciones entre cota de piso, altura libre y techo físico. Ejemplos dimensionales ilustrativos, no ejecución ni valores normativos. |
 | [Registros](https://gooddany-ux.github.io/registros.html) | R14 | 26 dic 2026 | Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía. Método y objetivos aprobados; no es registro privado ni certificación de ejecución. |
-| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R24 | 26 dic 2026 | Vinculación del catálogo con contratos, composición, sección y escalera. Cotejo estático R24; no se reejecutaron pruebas localizadas ni cambia H7. |
+| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R25 | 26 dic 2026 | Vínculo al repertorio y distinción de propuesta, simulación, verificación y adopción. Cotejo estático R25; no se acredita ejecución integral ni cambia H7. |
 | [Empresa](https://gooddany-ux.github.io/empresa.html) | R28 / base pública | 25 dic 2026 | Gestión, oferta y organización empresarial; navegación revisada R20. Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado. |
 | [13 tomos](https://gooddany-ux.github.io/coleccion.html) | R28 / base pública | 25 dic 2026 | Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20. Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición. |
 | [Proyectos](https://gooddany-ux.github.io/proyectos.html) | R23 | 26 dic 2026 | Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial. Relación documental, no certificación de ejecución nativa; las horas son estimadas. |
@@ -216,3 +216,34 @@ Se identificaron responsabilidades diferenciadas: el agente de arquitectura prop
 Seis comprobaciones aisladas con entradas ficticias verificaron el caso sin perfil, la aceptación de alturas explícitas y de una transición de rampa, y el rechazo de local inexistente, transición ausente y pendiente faltante. Dos comprobaciones estáticas corroboraron el condicionamiento de la rama rápida y las huellas de 18 fuentes. No se ejecutó el ciclo integral ni se verificó la geometría resultante.
 
 Objetivo de integración: que la creatividad considere estas familias cuando el encargo, su idea rectora, el género, el sitio, el programa y la accesibilidad lo justifiquen; una alternativa ordinaria sigue siendo válida. La propuesta se debe materializar en una copia, contrastar con planta, corte, recorridos, altura libre, coordinación técnica y presupuesto y registrar si se consideró, rechazó, verificó o adoptó. No agregar automáticamente una rampa o sala hundida donde no corresponde. Conexión integral pendiente de prueba; el estado de la validación de vivienda no cambia.
+
+## R25 · Repertorio creativo y protagonismo espacial
+
+[Ampliación detallada](https://gooddany-ux.github.io/funcionamiento.html#repertorio-creativo-r25). Cotejo estático, no prueba integral.
+
+### Inventario y relación entre repertorios
+
+El catálogo local declara 161 diagramas de diseño, con tres grupos diferenciados y sin duplicación de identidades: 55 diagramas traducidos directamente a un repertorio de generación conceptual; 100 semillas paramétricas para exploración por partidos y composición, que orientan las familias y funciones sin copiar dimensiones; seis diagramas multifamiliares con una condición de disponibilidad específica. Están declarados 57 fragmentos, 15 uniones, 12 zonificaciones, 15 fichas de espacios, 10 registros de volumetría y 12 elementos mixtos. Estas cifras describen registros de distintas clases, no se suman como capacidades probadas. Se cotejaron las huellas de 19 archivos del código y catálogos con el manifiesto. Falta probar el uso contextual de cada familia en el ciclo real.
+
+El parti distingue 10 núcleos conceptuales y 15 precedentes; la traducción conceptual contempla nueve modos de organización. El repertorio de diseño contiene 21 principios: 13 traducidos a acciones de generación en ese camino, uno narrativo y siete sin traducción directa en ese catálogo. Un criterio puede estar representado por otro componente. La variedad de alturas ya está representada entre los principios, por lo que la intención de protagonismo no requiere inventar otro sistema.
+
+### Criterios de diseño relacionados
+
+- Idea rectora y género: la jerarquía nace de la actividad, usuario y contexto, no del nombre ornamental de un espacio.
+- Programa y adyacencias: conservar necesidades, superficies, conexiones y uso conjunto, distinguir lo explícito y lo sugerido.
+- Recorrido y percepción: entrada, transición, compresión y expansión, umbral, vista, privacidad y refugio; comprobar desplazamiento real y no solo perspectiva.
+- Geometría y sección: explorar relación de cuerpos, patios, crujías, desniveles, altura y media, doble altura, plafón, retranqueos, proporción y material.
+- Luz, ambiente y orientación: contrastar posibilidades de sol y sombra, ventilación, vistas y relación con el entorno; ver hacia un jardín no equivale a poder salir.
+- Escaleras y conexiones: una escalera escultórica puede ser recurso expresivo, no una obligación; comprobar paso, desembarco, altura libre y soporte. Rampa según desnivel real y tipo de uso.
+- Mobiliario y antropometría: conservar plazas, barridos y espacios de uso, evitar que una geometría llamativa empeore la habitabilidad.
+- Fachada, lenguaje y contexto: materialidad, ritmo, voladizos, vanos y luz con coherencia entre interior y exterior.
+- Sitio y paisaje: encuadre, cotas, patio, linderos, calle y riesgos comprobados; los datos faltantes no se sustituyen por suposiciones.
+- Aprovechamiento y coordinación: valorar calidad espacial junto con áreas, presupuesto y constructibilidad; no compensar requisitos duros con estética.
+
+### Protagonismo espacial flexible
+
+Una sala concebida como centro social puede expresarse con altura y media o doble altura, desnivel con transición, iluminación, plafón diferenciado, jardín o un recurso no previsto. Una variante convencional también puede ser la mejor. La preferencia debe orientar al área creativa para generar alternativas, no obligarla a ejecutar una forma determinada. El mismo programa y sitio deben mantenerse para comparar beneficios y sacrificios reales.
+
+### Encadenamiento por responsabilidades
+
+Interpretación del encargo y memoria de precedentes → idea rectora y repertorio creativo → generación de candidatos → solver y modelo geométrico en simulación → verificadores de programa/recorridos/estructura/instalaciones/normativa → evaluación de mérito y evidencia → coordinación de decisión y aprobación según competencia. Una intención debe llegar a alternativa comprobada o a rechazo motivado; una idea no materializada no acredita el resultado. En caso de limitación de cómputo se registra qué alternativa no se exploró. Los límites físicos, normativos y la aprobación no se retiran. No se han reactivado aprendizajes, instalado cambios ni cerrado la prueba integrada de vivienda.

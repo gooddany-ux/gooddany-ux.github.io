@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "tipo": "indice_publico_actualizado_para_ia",
-  "edicion_documental": "R24 - composición, sección y escalera",
+  "edicion_documental": "R25 - repertorio creativo y directrices transversales",
   "fecha_editorial": "2026-12-26",
   "alcance": "Índice navegable de información pública; no telemetría, código fuente, expedientes ni certificación. Las fechas de cada prueba permanecen en sus fichas.",
   "lectura_integral": "https://gooddany-ux.github.io/cc-arquitectura-publico.md",
@@ -12,11 +12,11 @@
       "nombre": "Inicio",
       "url": "https://gooddany-ux.github.io/#atlas-inicio",
       "alcance": "Presentación, identidad, mapas y accesos.",
-      "ultima_ampliacion_sustantiva": "R24",
+      "ultima_ampliacion_sustantiva": "R25",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Índice ampliado de la relación entre tipo, contrato y geometría física.",
-      "evidencia_y_limite": "R24 incorpora cotejo estático y límites; no ejecución integral.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "contenido_de_esa_revision": "Índice del repertorio creativo, principios y directrices transversales.",
+      "evidencia_y_limite": "Cotejo estático, no resultado de una ejecución integral.",
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 2,
@@ -27,7 +27,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Misiones y continuidad; R14 objetivos y coordinación.",
       "evidencia_y_limite": "31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 3,
@@ -38,7 +38,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Identidad e interoperabilidad; R15 modelos IA y R12 capacidades.",
       "evidencia_y_limite": "Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 4,
@@ -49,29 +49,29 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Motor y expedientes locales, interfaz operativa independiente y Atlas documental.",
       "evidencia_y_limite": "Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 5,
       "nombre": "Procesos",
       "url": "https://gooddany-ux.github.io/funcionamiento.html",
       "alcance": "Flujo del proyecto y relación entre funciones y entregables.",
-      "ultima_ampliacion_sustantiva": "R24",
+      "ultima_ampliacion_sustantiva": "R25",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Vínculo a composición, sección física, escalera y dependencias verificables.",
-      "evidencia_y_limite": "Relación estática, no confirmación de uso en producción.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "contenido_de_esa_revision": "Repertorio de generación conceptual, semillas paramétricas, principios y protagonismo espacial.",
+      "evidencia_y_limite": "161 diagramas en tres grupos sin solape, 21 principios y 19 huellas cotejadas. Uso contextual pendiente de prueba.",
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 6,
       "nombre": "Elementos",
       "url": "https://gooddany-ux.github.io/elementos.html",
       "alcance": "Componentes, elementos arquitectónicos y representación.",
-      "ultima_ampliacion_sustantiva": "R24",
+      "ultima_ampliacion_sustantiva": "R25",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Composición volumétrica, sección propia de local, vacíos reales y escalera; 287 referencias de órdenes de 284 tipos.",
-      "evidencia_y_limite": "281 referencias con nombre declarado coincidente; seis referencias históricas sin coincidencia exacta. No implica activación, defectos ni ejecución.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "contenido_de_esa_revision": "Vínculo entre la geometría y las directrices del repertorio creativo (R24 conserva su cotejo de contratos).",
+      "evidencia_y_limite": "R25 documenta relaciones y límites; no nuevas capacidades instaladas.",
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 7,
@@ -82,7 +82,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Vínculo a relaciones entre cota de piso, altura libre y techo físico.",
       "evidencia_y_limite": "Ejemplos dimensionales ilustrativos, no ejecución ni valores normativos.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 8,
@@ -93,18 +93,18 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía.",
       "evidencia_y_limite": "Método y objetivos aprobados; no es registro privado ni certificación de ejecución.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 9,
       "nombre": "Auditoría",
       "url": "https://gooddany-ux.github.io/auditoria.html",
       "alcance": "Pruebas, evidencias, estados, resultados y límites de validación.",
-      "ultima_ampliacion_sustantiva": "R24",
+      "ultima_ampliacion_sustantiva": "R25",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Vinculación del catálogo con contratos, composición, sección y escalera.",
-      "evidencia_y_limite": "Cotejo estático R24; no se reejecutaron pruebas localizadas ni cambia H7.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "contenido_de_esa_revision": "Vínculo al repertorio y distinción de propuesta, simulación, verificación y adopción.",
+      "evidencia_y_limite": "Cotejo estático R25; no se acredita ejecución integral ni cambia H7.",
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 10,
@@ -115,7 +115,7 @@
       "fecha_publicacion_ampliacion": "25 dic 2026",
       "contenido_de_esa_revision": "Gestión, oferta y organización empresarial; navegación revisada R20.",
       "evidencia_y_limite": "Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 11,
@@ -126,7 +126,7 @@
       "fecha_publicacion_ampliacion": "25 dic 2026",
       "contenido_de_esa_revision": "Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20.",
       "evidencia_y_limite": "Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 12,
@@ -137,7 +137,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial.",
       "evidencia_y_limite": "Relación documental, no certificación de ejecución nativa; las horas son estimadas.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     },
     {
       "id": 13,
@@ -148,7 +148,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Localización, restricciones, normativa y riesgos vinculados al predio.",
       "evidencia_y_limite": "Lectura documental; viabilidad, uso permitido y riesgos requieren datos reales y comprobación por predio.",
-      "revision_de_etiquetado": "R24 - 26 dic 2026"
+      "revision_de_etiquetado": "R25 - 26 dic 2026"
     }
   ],
   "capas": {
@@ -310,6 +310,14 @@
       "estado": "cotejo_estatico",
       "revision_fuente": "R24",
       "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "repertorio_creativo",
+      "url": "https://gooddany-ux.github.io/funcionamiento.html#repertorio-creativo-r25",
+      "descripcion": "Repertorio de diagramas, principios, creatividad, variantes contextualizadas y protagonismo flexible.",
+      "estado": "cotejo_estatico",
+      "revision_fuente": "R25",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     }
   ],
   "criterio_de_lectura": [
@@ -338,7 +346,7 @@
       "tipo": "Índice de las 75 lecturas"
     }
   ],
-  "control_editorial": "R24 amplía la explicación de la transición de tipo a geometría física y sus dependencias, con evidencia estática y límites. R23 mantiene matriz transversal y cotejo de catálogo. No modifica el núcleo ni acredita ejecución integral.",
+  "control_editorial": "R25 explica el repertorio creativo y el protagonismo como preferencia flexible, no una obligación de forma. R24 documenta sección, volumen y escaleras; R23 mantiene la matriz de evidencia. No modifica el núcleo ni acredita ejecución integral.",
   "nota_tomos": "R20 actualizó la enciclopedia y los trece tomos privados. Las orientaciones públicas no son los PDFs privados. Las ediciones históricas no se reetiquetan como si fueran nuevas pruebas.",
   "matriz_capacidades": [
     {
@@ -563,5 +571,40 @@
         "descripcion": "Se identificaron responsabilidades diferenciadas: el agente de arquitectura propone partidos y doble altura; el agente de modelo puede materializar desniveles, alturas propias, escaleras y rampas. Hay referencias en la interfaz, en el lenguaje natural y en los motores de generación. El cotejo no permite afirmar que estén siempre activas: el generador conserva la sección ordinaria cuando no se declara un perfil, y una ruta de exploración rápida omite las alternativas curvas de escalera. Otras rutas calculan opciones o sugerencias sin que eso equivalga a adoptarlas. La transición local puede ser escalones o rampa y debe relacionarse con puertas y cotas de piso reales.\n \nSeis comprobaciones aisladas con entradas ficticias verificaron el caso sin perfil, la aceptación de alturas explícitas y de una transición de rampa, y el rechazo de local inexistente, transición ausente y pendiente faltante. Dos comprobaciones estáticas corroboraron el condicionamiento de la rama rápida y las huellas de 18 fuentes. No se ejecutó el ciclo integral ni se verificó la geometría resultante.\n \nObjetivo de integración: que la creatividad considere estas familias cuando el encargo, su idea rectora, el género, el sitio, el programa y la accesibilidad lo justifiquen; una alternativa ordinaria sigue siendo válida. La propuesta se debe materializar en una copia, contrastar con planta, corte, recorridos, altura libre, coordinación técnica y presupuesto y registrar si se consideró, rechazó, verificó o adoptó. No agregar automáticamente una rampa o sala hundida donde no corresponde. Conexión integral pendiente de prueba; el estado de la validación de vivienda no cambia."
       }
     ]
+  },
+  "repertorio_creativo_r25": {
+    "url": "https://gooddany-ux.github.io/funcionamiento.html#repertorio-creativo-r25",
+    "estado": "cotejo_estatico",
+    "diagramas": {
+      "declarados": 161,
+      "traduccion_directa": 55,
+      "semillas_parametricas": 100,
+      "multifamiliares": 6
+    },
+    "principios": {
+      "declarados": 21,
+      "ganchos_directos": 13,
+      "narrativo": 1,
+      "sin_traduccion_directa_en_ese_catalogo": 7
+    },
+    "secciones": [
+      {
+        "tema": "Inventario y relación entre repertorios",
+        "descripcion": "El catálogo local declara 161 diagramas de diseño, con tres grupos diferenciados y sin duplicación de identidades: 55 diagramas traducidos directamente a un repertorio de generación conceptual; 100 semillas paramétricas para exploración por partidos y composición, que orientan las familias y funciones sin copiar dimensiones; seis diagramas multifamiliares con una condición de disponibilidad específica. Están declarados 57 fragmentos, 15 uniones, 12 zonificaciones, 15 fichas de espacios, 10 registros de volumetría y 12 elementos mixtos. Estas cifras describen registros de distintas clases, no se suman como capacidades probadas. Se cotejaron las huellas de 19 archivos del código y catálogos con el manifiesto. Falta probar el uso contextual de cada familia en el ciclo real.\n\nEl parti distingue 10 núcleos conceptuales y 15 precedentes; la traducción conceptual contempla nueve modos de organización. El repertorio de diseño contiene 21 principios: 13 traducidos a acciones de generación en ese camino, uno narrativo y siete sin traducción directa en ese catálogo. Un criterio puede estar representado por otro componente. La variedad de alturas ya está representada entre los principios, por lo que la intención de protagonismo no requiere inventar otro sistema."
+      },
+      {
+        "tema": "Criterios de diseño relacionados",
+        "descripcion": "- Idea rectora y género: la jerarquía nace de la actividad, usuario y contexto, no del nombre ornamental de un espacio.\n- Programa y adyacencias: conservar necesidades, superficies, conexiones y uso conjunto, distinguir lo explícito y lo sugerido.\n- Recorrido y percepción: entrada, transición, compresión y expansión, umbral, vista, privacidad y refugio; comprobar desplazamiento real y no solo perspectiva.\n- Geometría y sección: explorar relación de cuerpos, patios, crujías, desniveles, altura y media, doble altura, plafón, retranqueos, proporción y material.\n- Luz, ambiente y orientación: contrastar posibilidades de sol y sombra, ventilación, vistas y relación con el entorno; ver hacia un jardín no equivale a poder salir.\n- Escaleras y conexiones: una escalera escultórica puede ser recurso expresivo, no una obligación; comprobar paso, desembarco, altura libre y soporte. Rampa según desnivel real y tipo de uso.\n- Mobiliario y antropometría: conservar plazas, barridos y espacios de uso, evitar que una geometría llamativa empeore la habitabilidad.\n- Fachada, lenguaje y contexto: materialidad, ritmo, voladizos, vanos y luz con coherencia entre interior y exterior.\n- Sitio y paisaje: encuadre, cotas, patio, linderos, calle y riesgos comprobados; los datos faltantes no se sustituyen por suposiciones.\n- Aprovechamiento y coordinación: valorar calidad espacial junto con áreas, presupuesto y constructibilidad; no compensar requisitos duros con estética."
+      },
+      {
+        "tema": "Protagonismo espacial flexible",
+        "descripcion": "Una sala concebida como centro social puede expresarse con altura y media o doble altura, desnivel con transición, iluminación, plafón diferenciado, jardín o un recurso no previsto. Una variante convencional también puede ser la mejor. La preferencia debe orientar al área creativa para generar alternativas, no obligarla a ejecutar una forma determinada. El mismo programa y sitio deben mantenerse para comparar beneficios y sacrificios reales."
+      },
+      {
+        "tema": "Encadenamiento por responsabilidades",
+        "descripcion": "Interpretación del encargo y memoria de precedentes → idea rectora y repertorio creativo → generación de candidatos → solver y modelo geométrico en simulación → verificadores de programa/recorridos/estructura/instalaciones/normativa → evaluación de mérito y evidencia → coordinación de decisión y aprobación según competencia. Una intención debe llegar a alternativa comprobada o a rechazo motivado; una idea no materializada no acredita el resultado. En caso de limitación de cómputo se registra qué alternativa no se exploró. Los límites físicos, normativos y la aprobación no se retiran. No se han reactivado aprendizajes, instalado cambios ni cerrado la prueba integrada de vivienda."
+      }
+    ],
+    "limite": "No prueba de uso contextual, adopción, instalación ni ejecución integral."
   }
 }
