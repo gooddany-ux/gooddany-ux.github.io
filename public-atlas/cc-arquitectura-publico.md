@@ -19181,3 +19181,223 @@ Cálculo avanzado, física, álgebra lineal, funciones no lineales, optimizació
 **Límite:** Una ponderación no compensa una infracción dura; no publicar coeficientes internos.
 
 **Evidencia:** Referencia matemática general vinculada a código localizado. No se acredita equivalencia exacta con toda la implementación ni resultado integrado. La ejecución particular de esta ficha queda pendiente de prueba específica.
+
+# Profundización aplicada · 12 recorridos técnicos
+
+Complemento a las 170 fichas, sin duplicar el catálogo. Los casos ilustrativos no son proyectos reales ni certificaciones. Cada recorrido vincula intención, dato, modelo, operación matemática, consumidor y evidencia.
+
+## 01 · Del encargo a un criterio verificable
+
+**Pregunta arquitectónica:** ¿Cómo se transforma «quiero una vivienda luminosa, con jardín, privacidad y tres recámaras» en datos que un programa pueda comprobar?
+
+**Entradas y procedencia:** Texto, género, programa, número de personas y niveles, límites del predio y preferencias. Distinguir requisito confirmado, inferencia, alternativa y dato no disponible.
+
+**Matemática y unidades:** Conjuntos de requisitos y restricciones; pᵢ∈{0,1,desconocido}; cobertura = comprobados / aplicables. Las preferencias normalizadas sᵢ∈[0,1] no sustituyen a los requisitos.
+
+**Cómo se encadenan:** Primero se interpreta el significado y la negación; después se fija lo pedido; el modelo geométrico propone una distribución; el auditor mide sobre la revisión resultante. Cada salida conserva el requisito de origen. Una ausencia de evidencia no equivale a cumplimiento.
+
+**Ejemplo resuelto y contraejemplo:** Un programa sintético exige tres recámaras, una en planta baja, comedor para seis y acceso al jardín. Si la variante tiene tres recámaras arriba, el total es correcto pero falla la localización. Si faltan medidas de las plazas del comedor, ese requisito queda sin comprobar.
+
+**Quién lo utiliza:** El gestor de programa, generador, juez y registro de decisiones. La revisión profesional resuelve criterios cualitativos sin convertir una preferencia en norma.
+
+**Límite y criterio de verificación:** No se afirma que cualquier frase se interprete correctamente. Los controles del flujo 8×18 siguen pendientes de integración; un requisito duro no se compensa por una nota alta.
+
+**Estado de evidencia:** Código y contratos revisados; la prueba integral del programa está pendiente.
+
+## 02 · De píxeles a metros y de estimación a evidencia
+
+**Pregunta arquitectónica:** ¿Puede estimar el ancho de un muro sin cota usando una puerta de medida conocida?
+
+**Entradas y procedencia:** Dos extremos en píxeles de un segmento real, su longitud medida o aportada, imagen rectificada en el mismo plano, y un segundo segmento independiente para control.
+
+**Matemática y unidades:** k = √((x₂−x₁)²+(y₂−y₁)²)/d_ref [px/m]; d_est = d_px/k [m]; residual = d_est−d_control [m].
+
+**Cómo se encadenan:** Calibrar con la primera longitud; transformar coordenadas y longitudes de los demás elementos; contrastar con un segmento no usado en la calibración; registrar qué se midió (hoja, vano o marco), la fuente, origen y confianza. La referencia por sí misma ajusta siempre: no certifica la escala.
+
+**Ejemplo resuelto y contraejemplo:** Puerta de 0.90 m que ocupa 90 px: k=100 px/m. Muro de 320 px → 3.20 m. Segundo segmento de 200 px medido aparte en 2.00 m: residual 0. Si el detector toma 100 px del marco para la misma medida de la hoja, el muro pasa a 2.88 m y el control a 1.80 m: residual −0.20 m. La referencia sigue dando 0.90 m. Por diferencia independiente, un ancho total de 10.00 m menos 4.10 y 1.40 m deja 4.50 m, dato derivado, no medido en fotografía.
+
+**Quién lo utiliza:** Lectura de planos raster, muros, vanos y recintos; superposición gráfica para revisión antes de consolidar un levantamiento.
+
+**Límite y criterio de verificación:** Escala uniforme sólo en un plano adecuado. Una toma oblicua requiere información geométrica adicional. Etiquetas recomendadas: aportado/comprobado, derivado, estimado y por verificar. No se verificó la propagación de esa etiqueta a todos los consumidores.
+
+**Estado de evidencia:** Dos ensayos sintéticos sobre funciones reales aisladas: control exacto y contraejemplo de calibración. No prueba de levantamiento real.
+
+## 03 · Del terreno a una superficie tridimensional
+
+**Pregunta arquitectónica:** ¿Cómo se representa la pendiente y el volumen de terreno para que la arquitectura se adapte al sitio?
+
+**Entradas y procedencia:** Puntos XYZ en metros, sistema de coordenadas, datum y origen, contorno del terreno y elevaciones comprobadas. Las imágenes pueden aportar indicios; no son un levantamiento topográfico automáticamente.
+
+**Matemática y unidades:** p = 100·Δz/Δd [%]; A_tri = ½‖(B−A)×(C−A)‖ [m²]; V = ∫_Ω Δz(x,y)dA [m³], aproximable por triángulos de una malla.
+
+**Cómo se encadenan:** Alinear puntos en la misma referencia; separar suelo y objetos; triangular dentro del polígono conservando sus límites; comparar cotas y definir plataformas. Distinguir superficie inclinada de área horizontal; calcular corte y relleno por separado.
+
+**Ejemplo resuelto y contraejemplo:** Dos puntos separados 5 m en planta y 0.50 m en altura representan pendiente 10%. Un rectángulo de 10 m² con espesor uniforme de 0.20 m implica 2.00 m³; una superficie variable exige integrar o aproximar por celdas.
+
+**Quién lo utiliza:** Lectura del sitio, diseño de implantación, plataformas, accesos, cuantificación de movimiento de tierra y modelo tridimensional.
+
+**Límite y criterio de verificación:** La malla depende de densidad y calidad de puntos; extrapolación fuera de observaciones debe marcarse. No sustituye topografía de campo, información geotécnica ni permisos.
+
+**Estado de evidencia:** Triangulación, gradientes y alineación identificados por lectura del código; ejemplo matemático didáctico, no ejecución de escaneo.
+
+## 04 · Geometría, distribución espacial y rutas transitables
+
+**Pregunta arquitectónica:** ¿Por qué una planta que cabe en el terreno puede ser inviable para vivirla?
+
+**Entradas y procedencia:** Huella edificable, programa, relaciones de proximidad, puertas, muebles, áreas de uso y obstáculos. Capacidad de actores y simultaneidad son datos distintos de la cercanía.
+
+**Matemática y unidades:** A útil=A(polígono)−A(unión de vacíos). Grafo G=(V,E), donde nodos son lugares y aristas conexiones transitables; L_ruta=Σ‖pᵢ₊₁−pᵢ‖. Restricciones de no solape y contención.
+
+**Cómo se encadenan:** Explorar distintos partidos en geometría discreta, reconstruir cada variante y verificar huecos, paso efectivo, puertas abiertas, muebles usados, acceso al jardín y desembarco de escalera. Una conexión visual no es una conexión física; la ruta rodea barreras y se mide en la geometría realmente producida.
+
+**Ejemplo resuelto y contraejemplo:** Desde una entrada hasta el comedor hay 4 m en línea recta. Un muro obliga a caminar 2 m, girar 3 m y avanzar 2 m: 7 m. Si la puerta o la silla ocupada corta el corredor, el grafo no basta: se vuelve a verificar el espacio libre real.
+
+**Quién lo utiliza:** Motor de distribución, medidores de uso y circulación, coordinación del modelo y juez. La selección recae en criterios comparables con programa intacto.
+
+**Límite y criterio de verificación:** Un resultado factible del optimizador no demuestra habitabilidad integral. Los cuadrantes orientan la distribución, no obligan a cuatro rectángulos iguales.
+
+**Estado de evidencia:** Funciones exactas localizadas; ensayos de H7 en copia no acreditan adopción del proyecto completo.
+
+## 05 · De la idea rectora a una fachada medible
+
+**Pregunta arquitectónica:** ¿Cómo se traduce una composición artística a proporciones, ritmo y profundidad, sin confundir belleza con seguridad?
+
+**Entradas y procedencia:** Tema conceptual, estilo, frente y alturas, piezas y vanos, planos de fachada, materialidad y relación con el uso interior.
+
+**Matemática y unidades:** r=H/W; c=Σwᵢxᵢ/Σwᵢ (centro de peso visual); profundidad y contraste son variables distintas. Para proyección perspectiva: u=f X/Z, v=f Y/Z en coordenadas de cámara.
+
+**Cómo se encadenan:** Medir el volumen general y sus relaciones; analizar masa, ritmo y jerarquía; proponer variaciones geométricas; verificar que huecos, puertas, escaleras, apoyos y uso interior continúan siendo coherentes. Separar la fachada dibujada del modelo construido.
+
+**Ejemplo resuelto y contraejemplo:** Una fachada de 8 m de ancho y 6 m de alto tiene r=0.75. Dos masas de pesos visuales ficticios 2 y 1 centradas a x=2 y x=6 m dan c=3.33 m; no son cargas. El desequilibrio puede ser una decisión artística intencional cuando el uso lo justifica.
+
+**Quién lo utiliza:** Evaluadores de forma y fachada, generación de variantes, representación y revisión estructural/funcional independiente.
+
+**Límite y criterio de verificación:** El peso visual no es peso físico. Los criterios de proporción de autores son referencias y no reglas universales. Una foto aislada no revela profundidad métrica única.
+
+**Estado de evidencia:** Lectura estática de módulos de composición, volumen y cámara; ejemplos ilustrativos.
+
+## 06 · Ambiente, asoleamiento, iluminación y confort
+
+**Pregunta arquitectónica:** ¿Cómo cambia una vivienda durante el día y las estaciones? ¿Cuánto protege un elemento de sombra?
+
+**Entradas y procedencia:** Orientación verdadera, fecha/hora, ubicación, geometría de ventanas, obstrucciones y clima. Para confort interior también se necesitan materiales, ventilación y condiciones de ocupación.
+
+**Matemática y unidades:** s=(sₓ,sᵧ,s_z); proyección solar sobre la normal de fachada h=s·n, tan β=s_z/h; profundidad d=caída/tan β para borde horizontal. Energía diaria E≈ΣIᵢΔt; luz y temperatura requieren modelos distintos.
+
+**Cómo se encadenan:** Calcular posición solar; proyectar sobre fachada; dimensionar una protección candidata para la hora crítica y comprobar más momentos. Distinguir radiación incidente, iluminación natural, temperatura y percepción; no sumar métricas de distintas unidades.
+
+**Ejemplo resuelto y contraejemplo:** Sol perpendicular a la fachada con ángulo de perfil 45° y caída de sombra de 1 m: profundidad horizontal 1 m. No requiere extensión lateral si no hay componente solar paralela. Una fachada de espaldas al sol no recibe esa proyección.
+
+**Quién lo utiliza:** Evaluadores de soleamiento, diseño de parasoles, clima y confort. El arquitecto compara sombras y vistas con la intención del proyecto.
+
+**Límite y criterio de verificación:** Un caso horario no certifica desempeño anual, ventilación, confort térmico ni normativa. Datos meteorológicos, obstrucciones y materiales requieren corroboración.
+
+**Estado de evidencia:** 4/4 verificaciones aisladas de profundidad, lateral, ángulo y sol posterior; integración anual pendiente.
+
+## 07 · Estructura: equilibrio, momento y deformación
+
+**Pregunta arquitectónica:** ¿Cómo pasa de la intención geométrica a un predimensionamiento, y por qué no es cálculo estructural aprobado?
+
+**Entradas y procedencia:** Geometría, apoyos, cargas, secciones, resistencia y módulo de elasticidad de materiales; combinaciones aplicables, datos de suelo cuando correspondan.
+
+**Matemática y unidades:** ΣF=0, ΣM=0; para una viga ideal EI·y″(x)=±M(x) según convención. Integrar por tramo y aplicar condiciones de apoyo. Ejemplo de viga simplemente apoyada, carga uniforme: M_max=qL²/8 y |δ_max|=5qL⁴/(384EI).
+
+**Cómo se encadenan:** Obtener cargas desde elementos y usos; identificar apoyos; calcular esfuerzos, giros y desplazamientos; comparar capacidad y servicio. Coordinar trayectorias de carga y reservar estructura antes de fijar soluciones arquitectónicas. Conservar las hipótesis y los elementos que consumen el resultado.
+
+**Ejemplo resuelto y contraejemplo:** Con q=5 kN/m y L=4 m, una viga ideal da M_max=10 kN·m. Si se duplica L manteniendo q y EI, el momento se multiplica por 4 y la flecha por 16. Es una demostración de sensibilidad, no sección aprobada.
+
+**Quién lo utiliza:** Predimensionamiento, coordinación estructural, elaboración y revisión de planos; el especialista responsable valida materiales, acciones y normativa.
+
+**Límite y criterio de verificación:** No afirmar que todos los elementos están calculados o que existe dictamen, armado o seguridad garantizada. Casos reales con continuidad, carga no uniforme, cimentación o sismo exigen método y verificación específicos.
+
+**Estado de evidencia:** Integración polinómica por tramo, flexión y adaptador modal localizados; ejemplo clásico, no ejecución nueva del solver ni certificación.
+
+## 08 · Instalación hidráulica: demanda, diámetro, velocidad y pérdida
+
+**Pregunta arquitectónica:** ¿Cómo convierte los muebles sanitarios y la red de tuberías en un cálculo de abastecimiento?
+
+**Entradas y procedencia:** Demandas representativas, topología de tuberías, longitudes, diámetros interiores, material, presión de entrada y cotas.
+
+**Matemática y unidades:** Q interpolado entre puntos (uₐ,Qₐ), (u_b,Q_b); Q=Qₐ+(Q_b−Qₐ)(u−uₐ)/(u_b−uₐ). A=πD²/4; v=Q/A; conversión 1 L/s=0.001 m³/s. Hazen–Williams expresa pérdida por longitud, caudal, rugosidad y diámetro.
+
+**Cómo se encadenan:** Transformar demanda a caudal; ensayar diámetros de catálogo; obtener velocidad y pérdidas por tramo; revisar presión residual en los puntos críticos. Si no hay diámetro suficiente, el candidato máximo no se convierte en aprobado.
+
+**Ejemplo resuelto y contraejemplo:** Curva ficticia: 10 unidades → 0.20 L/s; 20 → 0.40 L/s; 15 → 0.30 L/s. En otro ejemplo, Q=0.80 L/s y D=40 mm, v≈0.637 m/s. Con 2 L/s el mismo tubo da ≈1.59 m/s, por encima del límite ficticio de 1.00 m/s; se marca insuficiente. Duplicar longitud manteniendo lo demás duplica pérdida por fricción.
+
+**Quién lo utiliza:** Dimensionamiento y propuesta hidráulica; verificador hidrosanitario contrasta red, presiones, coherencia y revisiones.
+
+**Límite y criterio de verificación:** Ni la curva ficticia ni el límite didáctico son una prescripción. Deben verificarse presión real, accesorios, material, demanda simultánea y normativa. No basta comprobar un tubo aislado.
+
+**Estado de evidencia:** 8/8 comprobaciones aisladas de interpolación, velocidad, máximo insuficiente y pérdida; no prueba física o red completa.
+
+## 09 · Instalación eléctrica e iluminación
+
+**Pregunta arquitectónica:** ¿Cómo transforma áreas, actividad y cargas en una propuesta de circuitos, iluminación y conductores?
+
+**Entradas y procedencia:** Polígonos de espacios, actividad, lux objetivo, utilización, equipo, tensión y tipo de servicio, rutas y secciones de conductores.
+
+**Matemática y unidades:** Φ ≈ E·A/U [lm]; E [lux], A [m²], U adimensional. I≈P/V para carga ideal monofásica (otros casos dependen del factor de potencia y sistema). Para caída, el momento eléctrico ΣI·L se relaciona con sección, tensión y configuración.
+
+**Cómo se encadenan:** Calcular iluminación por recinto y repartirla con criterio gráfico; sumar cargas por circuito; medir longitud por la ruta real; estimar caída, revisar calibre, protecciones y tablero; emitir planos coordinados. Eliminar un equipo exige recalcular los circuitos dependientes, no sólo cambiar una cifra en la lámina.
+
+**Ejemplo resuelto y contraejemplo:** Un recinto ficticio de 12 m² con objetivo 200 lux y utilización 0.40 requiere 6,000 lm según el modelo simplificado. Duplicar el momento de corriente-distancia con misma tensión y sección duplica la caída en la fórmula ensayada.
+
+**Quién lo utiliza:** Propuesta eléctrica y de iluminación, verificador de circuitos, modelo de instalaciones y planos de revisión.
+
+**Límite y criterio de verificación:** El flujo luminoso teórico no es iluminancia medida ni cálculo fotométrico específico. El servicio, factores, protecciones y selección de conductor requieren validación técnica real.
+
+**Estado de evidencia:** 3/3 comprobaciones aisladas de caída con tensión y sección controladas artificialmente; sin afirmar validación de instalación.
+
+## 10 · Cantidades de obra, presupuesto y revisión de cambios
+
+**Pregunta arquitectónica:** ¿Dónde se relaciona el modelo arquitectónico con las cantidades y la economía de construcción?
+
+**Entradas y procedencia:** Elementos con unidades, geometría medida, huecos, fases y revisiones; precios unitarios autorizados y fecha; alcance de construcción y suministros.
+
+**Matemática y unidades:** Cantidad neta = cantidad bruta − deducciones aplicables. V=A·e para espesor uniforme. Importe=Q·PU; total=Σ importes + conceptos autorizados, sin doble conteo.
+
+**Cómo se encadenan:** Medir por familia y unidad; asociar conceptos sin duplicar; comprobar huella y revisión; calcular importes; representar subtotales en expediente y presupuesto. Si cambia el modelo, medir sólo lo afectado y comparar el antes/después.
+
+**Ejemplo resuelto y contraejemplo:** Losa ficticia de 30 m², hueco 2 m² y espesor 0.12 m → 28 m² netos, 3.36 m³. A un precio didáctico de 100 unidades monetarias por m³, importe 336 unidades. Nunca sumar directamente m² y m³.
+
+**Quién lo utiliza:** Cuantificación, presupuesto, planificación y administración de obra. La evidencia geométrica debe permanecer alineada con el documento emitido.
+
+**Límite y criterio de verificación:** Un valor cero también puede indicar falta de geometría o error de cálculo; distinguirlo de cantidad realmente nula. Los precios del ejemplo son ficticios, no tarifas autorizadas.
+
+**Estado de evidencia:** Métodos y consumidores localizados; ejemplo aritmético, no auditoría de presupuesto real.
+
+## 11 · Variables 0–1, estadística y aprendizaje
+
+**Pregunta arquitectónica:** ¿Puede el sistema aprender criterios arquitectónicos sin confundir calidad, probabilidad y verdad?
+
+**Entradas y procedencia:** Observaciones comparables, mediciones con unidad, calidad del dato, restricciones, preferencias, resultados validados y casos de prueba separados.
+
+**Matemática y unidades:** Normalización genérica s=clip((x−a)/(b−a),0,1); cobertura distinta del valor. Media geométrica ponderada genérica G=exp(Σ wᵢ ln sᵢ/Σwᵢ) si sᵢ>0. Correlación Spearman=correlación de rangos pareados.
+
+**Cómo se encadenan:** Medir primero datos físicos; normalizar según criterio; separar compuertas de seguridad de preferencias; mostrar valor y cobertura; comparar resultados con casos nuevos. Registrar fallos y éxitos, proponer aprendizaje en copia, aceptar sólo tras comprobación independiente.
+
+**Ejemplo resuelto y contraejemplo:** En un ejercicio ficticio, rango x=[1,2,3] e y=[10,20,30] → ρ=1; y=[30,20,10] → −1; serie constante o muestra insuficiente → resultado no disponible. Dos proyectos con igual puntuación pero distinta cobertura no están igual de verificados.
+
+**Quién lo utiliza:** Matriz de valoración, comparación del diseño, memoria de experiencias y propuestas de mejora. Las métricas apoyan la decisión; la evaluación profesional y el criterio de aceptación siguen siendo distintos.
+
+**Límite y criterio de verificación:** 575 variables catalogadas no son 575 probabilidades ni necesariamente se evalúan todas. Correlación no implica causalidad. No afirmar ajuste de pesos de LLM ni autoevolución por tener memoria o fórmulas.
+
+**Estado de evidencia:** 5/5 comprobaciones aisladas de rangos y Spearman. Catálogo de variables verificado estáticamente; flujo de aprendizaje integrado no probado.
+
+## 12 · Los tres pilares conectados: arquitectura, software e IA
+
+**Pregunta arquitectónica:** ¿Qué convierte los cálculos aislados en un sistema arquitectónico y no en una colección inconexa de fórmulas?
+
+**Entradas y procedencia:** Encargo versionado, reglas y referencias, modelo geométrico, biblioteca de casos, herramientas de cálculo y límites de ejecución.
+
+**Matemática y unidades:** Contratos de entrada/salida, unidades, invariantes y dependencias; comparación revisiones Δ=x_nuevo−x_anterior; progreso medido por pruebas cumplidas, no cantidad de archivos ni respuestas de un modelo.
+
+**Cómo se encadenan:** Arquitectura define qué debe resolver un edificio. Ingeniería de software administra estado, identidades, órdenes, dependencias, permisos y verificación. IA interpreta y propone variantes o estrategias; las herramientas deterministas calculan medidas y verifican restricciones. El evaluador no debe autoaprobar a su generador; registrar evidencia, permitir reparación y conservar la revisión anterior.
+
+**Ejemplo resuelto y contraejemplo:** Si se modifica una fachada, cambia un muro y puede afectar puertas o uso de muebles, estructura, iluminación, cantidades y láminas. Cada dependencia se vuelve a comprobar en la misma revisión. Un render agradable no puede sustituir la medición de un paso obstruido.
+
+**Quién lo utiliza:** Ciclo único, director, especialistas, juez, expediente y registros. La bitácora indica cuál versión está propuesta, probada, instalada y comprobada en flujo real.
+
+**Límite y criterio de verificación:** El llamado sistema nervioso es una analogía de eventos, comunicación y control, no una conciencia biológica. No afirmar autonomía completa, cumplimiento profesional ni una nueva capacidad instalada sin evidencia.
+
+**Estado de evidencia:** Arquitectura documental y código revisados; el flujo autónomo de punta a punta sigue siendo objetivo de verificación.
