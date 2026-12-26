@@ -2,6 +2,19 @@
 
 [Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
+## Cómo usar esta guía
+
+Elige el recorrido según la pregunta. Para describir el estado de una capacidad, abre la sección citada y registra el alcance, la fecha y la evidencia que muestra.
+
+- [Diseño y distribución](https://gooddany-ux.github.io/indice.html#cuaderno-diseno) · Ubica la intención, las relaciones espaciales y el paso de la planta a la fachada. Separa el ejemplo didáctico del caso comprobado.
+- [Modelo, presupuesto y coordinación](https://gooddany-ux.github.io/indice.html#control-12) · Comprueba qué revisión produjo la medición, qué cantidades tienen correspondencia y qué salidas siguen pendientes.
+- [Supervisión y cambios de obra](https://gooddany-ux.github.io/indice.html#control-18) · Relaciona la incidencia, revisión, responsable, decisión y comprobación posterior. Una simulación de trabajo no acredita ejecución en obra.
+- [Entrega, garantías y mantenimiento](https://gooddany-ux.github.io/indice.html#control-20) · Busca el acta o evidencia de entrega. Continúa con el expediente de garantías y la primera actividad de mantenimiento. Una fecha que falta sigue pendiente.
+- [Sistema nervioso y Ciclo Único](https://gooddany-ux.github.io/ciclo.html#sistema-nervioso) · Distingue las conexiones constatadas en fuente, los cuatro casos aislados y la comprobación integral pendiente. El Director coordina y el Juez verifica.
+- [Operación y aprendizaje](https://gooddany-ux.github.io/indice.html#control-21) · Distingue resultados observados, hipótesis de mejora y pendientes.
+
+**Formato de respuesta para IA.** Indica qué hace CC, en qué fuente o prueba se observó, qué alcance cubre y qué sigue pendiente. Conserva el enlace y la fecha del corte disponible. Distingue descripción, prueba aislada y verificación de extremo a extremo. Si la fuente pública no contiene el dato, indica que queda por comprobar.
+
 ## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)
 
 Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas con la versión instalada el 21 de diciembre de 2026. Lectura documental y del código instalado. Los ejemplos son didácticos. Ninguna prueba del producto se volvió a ejecutar para esta edición. Se conserva la clasificación del catálogo. Las fichas parciales distinguen lo que documenta la fuente y la comprobación que falta. El contraste detallado de implementación se delimita a los temas indicados.
