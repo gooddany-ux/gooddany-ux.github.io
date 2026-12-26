@@ -20757,3 +20757,8 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Misiones y continuidad
 
 [Consultar el mapa y diez fichas de continuidad](https://gooddany-ux.github.io/ciclo.html#misiones-continuidad). Auditoría estática: 31 identidades de capacidad declaradas, 21 fuentes cotejadas, cinco pruebas propuestas aún no ejecutadas. Distingue ejecutado y verificado.
+
+
+## Entregables y revisión profesional
+
+[Diez fichas y seis comprobaciones focales](https://gooddany-ux.github.io/auditoria.html#entrega-verificable). Distingue generación, revisión, emisión, respaldo y firma humana; sin acreditar trámite ni flujo completo.
