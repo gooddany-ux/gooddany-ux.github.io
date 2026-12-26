@@ -20727,3 +20727,8 @@ Las tres macroetapas A · Encargo y sitio, B · Ingeniería y dibujo y C · Obra
 ## Del valor 0–1 a la decisión
 
 Ejemplo sintético, mismo encargo y revisión: A, 8 m y valoración 0.62; B, 6 m y 0.78. En observación se registran y comparan sin cambiar A si estaba seleccionada. En recomendación, el consumidor podría proponer B si cumple requisitos no compensables y cobertura; no se acredita la ejecución integrada por este ejemplo. Una elección A/B/empate del arquitecto con motivo es retroalimentación explícita, separada de la nota automática. Un aprendizaje sólo se acredita con comparación en casos posteriores. Registrar unidad, cobertura, criterio/version, consumidor, efecto observado, selección anterior/posterior y decisión humana.
+
+
+### Ejemplos de aplicación de los 40 ejes
+
+Cada eje incluye una medición o comparación ilustrativa, interpretación con contraejemplo y evidencia requerida. Los valores didácticos no son mediciones actuales, tarifas, normas, umbrales del código ni una aprobación profesional. [Consultar los 40 ejemplos](https://gooddany-ux.github.io/matematicas.html#casos-ejes).
