@@ -16746,3 +16746,1428 @@ Evidencia: correspondencia con la fuente y navegación comprobada; un mapa no ac
 
 
 Los registros originales, ubicaciones exactas, datos de proyectos y código íntegro permanecen en el índice técnico privado. Catalogado no significa probado, ni probado en copia significa instalado.
+
+
+## Ampliación R04: 79 fichas adicionales de matemáticas aplicadas (114 en total)
+
+Ecuaciones estándar y ejemplos ficticios, expresiones del catálogo y métodos identificados. 14/14 comprobaciones AST aisladas de núcleos matemáticos, no prueba integrada.
+
+### Superficie habitable por persona
+
+**Familia:** habitar · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** a = Aₕ / n
+
+**Variables/unidades:** Aₕ: superficie habitable [m²]; n: habitantes; a [m²/persona].
+
+**Aplicación en CC:** Relaciona programa espacial y ocupación sin inferir necesidades por datos personales.
+
+**Ejemplo:** 60 m² y 4 ocupantes → 15 m²/persona.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No sustituye programa confirmado.
+
+
+
+### Proporción de circulación
+
+**Familia:** habitar · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = A_c / A_i
+
+**Variables/unidades:** A_c: área de circulación [m²]; A_i: área interior [m²]; r adimensional.
+
+**Aplicación en CC:** Compara área destinada a desplazarse frente a superficie habitable.
+
+**Ejemplo:** 12 m² de 80 m² → 15 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No eliminar circulación necesaria para aumentar nota.
+
+
+
+### Ocupación en planta por muebles
+
+**Familia:** habitar · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = A_m / A_l
+
+**Variables/unidades:** A_m: superficie de huellas de muebles [m²]; A_l: superficie del local [m²].
+
+**Aplicación en CC:** Mide ocupación; debe complementarse con recorridos y envolventes de uso.
+
+**Ejemplo:** 6 m² de 20 m² → 30 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Sumar huellas no prueba que el mueble sea utilizable.
+
+
+
+### Perímetro del triángulo de trabajo
+
+**Familia:** habitar · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** L = d(A,B) + d(B,C) + d(C,A)
+
+**Variables/unidades:** A,B,C: tres estaciones de trabajo; cada d [m].
+
+**Aplicación en CC:** Describe separación relativa entre estaciones de cocina.
+
+**Ejemplo:** Lados de 2, 2.5 y 3 m → 7.5 m.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Es un indicador declarado, no prueba recorrido libre.
+
+
+
+### Profundidad media del grafo
+
+**Familia:** habitar · **Tipo matemático:** Teoría de grafos y topología
+
+**Ecuación:** MD = Σ d(s,i) / (n−1)
+
+**Variables/unidades:** s: acceso; n: nodos; d: distancia en aristas.
+
+**Aplicación en CC:** Cuantifica cuántas conexiones separan los locales del acceso.
+
+**Ejemplo:** Distancias 1, 2, 3 → MD = 2 pasos.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Los desconectados se deben identificar; no asignarles cero.
+
+
+
+### Control de un nodo
+
+**Familia:** habitar · **Tipo matemático:** Teoría de grafos y topología
+
+**Ecuación:** CV(i) = Σⱼ∈N(i) 1 / deg(j)
+
+**Variables/unidades:** N(i): vecinos; deg(j): número de conexiones de j; CV adimensional.
+
+**Aplicación en CC:** Describe cuánto depende el acceso directo de un nodo respecto a otros.
+
+**Ejemplo:** Dos vecinos de grado 2 y 4 → CV = 0.75.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No significa automáticamente privacidad o seguridad.
+
+
+
+### Circuitos independientes
+
+**Familia:** habitar · **Tipo matemático:** Teoría de grafos y topología
+
+**Ecuación:** β₁ = E − V + c
+
+**Variables/unidades:** E: aristas; V: nodos; c: componentes conexas.
+
+**Aplicación en CC:** Distingue vueltas independientes de un recorrido ramificado.
+
+**Ejemplo:** 5 aristas, 4 nodos, 1 componente → β₁ = 2.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Aplicar a grafo no dirigido; los contactos no son puertas.
+
+
+
+### Conectividad por componentes
+
+**Familia:** habitar · **Tipo matemático:** Teoría de grafos y topología
+
+**Ecuación:** β₀ = c; r = nₐ / n
+
+**Variables/unidades:** c: componentes del grafo; nₐ: nodos alcanzables desde acceso; n: total.
+
+**Aplicación en CC:** Detecta sectores aislados y contabiliza accesibilidad topológica.
+
+**Ejemplo:** 5 de 6 nodos alcanzables → r = 0.833.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Alcanzable en grafo no prueba dimensiones del recorrido.
+
+
+
+### Conectividad algebraica de Fiedler
+
+**Familia:** habitar · **Tipo matemático:** Álgebra lineal
+
+**Ecuación:** L = D − A; λ₂ = segundo autovalor de L
+
+**Variables/unidades:** A: matriz de adyacencia; D: matriz diagonal de grados; L: laplaciano.
+
+**Aplicación en CC:** Caracteriza cohesión de un grafo de locales.
+
+**Ejemplo:** Un grafo de dos nodos unidos tiene autovalores 0 y 2.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Usar definición no dirigida; no equivale a calidad arquitectónica completa.
+
+
+
+### Curvatura de Ollivier–Ricci
+
+**Familia:** habitar · **Tipo matemático:** Teoría de grafos y topología
+
+**Ecuación:** κ(x,y) = 1 − W₁(mₓ,mᵧ) / d(x,y)
+
+**Variables/unidades:** d: distancia entre nodos; W₁: transporte óptimo entre distribuciones m de vecinos.
+
+**Aplicación en CC:** Referencia matemática para interpretar cohesión o cuello de botella de vecindades.
+
+**Ejemplo:** Si W₁ = 0.8 d, κ = 0.2.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** La distribución y métrica específicas determinan el resultado; no exponer parámetros internos.
+
+
+
+### Factor de luz diurna
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** DF = 100 · E_int / E_ext
+
+**Variables/unidades:** E_int y E_ext: iluminancias simultáneas [lx]; DF [%].
+
+**Aplicación en CC:** Relaciona luz interior con referencia exterior bajo condiciones comparables.
+
+**Ejemplo:** 300 lx dentro y 10 000 lx fuera → 3 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No es equivalente a simulación anual ni medición sin instrumento.
+
+
+
+### Razón de vano a piso
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = A_v / A_p
+
+**Variables/unidades:** A_v: área de vano [m²]; A_p: área de piso [m²].
+
+**Aplicación en CC:** Indicador geométrico de apertura y potencial de luz.
+
+**Ejemplo:** 3 m² de vano para 20 m² de piso → 15 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** El umbral legal depende de jurisdicción y uso.
+
+
+
+### Uniformidad de iluminancia
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** U₀ = E_min / E_med
+
+**Variables/unidades:** E_min y E_med: mínimo y media de iluminancia [lx].
+
+**Aplicación en CC:** Detecta desigualdad de luz en puntos de un local.
+
+**Ejemplo:** 150 lx mínimo y 300 lx promedio → 0.50.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** La malla y plano de evaluación deben ser representativos.
+
+
+
+### Razón de contraste visual
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** C = L_max / L_min
+
+**Variables/unidades:** L: luminancia [cd/m²]; C adimensional, L_min > 0.
+
+**Aplicación en CC:** Caracteriza contraste entre superficies vistas.
+
+**Ejemplo:** 100 y 20 cd/m² → C = 5.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No determina deslumbramiento por sí sola.
+
+
+
+### Renovaciones de aire por hora
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** ACH = Q / V
+
+**Variables/unidades:** Q: caudal de aire [m³/h]; V: volumen [m³]; ACH [1/h].
+
+**Aplicación en CC:** Relaciona volumen del local y tasa de renovación.
+
+**Ejemplo:** 180 m³/h en 60 m³ → 3 h⁻¹.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Un índice declarado no acredita caudal real medido.
+
+
+
+### Transmitancia térmica de capas
+
+**Familia:** ambiente · **Tipo matemático:** Física matemática
+
+**Ecuación:** U = 1 / (R_si + Σ dᵢ/kᵢ + R_se)
+
+**Variables/unidades:** d: espesor [m]; k: conductividad [W/(m·K)]; R [m²K/W].
+
+**Aplicación en CC:** Referencia térmica para comparar envolventes y cubiertas.
+
+**Ejemplo:** Resistencia total 2 m²K/W → U = 0.5 W/m²K.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Referencia general; puentes térmicos y materiales requieren datos.
+
+
+
+### Tiempo de reverberación de Sabine
+
+**Familia:** ambiente · **Tipo matemático:** Física matemática
+
+**Ecuación:** RT₆₀ = 0.161 · V / A_abs
+
+**Variables/unidades:** V: volumen [m³]; A_abs: absorción equivalente [m² sabin]; T [s].
+
+**Aplicación en CC:** Relaciona volumen y absorción acústica del recinto.
+
+**Ejemplo:** 60 m³ y 12 m² sabin → T ≈ 0.805 s.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Modelo ideal de campo difuso, no medición acústica.
+
+
+
+### Diferencia de presión por viento
+
+**Familia:** ambiente · **Tipo matemático:** Física matemática
+
+**Ecuación:** Δp = ½ ρ v² ΔCₚ
+
+**Variables/unidades:** ρ: densidad [kg/m³]; v: velocidad [m/s]; ΔCₚ adimensional; Δp [Pa].
+
+**Aplicación en CC:** Explica el indicador de presión entre fachadas con distinto coeficiente.
+
+**Ejemplo:** ρ=1.2, v=3 y ΔCₚ=0.5 → 2.7 Pa.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Referencia física; depende de viento real y geometría.
+
+
+
+### Autonomía espacial de luz diurna
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** sDA = 100 · A_criterio / A_total
+
+**Variables/unidades:** A_criterio: superficie que logra el criterio anual; áreas [m²].
+
+**Aplicación en CC:** Resume cobertura de luz durante horas de ocupación.
+
+**Ejemplo:** 40 m² de 50 cumplen un criterio definido → 80 %.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** El catálogo registra el concepto; requiere simulación y calendario.
+
+
+
+### Exposición solar anual
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** ASE = 100 · A_exceso / A_total
+
+**Variables/unidades:** A_exceso: área que supera el criterio anual de sol directo [m²].
+
+**Aplicación en CC:** Detecta superficies potencialmente expuestas a sol directo excesivo.
+
+**Ejemplo:** 5 m² de 50 superan criterio → 10 %.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No afirmar simulación anual sin ejecución comprobada.
+
+
+
+### Reflectancia media ponderada
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** ρ̄ = Σ Aᵢρᵢ / Σ Aᵢ
+
+**Variables/unidades:** Aᵢ: superficie [m²]; ρᵢ: reflectancia en 0–1.
+
+**Aplicación en CC:** Relaciona acabados de diferente reflectancia con luz interior.
+
+**Ejemplo:** 20 m² a 0.7, 10 m² a 0.4 → 0.6.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No confundir reflectancia con RGB ni calidad absoluta.
+
+
+
+### Fracción temporal de confort
+
+**Familia:** ambiente · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** f = t_confort / t_ocupación
+
+**Variables/unidades:** Tiempos en las mismas unidades; f: fracción.
+
+**Aplicación en CC:** Resume el tiempo en el que se satisface un criterio de confort definido.
+
+**Ejemplo:** 6 h de 8 h → 75 %.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Modelo, clima y horas ocupadas deben estar declarados.
+
+
+
+### Compacidad rectangular
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** C = A / A_enc
+
+**Variables/unidades:** A: área de forma [m²]; A_enc: área del rectángulo envolvente [m²].
+
+**Aplicación en CC:** Compara uso de la envolvente de un recinto.
+
+**Ejemplo:** 18 de 20 m² → C = 0.90.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No impone rectangularidad si el diseño requiere otra forma.
+
+
+
+### Compacidad normalizada por perímetro
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** C = 4√A / P
+
+**Variables/unidades:** A: área [m²]; P: perímetro [m].
+
+**Aplicación en CC:** Resume relación huella-perímetro; para un cuadrado vale uno.
+
+**Ejemplo:** Cuadrado de 5 m: A=25, P=20 → C=1.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Comparación geométrica; en otras formas puede superar uno.
+
+
+
+### Convexidad de un espacio
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** C = A / A_convexa
+
+**Variables/unidades:** A: superficie de un polígono [m²]; A_convexa: envolvente convexa [m²].
+
+**Aplicación en CC:** Describe concavidad de espacios, patios y exteriores.
+
+**Ejemplo:** 18 m² en una envolvente de 24 m² → 0.75.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Los vacíos y contornos deben tratarse coherentemente.
+
+
+
+### Intersección sobre unión de formas
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** IoU = A(X∩Y) / A(X∪Y)
+
+**Variables/unidades:** X,Y: geometrías comparables; IoU adimensional.
+
+**Aplicación en CC:** Cuantifica similitud al comparar planta, reflejo o giro.
+
+**Ejemplo:** Intersección 8 m², unión 12 m² → 0.667.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Comparar mismo sistema de coordenadas y no confundir con cumplimiento.
+
+
+
+### Fracción de fachada con vanos
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** r = A_vanos / A_fachada
+
+**Variables/unidades:** Áreas [m²]; r adimensional.
+
+**Aplicación en CC:** Relaciona llenos y vacíos del alzado.
+
+**Ejemplo:** 12 de 40 m² → 30 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Iluminación, estructura y privacidad se comprueban aparte.
+
+
+
+### Variación del ritmo entre vanos
+
+**Familia:** forma · **Tipo matemático:** Estadística
+
+**Ecuación:** CV = σ_d / μ_d
+
+**Variables/unidades:** d: separaciones entre ejes [m]; σ desviación; μ media.
+
+**Aplicación en CC:** Referencia estadística para describir regularidad del ritmo de fachada.
+
+**Ejemplo:** Separaciones iguales de 2 m → CV = 0.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** No afirma que la función use exactamente esta normalización.
+
+
+
+### Dimensión fractal por cajas
+
+**Familia:** forma · **Tipo matemático:** Teoría de información y señal
+
+**Ecuación:** D ≈ −Δln N(ε) / Δln ε
+
+**Variables/unidades:** ε: tamaño de caja; N: cajas ocupadas; D adimensional.
+
+**Aplicación en CC:** Describe complejidad a varias escalas en alzado.
+
+**Ejemplo:** Al reducir ε a la mitad, N se duplica → D≈1.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Depende del intervalo de escalas y discretización.
+
+
+
+### Energía de bandas de ondículas
+
+**Familia:** forma · **Tipo matemático:** Teoría de información y señal
+
+**Ecuación:** Eⱼ = Σₖ abs(cⱼₖ)²; pⱼ = Eⱼ / Σ Eⱼ
+
+**Variables/unidades:** c: coeficientes de una transformada; p: fracción de energía.
+
+**Aplicación en CC:** Resume estructura de un perfil en distintas escalas.
+
+**Ejemplo:** Energías 3, 1 → fracciones 0.75 y 0.25.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Referencia general de ondículas; no exponer filtros ni reglas internas.
+
+
+
+### Fracción de área de color
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** pᵢ = Aᵢ / Σ Aⱼ
+
+**Variables/unidades:** Aᵢ: área visible de una clase de color [m²].
+
+**Aplicación en CC:** Mide distribución de color o materiales en una vista.
+
+**Ejemplo:** 6, 3, 1 m² → 0.6, 0.3, 0.1.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Ninguna proporción de color es obligatoria universalmente.
+
+
+
+### Distancia angular de matiz
+
+**Familia:** forma · **Tipo matemático:** Geometría computacional
+
+**Ecuación:** d = min(abs(h₁−h₂), 360°−abs(h₁−h₂))
+
+**Variables/unidades:** h: ángulo de matiz en grados; d [°].
+
+**Aplicación en CC:** Compara cercanía o contraste cromático circular.
+
+**Ejemplo:** 350° y 10° → d=20°.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** El espacio de color y calibración influyen en percepción.
+
+
+
+### Divergencia de Kullback–Leibler
+
+**Familia:** forma · **Tipo matemático:** Teoría de información y señal
+
+**Ecuación:** D_KL(p∥q) = Σ pᵢ ln(pᵢ/qᵢ)
+
+**Variables/unidades:** p y q: distribuciones normalizadas; resultado adimensional.
+
+**Aplicación en CC:** Compara repartos de materiales, tonos o clases.
+
+**Ejemplo:** Distribuciones idénticas → D_KL=0.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No es distancia simétrica; si q=0 donde p>0, requiere tratamiento.
+
+
+
+### Relación huella–peralte de escalera
+
+**Familia:** forma · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** B = 2r + t
+
+**Variables/unidades:** r: peralte y t: huella [m]; B [m].
+
+**Aplicación en CC:** Expresa una relación de proporción de peldaños.
+
+**Ejemplo:** r=0.17 m, t=0.29 m → B=0.63 m.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Referencia de Blondel; norma local, desembarco y accesibilidad son independientes.
+
+
+
+### Distorsión relativa de entrepiso
+
+**Familia:** estructura · **Tipo matemático:** Cálculo diferencial
+
+**Ecuación:** θ = Δ / h
+
+**Variables/unidades:** Δ: desplazamiento relativo lateral [m]; h: altura de entrepiso [m].
+
+**Aplicación en CC:** Describe deformación relativa bajo una solicitación definida.
+
+**Ejemplo:** Δ=0.006 m, h=3 m → θ=0.002.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Indicador declarado; límites y modelo requieren cálculo profesional.
+
+
+
+### Relación demanda–capacidad
+
+**Familia:** estructura · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** η = D / C
+
+**Variables/unidades:** D y C en unidades compatibles; η adimensional.
+
+**Aplicación en CC:** Compara solicitación calculada frente a resistencia o capacidad.
+
+**Ejemplo:** D=40, C=80 de unidades iguales → η=0.5.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Una razón aislada no verifica todas las combinaciones.
+
+
+
+### Fracción de flecha admisible
+
+**Familia:** estructura · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** η_f = δ_calc / δ_adm
+
+**Variables/unidades:** δ_calc y δ_adm: flechas [mm].
+
+**Aplicación en CC:** Compara deformación de un elemento con un criterio admisible.
+
+**Ejemplo:** 5 mm frente a 10 mm → 0.5.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** La flecha de servicio y largo plazo debe verificarse por especialista.
+
+
+
+### Presión de contacto simplificada
+
+**Familia:** estructura · **Tipo matemático:** Física matemática
+
+**Ecuación:** q = N / A
+
+**Variables/unidades:** N: fuerza normal [kN]; A: superficie [m²]; q [kPa].
+
+**Aplicación en CC:** Referencia para relacionar reacción vertical con área de apoyo.
+
+**Ejemplo:** 100 kN en 4 m² → 25 kPa.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Sólo caso ideal uniforme; geotecnia, excentricidad y estabilidad se revisan aparte.
+
+
+
+### Relación de rigidez entre pisos
+
+**Familia:** estructura · **Tipo matemático:** Física matemática
+
+**Ecuación:** r = k_inferior / k_superior
+
+**Variables/unidades:** k: rigidez lateral en unidades iguales.
+
+**Aplicación en CC:** Permite identificar contraste de rigidez vertical entre niveles.
+
+**Ejemplo:** 200 frente a 400 unidades → r=0.5.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No clasifica piso débil sin criterio normativo y modelo.
+
+
+
+### Masa de refuerzo por superficie
+
+**Familia:** estructura · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** mₐ = m_acero / A
+
+**Variables/unidades:** m_acero [kg]; A construida [m²]; mₐ [kg/m²].
+
+**Aplicación en CC:** Resume intensidad de acero y facilita comparar cantidades.
+
+**Ejemplo:** 800 kg en 80 m² → 10 kg/m².
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No es receta de armado ni sustituye revisión resistente.
+
+
+
+### Equilibrio estático
+
+**Familia:** estructura · **Tipo matemático:** Física matemática
+
+**Ecuación:** ΣF = 0; ΣM = 0
+
+**Variables/unidades:** F: fuerzas [N]; M: momentos [N·m].
+
+**Aplicación en CC:** Explica el balance de fuerzas y momentos que se comprueba en análisis de elementos.
+
+**Ejemplo:** Dos fuerzas opuestas de 10 N se equilibran si también cierran momentos.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** Referencia general; no certifica un modelo estructural.
+
+
+
+### Pendiente geométrica de un conducto
+
+**Familia:** hidraulica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** S = Δz / L; S_% = 100 S
+
+**Variables/unidades:** Δz: diferencia vertical [m]; L: longitud horizontal [m].
+
+**Aplicación en CC:** Representa la pendiente a lo largo de un tramo.
+
+**Ejemplo:** 0.10 m en 5 m → 2 %.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No fijar pendiente normativa sin uso, diámetro y revisión.
+
+
+
+### Razón de carga hidráulica disponible
+
+**Familia:** hidraulica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = H_disp / H_req
+
+**Variables/unidades:** H: carga en la misma unidad [m de columna de agua].
+
+**Aplicación en CC:** Compara carga disponible con demanda del punto de consumo.
+
+**Ejemplo:** 12 m frente a 8 m → r=1.5.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Indicador declarado, depende de red y condiciones.
+
+
+
+### Intensidad de tendido de tuberías
+
+**Familia:** hidraulica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** ℓₐ = Σ Lᵢ / A
+
+**Variables/unidades:** Lᵢ: longitudes [m]; A construida [m²].
+
+**Aplicación en CC:** Ayuda a comparar recorridos y cuantificar partidas.
+
+**Ejemplo:** 50 m de tubería en 100 m² → 0.5 m/m².
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No juzga calidad sin verificar trazado y servicio.
+
+
+
+### Captación pluvial potencial
+
+**Familia:** hidraulica · **Tipo matemático:** Física matemática
+
+**Ecuación:** V = P · A · η
+
+**Variables/unidades:** P: lámina de lluvia [m]; A: superficie captadora [m²]; η: eficiencia; V [m³].
+
+**Aplicación en CC:** Explica el indicador de captación frente a demanda de agua no potable.
+
+**Ejemplo:** 0.10 m, 50 m², η=0.8 → 4 m³.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Referencia general, no prueba disponibilidad anual ni calidad del agua.
+
+
+
+### Consumo hídrico por ocupante
+
+**Familia:** hidraulica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** qₚ = V / (n · t)
+
+**Variables/unidades:** V: volumen [L]; n: ocupantes; t: días; qₚ [L/(persona·día)].
+
+**Aplicación en CC:** Normaliza demanda o consumo para compararlos.
+
+**Ejemplo:** 300 L en un día para 3 personas → 100 L/persona/día.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Ejemplo ficticio, no valor recomendado.
+
+
+
+### Densidad de potencia de iluminación
+
+**Familia:** electrica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** DPI = P / A
+
+**Variables/unidades:** P: potencia de iluminación [W]; A: superficie [m²]; DPI [W/m²].
+
+**Aplicación en CC:** Describe potencia instalada o prevista por superficie.
+
+**Ejemplo:** 200 W en 40 m² → 5 W/m².
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No equivale a iluminancia ni a consumo anual.
+
+
+
+### Desbalance de cargas respecto a media
+
+**Familia:** electrica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = 100 · max abs(Iᵢ − Ī) / Ī
+
+**Variables/unidades:** Iᵢ: corrientes o cargas comparables; Ī: media; r [%].
+
+**Aplicación en CC:** Referencia para cuantificar desigualdad entre fases.
+
+**Ejemplo:** Corrientes 9, 10, 11 A → 10 %.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Definición ilustrativa, verificación de instalación y norma por especialista.
+
+
+
+### Centroide de cargas eléctricas
+
+**Familia:** electrica · **Tipo matemático:** Álgebra lineal
+
+**Ecuación:** x̄ = Σ Pᵢxᵢ / Σ Pᵢ; ȳ análogo
+
+**Variables/unidades:** Pᵢ: magnitudes de carga; xᵢ,yᵢ: posiciones [m].
+
+**Aplicación en CC:** Explica criterio de cercanía del tablero a centros de demanda.
+
+**Ejemplo:** Cargas 1 y 3 en x=0 y 4 m → x̄=3 m.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** El centroide no considera por sí solo rutas ni restricciones.
+
+
+
+### Fracción de autosuficiencia solar
+
+**Familia:** electrica · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = E_PV / E_demanda
+
+**Variables/unidades:** E: energía en periodo comparable [kWh].
+
+**Aplicación en CC:** Compara energía fotovoltaica prevista con consumo.
+
+**Ejemplo:** 300 kWh frente a 500 kWh → 60 %.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No significa autoconsumo real por diferencias horarias.
+
+
+
+### Desbalance volumétrico de tierras
+
+**Familia:** sitio · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** b = abs(V_c−V_r) / (V_c+V_r)
+
+**Variables/unidades:** V_c: corte; V_r: relleno [m³]; b adimensional.
+
+**Aplicación en CC:** Describe equilibrio de movimientos de terreno.
+
+**Ejemplo:** Corte 30, relleno 20 m³ → b=0.2.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** Volúmenes requieren levantamiento y factores de material.
+
+
+
+### Desnivel medio entre plataformas
+
+**Familia:** sitio · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** h = Δz / n
+
+**Variables/unidades:** Δz: desnivel total [m]; n: intervalos de nivel.
+
+**Aplicación en CC:** Expresa distribución vertical media en plataformas.
+
+**Ejemplo:** 6 m en 3 intervalos → 2 m por intervalo.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No define altura de contenciones ni estabilidad.
+
+
+
+### Conservación de elementos existentes
+
+**Familia:** sitio · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** f = n_conservados / n_existentes
+
+**Variables/unidades:** n: conteos de elementos inventariados.
+
+**Aplicación en CC:** Resume conservación de árboles u otros elementos registrados.
+
+**Ejemplo:** 8 de 10 → 80 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** El estado y valor de cada elemento requieren inspección.
+
+
+
+### Fracción descubierta del terreno
+
+**Familia:** sitio · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = A_desc / A_lote
+
+**Variables/unidades:** Áreas [m²]; r adimensional.
+
+**Aplicación en CC:** Compara superficie abierta frente a predio.
+
+**Ejemplo:** 25 de 100 m² → 25 %.
+
+**Evidencia:** Medidor declarado por función en el catálogo. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** No equivale a superficie permeable ni a licencia.
+
+
+
+### Cobertura del área permeable requerida
+
+**Familia:** sitio · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** r = A_permeable / A_req
+
+**Variables/unidades:** Áreas [m²]; r adimensional.
+
+**Aplicación en CC:** Relaciona permeabilidad estimada con exigencia del proyecto.
+
+**Ejemplo:** 30 frente a 25 m² → r=1.2.
+
+**Evidencia:** Indicador con núcleo de normalización declarado. La variable y su medida constan en el inventario de código; no se afirma que tenga datos ni se haya ejecutado en un proyecto real.
+
+**Límite:** La exigencia depende de fuente normativa y condición real.
+
+
+
+### Gradiente de elevación aproximado
+
+**Familia:** sitio · **Tipo matemático:** Cálculo diferencial
+
+**Ecuación:** ∂z/∂x ≈ [z(x+h)−z(x−h)] / (2h)
+
+**Variables/unidades:** z: altura [m]; h: separación [m]; gradiente adimensional.
+
+**Aplicación en CC:** Estima variación local sobre una malla de terreno o relieve.
+
+**Ejemplo:** Alturas 2 y 2.4 m a ambos lados con h=1 m → 0.2.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** La aproximación depende de resolución y calidad de datos.
+
+
+
+### Normalización lineal acotada
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = clip((x−a)/(b−a),0,1)
+
+**Variables/unidades:** x: valor bruto; a,b: límites genéricos compatibles; s adimensional.
+
+**Aplicación en CC:** Expresa una transición monotónica de indicador a escala 0–1.
+
+**Ejemplo:** x=6, a=0, b=10 → s=0.6.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Límites ficticios; el caso de extremos iguales se trata aparte.
+
+
+
+### Pertenencia trapezoidal
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** μ(x)=max(0,min((x−a)/(b−a),1,(d−x)/(d−c)))
+
+**Variables/unidades:** a<b≤c<d: puntos de una escala genérica.
+
+**Aplicación en CC:** Describe preferencia máxima en un intervalo y transición a sus lados.
+
+**Ejemplo:** a=0,b=2,c=4,d=6; x=3 → μ=1.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** No confundir pertenencia difusa con probabilidad.
+
+
+
+### Afinidad gaussiana
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = exp(−(x−μ)²/(2σ²))
+
+**Variables/unidades:** μ: centro; σ>0: escala compatible con x.
+
+**Aplicación en CC:** Ilustra cercanía suave a una referencia, sin umbral rígido.
+
+**Ejemplo:** x=μ → s=1.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Expresión estándar ilustrativa, parámetros internos no publicados.
+
+
+
+### Transformación sigmoidal
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = 1/(1+exp(−k(x−x₀)))
+
+**Variables/unidades:** k: pendiente; x₀: punto medio; s en 0–1.
+
+**Aplicación en CC:** Representa transición suave de un indicador.
+
+**Ejemplo:** x=x₀ → s=0.5.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Una salida sigmoidal no es necesariamente probabilidad calibrada.
+
+
+
+### Escala logarítmica normalizada
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = clip((ln x−ln a)/(ln b−ln a),0,1)
+
+**Variables/unidades:** x,a,b positivos en la misma unidad, a≠b; s adimensional.
+
+**Aplicación en CC:** Ilustra una transformación con rendimiento decreciente.
+
+**Ejemplo:** x=2, a=1, b=4 → ln2/ln4 = 0.5.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Modelo general de rampa logarítmica; parámetros de la variable no se publican.
+
+
+
+### Decaimiento exponencial
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = exp(−λx)
+
+**Variables/unidades:** x≥0: cantidad; λ: inversa de su unidad.
+
+**Aplicación en CC:** Modela pérdida progresiva de afinidad con distancia o magnitud.
+
+**Ejemplo:** λx=1 → s≈0.368.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Ejemplo matemático genérico, sin parámetros privados.
+
+
+
+### Curva potencial de valoración
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = t^γ
+
+**Variables/unidades:** t: rampa normalizada en 0–1; γ>0.
+
+**Aplicación en CC:** Permite responder de modo no lineal a una proporción.
+
+**Ejemplo:** x=0.5, γ=2 → s=0.25.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** No revela el exponente asignado a ninguna variable.
+
+
+
+### Complemento de un indicador
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = 1−x
+
+**Variables/unidades:** x en 0–1; s en 0–1.
+
+**Aplicación en CC:** Invierte un indicador cuya magnitud representa incumplimiento o presencia indeseable.
+
+**Ejemplo:** x=0.2 → s=0.8.
+
+**Evidencia:** Núcleo matemático identificado por lectura estática; no se afirma uso integral.
+
+**Límite:** No transforma un error crítico en permiso de adopción.
+
+
+
+### Entropía de alternativas de recorrido
+
+**Familia:** evaluacion · **Tipo matemático:** Teoría de información y señal
+
+**Ecuación:** H = −Σ pᵢ ln pᵢ
+
+**Variables/unidades:** pᵢ: distribución normalizada sobre alternativas; H en nats.
+
+**Aplicación en CC:** Describe dispersión de opciones de un recorrido.
+
+**Ejemplo:** Dos opciones equiprobables → H=ln2.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Referencia de Shannon; la distribución concreta se define por caso.
+
+
+
+### Distancia Fisher–Rao entre distribuciones
+
+**Familia:** evaluacion · **Tipo matemático:** Teoría de información y señal
+
+**Ecuación:** d = 2 acos(Σ √(pᵢqᵢ))
+
+**Variables/unidades:** p y q: distribuciones categóricas normalizadas.
+
+**Aplicación en CC:** Explica una métrica estadística para comparar repartos de características.
+
+**Ejemplo:** p=q → d=0.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** Referencia estándar para distribuciones categóricas; no implica aprendizaje ejecutado.
+
+
+
+### Entropía cruzada de clasificación
+
+**Familia:** evaluacion · **Tipo matemático:** Teoría de información y señal
+
+**Ecuación:** H(p,q) = −Σ pᵢ ln qᵢ
+
+**Variables/unidades:** p: distribución objetivo; q: distribución predicha; resultado en nats.
+
+**Aplicación en CC:** Explica una función de pérdida del ámbito de entrenamiento del modelo.
+
+**Ejemplo:** Objetivo [1,0] y predicción [0.8,0.2] → −ln0.8≈0.223.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** Código de pérdida identificado; no acredita entrenamiento ni despliegue.
+
+
+
+### Media de remuestreo bootstrap
+
+**Familia:** evaluacion · **Tipo matemático:** Estadística
+
+**Ecuación:** μ̂_b = (1/n) Σ xᵢ*
+
+**Variables/unidades:** xᵢ*: muestra remuestreada con reemplazo; n: tamaño.
+
+**Aplicación en CC:** Permite estudiar variabilidad empírica de promedios o resultados de pruebas.
+
+**Ejemplo:** Muestra [2,4,4] → media 3.33.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** Intervalo e interpretación dependen de la muestra y supuesto de remuestreo.
+
+
+
+### Interpolación cúbica de Hermite
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** p(t)=h₀₀(t)y₀+h₁₀(t)hm₀+h₀₁(t)y₁+h₁₁(t)hm₁
+
+**Variables/unidades:** h₀₀=2t³−3t²+1; h₁₀=t³−2t²+t; h₀₁=−2t³+3t²; h₁₁=t³−t²; t∈[0,1].
+
+**Aplicación en CC:** Interpola suavemente mediciones entre puntos definidos; las tangentes se condicionan a monotonía.
+
+**Ejemplo:** t=0 → p=y₀; t=1 → p=y₁.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Las tangentes y la saturación dependen de los puntos.
+
+
+
+### Transición cúbica suavizada
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = 3t² − 2t³
+
+**Variables/unidades:** t: rampa normalizada 0–1; s adimensional.
+
+**Aplicación en CC:** Modula la transición entre dos estados sin discontinuidad de derivada en extremos.
+
+**Ejemplo:** t=0.5 → s=0.5; s′(0)=s′(1)=0.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** No altera los límites de una regla dura.
+
+
+
+### Media generalizada de potencias
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** Mₚ = (Σ wᵢxᵢ^p / Σ wᵢ)^(1/p)
+
+**Variables/unidades:** xᵢ>0: indicadores; wᵢ≥0: pesos genéricos; p≠0.
+
+**Aplicación en CC:** Agrega mediciones con diferentes grados de compensación; límite p=0 corresponde a media geométrica.
+
+**Ejemplo:** p=1, pesos iguales, x=0.2 y 0.8 → 0.5.
+
+**Evidencia:** Función matemática identificada y caso sintético AST comprobado. No equivale a ejecución integrada.
+
+**Límite:** No publica selección de p ni de pesos internos.
+
+
+
+### Interpolación bilineal de tabla
+
+**Familia:** evaluacion · **Tipo matemático:** Álgebra y proporciones
+
+**Ecuación:** f(s,t)=(1−s)(1−t)f₀₀+s(1−t)f₁₀+(1−s)tf₀₁+stf₁₁
+
+**Variables/unidades:** s,t: posiciones normalizadas de dos ejes; fᵢⱼ: valores tabulados.
+
+**Aplicación en CC:** Aproxima un valor intermedio cuando dos magnitudes cambian a la vez.
+
+**Ejemplo:** Centro de una tabla 0,2,4,6 → 3.
+
+**Evidencia:** Función matemática identificada y caso sintético AST comprobado. No equivale a ejecución integrada.
+
+**Límite:** Fuera del dominio, conservar criterio explícito; no extrapolar sin evidencia.
+
+
+
+### Pertenencia de campana generalizada
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** μ(x) = 1 / (1+abs((x−c)/a)^(2b))
+
+**Variables/unidades:** c: centro; a>0: ancho; b>0: pendiente.
+
+**Aplicación en CC:** Representa pertenencia gradual a un concepto lingüístico, como proporción o confort.
+
+**Ejemplo:** x=c → μ=1; abs(x−c)=a → μ=0.5.
+
+**Evidencia:** Núcleo matemático identificado en código vivo y comprobado con un caso sintético aislado. No acredita uso integral ni todos sus consumidores.
+
+**Límite:** Pertenencia no es probabilidad ni aprobación normativa.
+
+
+
+### Inferencia difusa de orden cero
+
+**Familia:** evaluacion · **Tipo matemático:** Funciones no lineales y lógica difusa
+
+**Ecuación:** s = Σ μᵢ(x) zᵢ / Σ μᵢ(x)
+
+**Variables/unidades:** μᵢ: pertenencias; zᵢ: salidas de reglas; suma de μ positiva.
+
+**Aplicación en CC:** Combina evaluaciones lingüísticas solapadas en una calificación continua.
+
+**Ejemplo:** μ=0.5 y 0.5; z=0.2 y 0.8 → s=0.5.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** Modelo de referencia; no se exponen reglas particulares ni calibración.
+
+
+
+### Integración sucesiva de giro y flecha
+
+**Familia:** estructura · **Tipo matemático:** Cálculo integral
+
+**Ecuación:** θ(b)−θ(a)=∫ₐᵇ y″(x) dx; y(b)−y(a)=∫ₐᵇ θ(x) dx
+
+**Variables/unidades:** y: desplazamiento [m]; θ: pendiente; x [m]; y″ [1/m].
+
+**Aplicación en CC:** El cálculo de comprobación de vigas integra la curvatura para recuperar giro y flecha entre cambios de carga y rigidez.
+
+**Ejemplo:** Curvatura constante −0.001 m⁻¹ en 2 m → cambio de giro −0.002.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** Convención de signos, condiciones de apoyo y rigidez deben ser consistentes; no es diseño certificado.
+
+
+
+### Integral de momento por intervalo polinómico
+
+**Familia:** estructura · **Tipo matemático:** Cálculo integral
+
+**Ecuación:** ∫₀ʰ (c₀+c₁x+c₂x²) dx = c₀h+c₁h²/2+c₂h³/3
+
+**Variables/unidades:** x,h [m]; c₀ [N·m], c₁ [N], c₂ [N/m]; integral [N·m²].
+
+**Aplicación en CC:** Describe el método de integración del diagrama de momento por tramos de carga.
+
+**Ejemplo:** c₀=2 N·m constante y h=3 m → integral 6 N·m².
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** La deformación depende del producto EI y las condiciones de contorno.
+
+
+
+### Integral discreta de corte y relleno
+
+**Familia:** sitio · **Tipo matemático:** Cálculo integral
+
+**Ecuación:** V_c≈Σ Aᵢ max(Δzᵢ,0); V_r≈Σ Aᵢ max(−Δzᵢ,0)
+
+**Variables/unidades:** Aᵢ: área de celda [m²]; Δz: terreno natural−superficie de proyecto [m]; V [m³].
+
+**Aplicación en CC:** Cuantifica por separado corte y relleno sobre la malla de una plataforma, sin compensarlos antes de medir.
+
+**Ejemplo:** Dos celdas de 4 m² con Δz=0.5 y −0.25 m → corte 2 m³ y relleno 1 m³.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** La resolución, cobertura del levantamiento y niveles reales limitan precisión.
+
+
+
+### Ecuación diferencial de balance térmico discreta
+
+**Familia:** ambiente · **Tipo matemático:** Cálculo diferencial
+
+**Ecuación:** C(Tₖ₊₁−Tₖ)/Δt + K Tₖ₊₁ = bₖ
+
+**Variables/unidades:** T: vector de temperaturas; C matriz de capacidades [J/K]; K conductancias [W/K]; b aporte [W]; Δt [s].
+
+**Aplicación en CC:** Explica el paso temporal implícito de un modelo de nodos térmicos.
+
+**Ejemplo:** Si un nodo no pierde calor, b=100 W, C=10 000 J/K y Δt=60 s → ΔT=0.6 K.
+
+**Evidencia:** Método identificado por lectura estática. La expresión estándar ilustra el cálculo; no se acredita ejecución integrada.
+
+**Límite:** No acredita resultados anuales ni simulación profesional de climatización.
+
+
+
+### Gradiente de luminancia logarítmica
+
+**Familia:** ambiente · **Tipo matemático:** Cálculo diferencial
+
+**Ecuación:** E≈(1/A)∫Ω abs(∇ ln(L/L₀))² dA
+
+**Variables/unidades:** L: luminancia positiva; L₀ referencia de luminancia; ∇ derivada espacial; A área de evaluación.
+
+**Aplicación en CC:** Ilustra un descriptor técnico de variaciones espaciales de luz: campo de luminancia y energía del gradiente.
+
+**Ejemplo:** Si L es constante en toda la zona, el gradiente es cero.
+
+**Evidencia:** Referencia matemática asociada a indicador catalogado. La expresión general explica la magnitud, no acredita que el motor use exactamente esta fórmula.
+
+**Límite:** Referencia matemática del descriptor declarado; el tratamiento exacto y ponderación permanecen privados.
