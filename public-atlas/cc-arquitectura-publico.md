@@ -16343,3 +16343,406 @@ Error comprobado · Existe un caso reproducible con diferencia entre lo esperado
 Propuesto · Hay una intención o un criterio documentado pendiente de implementación.
 
 Retirado · Se conserva como antecedente y se identifica el alcance que dejó de estar vigente.
+
+
+## Catálogo matemático ampliado y registros del sistema
+[Matemáticas aplicadas](https://gooddany-ux.github.io/matematicas.html) · [Registros](https://gooddany-ux.github.io/registros.html)
+
+# Catálogo público de ecuaciones y criterios matemáticos · CC Arquitectura
+Corte 26-dic-2026. Fórmulas generales educativas, ejemplos sintéticos, no implementación propietaria ni prueba integral. Método identificado = lectura estática de implementación pertinente, no ejecución; referencia = matemática aplicable, sin acreditar implementación exacta. Los 575 conceptos del catálogo interno no equivalen a 575 probabilidades.
+
+## 01 · Habitar: programa, espacio y recorridos
+Traducir el programa arquitectónico en superficies, relaciones y trayectos medibles.
+
+### Distancia euclidiana y Pitágoras
+Expresión: d = √[(x₂ − x₁)² + (y₂ − y₁)²]
+Variables y unidades: x, y: coordenadas [m]; d: distancia [m].
+Aplicación: Mide separación recta de puntos y ayuda a controlar dimensiones.
+Ejemplo sintético: Si los desplazamientos son 3 m y 4 m, d = √25 = 5 m.
+Estado: Método identificado por lectura del código. Distancias y normas euclidianas se identificaron en código. No equivale a ruta caminable.
+
+### Área y huecos de un recinto
+Expresión: A = Aₑ − Σ Aₕ
+Variables y unidades: Aₑ: área exterior [m²]; Aₕ: huecos disjuntos [m²]; A: superficie [m²].
+Aplicación: Cuantifica área útil descontando los huecos; los que se superponen deben unirse antes.
+Ejemplo sintético: Recinto de 5 × 4 m, hueco de 2 m²: A = 20 − 2 = 18 m².
+Estado: Método identificado por lectura del código. Operaciones de polígonos y huecos verificadas estáticamente.
+
+### Ancho libre geométrico
+Expresión: b = 2r
+Variables y unidades: r: radio del disco de paso [m]; b: ancho del paso [m].
+Aplicación: Un modelo geométrico de cuerpo circular permite evaluar recorridos con obstáculos.
+Ejemplo sintético: Si el radio admisible es 0.45 m, el ancho modelado es 0.90 m.
+Estado: Método identificado por lectura del código. Se identificó búsqueda del ancho en superficie transitable. El ejemplo no certifica accesibilidad.
+
+### Conectividad y grafo de recintos
+Expresión: G = (V, E); L(P) = Σ ℓₑ
+Variables y unidades: V: recintos; E: conexiones; ℓₑ: longitud de arista [m]; L: longitud de ruta [m].
+Aplicación: Representa conexiones reales y compara trayectos sobre una red. La suma es una referencia de análisis de grafos.
+Ejemplo sintético: Ruta hipotética de 2 m, 3 m y 4 m: L = 9 m, aunque los extremos estén a 5 m en línea recta.
+Estado: Método identificado por lectura del código. Grafo y recorrido identificados; la expresión simple es didáctica, no el algoritmo completo.
+
+### Fracción por cuadrante
+Expresión: fᵢ = A(R ∩ Qᵢ) / A(R)
+Variables y unidades: R: polígono útil; Qᵢ: sector del marco local; áreas [m²]; fᵢ: adimensional.
+Aplicación: Distribuye área por intersección con ejes locales sin duplicar lo que cruza un eje.
+Ejemplo sintético: Área útil 40 m², 12 m² en un cuadrante: f = 0.30 (30%).
+Estado: Método identificado por lectura del código. Medición por cuadrante y por nivel identificada. No exige cuatro sectores iguales.
+
+## 02 · Ambiente: luz, sol, sombra y energía
+Relacionar la geometría con el sitio, orientación y condiciones ambientales.
+
+### Altura solar
+Expresión: sin α = sin φ · sin δ + cos φ · cos δ · cos ω
+Variables y unidades: φ: latitud; δ: declinación; ω: ángulo horario; α: altura solar [ángulos].
+Aplicación: Determina la altura geométrica del sol, fundamento de sombras y asoleamiento.
+Ejemplo sintético: Caso ideal φ = δ = ω = 0°: sin α = 1; α = 90°.
+Estado: Método identificado por lectura del código. Trigonometría solar identificada. Fecha, zona horaria y refracción pueden importar.
+
+### Sombra de obstáculo vertical
+Expresión: s = h / tan α
+Variables y unidades: h: altura [m]; α: altura solar; s: longitud horizontal [m].
+Aplicación: Relaciona altura del elemento y longitud de sombra sobre plano horizontal en condición ideal.
+Ejemplo sintético: h = 3 m, α = 45°: s = 3 m.
+Estado: Método identificado por lectura del código. Geometría de sombra identificada; expresión estándar simplificada, no sustituye geometría completa.
+
+### Irradiación acumulada
+Expresión: H = ∫ G(t) dt ≈ Σ Gᵢ Δtᵢ
+Variables y unidades: G: irradiancia [kW/m²]; t: tiempo [h]; H: irradiación [kWh/m²].
+Aplicación: Acumula energía sobre un plano mediante integración o sumatoria temporal.
+Ejemplo sintético: Dos horas a 0.5 y 0.7 kW/m²: H ≈ 1.2 kWh/m².
+Estado: Método identificado por lectura del código. Sumatoria discretizada solar identificada. Debe incluir incidencia, clima, horizonte y pérdidas apropiadas.
+
+### Balance térmico elemental
+Expresión: Q̇ = U A (T₁ − T₂)
+Variables y unidades: U [W/(m²·K)], A [m²], ΔT [K], Q̇ [W].
+Aplicación: Ilustra conducción térmica en una envolvente bajo hipótesis estacionaria.
+Ejemplo sintético: U = 0.5, A = 20 y ΔT = 10: Q̇ = 100 W.
+Estado: Referencia matemática aplicable; implementación exacta no demostrada. Referencia física estándar; se identificó balance térmico matricial, no se acredita esta expresión aislada como implementación exacta.
+
+## 03 · Forma: proporción, volumen y composición
+Medir alternativas sin confundir estética con física o norma.
+
+### Razón dimensional
+Expresión: r = L / W
+Variables y unidades: L: largo [m]; W: ancho [m]; r: razón adimensional.
+Aplicación: Describe esbeltez y proporción de un espacio o volumen.
+Ejemplo sintético: L = 6 m y W = 4 m: r = 1.5.
+Estado: Método identificado por lectura del código. Proporciones ancho, largo y alto confirmadas en el código; no existe una razón estética universal.
+
+### Volumen de prisma recto
+Expresión: V = A · h
+Variables y unidades: A: base [m²]; h: altura [m]; V: volumen [m³].
+Aplicación: Relaciona la planta y altura para una pieza geométrica ideal.
+Ejemplo sintético: A = 20 m² y h = 3 m: V = 60 m³.
+Estado: Referencia matemática aplicable; implementación exacta no demostrada. Referencia estándar para ilustrar volumen; la geometría real puede ser no prismática.
+
+### Centro ponderado de masas visuales
+Expresión: ȳ = Σ wᵢ yᵢ / Σ wᵢ
+Variables y unidades: yᵢ: posición [m]; wᵢ: peso visual relativo; ȳ: centro [m].
+Aplicación: Compara composiciones por distribución relativa del peso visual.
+Ejemplo sintético: Dos elementos con pesos 1 y 3, centros a 1 y 3 m: ȳ = 2.5 m.
+Estado: Método identificado por lectura del código. Se identificó centro de peso visual; no es centro de masa estructural.
+
+### Equilibrio respecto a un eje
+Expresión: M = Σ wᵢ (xᵢ − x₀)
+Variables y unidades: x: posición [m]; w: peso visual relativo; M: momento ponderado relativo.
+Aplicación: Ilustra distribución asimétrica o equilibrada alrededor de un eje.
+Ejemplo sintético: Dos pesos iguales a 1 m a cada lado del eje generan M = 0.
+Estado: Método identificado por lectura del código. Indicadores de equilibrio visual identificados. La cualidad estética exige juicio de diseño.
+
+### Área de triángulo
+Expresión: A = b h / 2
+Variables y unidades: b: base [m]; h: altura perpendicular [m]; A [m²].
+Aplicación: Fundamento de mediciones y descomposición de superficies trianguladas.
+Ejemplo sintético: b = 6 m y h = 4 m: A = 12 m².
+Estado: Referencia matemática aplicable; implementación exacta no demostrada. Referencia geométrica; la triangulación restringida sí aparece en código, sin afirmar esta fórmula como núcleo exacto.
+
+## 04 · Estructura: cargas, rigidez y deformación
+Física aplicada bajo condiciones de borde; las fórmulas de referencia no dimensionan una obra por sí solas.
+
+### Carga distribuida a una viga
+Expresión: q = p · bₜ
+Variables y unidades: p: carga superficial [kN/m²]; bₜ: ancho tributario [m]; q: carga lineal [kN/m].
+Aplicación: Convierte una carga superficial en carga lineal cuando el modelo tributario aplica.
+Ejemplo sintético: p = 4 kN/m² y bₜ = 2 m: q = 8 kN/m.
+Estado: Método identificado por lectura del código. Cargas y áreas tributarias se identificaron; los apoyos y combinaciones deben verificarse.
+
+### Momento en viga simplemente apoyada
+Expresión: Mₘₐₓ = qL²/8
+Variables y unidades: q: carga uniforme [kN/m]; L: claro [m]; M [kN·m].
+Aplicación: Caso clásico para referencia de equilibrio y contraste del cálculo.
+Ejemplo sintético: q = 4 kN/m, L = 4 m: Mₘₐₓ = 8 kN·m.
+Estado: Referencia matemática aplicable; implementación exacta no demostrada. Caso matemático estándar, no se aplica a cualquier viga ni acredita capacidad resistente.
+
+### Ecuación diferencial de flexión
+Expresión: EI · y″(x) = −M(x)
+Variables y unidades: E: módulo elástico [N/m²]; I: inercia [m⁴]; y: desplazamiento [m]; M [N·m].
+Aplicación: Conduce a giro y desplazamiento mediante integración y condiciones de borde; convención de signos indicada.
+Ejemplo sintético: Si M = 0 en un tramo y EI > 0, y″ = 0: la curva es lineal en ese tramo. Los apoyos determinan constantes.
+Estado: Método identificado por lectura del código. Doble integración por tramos encontrada. No sustituye análisis normativo ni firma profesional.
+
+### Periodo modal
+Expresión: T = 2π / √λ
+Variables y unidades: λ: autovalor dinámico [s⁻²]; T: periodo [s].
+Aplicación: Relaciona propiedades dinámicas de una idealización estructural con periodos de vibración.
+Ejemplo sintético: λ = 4 s⁻²: T = π ≈ 3.14 s.
+Estado: Método identificado por lectura del código. Conversión de autovalores a periodos identificada en adaptador estructural. Ejecución integral no certificada.
+
+## 05 · Hidráulica: continuidad, presión y pérdidas
+Relaciones físicas y dimensionamiento de instalaciones de agua; confirmar entradas, trazado y normativa.
+
+### Área de tubería circular
+Expresión: A = πD²/4
+Variables y unidades: D: diámetro interior [m]; A: área [m²].
+Aplicación: Determina superficie por la que circula agua.
+Ejemplo sintético: D = 0.04 m: A ≈ 0.001257 m².
+Estado: Método identificado por lectura del código. Cálculo de diámetro y área circular identificado.
+
+### Continuidad de caudal
+Expresión: Q = A v
+Variables y unidades: Q: caudal [m³/s]; A [m²]; v: velocidad media [m/s].
+Aplicación: Relación entre caudal, diámetro y velocidad; orienta selección de una sección.
+Ejemplo sintético: Q = 0.001 m³/s y A = 0.001 m²: v = 1 m/s.
+Estado: Método identificado por lectura del código. Velocidad por caudal y área encontrada; no certifica presión ni velocidad permisible.
+
+### Pérdida de carga Hazen–Williams
+Expresión: h_f = 10.67 L Q^1.852 / (C^1.852 D^4.87)
+Variables y unidades: Sistema SI: L y D [m], Q [m³/s], h_f [m], C: coeficiente empírico.
+Aplicación: Estima pérdida por fricción en tubería bajo hipótesis de esta relación empírica.
+Ejemplo sintético: Con L, D y C constantes, duplicar Q multiplica h_f por 2^1.852 ≈ 3.61.
+Estado: Método identificado por lectura del código. Método identificado en hidráulica. Coeficientes, factores y aplicabilidad deben justificarse.
+
+### Interpolación lineal de una tabla
+Expresión: q(u) = q₁ + (q₂ − q₁)(u − u₁)/(u₂ − u₁)
+Variables y unidades: u: unidades de demanda; q: caudal, unidad coherente con tabla.
+Aplicación: Estima un valor intermedio entre puntos de una curva documentada.
+Ejemplo sintético: Tabla ficticia: 10 unidades→2 L/s; 20→4 L/s; a 15 unidades, q = 3 L/s.
+Estado: Método identificado por lectura del código. Interpolación de curva de demanda identificada; números ficticios, no tabla reglamentaria.
+
+## 06 · Eléctrica: corriente, caída y luz
+Proporciones físicas para revisar cargas eléctricas e iluminación.
+
+### Corriente aparente por fase ideal
+Expresión: I = S / V
+Variables y unidades: S: potencia aparente [VA]; V [V]; I [A], caso monofásico ideal.
+Aplicación: Convierte potencia aparente a corriente bajo configuración indicada.
+Ejemplo sintético: S = 1200 VA, V = 120 V: I = 10 A.
+Estado: Método identificado por lectura del código. Relación VA/tensión/fases observada; ejemplo ideal no alimentador completo.
+
+### Caída de tensión relativa
+Expresión: ΔV% = 100 · ΔV / V_ref
+Variables y unidades: ΔV y V_ref [V]; ΔV% [%].
+Aplicación: Separa caída absoluta de su proporción respecto a tensión de referencia.
+Ejemplo sintético: ΔV = 2 V, V_ref = 100 V: 2%.
+Estado: Método identificado por lectura del código. Cálculo de caída porcentual identificado; no expresa fórmula interna por configuración ni selecciona cable.
+
+### Lúmenes de referencia
+Expresión: Φ = E A / UF
+Variables y unidades: E: iluminancia objetivo [lx]; A [m²]; UF: factor de utilización; Φ [lm].
+Aplicación: Determina flujo lumínico nominal en el modelo simplificado.
+Ejemplo sintético: E = 300 lx, A = 10 m², UF = 0.75: Φ = 4000 lm.
+Estado: Método identificado por lectura del código. Método identificado; hay que considerar luminarias reales, distribución y mantenimiento.
+
+## 07 · Sitio: topografía, fotografía y reconstrucción
+Proyección y relaciones métricas con referencias conocidas. Diferenciar medida real, inferencia y propuesta.
+
+### Escala de una imagen calibrada
+Expresión: k = d_px / d_m
+Variables y unidades: d_px [px]; d_m [m], cota conocida; k [px/m].
+Aplicación: Relaciona imagen con una distancia de referencia en el plano adecuado.
+Ejemplo sintético: 200 px representan 2 m: k = 100 px/m. Otros 300 px a esa escala → 3 m.
+Estado: Método identificado por lectura del código. Conversión de escala identificada; no vale como escala global de una foto perspectiva.
+
+### Proyección perspectiva ideal
+Expresión: u = cₓ + f X/Z; v = cᵧ + f Y/Z
+Variables y unidades: X,Y,Z: coordenadas de cámara [m]; f: focal [px]; c,u,v [px]. Z > 0.
+Aplicación: Proyecta un punto de 3D a la imagen. No recupera una profundidad absoluta única a partir del píxel.
+Ejemplo sintético: f = 1000 px, X = 1 m, Z = 5 m: desplazamiento horizontal 200 px.
+Estado: Método identificado por lectura del código. Proyección 3D→píxeles y profundidad de cámara identificadas; convención de eje vertical es ilustrativa.
+
+### Pendiente topográfica
+Expresión: p% = 100 · Δz / Δs
+Variables y unidades: Δz: desnivel [m]; Δs: distancia horizontal [m]; p [%].
+Aplicación: Mide inclinación de un tramo y ayuda a comparar superficies.
+Ejemplo sintético: Desnivel 0.5 m en 10 m: p = 5%.
+Estado: Método identificado por lectura del código. Pendiente y gradiente de malla identificados; no es medición de campo por sí sola.
+
+### Alineación métrica de puntos
+Expresión: p′ = s R p + t
+Variables y unidades: p,p′ [m]; s: escala; R: rotación; t [m]: traslación.
+Aplicación: Alínea un modelo reconstruido a referencias documentadas; precisa puntos no degenerados.
+Ejemplo sintético: Si s = 2, R identidad, t = (1,0,0) m y p = (2,0,0) m, p′ = (5,0,0) m.
+Estado: Método identificado por lectura del código. Transformación de similitud en escaneo identificada; flujo multivista externo no demostrado de punta a punta.
+
+### Error de ajuste y RMS
+Expresión: RMS = √(Σ eᵢ² / n)
+Variables y unidades: eᵢ: residuos [m]; n: mediciones pareadas; RMS [m].
+Aplicación: Resume desviación de puntos medidos frente al modelo, no reemplaza control de precisión.
+Ejemplo sintético: Errores 0.03 y 0.04 m: RMS ≈ 0.0354 m.
+Estado: Método identificado por lectura del código. Residuos RMS en calibración de relieve y alineación identificados; muestra y puntos de control importan.
+
+## 08 · Evaluación: variables, estadística y aprendizaje
+Separar indicador, incertidumbre, correlación, optimización y verificación.
+
+### Normalización por regla de tres
+Expresión: s = clip((x − a)/(b − a), 0, 1)
+Variables y unidades: x,a,b: misma unidad física; s: indicador sin unidad; a ≠ b.
+Aplicación: Transforma medida a indicador de satisfacción de un criterio contextual.
+Ejemplo sintético: Con a = 0, b = 10 y x = 7, s = 0.7. No significa 70% de probabilidad de éxito.
+Estado: Método identificado por lectura del código. Rampas/normalización identificadas; valores sintéticos, no umbrales internos.
+
+### Media ponderada de indicadores
+Expresión: m = Σ wᵢ sᵢ / Σ wᵢ
+Variables y unidades: sᵢ: indicadores adimensionales; wᵢ: pesos relativos no negativos.
+Aplicación: Combina señales comparables sin sumar magnitudes incompatibles.
+Ejemplo sintético: Indicadores 0.8 y 0.4 con pesos 2 y 1: m ≈ 0.667.
+Estado: Método identificado por lectura del código. Afinidad ponderada encontrada; requisitos duros se verifican aparte.
+
+### Correlación de Spearman
+Expresión: ρ = corr(rango X, rango Y)
+Variables y unidades: X,Y: pares observados; ρ ∈ [−1,1] adimensional.
+Aplicación: Mide asociación monotónica entre rangos; usa pares válidos y trata empates.
+Ejemplo sintético: Rangos X = (1,2,3), Y = (1,2,3): ρ = 1.
+Estado: Método identificado por lectura del código. Correlación de rangos implementada. Correlación no demuestra causalidad ni probabilidad.
+
+### Probabilidad frecuencial empírica
+Expresión: p̂ = k/n
+Variables y unidades: k: éxitos observados; n: ensayos comparables; p̂ adimensional.
+Aplicación: Ilustra una estimación empírica que exige muestra representativa y validación.
+Ejemplo sintético: 8 éxitos de 10 ensayos: p̂ = 0.8; con sólo 10 la incertidumbre puede ser grande.
+Estado: Referencia matemática aplicable; implementación exacta no demostrada. Referencia estadística; no se acredita que las puntuaciones de CC sean probabilidades calibradas.
+
+### Costo medido
+Expresión: I = q · Pᵤ
+Variables y unidades: q: cantidad en unidad compatible; Pᵤ: precio por unidad [MXN/unidad]; I [MXN].
+Aplicación: Transforma medición geométrica en importe para un presupuesto.
+Ejemplo sintético: 5 m² × $200/m² = $1000; cifras ficticias, no tarifa.
+Estado: Método identificado por lectura del código. Cantidad por precio y agregaciones identificadas; requiere fecha, fuente y alcance.
+
+Verificación: controlar las unidades, fuentes, incertidumbre, condiciones de contorno y geometría materializada. Los ejemplos no constituyen cálculos de obra ni dictámenes profesionales.
+
+
+## Registros del sistema: 12 familias públicas
+
+### 01 · Rutas y almacenamiento
+
+Qué: ubicación lógica y naturaleza de documentos, datos y recursos.
+
+Origen → consulta: inventario de almacenamiento → responsables de operación y documentación.
+
+Evidencia: catálogo y comprobación de existencia, sin exponer directorios privados.
+
+
+
+### 02 · Versiones e inventarios
+
+Qué: revisión de producto, módulos, dependencias y cambios.
+
+Origen → consulta: control de versión → instalación, auditoría y documentación.
+
+Evidencia: identidad de versión y manifiesto; no equivale a instalación de cada capacidad.
+
+
+
+### 03 · Código y capacidades
+
+Qué: catálogo técnico de componentes, funciones, contratos y conexiones.
+
+Origen → consulta: inventario del software → ingeniería, mantenimiento y verificación.
+
+Evidencia: fuente o conexión localizada; la ejecución requiere prueba aparte.
+
+
+
+### 04 · Entradas y expedientes
+
+Qué: encargo, restricciones, programa, revisiones y salidas de un proyecto.
+
+Origen → consulta: datos de entrada → interpretación, diseño y verificación.
+
+Evidencia: identidad, procedencia y revisión; los datos particulares del proyecto se mantienen privados.
+
+
+
+### 05 · Órdenes y decisiones
+
+Qué: acciones solicitadas, propuestas, decisiones y resultados autorizados.
+
+Origen → consulta: operación del ciclo → expediente y auditoría.
+
+Evidencia: distinguir propuesta, decisión y modificación efectuada.
+
+
+
+### 06 · Eventos y señales
+
+Qué: avisos de estados, cambios y observaciones del sistema.
+
+Origen → consulta: percepción y componentes técnicos → coordinación y memoria.
+
+Evidencia: una señal observada no acredita que su respuesta se haya ejecutado.
+
+
+
+### 07 · Bases de conocimiento y memoria
+
+Qué: referencias, experiencias, preferencias y criterios de aprendizaje.
+
+Origen → consulta: casos y fuentes → recuperación de conocimiento y diseño.
+
+Evidencia: dato o criterio registrado, con procedencia; no supone reentrenamiento de un modelo.
+
+
+
+### 08 · Trabajos y seguimiento
+
+Qué: tareas, transiciones y estados de seguimiento.
+
+Origen → consulta: gestión de trabajo → responsables de coordinación y revisión.
+
+Evidencia: estado documentado; debe conciliarse con la ejecución y su resultado.
+
+
+
+### 09 · Bitácoras y objetivos
+
+Qué: acuerdos, pendientes, bloqueos, responsables y criterios de cierre.
+
+Origen → consulta: seguimiento de proyecto → coordinación y recuperación del contexto.
+
+Evidencia: registro fechado y siguiente acción; no es prueba automática de terminación.
+
+
+
+### 10 · Pruebas y recibos
+
+Qué: pruebas, resultados, fallos, verificaciones y recibos de instalación.
+
+Origen → consulta: control de calidad → auditoría y liberación.
+
+Evidencia: revisar versión, alcance y entorno; una prueba en copia no acredita validación en producción.
+
+
+
+### 11 · Tiempo y actividad
+
+Qué: fechas, intervalos registrados y estimaciones de interacción.
+
+Origen → consulta: marcas temporales → seguimiento y análisis de rendimiento.
+
+Evidencia: tiempo observado y estimado se distinguen del tiempo personal de trabajo. No se convierten tokens en horas.
+
+
+
+### 12 · Mapas e índices documentales
+
+Qué: relación entre etapas, disciplinas, áreas, capítulos y registros.
+
+Origen → consulta: documentación versionada → Atlas y lectura de consulta.
+
+Evidencia: correspondencia con la fuente y navegación comprobada; un mapa no acredita todos los enlaces operativos.
+
+
+
+Los registros originales, ubicaciones exactas, datos de proyectos y código íntegro permanecen en el índice técnico privado. Catalogado no significa probado, ni probado en copia significa instalado.

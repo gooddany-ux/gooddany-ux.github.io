@@ -133,3 +133,6 @@ Una entrada describe la función, su aplicación y qué comprobar. El estado de 
 - [K · Empresa y modelo de negocio](https://gooddany-ux.github.io/indice.html#cap-k) · 8 apartados
 
 El campo indice_maestro del JSON incluye capitulos, apartados y etapas. En cada capítulo, desarrollo reúne el procedimiento y las relaciones. Las referencias y los destinos de las tablas permiten volver al artículo o a la evidencia concreta. La versión pública excluye datos operativos y archivos reservados.
+
+- [Matemáticas aplicadas y catálogo de ecuaciones](https://gooddany-ux.github.io/matematicas.html)
+- [Registros y trazabilidad del sistema](https://gooddany-ux.github.io/registros.html)

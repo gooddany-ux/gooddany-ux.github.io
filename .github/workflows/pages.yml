@@ -72,6 +72,8 @@ jobs:
           index.html
           indice.html
           ingenieria.html
+          matematicas.html
+          registros.html
           lectura/acomodo-ciclo.html
           lectura/actualidad-r277.html
           lectura/agentes-guia.html
@@ -204,7 +206,7 @@ jobs:
           vivienda-isometrica.webp
           ATLAS
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 164
+          test "$(find _pages -type f | wc -l)" -eq 166
       - uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-${{ github.run_attempt }}
