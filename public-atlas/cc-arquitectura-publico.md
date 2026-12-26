@@ -20752,3 +20752,8 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Modelos IA, tokenización y aprendizaje
 
 [Consultar diez fichas auditadas](https://gooddany-ux.github.io/sistema.html#ia-modelos-tokenizacion). Disponibilidad por manifiesto y tamaño, no ejecución. Probeta de tokenización previa, adaptadores candidatos y métricas pendientes.
+
+
+## Misiones y continuidad
+
+[Consultar el mapa y diez fichas de continuidad](https://gooddany-ux.github.io/ciclo.html#misiones-continuidad). Auditoría estática: 31 identidades de capacidad declaradas, 21 fuentes cotejadas, cinco pruebas propuestas aún no ejecutadas. Distingue ejecutado y verificado.
