@@ -20762,3 +20762,8 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Entregables y revisión profesional
 
 [Diez fichas y seis comprobaciones focales](https://gooddany-ux.github.io/auditoria.html#entrega-verificable). Distingue generación, revisión, emisión, respaldo y firma humana; sin acreditar trámite ni flujo completo.
+
+
+## Interoperabilidad e identidad
+
+[Diez fichas y once comprobaciones focales de identidad](https://gooddany-ux.github.io/sistema.html#interop-identidad). Distingue declaración de capacidad, identidad estable, referencia, exportación, reapertura y adopción; no certifica una conversión BIM real.
