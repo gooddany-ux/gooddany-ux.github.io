@@ -20723,3 +20723,7 @@ Las tres macroetapas A · Encargo y sitio, B · Ingeniería y dibujo y C · Obra
 **Cómo interviene en el diseño:** Interpreta si la forma tiene justificación funcional y espacial.
 
 **Cómo comprobarlo y sus límites:** No imponer un estilo único; comprobar que fachada y estructura respetan programa y criterio de diseño.
+
+## Del valor 0–1 a la decisión
+
+Ejemplo sintético, mismo encargo y revisión: A, 8 m y valoración 0.62; B, 6 m y 0.78. En observación se registran y comparan sin cambiar A si estaba seleccionada. En recomendación, el consumidor podría proponer B si cumple requisitos no compensables y cobertura; no se acredita la ejecución integrada por este ejemplo. Una elección A/B/empate del arquitecto con motivo es retroalimentación explícita, separada de la nota automática. Un aprendizaje sólo se acredita con comparación en casos posteriores. Registrar unidad, cobertura, criterio/version, consumidor, efecto observado, selección anterior/posterior y decisión humana.
