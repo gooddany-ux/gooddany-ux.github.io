@@ -19401,3 +19401,373 @@ Complemento a las 170 fichas, sin duplicar el catálogo. Los casos ilustrativos 
 **Límite y criterio de verificación:** El llamado sistema nervioso es una analogía de eventos, comunicación y control, no una conciencia biológica. No afirmar autonomía completa, cumplimiento profesional ni una nueva capacidad instalada sin evidencia.
 
 **Estado de evidencia:** Arquitectura documental y código revisados; el flujo autónomo de punta a punta sigue siendo objetivo de verificación.
+
+# Tratado por ramas matemáticas aplicadas · R07
+
+14 ramas, 170 fichas ya existentes. El tratado amplía los fundamentos, ejemplos y relación con el trabajo de CC; no aumenta artificialmente el conteo de fichas. Las cifras de ejemplo son didácticas. Sólo se atribuyen al código las capacidades documentadas en las fichas enlazadas; no se afirma validación integral.
+
+## Álgebra aplicada: de una dimensión a un sistema de relaciones (48 fichas relacionadas)
+
+**Concepto y alcance:** El álgebra expresa una relación entre cantidades conocidas y desconocidas. En CC permite transformar requisitos, geometría, superficies, densidades, volúmenes, ocupación y consumos en magnitudes comparables. A diferencia de una regla verbal, una relación algebraica declara las unidades y qué variable cambia.
+
+**Desarrollo de ecuaciones:** De una razón r=A/B se obtiene A=rB o B=A/r si el denominador es distinto de cero. Si A_c es área de circulación y A_i área interior, r=A_c/A_i es adimensional. El álgebra también relaciona ancho, largo y alto: para un prisma rectangular V=L·W·H; para geometría no rectangular se mide la sección real. La suma de áreas sólo es válida en la misma unidad y sin contar dos veces una intersección.
+
+**Ejemplo matemático y contraste:** Área interior 100 m², circulación 18 m²: r=0.18=18%; área neta de 82 m² si esas son particiones exhaustivas. Una recámara de 3×4 m y altura 2.70 m tiene 12 m² y 32.4 m³. Si una franja de 2 m² se comparte entre dos polígonos, sumar ambos contornos la duplica; se mide su unión.
+
+**Conexión con el motor arquitectónico:** Distribución, fachada, programa, densidad de ocupación, cuantificación, captación y energía. Recibe magnitudes de la geometría o de datos aportados; devuelve datos dimensionales y razones al medidor, al presupuesto o al juez.
+
+**Verificación, limitación y criterio:** Antes de evaluar una proporción: confirmar magnitud, denominador, unidades, revisión e interpretación. Una razón adimensional no es una probabilidad. En caso de área o coste cero, distinguir dato verdaderamente cero de ausencia de medición.
+
+**Fichas relacionadas ya catalogadas:**
+- [Superficie habitable por persona](/matematicas.html#habitar-ampl-01)
+- [Proporción de circulación](/matematicas.html#habitar-ampl-02)
+- [Ocupación en planta por muebles](/matematicas.html#habitar-ampl-03)
+- [Perímetro del triángulo de trabajo](/matematicas.html#habitar-ampl-04)
+- [Factor de luz diurna](/matematicas.html#ambiente-ampl-01)
+- [Razón de vano a piso](/matematicas.html#ambiente-ampl-02)
+- [Uniformidad de iluminancia](/matematicas.html#ambiente-ampl-03)
+- [Razón de contraste visual](/matematicas.html#ambiente-ampl-04)
+- [Renovaciones de aire por hora](/matematicas.html#ambiente-ampl-05)
+- [Autonomía espacial de luz diurna](/matematicas.html#ambiente-ampl-09)
+- [Exposición solar anual](/matematicas.html#ambiente-ampl-10)
+- [Reflectancia media ponderada](/matematicas.html#ambiente-ampl-11)
+- [Fracción temporal de confort](/matematicas.html#ambiente-ampl-12)
+- [Relación profundidad de iluminación BRE](/matematicas.html#ambiente-r05-02)
+- [Polinomio multivariable de confort UTCI](/matematicas.html#ambiente-r05-12)
+- [Razón dimensional](/matematicas.html#forma-01)
+- [Relación huella–peralte de escalera](/matematicas.html#forma-ampl-12)
+- [Relación demanda–capacidad](/matematicas.html#estructura-ampl-02)
+- [Fracción de flecha admisible](/matematicas.html#estructura-ampl-03)
+- [Masa de refuerzo por superficie](/matematicas.html#estructura-ampl-06)
+- [Carga tributaria de una franja](/matematicas.html#estructura-r05-03)
+- [Conteo discreto de elementos por área](/matematicas.html#estructura-r05-05)
+- [Continuidad de caudal](/matematicas.html#hidraulica-02)
+- [Pendiente geométrica de un conducto](/matematicas.html#hidraulica-ampl-01)
+- [Razón de carga hidráulica disponible](/matematicas.html#hidraulica-ampl-02)
+- [Intensidad de tendido de tuberías](/matematicas.html#hidraulica-ampl-03)
+- [Consumo hídrico por ocupante](/matematicas.html#hidraulica-ampl-05)
+- [Caudal de escorrentía de cubierta](/matematicas.html#hidraulica-r05-01)
+- [Balance hídrico de almacenamiento discreto](/matematicas.html#hidraulica-r05-02)
+- [Corriente aparente por fase ideal](/matematicas.html#electrica-01)
+- [Caída de tensión relativa](/matematicas.html#electrica-02)
+- [Lúmenes de referencia](/matematicas.html#electrica-03)
+- [Densidad de potencia de iluminación](/matematicas.html#electrica-ampl-01)
+- [Desbalance de cargas respecto a media](/matematicas.html#electrica-ampl-02)
+- [Fracción de autosuficiencia solar](/matematicas.html#electrica-ampl-04)
+- [Demanda con reserva de transformador](/matematicas.html#electrica-r05-01)
+- [Corrección térmica lineal de tensión FV](/matematicas.html#electrica-r05-03)
+- [Tensión total en módulos en serie](/matematicas.html#electrica-r05-04)
+- [Corriente de ramas en paralelo](/matematicas.html#electrica-r05-05)
+- [Escala de una imagen calibrada](/matematicas.html#sitio-01)
+- [Pendiente topográfica](/matematicas.html#sitio-03)
+- [Desbalance volumétrico de tierras](/matematicas.html#sitio-ampl-01)
+- [Desnivel medio entre plataformas](/matematicas.html#sitio-ampl-02)
+- [Conservación de elementos existentes](/matematicas.html#sitio-ampl-03)
+- [Fracción descubierta del terreno](/matematicas.html#sitio-ampl-04)
+- [Cobertura del área permeable requerida](/matematicas.html#sitio-ampl-05)
+- [Normalización por regla de tres](/matematicas.html#evaluacion-01)
+- [Costo medido](/matematicas.html#evaluacion-05)
+
+## Geometría computacional: polígonos, intersecciones y colisiones (20 fichas relacionadas)
+
+**Concepto y alcance:** Representa puntos, segmentos, recintos, huecos, sólidos y sus relaciones. La geometría es la base de la planta, la sección, la fachada y la coordinación. No basta una imagen bonita: el programa calcula sobre entidades de geometría identificables.
+
+**Desarrollo de ecuaciones:** Para un polígono simple cerrado A=½|Σ(xᵢyᵢ₊₁−xᵢ₊₁yᵢ)|. Sea P la huella útil y H la unión de huecos: A_neta=área(P\H). Para dos regiones, IoU=área(P∩Q)/área(P∪Q). La detección de colisión mide área de intersección entre huellas de uso y obstáculos, no sólo coincidencia de bounding boxes.
+
+**Ejemplo matemático y contraste:** Rectángulo con vértices (0,0),(4,0),(4,3),(0,3): suma determinantes 24, área 12 m². Hueco interior de 1 m²: área neta 11 m². Dos rectángulos de 4 m² superpuestos en 1 m²: unión 7 m², IoU=1/7≈0.143. Una intersección de 0.02 m² puede afectar uso de una pieza aunque la superficie total del recinto sea correcta.
+
+**Conexión con el motor arquitectónico:** Reconstrucción de recintos, comprobación de muebles y puertas, envolventes, cálculo de losas y superficies, geometría de terrenos, comparación de variantes, exportación. La geometría de un plano, corte y BIM debe referir a una revisión común.
+
+**Verificación, limitación y criterio:** Validar orientación, cierre, huecos, tolerancias y unidades; geometría degenerada no es automáticamente área cero. Verificar con un caso de referencia, uno que toca sin solapar y otro con solape conocido. Guardar identificadores de las piezas involucradas.
+
+**Fichas relacionadas ya catalogadas:**
+- [Distancia euclidiana y Pitágoras](/matematicas.html#habitar-01)
+- [Área y huecos de un recinto](/matematicas.html#habitar-02)
+- [Ancho libre geométrico](/matematicas.html#habitar-03)
+- [Fracción por cuadrante](/matematicas.html#habitar-05)
+- [Isovista como conjunto visible](/matematicas.html#habitar-r05-04)
+- [Intersección de huellas de uso](/matematicas.html#habitar-r05-07)
+- [Volumen de prisma recto](/matematicas.html#forma-02)
+- [Área de triángulo](/matematicas.html#forma-05)
+- [Compacidad rectangular](/matematicas.html#forma-ampl-01)
+- [Compacidad normalizada por perímetro](/matematicas.html#forma-ampl-02)
+- [Convexidad de un espacio](/matematicas.html#forma-ampl-03)
+- [Intersección sobre unión de formas](/matematicas.html#forma-ampl-04)
+- [Fracción de fachada con vanos](/matematicas.html#forma-ampl-05)
+- [Fracción de área de color](/matematicas.html#forma-ampl-09)
+- [Distancia angular de matiz](/matematicas.html#forma-ampl-10)
+- [Área poligonal por determinantes](/matematicas.html#forma-r05-10)
+- [Área de sección circular de barra](/matematicas.html#estructura-r05-04)
+- [Área de tubería circular](/matematicas.html#hidraulica-01)
+- [Proyección perspectiva ideal](/matematicas.html#sitio-02)
+- [Aproximación local de distancia geográfica](/matematicas.html#sitio-r05-05)
+
+## Álgebra lineal: vectores, matrices, espacios y modos (12 fichas relacionadas)
+
+**Concepto y alcance:** Permite describir direcciones, transformaciones, relaciones simultáneas entre nodos y sistemas de ecuaciones. CC usa vectores para marcos y cámaras, productos escalares para orientación, matrices para relaciones espaciales y modelos físicos, y autovalores como descriptores.
+
+**Desarrollo de ecuaciones:** Producto escalar a·b=Σaᵢbᵢ; cosθ=(a·b)/(‖a‖‖b‖). Para coordenadas homogéneas, p′=Tp, con matriz de traslación/rotación/escala según el caso. Un sistema Ax=b relaciona entradas; los modos se expresan Kφ=ω²Mφ donde K es rigidez y M masa. El espectro de un grafo usa el Laplaciano L=D−A; no debe mezclarse con matrices estructurales.
+
+**Ejemplo matemático y contraste:** Vectores (1,0) y (0,1): producto 0, ángulo 90°. Una rotación plana de 90° alrededor del origen transforma (2,1) en (−1,2). Para el grafo de dos nodos conectados, L=[[1,−1],[−1,1]], autovalores 0 y 2: un modo constante y otro diferencial.
+
+**Conexión con el motor arquitectónico:** Marco cartesiano por nivel, orientación de fachada, cámara, proyección solar, balance térmico, coordinación estructural, análisis de grafos, alineación fotogramétrica.
+
+**Verificación, limitación y criterio:** Verificar normalización, marco de referencia y orden de operaciones. Matriz singular puede revelar sistema indeterminado; un modo o autovalor numérico no acredita estabilidad profesional. Evitar interpretar firmas espectrales como geometría idéntica.
+
+**Fichas relacionadas ya catalogadas:**
+- [Conectividad algebraica de Fiedler](/matematicas.html#habitar-ampl-09)
+- [Producto escalar entre normales de vanos](/matematicas.html#ambiente-r05-04)
+- [Proyección de radiación sobre un plano](/matematicas.html#ambiente-r05-05)
+- [Centro ponderado de masas visuales](/matematicas.html#forma-03)
+- [Equilibrio respecto a un eje](/matematicas.html#forma-04)
+- [Firma espectral normalizada de forma](/matematicas.html#forma-r05-08)
+- [Periodo modal](/matematicas.html#estructura-04)
+- [Problema generalizado de autovalores modal](/matematicas.html#estructura-r05-06)
+- [Conservación de caudal en nodo](/matematicas.html#hidraulica-r05-05)
+- [Centroide de cargas eléctricas](/matematicas.html#electrica-ampl-03)
+- [Base local de norte y este](/matematicas.html#sitio-r05-01)
+- [Base ortonormal de cámara por productos cruzados](/matematicas.html#sitio-r05-03)
+
+## Trigonometría: ángulos, pendientes, orientación y proyección (7 fichas relacionadas)
+
+**Concepto y alcance:** Relaciona distancias y ángulos. Es necesaria para definir la dirección real del frente, el azimut solar, los cortes, las pendientes, las sombras, las transformaciones de imagen y las relaciones angulares entre muros.
+
+**Desarrollo de ecuaciones:** En triángulo rectángulo: sinθ=op/hip, cosθ=ady/hip, tanθ=op/ady; hip²=op²+ady². Para orientar un vector usar atan2(y,x), que conserva el cuadrante. En azimut se define origen y sentido; la diferencia circular debe considerar 0°=360°. Una pendiente porcentual es 100·tanθ, no θ en grados.
+
+**Ejemplo matemático y contraste:** Avance horizontal de 5 m y subida de 1 m: tanθ=0.2, pendiente 20%, ángulo ≈11.31°, longitud inclinada √26≈5.099 m. Dos direcciones 359° y 1° se separan por 2°, no 358°. A 45° de perfil solar, un borde horizontal de 1 m puede dar una caída de sombra de 1 m en la idealización.
+
+**Conexión con el motor arquitectónico:** Terreno, escaleras, cubiertas, fachada, proyección de cámara y sol. Al convertir una foto, exige conocer el plano, referencias geométricas y escala; Pitágoras no crea por sí solo profundidad real.
+
+**Verificación, limitación y criterio:** Separar grados/radianes, distancia horizontal e inclinada, norte del dibujo y norte verdadero. Verificar cuadrante y orientación; si el sol está detrás o bajo horizonte, no usar una fórmula de sombra directa.
+
+**Fichas relacionadas ya catalogadas:**
+- [Altura solar](/matematicas.html#ambiente-01)
+- [Sombra de obstáculo vertical](/matematicas.html#ambiente-02)
+- [Fracción de cielo visible](/matematicas.html#ambiente-r05-03)
+- [Ángulo horario de salida y puesta](/matematicas.html#ambiente-r05-06)
+- [Media circular axial de muros](/matematicas.html#forma-r05-01)
+- [Coherencia de orientación ortogonal](/matematicas.html#forma-r05-02)
+- [Azimut por proyección en dos ejes](/matematicas.html#sitio-r05-02)
+
+## Grafos y topología: relaciones espaciales, accesibilidad y circuitos (9 fichas relacionadas)
+
+**Concepto y alcance:** Un grafo convierte lugares o dispositivos en nodos, y relaciones en aristas. Sirve para representar proximidad, conexiones, recorridos, jerarquía espacial, instalaciones y comunicación. Topología distingue conexiones y componentes incluso si la forma se deforma.
+
+**Desarrollo de ecuaciones:** Dado G=(V,E), grado(v) cuenta enlaces, profundidad media MD=Σd(s,i)/(n−1). Un camino ponderado minimiza Σw(e); Dijkstra exige pesos no negativos. Para un grafo no dirigido, β₀=c (componentes), β₁=E−V+c (ciclos independientes), si el grafo sólo tiene nodos y aristas. El Laplaciano y λ₂ permiten comparar conectividad pero no prueban anchura disponible.
+
+**Ejemplo matemático y contraste:** Vestíbulo A unido a sala B (2 m), B a cocina C (3 m), A a C por corredor largo (8 m). Camino A→B→C=5 m; V=3,E=3,c=1,β₁=1. Si se cierra B→C, queda A→C de 8 m y β₁=0. Si la puerta no es transitable, se elimina esa arista para el escenario de uso.
+
+**Conexión con el motor arquitectónico:** Programa funcional, recorridos y vínculos de uso, redes hidráulicas/eléctricas, restricciones espaciales y análisis de profundidad. La topología complementa geometría: evalúa la existencia de una conexión, mientras la geometría verifica paso, obstáculo y capacidad.
+
+**Verificación, limitación y criterio:** No confundir cercanía visual con acceso, aristas abstractas con puertas verificadas ni caminos rectos con circulación real. Probar nodos aislados, ciclos, rutas alternativas y pesos. La topología clásica no es computación cuántica.
+
+**Fichas relacionadas ya catalogadas:**
+- [Conectividad y grafo de recintos](/matematicas.html#habitar-04)
+- [Profundidad media del grafo](/matematicas.html#habitar-ampl-05)
+- [Control de un nodo](/matematicas.html#habitar-ampl-06)
+- [Circuitos independientes](/matematicas.html#habitar-ampl-07)
+- [Conectividad por componentes](/matematicas.html#habitar-ampl-08)
+- [Curvatura de Ollivier–Ricci](/matematicas.html#habitar-ampl-10)
+- [Camino mínimo ponderado (Dijkstra)](/matematicas.html#habitar-r05-01)
+- [Asimetría relativa (Space Syntax)](/matematicas.html#habitar-r05-02)
+- [Grado medio de conectividad](/matematicas.html#habitar-r05-08)
+
+## Derivadas: pendientes, cambios locales y curvatura (7 fichas relacionadas)
+
+**Concepto y alcance:** Una derivada mide la variación de una función respecto a una variable; en arquitectura se usa para comprender pendiente, giro, curvatura, deformación y sensibilidad. En una malla se aproxima a partir de valores discretos; no toda diferencia computacional es una derivada.
+
+**Desarrollo de ecuaciones:** f′(x)=limₕ→0 [f(x+h)−f(x)]/h. Aproximación central f′≈[f(x+h)−f(x−h)]/(2h); segunda derivada ≈[f(x+h)−2f(x)+f(x−h)]/h². Para z(x,y), ∇z=(∂z/∂x,∂z/∂y). En viga, bajo hipótesis elásticas EI·y″(x)=±M(x); la curvatura afecta el desplazamiento.
+
+**Ejemplo matemático y contraste:** Elevación z=0.1x²: z′=0.2x; en x=2 la pendiente local 0.4 (40%), z″=0.2 por metro si x,z en metros. Con h=0.5: (z(2.5)−z(1.5))/1=0.4. Una malla con puntos demasiado separados puede borrar una pendiente local fuerte.
+
+**Conexión con el motor arquitectónico:** Relieve y terreno, curvatura de volúmenes, análisis térmico temporal, predimensionamiento de vigas, gradientes de luminancia, forma y fachadas. Se comunica la medida resultante al motor pertinente, no se aplica una derivada como regla universal.
+
+**Verificación, limitación y criterio:** Indicar variable independiente, unidades, escala y discretización; controlar bordes y discontinuidades. Verificar afinando h, una función constante y una de derivada conocida. Diferenciar derivada analítica de estimación numérica y de sensibilidad de preferencias.
+
+**Fichas relacionadas ya catalogadas:**
+- [Ecuación diferencial de balance térmico discreta](/matematicas.html#ambiente-ampl-13)
+- [Gradiente de luminancia logarítmica](/matematicas.html#ambiente-ampl-14)
+- [Curvatura media de superficie gráfica](/matematicas.html#forma-r05-04)
+- [Curvatura gaussiana de una superficie gráfica](/matematicas.html#forma-r05-05)
+- [Ecuación diferencial de flexión](/matematicas.html#estructura-03)
+- [Distorsión relativa de entrepiso](/matematicas.html#estructura-ampl-01)
+- [Gradiente de elevación aproximado](/matematicas.html#sitio-ampl-06)
+
+## Integrales: acumulación de área, energía, carga y deformación (9 fichas relacionadas)
+
+**Concepto y alcance:** Integra una cantidad distribuida en un intervalo, superficie o volumen. Conecta una variable local con el total físico: volumen de corte/relleno, energía solar acumulada, agua almacenada y giro/flecha estructural. Una sumatoria ponderada es una aproximación cuando la magnitud se muestrea.
+
+**Desarrollo de ecuaciones:** ∫ₐᵇ f(x)dx acumula f por dx. Para polinomio c₀+c₁x+c₂x², la primitiva es c₀x+c₁x²/2+c₂x³/3. En una malla V≈Σ Aᵢ Δzᵢ; separar signos para corte y relleno. Energía E≈ΣPᵢΔt; integración doble de curvatura exige condiciones de apoyo y continuidad.
+
+**Ejemplo matemático y contraste:** Para f(x)=2x m con x en metros, ∫₀³2x dx=9 m² (si f es longitud). Una potencia constante de 200 W durante 3 h acumula 600 Wh=0.6 kWh. En una superficie de 4 m² con corte medio de 0.25 m, volumen 1.00 m³. No confundir energía Wh con potencia W.
+
+**Conexión con el motor arquitectónico:** Estructura, terreno, captación pluvial, radiación solar, acumulación temporal y energía de curvatura de superficies como criterio de forma. Cada cálculo consume unidades coherentes y una discretización conocida.
+
+**Verificación, limitación y criterio:** Verificar intervalo, signo, condición inicial, unidades y convergencia de malla. La integración de un dato faltante no convierte un cálculo en fiable. En estructuras y terreno, contrastar con referencia independiente.
+
+**Fichas relacionadas ya catalogadas:**
+- [Irradiación acumulada](/matematicas.html#ambiente-03)
+- [Irradiación diaria extraterrestre horizontal](/matematicas.html#ambiente-r05-07)
+- [Factor de haz en plano inclinado](/matematicas.html#ambiente-r05-08)
+- [Energía discreta de doblez en planos](/matematicas.html#forma-r05-03)
+- [Energía de curvatura tipo Willmore](/matematicas.html#forma-r05-06)
+- [Integración sucesiva de giro y flecha](/matematicas.html#estructura-ampl-08)
+- [Integral de momento por intervalo polinómico](/matematicas.html#estructura-ampl-09)
+- [Déficit acumulado para almacenamiento (Rippl)](/matematicas.html#hidraulica-r05-03)
+- [Integral discreta de corte y relleno](/matematicas.html#sitio-ampl-07)
+
+## Métodos numéricos: aproximar, resolver y medir el error (5 fichas relacionadas)
+
+**Concepto y alcance:** Cuando no existe una fórmula cerrada conveniente o hay datos discretos, se aproxima la solución. Es habitual en intersección de líneas observadas, ajuste geométrico, integración de muestras y discretizaciones. Precisión del algoritmo no garantiza precisión del dato.
+
+**Desarrollo de ecuaciones:** Mínimos cuadrados minimiza Σrᵢ²; para Ax≈b, AᵀAx=Aᵀb si las hipótesis permiten esa resolución. RMS=√(Σrᵢ²/n). Interpolación lineal y bilineal permite aproximar entre valores; extrapolar es otra decisión. Un algoritmo iterativo debe declarar tolerancia, tiempo y condición de terminación.
+
+**Ejemplo matemático y contraste:** Tres mediciones sintéticas 1.00, 1.02, 0.98 m tienen promedio 1.00 y RMS de residuos √(0.0008/3)≈0.0163 m. Para un punto que satisface x=2, y=3, un tercer dato x=2.2 da ajuste de x≈2.1 por mínimos cuadrados de ambos x. La contradicción permanece como residual; no se oculta.
+
+**Conexión con el motor arquitectónico:** Puntos de fuga, alineación de escaneo, calibración y deformación de malla, análisis por muestras, predimensionamiento y evaluación de error. La incertidumbre debe pasar al consumidor que adopta o rechaza la geometría.
+
+**Verificación, limitación y criterio:** Comparar contra un caso analítico, revisar datos anómalos, condición de matriz y tolerancia; conservar residuales y distinguir convergencia de cumplimiento. No reportar resolución exacta donde sólo hay ajuste estadístico.
+
+**Fichas relacionadas ya catalogadas:**
+- [Interpolación lineal de una tabla](/matematicas.html#hidraulica-04)
+- [Alineación métrica de puntos](/matematicas.html#sitio-04)
+- [Intersección de rectas por mínimos cuadrados](/matematicas.html#sitio-r05-04)
+- [Interpolación cúbica de Hermite](/matematicas.html#evaluacion-ampl-13)
+- [Interpolación bilineal de tabla](/matematicas.html#evaluacion-ampl-16)
+
+## Optimización matemática: buscar alternativas sin vulnerar restricciones (3 fichas relacionadas)
+
+**Concepto y alcance:** Busca soluciones que cumplan restricciones y mejoren uno o varios objetivos, en lugar de elegir la primera propuesta. En CC se aplica en distribución, relaciones, no-solape, rutas y valoración de alternativas. Un óptimo para el modelo no es necesariamente arquitectura satisfactoria.
+
+**Desarrollo de ecuaciones:** Sea x la configuración y F el conjunto factible. min_{x∈F} f(x), por ejemplo suma de costes ponderados. En distribución, variables discretas xᵢ,yᵢ,wᵢ,hᵢ representan una celda o posición. Dos rectángulos no se solapan si uno queda completamente a izquierda/derecha/arriba/abajo; la disyunción puede codificarse con variables booleanas. Las restricciones firmes no se convierten en penalizaciones arbitrarias.
+
+**Ejemplo matemático y contraste:** Alternativa A tiene recorrido 9, B 7 y C 5 m. Si C incumple una recámara exigida en planta baja, no pertenece a F y no gana por ahorrar 2 m. Entre A y B, B mejora 2 m, pero se compara también el resto del programa, habitabilidad y envolvente.
+
+**Conexión con el motor arquitectónico:** Generación de partidos, ubicación de espacios, exploración de variantes, asignación y ruta. El optimizador propone; el verificador independiente mide la geometría emitida y el juez decide dentro del ciclo único.
+
+**Verificación, limitación y criterio:** Reproducir mismos requisitos y semillas/versiones, registrar inviabilidad o timeout distinto de fallo. Mide cobertura, no sólo mejora de objetivo. Mantener obstáculos, puertas y todos los recintos confirmados; no reducir pruebas para aprobar.
+
+**Fichas relacionadas ya catalogadas:**
+- [Problema clásico de transporte óptimo](/matematicas.html#habitar-r05-05)
+- [Restricción binaria de no solape](/matematicas.html#evaluacion-r05-04)
+- [Función objetivo de optimización y restricciones](/matematicas.html#evaluacion-r05-05)
+
+## Estadística: resumir, comparar, correlacionar y calibrar datos (9 fichas relacionadas)
+
+**Concepto y alcance:** Trata observaciones empíricas: dispersión, tendencias, comparación de alternativas y experiencias. En CC ayuda a medidores de calidad y aprendizaje, pero una correlación o un promedio no sustituyen una prueba causal.
+
+**Desarrollo de ecuaciones:** Media x̄=Σxᵢ/n; varianza muestral s²=Σ(xᵢ−x̄)²/(n−1). Covarianza y Pearson resumen relación lineal; Spearman correlaciona rangos. Bootstrap re-muestrea con reemplazo para estimar variabilidad bajo hipótesis de muestreo. Un dato faltante no se convierte en cero ni entra dos veces a la muestra.
+
+**Ejemplo matemático y contraste:** Rutas de 4, 6, 8 m: media 6 m, desviación muestral 2 m. El promedio no informa si una ruta crítica está bloqueada. Series [1,2,3] y [5,10,15] dan Spearman 1; si y=[15,10,5], −1; una serie constante no permite correlación válida.
+
+**Conexión con el motor arquitectónico:** Diagnóstico de distribución, variación de ritmo, calidad de alternativas, evaluación de experiencia y priorización de casos de aprendizaje. Registra muestra, fuente, área, revisión y número de casos comparables.
+
+**Verificación, limitación y criterio:** Comprobar n, sesgo de selección, duplicados, pares, unidades y datos de control fuera de muestra. No presentar una nota global como éxito por disciplina; mantener cobertura y casos fallidos visibles.
+
+**Fichas relacionadas ya catalogadas:**
+- [Inteligibilidad mediante Pearson cuadrado](/matematicas.html#habitar-r05-03)
+- [Distancia cuadrática ponderada de recorrido](/matematicas.html#habitar-r05-06)
+- [Variación del ritmo entre vanos](/matematicas.html#forma-ampl-06)
+- [Error de ajuste y RMS](/matematicas.html#sitio-05)
+- [Media ponderada de indicadores](/matematicas.html#evaluacion-02)
+- [Correlación de Spearman](/matematicas.html#evaluacion-03)
+- [Media de remuestreo bootstrap](/matematicas.html#evaluacion-ampl-12)
+- [Media y desviación estándar muestral](/matematicas.html#evaluacion-r05-01)
+- [Puntuación estandarizada z](/matematicas.html#evaluacion-r05-02)
+
+## Probabilidad: separar incertidumbre, frecuencia y puntuación (1 fichas relacionadas)
+
+**Concepto y alcance:** Una probabilidad se refiere a un evento definido bajo un modelo o datos que permiten estimarlo. No toda magnitud 0–1 es probabilidad: una razón geométrica, un grado de pertenencia difusa o una puntuación de calidad usa la misma escala pero tiene distinto significado.
+
+**Desarrollo de ecuaciones:** P(A)∈[0,1]; P(A∪B)=P(A)+P(B)−P(A∩B); P(A|B)=P(A∩B)/P(B) si P(B)>0. Una frecuencia empírica n_evento/n puede estimar una probabilidad bajo supuestos; calibrar significa comparar la predicción con frecuencias observadas. No afirmar independencia salvo evidencia.
+
+**Ejemplo matemático y contraste:** En diez casos sintéticos repetibles, tres presentan un fallo: frecuencia 0.30. No demuestra que cualquier vivienda tenga probabilidad 30% de fallo. Si 3 de 5 casas estrechas fallan, frecuencia condicionada 0.60 en esa muestra. Una variable de coherencia 0.80 no significa 80% de éxito ni confianza calibrada.
+
+**Conexión con el motor arquitectónico:** Modelos que comparan eventos o incertidumbres y, cuando exista evidencia, estimación de posibilidades. Las variables de diseño, propuestas de modelos de lenguaje y métricas de preferencia deben etiquetarse por significado.
+
+**Verificación, limitación y criterio:** Definir población, evento, muestra, versión, dependencia y calibración. Si sólo hay una regla heurística o puntuación, declararla; no inferir probabilidad ni mente autónoma. El catálogo contiene una ficha clasificada como probabilidad; no afirmar que todo CC tenga un motor probabilístico.
+
+**Fichas relacionadas ya catalogadas:**
+- [Probabilidad frecuencial empírica](/matematicas.html#evaluacion-04)
+
+## Física matemática: leyes de conservación, energía y comportamiento (19 fichas relacionadas)
+
+**Concepto y alcance:** Usa modelos matemáticos para fenómenos físicos: fuerzas, fluidos, energía, calor, radiación e iluminación. En CC estas relaciones sirven como insumos de cálculo, estimaciones y restricciones de componentes; una expresión matemática no sustituye datos del sitio ni responsabilidad profesional.
+
+**Desarrollo de ecuaciones:** Equilibrio ΣF=ΣM=0, presión p=ρgH, conservación de caudal ΣQ_entrada−ΣQ_salida=demanda, potencia P=VI en idealización, energía E=∫Pdt. Para capas térmicas, R=Σd/k y U=1/R con condiciones de borde; ΔT, superficie y tiempo determinan transferencia bajo hipótesis.
+
+**Ejemplo matemático y contraste:** Agua con ρ≈1000 kg/m³, g≈9.81 m/s² y H=2 m produce p≈19.62 kPa de presión hidrostática ideal. Con Q_entrada=0.8 L/s, demanda 0.3, salida 0.5, el balance es cero. Para un cerramiento con U=0.5 W/(m²K), A=20 m² y ΔT=10 K, flujo térmico ideal 100 W.
+
+**Conexión con el motor arquitectónico:** Hidráulica, instalaciones eléctricas, ambiente, cargas estructurales, estimaciones energéticas y captación de agua. Consumidores verifican rangos, rutas, restricciones y revisión.
+
+**Verificación, limitación y criterio:** Conservar dimensiones y hipótesis. Probar conservación y límites, distinguir cargas calculadas de medidas, validar normativa y datos reales. Una ley ideal no certifica presión, estabilidad, instalaciones ni confort.
+
+**Fichas relacionadas ya catalogadas:**
+- [Balance térmico elemental](/matematicas.html#ambiente-04)
+- [Transmitancia térmica de capas](/matematicas.html#ambiente-ampl-06)
+- [Tiempo de reverberación de Sabine](/matematicas.html#ambiente-ampl-07)
+- [Diferencia de presión por viento](/matematicas.html#ambiente-ampl-08)
+- [Factor de luz diurna promedio BRE](/matematicas.html#ambiente-r05-01)
+- [Absortancia solar superficial](/matematicas.html#ambiente-r05-09)
+- [Capacidad térmica acumulada de capas](/matematicas.html#ambiente-r05-10)
+- [Energía de interacción entre regiones](/matematicas.html#forma-r05-09)
+- [Carga distribuida a una viga](/matematicas.html#estructura-01)
+- [Momento en viga simplemente apoyada](/matematicas.html#estructura-02)
+- [Presión de contacto simplificada](/matematicas.html#estructura-ampl-04)
+- [Relación de rigidez entre pisos](/matematicas.html#estructura-ampl-05)
+- [Equilibrio estático](/matematicas.html#estructura-ampl-07)
+- [Momento ideal de un voladizo](/matematicas.html#estructura-r05-01)
+- [Peso superficial de una capa](/matematicas.html#estructura-r05-02)
+- [Pérdida de carga Hazen–Williams](/matematicas.html#hidraulica-03)
+- [Captación pluvial potencial](/matematicas.html#hidraulica-ampl-04)
+- [Relación carga–presión hidrostática](/matematicas.html#hidraulica-r05-04)
+- [Capacidad energética de batería UPS](/matematicas.html#electrica-r05-02)
+
+## Funciones no lineales: traducir cualidades graduales sin inventar certeza (15 fichas relacionadas)
+
+**Concepto y alcance:** Muchos criterios arquitectónicos no son todo o nada: una proporción puede acercarse a una intención, un recorrido mejorar progresivamente y un ambiente ser más o menos confortable. Las funciones no lineales normalizan esos datos, distinguiéndolos de compuertas duras.
+
+**Desarrollo de ecuaciones:** Rampa acotada s=clip((x−a)/(b−a),0,1). Gaussiana μ=exp(−(x−c)²/(2σ²)) favorece cercanía al centro; sigmoide μ=1/(1+e^{−k(x−x₀)}); suavizado cúbico 3t²−2t³. Media geométrica ponderada exp(Σw ln s/Σw) penaliza valores bajos bajo hipótesis positivas.
+
+**Ejemplo matemático y contraste:** Con límites ficticios a=0,b=10, x=2 produce 0.2 y x=12 s=1. Una campana con centro 5, σ=1 tiene μ(5)=1 y μ(6)=e^{−0.5}≈0.607. Para s₁=0.25 y s₂=1, pesos iguales, media aritmética 0.625 y geométrica 0.5; no son probabilidades.
+
+**Conexión con el motor arquitectónico:** Matriz de criterios de forma, percepción, preferencia, calidad, confort y aprendizaje. El valor original conserva unidad; el normalizador sólo produce un descriptor comparable. El juez distingue criterio graduable de requisito no negociable.
+
+**Verificación, limitación y criterio:** Declarar por qué se eligió la forma de curva, rango y condiciones; comprobar saturaciones y datos faltantes. No publicar pesos internos ni justificar reglas profesionales por aceptación de una curva. Un fallo duro no se compensa por puntuación.
+
+**Fichas relacionadas ya catalogadas:**
+- [Presión parcial de vapor a partir de saturación](/matematicas.html#ambiente-r05-11)
+- [Campana logarítmica de proporción](/matematicas.html#forma-r05-07)
+- [Normalización lineal acotada](/matematicas.html#evaluacion-ampl-01)
+- [Pertenencia trapezoidal](/matematicas.html#evaluacion-ampl-02)
+- [Afinidad gaussiana](/matematicas.html#evaluacion-ampl-03)
+- [Transformación sigmoidal](/matematicas.html#evaluacion-ampl-04)
+- [Escala logarítmica normalizada](/matematicas.html#evaluacion-ampl-05)
+- [Decaimiento exponencial](/matematicas.html#evaluacion-ampl-06)
+- [Curva potencial de valoración](/matematicas.html#evaluacion-ampl-07)
+- [Complemento de un indicador](/matematicas.html#evaluacion-ampl-08)
+- [Transición cúbica suavizada](/matematicas.html#evaluacion-ampl-14)
+- [Media generalizada de potencias](/matematicas.html#evaluacion-ampl-15)
+- [Pertenencia de campana generalizada](/matematicas.html#evaluacion-ampl-17)
+- [Inferencia difusa de orden cero](/matematicas.html#evaluacion-ampl-18)
+- [Media geométrica ponderada](/matematicas.html#evaluacion-r05-03)
+
+## Información y señal: diversidad, textura, estructura y similitud (6 fichas relacionadas)
+
+**Concepto y alcance:** Estudia la organización de señales y distribuciones. En arquitectura computable puede describir patrones, complejidad visual, rutas, texturas o clasificación. No es equivalente a inteligencia humana ni a calidad arquitectónica por sí sola.
+
+**Desarrollo de ecuaciones:** Entropía H=−Σpᵢ ln pᵢ para distribución normalizada; convención 0ln0=0. Divergencia KL=Σpᵢ ln(pᵢ/qᵢ), definida según soporte, no simétrica y no siempre finita. Dimensión fractal por cajas: pendiente de ln N(ε) respecto a ln(1/ε). Energía de banda =Σ|coeficiente|².
+
+**Ejemplo matemático y contraste:** Dos alternativas de ruta equiprobables p=(0.5,0.5) dan H=ln2≈0.693 nats; concentración p=(1,0) da 0. Si al reducir tamaño de caja ε a la mitad N cambia de 4 a 16, esa pendiente puntual es ln4/ln2=2; se requieren más escalas para concluir un descriptor robusto.
+
+**Conexión con el motor arquitectónico:** Lectura de composición y patrones de fachada, recorridos, comparación de distribuciones, descriptores geométricos y entrenamiento cuando el adaptador se usa realmente. Diferenciar energía matemática de energía física y clasificación de juicio arquitectónico.
+
+**Verificación, limitación y criterio:** Normalizar distribución, declarar base de logaritmo, escala y procedencia; comparar casos sintéticos, evaluar sensibilidad al tamaño de imagen. No afirmar aprendizaje o fine-tuning activo sólo por localizar entropía cruzada.
+
+**Fichas relacionadas ya catalogadas:**
+- [Dimensión fractal por cajas](/matematicas.html#forma-ampl-07)
+- [Energía de bandas de ondículas](/matematicas.html#forma-ampl-08)
+- [Divergencia de Kullback–Leibler](/matematicas.html#forma-ampl-11)
+- [Entropía de alternativas de recorrido](/matematicas.html#evaluacion-ampl-09)
+- [Distancia Fisher–Rao entre distribuciones](/matematicas.html#evaluacion-ampl-10)
+- [Entropía cruzada de clasificación](/matematicas.html#evaluacion-ampl-11)
