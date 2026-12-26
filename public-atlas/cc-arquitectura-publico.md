@@ -20237,3 +20237,489 @@ Las tres macroetapas A · Encargo y sitio, B · Ingeniería y dibujo y C · Obra
 **Ejemplo de aplicación:** El público puede conocer que 4,731 rutas únicas coinciden con el manifiesto. No necesita recibir rutas locales, contenido privado, tablas de configuración, credenciales ni fragmentos de código. El índice técnico conserva el detalle para auditoría autorizada.
 
 **Qué no demuestra y cómo verificar:** Cada nueva edición explica lo que se verificó y lo que no. La publicación de documentación no instala ni mejora por sí misma el producto, y la cantidad de información no equivale a capacidad contractual.
+
+# Atlas de los 40 ejes de variables y medidores · R10
+
+575 variables declaradas, únicas, agrupadas en 40 ejes. Reextracción del catálogo vivo idéntica a la anterior; 12 archivos fuente coinciden con manifiesto y 40 descripciones de rol coinciden con los ejes. 210 variables tienen función declarada y 365 núcleo de normalización declarado. Esto no acredita que se midan todas en todos los proyectos. Los grupos de lectura de esta página son editoriales para facilitar consulta; no son nuevas disciplinas, etapas ni dominios del programa.
+
+**Cómo leer:** medida física/semántica con fuente y unidad → criterio o normalización → valoración aplicable → decisión y aprendizaje sólo con evidencia. 0–1 es una escala, no necesariamente una probabilidad. Un valor no medido queda diferenciado; puerta dura no se compensa con puntuación. Ley (42), espacio (229), forma (195), nodo (109): clasificación del catálogo, independiente del agrupamiento editorial.
+
+## Normativa y restricciones no compensables · 42 variables
+
+**Estado declarado:** 9 por función y 33 por núcleo.
+
+**Qué mide:** Puertas, luz, ventilación, salidas, seguridad y otros requisitos aplicables.
+
+**Datos y método:** Medir magnitud física con la fuente normativa que corresponde al proyecto; contrastar la presencia de datos suficientes.
+
+**Cómo interviene en el diseño:** Actúa sobre requisitos que no pueden compensarse con belleza o costo. Si falta dato, no debe aprobarse automáticamente.
+
+**Cómo comprobarlo y sus límites:** Comprobar jurisdicción, vigencia, supuesto y valor medido. No publicar los umbrales de la aplicación ni declarar cumplimiento legal por una puntuación.
+
+## Proporción espacial · 14 variables
+
+**Estado declarado:** 11 por función y 3 por núcleo.
+
+**Qué mide:** Relaciones de lados, escala vertical, ejes, jerarquía y proporción de recintos.
+
+**Datos y método:** Ancho, largo, altura y relación entre dimensiones, incluidos volúmenes irregulares cuando corresponda.
+
+**Cómo interviene en el diseño:** Apoya selección del partido, orden espacial y evaluación de tamaños; los rangos de gusto no son universales.
+
+**Cómo comprobarlo y sus límites:** Comparar con actividad y género, no sólo con figura rectangular ni proporción artística aislada.
+
+## Iluminación natural · 10 variables
+
+**Estado declarado:** 3 por función y 7 por núcleo.
+
+**Qué mide:** Superficie con luz, factor de luz diurna, autonomía y apertura hacia dos lados.
+
+**Datos y método:** Área de recintos, aberturas, orientación y datos lumínicos; distinguir estimación y medición.
+
+**Cómo interviene en el diseño:** Ayuda a detectar locales oscuros y a proponer ventanas, patios y ajustes de distribución.
+
+**Cómo comprobarlo y sus límites:** Distinguir geometría de vanos de iluminancia real; comprobar obstrucciones, clima y norma.
+
+## Confort ambiental · 15 variables
+
+**Estado declarado:** 6 por función y 9 por núcleo.
+
+**Qué mide:** Ventilación cruzada, confort térmico, ruido, aire y ventilación de áreas húmedas.
+
+**Datos y método:** Direcciones de aire, condiciones de aberturas, materiales y magnitudes de temperatura/ruido cuando se conozcan.
+
+**Cómo interviene en el diseño:** Relaciona ambiente con habitabilidad, localización de áreas y detalle de protección.
+
+**Cómo comprobarlo y sus límites:** Confort estimado no equivale a simulación validada ni a medición in situ; evitar confundir iluminación con flujo de aire.
+
+## Atmósfera y claridad visual · 12 variables
+
+**Estado declarado:** 12 por función y 0 por núcleo.
+
+**Qué mide:** Uniformidad, contrastes de luminancia, gradientes y deslumbramiento.
+
+**Datos y método:** Mediciones o estimaciones de iluminación y composición de vistas; normalizar descriptor de calidad visual.
+
+**Cómo interviene en el diseño:** Ayuda a construir ambiente legible, jerarquía lumínica y contraste interior.
+
+**Cómo comprobarlo y sus límites:** Verificar condiciones de ocupación y luz real, no sólo valores de un render.
+
+## Transparencia, vanos y control solar · 13 variables
+
+**Estado declarado:** 6 por función y 7 por núcleo.
+
+**Qué mide:** Relación de ventana, vista al exterior, protección solar y porosidad de elementos.
+
+**Datos y método:** Geometría de aberturas, área, orientación y proyección solar.
+
+**Cómo interviene en el diseño:** Participa en fachadas, vanos, sombra y relación interior-exterior.
+
+**Cómo comprobarlo y sus límites:** Comprobar visual y físicamente si la abertura es practicable; una vista no equivale a salida.
+
+## Topología, privacidad y adyacencias · 22 variables
+
+**Estado declarado:** 12 por función y 10 por núcleo.
+
+**Qué mide:** Gradientes de privacidad, adyacencias funcionales, grupos sociales y relaciones de espacios.
+
+**Datos y método:** Grafo de conexiones y relaciones entre recintos y accesos, con peso según dato constatado.
+
+**Cómo interviene en el diseño:** Apoya organización del programa y distingue conexiones públicas, privadas y de servicio.
+
+**Cómo comprobarlo y sus límites:** Comparar grafo abstracto con puertas y conexiones realmente transitables; cercanía no equivale a uso simultáneo.
+
+## Circulación y trayectos · 15 variables
+
+**Estado declarado:** 11 por función y 4 por núcleo.
+
+**Qué mide:** Proporción de circulación, recorrido, remate y anchuras libres.
+
+**Datos y método:** Polígono transitable, barreras, puertas y longitud de rutas en el modelo.
+
+**Cómo interviene en el diseño:** Detectar recorridos innecesarios o público/privado cruzado y evaluar opciones.
+
+**Cómo comprobarlo y sus límites:** Probar paso con mobiliario y puertas en uso; no usar sólo distancia euclidiana.
+
+## Mobiliario y uso real · 15 variables
+
+**Estado declarado:** 8 por función y 7 por núcleo.
+
+**Qué mide:** Ocupación de muebles, holguras, abatimientos y área de giro.
+
+**Datos y método:** Huellas físicas de mobiliario y áreas de utilización, número de plazas y obstáculos.
+
+**Cómo interviene en el diseño:** Coordina acomodo, actividad y circulación del recinto.
+
+**Cómo comprobarlo y sus límites:** Comparar pieza afectada y obstáculo con identificación individual; un total de área puede ocultar un mueble inutilizable.
+
+## Ritmo y composición de fachada · 16 variables
+
+**Estado declarado:** 8 por función y 8 por núcleo.
+
+**Qué mide:** Balance de masas, ritmo de vanos, macizo-vano, relieve y sombra.
+
+**Datos y método:** Medida de masas, proporciones y relaciones espaciales de elementos; peso visual separado de físico.
+
+**Cómo interviene en el diseño:** Ayuda al diseño de fachada, composición y orden del conjunto.
+
+**Cómo comprobarlo y sus límites:** Ritmo no equivale a simetría obligatoria; valorar contexto, programa y apoyo real.
+
+## Envolvente y coherencia entre fachadas · 15 variables
+
+**Estado declarado:** 7 por función y 8 por núcleo.
+
+**Qué mide:** Coherencia entre fachadas, jerarquía, perímetro y azotea como quinta fachada.
+
+**Datos y método:** Volúmenes, superficies, materialidad y relaciones de los alzados.
+
+**Cómo interviene en el diseño:** Conecta representación y geometría del edificio desde distintas vistas.
+
+**Cómo comprobarlo y sus límites:** Contrastar planta, corte y fachada misma revisión; la envolvente no puede destruir uso interior.
+
+## Materialidad, textura y color · 25 variables
+
+**Estado declarado:** 9 por función y 16 por núcleo.
+
+**Qué mide:** Contraste cromático, reparto de color, armonía de tono, materialidad y diversidad.
+
+**Datos y método:** Superficies, proporciones, propiedades de acabado y requisitos de uso según datos disponibles.
+
+**Cómo interviene en el diseño:** Guía combinación de materiales, interiorismo y apariencia coherente.
+
+**Cómo comprobarlo y sus límites:** Separar criterio visual de durabilidad y ficha técnica; color de pantalla no certifica acabado.
+
+## Exterior, paisaje y relación interior-exterior · 16 variables
+
+**Estado declarado:** 6 por función y 10 por núcleo.
+
+**Qué mide:** Áreas verdes, vistas, continuidad exterior y sombra de estancia.
+
+**Datos y método:** Superficie exterior efectiva, vegetación, accesos, vientos y sombra.
+
+**Cómo interviene en el diseño:** Ajusta patios, jardines, terrazas y cómo se usan junto a la vivienda.
+
+**Cómo comprobarlo y sus límites:** Verde representado, vista y acceso físico son aspectos diferentes; comprobar mantenimiento.
+
+## Ergonomía, usuario y accesibilidad · 14 variables
+
+**Estado declarado:** 8 por función y 6 por núcleo.
+
+**Qué mide:** Plazas, ergonomía, accesibilidad, protección y experiencias del usuario.
+
+**Datos y método:** Necesidades explícitas, dimensiones, mobiliario y holgura de movimientos.
+
+**Cómo interviene en el diseño:** Centra diseño en actividad y ocupantes, no en etiquetas de perfil social.
+
+**Cómo comprobarlo y sus límites:** No inferir necesidades por edad, sexo o valor aparente; verificar caso, paso y uso.
+
+## Constructibilidad · 19 variables
+
+**Estado declarado:** 12 por función y 7 por núcleo.
+
+**Qué mide:** Coherencia vertical, claros, agrupación de servicios y dimensiones para ejecución.
+
+**Datos y método:** Geometría, alineación, estructura propuesta, encuentros y secuencia de construcción.
+
+**Cómo interviene en el diseño:** Favorece soluciones construibles, coordinadas y con menos retrabajo.
+
+**Cómo comprobarlo y sus límites:** No suprimir una intención arquitectónica por comodidad constructiva sin verificar alternativa; no fingir suelo ni firma.
+
+## Aprovechamiento del predio · 9 variables
+
+**Estado declarado:** 6 por función y 3 por núcleo.
+
+**Qué mide:** Huella, superficies, exterior útil, luz y eficiencia del lote.
+
+**Datos y método:** Área de terreno, áreas edificadas y descubiertas, restricciones y programa.
+
+**Cómo interviene en el diseño:** Compara alternativas y eficiencia; distingue máximo posible y propósito arquitectónico.
+
+**Cómo comprobarlo y sus límites:** Los máximos permisibles requieren dato local y vigencia; el área residual no siempre es útil.
+
+## Sitio y terreno · 12 variables
+
+**Estado declarado:** 7 por función y 5 por núcleo.
+
+**Qué mide:** Balance de tierras, plataformas, vistas, conservación del sitio.
+
+**Datos y método:** Cotas, pendiente, contorno de predio, paisaje y orientación de referencia.
+
+**Cómo interviene en el diseño:** Influye en implantación, accesos, desniveles y distribución.
+
+**Cómo comprobarlo y sus límites:** Confirmar escala y coordenadas; una foto no sustituye levantamiento ni geotécnica.
+
+## Relaciones entre niveles y escalera · 11 variables
+
+**Estado declarado:** 4 por función y 7 por núcleo.
+
+**Qué mide:** Proporción de escalera, ancla de nivel, doble altura y relaciones visuales.
+
+**Datos y método:** Niveles, huella y desembarco real de escalera, vacíos y cortes.
+
+**Cómo interviene en el diseño:** Ordena planta baja, superior y azotea con continuidad vertical.
+
+**Cómo comprobarlo y sus límites:** Doble altura debe ser vacío superior real, no dibujo; comprobar paso, apoyos y desembarco.
+
+## Idea rectora e identidad · 11 variables
+
+**Estado declarado:** 5 por función y 6 por núcleo.
+
+**Qué mide:** Coherencia conceptual, novedad, distancia entre variantes y afinidad con precedente.
+
+**Datos y método:** Requisitos cualitativos del encargo y descriptores medidos de forma espacial.
+
+**Cómo interviene en el diseño:** Ayuda a comparar si la solución expresa intención, género y criterio de diseño.
+
+**Cómo comprobarlo y sus límites:** No atribuir subjetividad humana al software; una idea requiere crítica arquitectónica.
+
+## Programa arquitectónico servido · 7 variables
+
+**Estado declarado:** 3 por función y 4 por núcleo.
+
+**Qué mide:** Recintos, superficie útil, reparto de grupos y relación de baños/recámaras.
+
+**Datos y método:** Ficha del encargo confirmada, cantidades exigidas y geometría realmente medida.
+
+**Cómo interviene en el diseño:** Vincula el texto con la distribución y las condiciones de aceptación.
+
+**Cómo comprobarlo y sus límites:** Requisito pedido/declarado/medido; conservar recámara solicitada por nivel y no eliminar funciones para aprobar.
+
+## Economía y presupuesto de construcción · 10 variables
+
+**Estado declarado:** 4 por función y 6 por núcleo.
+
+**Qué mide:** Costo contra presupuesto, costo unitario, envolvente y operación.
+
+**Datos y método:** Cantidades de modelo, conceptos y precios autorizados con fecha; moneda y alcance.
+
+**Cómo interviene en el diseño:** Evalúa alternativas económicas y vincula cantidades con presupuesto.
+
+**Cómo comprobarlo y sus límites:** No confundir presupuesto con costo cobrado; sin precio confirmado, guardar estimación/provisional, no tarifa aprobada.
+
+## Género, tipología y partido · 10 variables
+
+**Estado declarado:** 2 por función y 8 por núcleo.
+
+**Qué mide:** Tipología, patio estructurante, crujía para luz y lenguaje de diseño.
+
+**Datos y método:** Género confirmado, restricciones del lote, actividad, relaciones y criterios de estilo.
+
+**Cómo interviene en el diseño:** Guía exploración del partido apropiado, evita plantilla rígida para todos.
+
+**Cómo comprobarlo y sus límites:** No inferir vivienda, comercio o industria por un patrón heredado; comprobar actividad y requisitos.
+
+## Elementos arquitectónicos · 21 variables
+
+**Estado declarado:** 5 por función y 16 por núcleo.
+
+**Qué mide:** Puertas, ventanas, jerarquía de acceso, antepechos y escala de elementos.
+
+**Datos y método:** Identidad, tipo, dimensión y uso del elemento, ubicación y relación con locales.
+
+**Cómo interviene en el diseño:** Ayuda a detalle, representación y coordinación de aberturas/escaleras.
+
+**Cómo comprobarlo y sus límites:** Verificar hueco, sentido/abatimiento y consistencia en plano y corte; no medir sólo apariencia.
+
+## Orden compositivo · 20 variables
+
+**Estado declarado:** 8 por función y 12 por núcleo.
+
+**Qué mide:** Eje, centro, espacio positivo, simetría y relación de cuerpos.
+
+**Datos y método:** Ejes locales, posiciones y proporciones de formas; orientación real del frente.
+
+**Cómo interviene en el diseño:** Apoya claridad de organización, jerarquía y legibilidad del conjunto.
+
+**Cómo comprobarlo y sus límites:** La simetría o un cuadrante no es regla universal; distinguir referencia de proyecto de obligación.
+
+## Percepción y secuencia espacial · 12 variables
+
+**Estado declarado:** 7 por función y 5 por núcleo.
+
+**Qué mide:** Coherencia, complejidad, legibilidad, misterio y experiencia del recorrido.
+
+**Datos y método:** Descriptores visuales y espaciales observables, itinerarios y vistas.
+
+**Cómo interviene en el diseño:** Asiste una crítica de la experiencia arquitectónica, no sustituye el juicio humano.
+
+**Cómo comprobarlo y sus límites:** Contrastar vistas con geometría, recorrido y revisión profesional; la sensación no se certifica con una sola métrica.
+
+## Instalaciones y coordinación MEP · 32 variables
+
+**Estado declarado:** 1 por función y 31 por núcleo.
+
+**Qué mide:** Agua caliente, drenaje, bajantes, ubicación de tableros y redes.
+
+**Datos y método:** Rutas, dispositivos, niveles, diámetros, demandas, presión/potencia y restricciones aplicables.
+
+**Cómo interviene en el diseño:** Coordina redes verificables con geometría y planos técnicos.
+
+**Cómo comprobarlo y sus límites:** Verificar nodos, caudal, pendiente, caída, conflictos y mantenimiento; validar profesionalmente.
+
+## Sostenibilidad y eficiencia de recursos · 11 variables
+
+**Estado declarado:** 0 por función y 11 por núcleo.
+
+**Qué mide:** Captación pluvial, energía solar, comportamiento térmico y potencia lumínica.
+
+**Datos y método:** Áreas, clima, demanda, materiales, consumo y magnitudes de energía/agua.
+
+**Cómo interviene en el diseño:** Compara soluciones que reduzcan uso de recursos bajo hipótesis explícitas.
+
+**Cómo comprobarlo y sus límites:** Medición anual y condiciones reales necesarias; no garantizar ahorro ni autosuficiencia.
+
+## Seguridad de uso · 14 variables
+
+**Estado declarado:** 0 por función y 14 por núcleo.
+
+**Qué mide:** Vigilancia natural, acceso controlado, desniveles, riesgos y protección.
+
+**Datos y método:** Trayectorias de usuarios, accesos, geometría de bordes, riesgos y datos normativos aplicables.
+
+**Cómo interviene en el diseño:** Aporta criterios de acceso seguro y prevención de riesgos junto a especialistas.
+
+**Cómo comprobarlo y sus límites:** Revisar situación real y normativa profesional; una puntuación no garantiza seguridad.
+
+## Flexibilidad y crecimiento · 6 variables
+
+**Estado declarado:** 0 por función y 6 por núcleo.
+
+**Qué mide:** Previsión de crecimiento, usos cambiantes y divisiones posibles.
+
+**Datos y método:** Espacios y capacidad de adaptación, apoyos, instalaciones y futuras fases.
+
+**Cómo interviene en el diseño:** Permite valorar proyectos que evolucionen sin perjudicar los usos actuales.
+
+**Cómo comprobarlo y sus límites:** Futuro no equivale a obligación presente; reservar sin inventar fase ni costo.
+
+## Representación documental y láminas · 13 variables
+
+**Estado declarado:** 0 por función y 13 por núcleo.
+
+**Qué mide:** Ocupación de lámina, escala, datos de cajetín, cotas y jerarquía.
+
+**Datos y método:** Modelo de revisión, escala, formatos, geometría, notas y entidades.
+
+**Cómo interviene en el diseño:** Verifica legibilidad y consistencia de salida documental.
+
+**Cómo comprobarlo y sus límites:** Reabrir PDF, cotejar cotas, planta, sección, fachada y revisión; no ocultar elementos para mejorar estética.
+
+## Escena, cámara y visualización · 15 variables
+
+**Estado declarado:** 0 por función y 15 por núcleo.
+
+**Qué mide:** Altura de cámara, encuadre, exposición, dirección de luz.
+
+**Datos y método:** Escena 3D, cámaras, materiales, geometría y referencias visuales.
+
+**Cómo interviene en el diseño:** Evalúa representación fotorrealista y continuidad entre vistas.
+
+**Cómo comprobarlo y sus límites:** Render no es modelo estructural ni medición; mantener arquitectura y no cambiar geometría por realismo.
+
+## Preferencias aprendidas y afinidad · 3 variables
+
+**Estado declarado:** 2 por función y 1 por núcleo.
+
+**Qué mide:** Afinidad con criterios del despacho, precedentes y preferencias aprobadas.
+
+**Datos y método:** Decisiones del arquitecto, ejemplos aprobados y contexto, con procedencia.
+
+**Cómo interviene en el diseño:** Puede ayudar a priorizar variantes cuando cumplen requisitos.
+
+**Cómo comprobarlo y sus límites:** No usar gusto antes que ley, seguridad y programa; una preferencia histórica no es universal ni entrenamiento de pesos.
+
+## Proporción tridimensional y sección · 15 variables
+
+**Estado declarado:** 15 por función y 0 por núcleo.
+
+**Qué mide:** Ancho-largo-alto, esbeltez, proporciones acústicas y alturas entre niveles.
+
+**Datos y método:** Dimensiones 3D, espacios y relaciones volumétricas, cortes y alturas.
+
+**Cómo interviene en el diseño:** Conecta percepción del espacio en planta y sección, volumetría y relación vertical.
+
+**Cómo comprobarlo y sus límites:** Verificar altura libre y lectura de corte real; proporción acústica es estimación, no certificación.
+
+## Estructura y resistencia · 17 variables
+
+**Estado declarado:** 0 por función y 17 por núcleo.
+
+**Qué mide:** Distorsión, secciones, flechas, capacidad de elementos y continuidad resistente.
+
+**Datos y método:** Modelos, cargas, apoyos, materiales y condiciones de suelo cuando proceda.
+
+**Cómo interviene en el diseño:** Informa predimensionamiento y revisión de coordinación estructural.
+
+**Cómo comprobarlo y sus límites:** No sustituye análisis, cálculo, dictamen ni firma profesional; distinguir demanda, capacidad y material real.
+
+## Proceso y gestión de construcción · 12 variables
+
+**Estado declarado:** 3 por función y 9 por núcleo.
+
+**Qué mide:** Holgura de programación, cumplimiento de plan, avance y rendimientos.
+
+**Datos y método:** Secuencia, cantidades planificadas/reales, fechas, recursos y evidencia.
+
+**Cómo interviene en el diseño:** Relaciona el diseño entregable con control operativo de la obra.
+
+**Cómo comprobarlo y sus límites:** No mezclar avance físico con cobros; comprobar hitos, fuentes y alcance, no inferir rendimiento por promesas.
+
+## Respuesta climática y exposición · 14 variables
+
+**Estado declarado:** 2 por función y 12 por núcleo.
+
+**Qué mide:** Lluvia, pendiente de cubierta, agua, protección de muros y viento.
+
+**Datos y método:** Clima local, sitio, pendientes, materiales y desalojo de agua.
+
+**Cómo interviene en el diseño:** Incorpora clima como condición del diseño de cubiertas y envolventes.
+
+**Cómo comprobarlo y sus límites:** Verificar fuentes meteorológicas, riesgo y diseño de drenaje; no confundir simulación con medición.
+
+## Datos BIM y coordinación · 10 variables
+
+**Estado declarado:** 1 por función y 9 por núcleo.
+
+**Qué mide:** Capacidades con evidencia, interferencias, datos de elementos y nivel de detalle.
+
+**Datos y método:** Modelo identificable, unidades, revisión, propiedades y relaciones; resultados de exportación.
+
+**Cómo interviene en el diseño:** Coordina disciplinas, cantidades y representación de elementos BIM.
+
+**Cómo comprobarlo y sus límites:** Reabrir exportación, comprobar pérdidas y colisiones; no afirmar LOD ni integración externa por un catálogo.
+
+## Habitabilidad y calidad de vida · 10 variables
+
+**Estado declarado:** 4 por función y 6 por núcleo.
+
+**Qué mide:** Superficie habitable por persona, densidad de uso, espacios de vida y sentidos.
+
+**Datos y método:** Ocupación confirmada, medidas de superficie, actividades y condiciones ambientales.
+
+**Cómo interviene en el diseño:** Valora el uso cotidiano, no simplemente tamaño o apilamiento de recintos.
+
+**Cómo comprobarlo y sus límites:** No tratar 0–1 como medición de bienestar humano universal; combinar evidencia y juicio del arquitecto.
+
+## Ética, responsabilidad y entorno social · 8 variables
+
+**Estado declarado:** 2 por función y 6 por núcleo.
+
+**Qué mide:** Vivienda adecuada, derecho de privacidad, convivencia con vecino y oferta honesta.
+
+**Datos y método:** Intenciones, restricciones de espacio, impacto en terceros y evidencias comparables.
+
+**Cómo interviene en el diseño:** Integra responsabilidad con el entorno, uso y representación del proyecto.
+
+**Cómo comprobarlo y sus límites:** No delegar decisiones legales o éticas al puntaje; criterios verificables y revisión humana.
+
+## Forma y función · 9 variables
+
+**Estado declarado:** 1 por función y 8 por núcleo.
+
+**Qué mide:** Correspondencia entre uso, forma exterior, espacio principal y estructura.
+
+**Datos y método:** Relación entre actividad, organización y geometría representada en todas las vistas.
+
+**Cómo interviene en el diseño:** Interpreta si la forma tiene justificación funcional y espacial.
+
+**Cómo comprobarlo y sus límites:** No imponer un estilo único; comprobar que fachada y estructura respetan programa y criterio de diseño.
