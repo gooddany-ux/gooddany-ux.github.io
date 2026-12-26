@@ -136,3 +136,8 @@ El campo indice_maestro del JSON incluye capitulos, apartados y etapas. En cada 
 
 - [Matemáticas aplicadas y catálogo de ecuaciones](https://gooddany-ux.github.io/matematicas.html)
 - [Registros y trazabilidad del sistema](https://gooddany-ux.github.io/registros.html)
+
+
+## Proyectos y territorio
+- [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html): nueve familias documentadas, revisiones y ensayos separados.
+- [Territorio y viabilidad](https://gooddany-ux.github.io/territorio.html): capa transversal desde ubicación y normas hasta riesgos y vínculos pendientes.

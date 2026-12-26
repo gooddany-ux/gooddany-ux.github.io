@@ -20737,3 +20737,8 @@ Cada eje incluye una medición o comparación ilustrativa, interpretación con c
 ## Capacidades cotejadas desde el código (R12)
 
 Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencias por aclarar, 2753 vínculos y 344 archivos. 194 declaraciones de órdenes y 117 herramientas de servicio revisadas estáticamente. No son pruebas de ejecución. [Doce capacidades y sus límites](https://gooddany-ux.github.io/sistema.html#capacidades-auditadas).
+
+
+## Proyectos y territorio
+- [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html): nueve familias documentadas, revisiones y ensayos separados.
+- [Territorio y viabilidad](https://gooddany-ux.github.io/territorio.html): capa transversal desde ubicación y normas hasta riesgos y vínculos pendientes.
