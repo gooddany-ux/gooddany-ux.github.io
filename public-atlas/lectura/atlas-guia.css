@@ -444,3 +444,16 @@ fieldset .inputs{gap:8px}.lab .inputs label{flex:1 1 72px}
 .math-query button{font:inherit;padding:9px 14px;border:1px solid #b5c6ba;background:#eaf2e9;border-radius:4px;cursor:pointer}
 .math-query output{flex-basis:100%;color:var(--muted);font-size:.9rem}
 @media(max-width:615px){.math-page .math-hero{padding-block:25px}.math-metrics{grid-template-columns:1fr 1fr}.math-content{padding:1rem 0 2rem}.math-grid{grid-template-columns:1fr}.math-family-nav{grid-template-columns:1fr}}
+
+/* R20: trece apartados, cabecera de navegación en segunda fila ancha. */
+@media(min-width:891px){
+ .mast .mast-in:has(nav.main-nav-cc){display:grid;grid-template-columns:1fr auto;gap:0 12px}
+ .mast .mast-in nav.main-nav-cc{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(13,minmax(0,1fr));justify-content:stretch;gap:0 4px;overflow:visible;width:100%;padding:2px 0}
+ .mast .mast-in nav.main-nav-cc a{min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:center;justify-content:center;padding:7px 2px;line-height:1.2;font-size:clamp(.78rem,.95vw,.9rem)}
+ .mast .mast-in .go-search{grid-row:1;grid-column:2;justify-self:end}
+ :root:has(nav.main-nav-cc){--offset:126px}
+}
+@media(min-width:891px) and (max-width:1120px){
+ .mast .mast-in nav.main-nav-cc{grid-template-columns:repeat(7,minmax(0,1fr))}
+ :root:has(nav.main-nav-cc){--offset:160px}
+}

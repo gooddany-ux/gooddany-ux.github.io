@@ -20772,3 +20772,10 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Matemáticas del tiempo, avance y estimación
 
 [Diez fichas de medición, calendario, costos y conciliación](https://gooddany-ux.github.io/construccion.html#matematicas-obra). Diez casos focales de datos ficticios, ocho concordantes y dos discrepancias de calendario; corrección candidata ocho casos en copia, no instalada.
+
+
+## Sistema local, interfaz de operación y biblioteca
+
+[Interfaz operativa](https://gooddany-ux.github.io/interfaz.html): el motor y expedientes se encuentran en la instalación local; la interfaz permite operar sus funciones, y el Atlas es la biblioteca pública que las explica. Auditoría acotada: cinco recursos servidos localmente coinciden con sus fuentes. No confundir disponibilidad de interfaz con validación de todos los flujos.
+
+[Portafolio ampliado](https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado): nueve familias previamente documentadas, cuatro casos adicionales de trabajo asistido/piloto, antecedentes de despacho y ensayos separados. [Historial de uso](https://gooddany-ux.github.io/proyectos.html#horas-proyectos): horas estimadas de interacción y unión de intervalos de turnos, no horas-persona ni cifras sumables.

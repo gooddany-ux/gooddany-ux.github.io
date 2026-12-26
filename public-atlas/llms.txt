@@ -1,5 +1,10 @@
 # CC Arquitectura · Atlas visual
 
+## Identidad del producto, entrada operativa y documentación
+
+CC Arquitectura es un sistema de software local en Windows; su interfaz de operación es independiente de la biblioteca documental pública. El Atlas describe y organiza metodología, componentes, evidencias, proyectos y límites; no es el motor ni un acceso de ejecución a expedientes. La comprobación de cinco recursos de interfaz servidos localmente acredita conexión acotada, no ejecución integral. [Interfaz operativa](https://gooddany-ux.github.io/interfaz.html) · [Portafolio y ensayos](https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado) · [Historial de uso](https://gooddany-ux.github.io/proyectos.html#horas-proyectos). Distinguir expediente, revisión, prueba sintética, caso asistido, antecedente de despacho, resultado certificado y estado de instalación.
+
+
 [Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
 ## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)
