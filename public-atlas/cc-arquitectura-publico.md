@@ -20767,3 +20767,8 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Interoperabilidad e identidad
 
 [Diez fichas y once comprobaciones focales de identidad](https://gooddany-ux.github.io/sistema.html#interop-identidad). Distingue declaración de capacidad, identidad estable, referencia, exportación, reapertura y adopción; no certifica una conversión BIM real.
+
+
+## Matemáticas del tiempo, avance y estimación
+
+[Diez fichas de medición, calendario, costos y conciliación](https://gooddany-ux.github.io/construccion.html#matematicas-obra). Diez casos focales de datos ficticios, ocho concordantes y dos discrepancias de calendario; corrección candidata ocho casos en copia, no instalada.
