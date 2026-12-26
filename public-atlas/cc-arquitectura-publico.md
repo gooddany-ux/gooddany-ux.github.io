@@ -19771,3 +19771,263 @@ Complemento a las 170 fichas, sin duplicar el catálogo. Los casos ilustrativos 
 - [Entropía de alternativas de recorrido](/matematicas.html#evaluacion-ampl-09)
 - [Distancia Fisher–Rao entre distribuciones](/matematicas.html#evaluacion-ampl-10)
 - [Entropía cruzada de clasificación](/matematicas.html#evaluacion-ampl-11)
+
+# Trazabilidad operativa: 16 rutas de datos de CC Arquitectura · R08
+
+Las tres macroetapas A · Encargo y sitio, B · Ingeniería y dibujo y C · Obra y operación conservan su estructura. Tres rutas transversales conectan agentes, gobierno y conocimiento. Esta ampliación distingue conexiones de código cotejadas y prueba integral. 59 enlaces estáticos identificados y cotejados en 60 archivos del código coincidentes con el manifiesto del corte; no significa 59 ejecuciones verificadas. Los diagramas de productor, salida y consumidor son una explicación de responsabilidad, no un orden garantizado de ejecución.
+
+## A · Encargo y sitio — Interpretación del encargo y programa
+
+**Qué entra y de dónde:** Instrucción del arquitecto, género, necesidades, cantidad de usuarios y datos del predio; información aportada y faltante.
+
+**Transformación / conexión:** La entrada contrasta la lectura inicial con un programa nativo. La interpretación textual prepara datos para que diseño y confirmación trabajen sobre el mismo encargo; no debe alterar una decisión confirmada sin nueva evidencia.
+
+**Qué sale:** Ficha y preguntas de aclaración; propuesta de programa, estados de confirmación y conflictos.
+
+**Quién consume y quién decide:** Intérprete y gestor de encargo → planificador y juez.
+
+**Cómo comprobarlo:** Comparar el texto original y el programa resultante, negaciones, recámara en PB y cantidades. Los cambios de revisión requieren nueva validación del encargo.
+
+**Qué ocurre al cambiar o fallar:** Si cambia una necesidad o el género, invalidar solamente las decisiones y geometrías dependientes; no tratar una inferencia como confirmación.
+
+**Evidencia:** 3 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## A · Encargo y sitio — Sitio, fotografías, escaneo y alineación
+
+**Qué entra y de dónde:** Fotografías o video, referencias métricas, posición, origen, polígono y levantamiento confirmado cuando exista.
+
+**Transformación / conexión:** El punto de entrada de terreno deriva a importación de fotos, preparación/corrida de escaneo y alineación. El adaptador distingue instrucciones a un proceso externo de resultados de captura y referencia espacial.
+
+**Qué sale:** Archivo observado, registro de alineación o evidencia de fallo; geometría estimada antes de adoptar.
+
+**Quién consume y quién decide:** Especialista de sitio → motor de terreno, proyecto y diseño.
+
+**Cómo comprobarlo:** Control independiente, coordenadas, unidades, calidad de alineación y datos faltantes; verificar herramienta externa por separado. No inferir que escaneo está instalado por una llamada al adaptador.
+
+**Qué ocurre al cambiar o fallar:** Si cambia datum o escala, invalida las cantidades y posiciones derivadas; las mediciones físicas originales se conservan.
+
+**Evidencia:** 3 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## A · Encargo y sitio — Lectura de planos, calibración y levantamiento
+
+**Qué entra y de dónde:** Plano/PDF/imagen, puntos de una cota conocida, unidades, revisión y referencia independiente.
+
+**Transformación / conexión:** El lector utiliza la función de escala y el flujo de revisión de levantamiento. Las coordenadas y longitudes se estiman sobre un plano calibrado; el registro conserva procedencia y confianza.
+
+**Qué sale:** Muros, vanos, espacios y medidas estimadas; advertencias para la revisión gráfica.
+
+**Quién consume y quién decide:** Lector geométrico → reconstrucción y supervisión del arquitecto.
+
+**Cómo comprobarlo:** Contrastar segmento retenido: 0.90m/90px, muro320px=3.20m, si marco100px erróneo el segundo segmento de2m da1.80m. Confirmar el consumidor final.
+
+**Qué ocurre al cambiar o fallar:** No adoptar un levantamiento sin control independiente; una escala equivocada afecta todo dato espacial dependiente.
+
+**Evidencia:** 2 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Exploración de partidos y distribución
+
+**Qué entra y de dónde:** Programa, restricciones del sitio, relaciones, superficies, jerarquía y necesidades del usuario.
+
+**Transformación / conexión:** El módulo de partidos llama a la exploración nativa del solver; desarrolla semillas, comprueba relaciones y revisa soluciones poligonales. La propuesta se ordena y mide, no se adopta sólo por su existencia.
+
+**Qué sale:** Conjunto de candidatas con geometría, relaciones, mediciones y conflictos.
+
+**Quién consume y quién decide:** Generador espacial → motor geométrico → juez y selector.
+
+**Cómo comprobarlo:** Preservar programa, comparar variantes bajo mismas condiciones, medir recámaras por nivel, plazas, uso, circulación y jardín, distinguir inviabilidad de agotamiento de tiempo.
+
+**Qué ocurre al cambiar o fallar:** Modificar una restricción invalida candidatas afectadas; conservar referencias, no regenerar lo no relacionado sin motivo.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Circulación, mobiliario y habitabilidad
+
+**Qué entra y de dónde:** Modelo, recintos, muebles, usos, puertas y pasos; pedido de ocupación y recorridos.
+
+**Transformación / conexión:** Anteproyecto y auditoría consultan medidores de superficie transitable. El validador comprueba puntos físicos, áreas de uso y conexiones, en lugar de asumir que proximidad significa habitabilidad.
+
+**Qué sale:** Recorridos y mediciones de uso, problemas identificados por entidad y revisión.
+
+**Quién consume y quién decide:** Medidor de espacio → auditor de uso y juez.
+
+**Cómo comprobarlo:** Comparar puerta abierta y cerrada, paso alrededor de mueble, entrada independiente, uso real. Verificar identidad de piezas afectadas y obstáculo; medir de nuevo tras reparación.
+
+**Qué ocurre al cambiar o fallar:** Cambio de puerta o mueble reabre comprobación de ruta; la fachada no sustituye control de uso. H7 todavía abierto.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Sol, sombra y elementos de fachada
+
+**Qué entra y de dónde:** Orientación, fecha/hora, ubicación, ventana, geometría de fachada y protección solar.
+
+**Transformación / conexión:** El dimensionador de parasol consulta posición, vector solar y profundidad de sombra. La geometría computable transforma esa referencia en un candidato de protección cuya compatibilidad espacial debe evaluarse.
+
+**Qué sale:** Dimensión candidata, ángulo/condiciones e indicios de sombra.
+
+**Quién consume y quién decide:** Componente de fachada y ambiente → motor de diseño y revisión.
+
+**Cómo comprobarlo:** Probar ángulos de incidencia, fachada posterior, mediodía y estaciones; no confundir sombra horizontal con desempeño térmico anual.
+
+**Qué ocurre al cambiar o fallar:** Cambio de orientación, vano o altura obliga a revisar sombra y posible interferencia con uso/estructura.
+
+**Evidencia:** 3 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Predimensionamiento y revisión estructural
+
+**Qué entra y de dónde:** Modelo, luces, apoyos, cargas y datos de material, resistencia y sitio cuando sean comprobados.
+
+**Transformación / conexión:** El analizador utiliza cálculo estructural, acero de flexión y criterios de detalle. La revisión consulta comprobación de vigas, separando el análisis de la verificación del elemento.
+
+**Qué sale:** Demandas, predimensionamiento, mediciones y observaciones estructurales; datos por elemento.
+
+**Quién consume y quién decide:** Especialista estructural y verificador → modelo coordinado y planos.
+
+**Cómo comprobarlo:** Comprobar equilibrio, unidades, cargas, apoyos, deformación y requisitos profesionales. Un resultado de software no constituye cálculo firmado.
+
+**Qué ocurre al cambiar o fallar:** Cambio de luz, material o carga invalida las comprobaciones relacionadas y deja pendiente la revisión profesional.
+
+**Evidencia:** 3 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Instalación hidráulica y sanitaria
+
+**Qué entra y de dónde:** Recintos húmedos, muebles, demanda, niveles, recorrido, diámetros/material y presión/descarga.
+
+**Transformación / conexión:** La propuesta llama a dimensionamiento hidráulico y conserva recorridos tridimensionales; el revisor recalcula pérdidas y geometría de ramales, contrasta operación de la red.
+
+**Qué sale:** Red propuesta, trazado y comprobaciones de caudal/presión, observaciones.
+
+**Quién consume y quién decide:** Motor de instalaciones → auditor hidrosanitario → planos y cuantificación.
+
+**Cómo comprobarlo:** Caudal, presión residual, identidad de nodo, pendiente, colisiones, dispositivos y nivel. Si catálogo máximo no alcanza, no declararlo apto.
+
+**Qué ocurre al cambiar o fallar:** Cambiar mueble, colector o receptor puede modificar geometría, caudal y longitud. No copiar el resultado previo simplemente por mantener el total.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Instalación eléctrica e iluminación
+
+**Qué entra y de dónde:** Local, uso, área, equipo, servicio, potencia, rutas y luminarias.
+
+**Transformación / conexión:** El proponente prepara datos eléctricos y ejecuta el dimensionamiento. El modelo transforma condiciones de espacio en circuitos y resultados técnicos; una propuesta de cálculo requiere validación especializada.
+
+**Qué sale:** Propuesta de circuitos, iluminación, datos de conductor y observaciones.
+
+**Quién consume y quién decide:** Motor eléctrico → coordinación de instalaciones, planos y revisión.
+
+**Cómo comprobarlo:** Relación carga/ruta/grupo, tensión, caída, protección y coordinación; distinguir parámetros de cálculo, material y realidad física.
+
+**Qué ocurre al cambiar o fallar:** Al cambiar una carga o recorrido, recalcular circuito dependiente y reemitir plano afectado con la misma revisión.
+
+**Evidencia:** 2 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Planos, requisitos y estado del documento
+
+**Qué entra y de dónde:** Modelo de revisión, género, elementos, datos técnicos y requisitos del expediente.
+
+**Transformación / conexión:** Los módulos de representación consultan planos faltantes y estado del expediente; las láminas consultan referencias normativas y jurisdicción. No se convierte automáticamente un borrador en lámina autorizada.
+
+**Qué sale:** Documento de revisión, lista de faltantes, marcas y referencias aplicables.
+
+**Quién consume y quién decide:** Representación y expediente → auditor técnico y arquitecto.
+
+**Cómo comprobarlo:** Mismo modelo/revisión en planta, corte, fachada, cotas y notas; comprobar normativa local vigente y faltantes visibles.
+
+**Qué ocurre al cambiar o fallar:** Cambio de la geometría o alcance invalida láminas afectadas. No corregir PDF independiente y dejar modelo contradictorio.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## B · Ingeniería y dibujo — Modelado, escena, render y aprobación
+
+**Qué entra y de dónde:** Geometría BIM, elementos visuales, cámara, material, revisión y recursos.
+
+**Transformación / conexión:** El flujo de render consulta tareas y proceso y deriva al compilador de escena; el paso de entrega consulta vigencia de aprobación. Son enlaces de software reales, no evidencia de resultado de cada motor externo.
+
+**Qué sale:** Escena/tarea, estado del proceso, imagen o reporte, evidencia de revisión.
+
+**Quién consume y quién decide:** Modelado y render → revisor visual y compuerta de entrega.
+
+**Cómo comprobarlo:** Geometría, cámara, materiales, identidades y continuidad; reabrir modelo/salida, comprobar que corresponde a revisión aprobada.
+
+**Qué ocurre al cambiar o fallar:** Cambio de geometría o cámara invalida la representación afectada; una imagen satisfactoria no avala cálculo o medición.
+
+**Evidencia:** 5 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## C · Obra y operación — Cuantificación, presupuesto y obra
+
+**Qué entra y de dónde:** Elementos, geometría adoptada, fase, unidad de medida, conceptos y precio autorizado.
+
+**Transformación / conexión:** Cuantificación reparte por nivel y calcula resúmenes; el presupuesto consulta datos de variante y generación; administración consume el cálculo presupuestal para cantidades.
+
+**Qué sale:** Cantidades, hoja por nivel, partidas y diferencias económicas verificables.
+
+**Quién consume y quién decide:** Cuantificador → presupuesto → administración de obra.
+
+**Cómo comprobarlo:** Unidades, netos y deducciones, precio/versionado, sin duplicar partidas; no inventar importes ni convertir precio provisional en autorizado.
+
+**Qué ocurre al cambiar o fallar:** Cambio de elemento, fase, unidad o precio afecta partida dependiente; no recalcular montos ajenos o dobles conteos.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## C · Obra y operación — BIM, intercambio y operación de activos
+
+**Qué entra y de dónde:** Modelo revisado, elementos y metadatos, identificadores y unidades, criterio de exportación.
+
+**Transformación / conexión:** Interoperabilidad prepara intercambio de programa; BIM consulta operación y activos; exportación IFC construye y verifica componentes con datos de geometría estructural. Los adaptadores no implican por sí solos intercambio externo validado.
+
+**Qué sale:** Datos de intercambio, activos/registro, modelo o informe para reapertura y controles.
+
+**Quién consume y quién decide:** BIM → herramientas de interoperabilidad → operación y supervisión.
+
+**Cómo comprobarlo:** Reabrir la exportación, identificar unidades, elementos, revisión, enlaces y pérdidas de información; no declarar integración de una herramienta comercial sin ensayo real.
+
+**Qué ocurre al cambiar o fallar:** Cambio de identidad, versión o unidad exige revalidar el intercambio y actualizar activos dependientes.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## Transversal · Agentes y dirección — Director, agentes especialistas y juez
+
+**Qué entra y de dónde:** Meta, expediente y estado, propuestas, herramientas disponibles y datos de experiencia.
+
+**Transformación / conexión:** El director consulta asesor y etapa del juez, usa datos de aprendizaje, puede emitir una orden y avisa el turno mediante eventos. La dirección, juicio y ejecución son responsabilidades distintas.
+
+**Qué sale:** Plan de acción, propuestas y orden/estado, evidencia de avance o detención.
+
+**Quién consume y quién decide:** Director → especialistas/asesor → juez y puerta de ejecución.
+
+**Cómo comprobarlo:** El generador no puede autoaprobar; versión, condiciones y resultado deben quedar vinculados. Comprobar autonomía de diseño y ejecución por separado.
+
+**Qué ocurre al cambiar o fallar:** Si una propuesta o medidor falla, devolver evidencia al planificador; pausar la acción peligrosa. No crear un ciclo paralelo por representar esta conexión.
+
+**Evidencia:** 5 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## Transversal · Gobierno y datos — Órdenes, registros, historial y sistema nervioso
+
+**Qué entra y de dónde:** Entidad y revisión, orden propuesta, estado, cambios y evidencias.
+
+**Transformación / conexión:** La función de órdenes prepara vistas y registra recibos; el expediente clasifica y valida cambios, conserva historial y publica señales de su sistema nervioso. Las señales comunican el cambio; no reemplazan su materialización.
+
+**Qué sale:** Vista/recibo, revisión, historial, señal de cambio y registro de resultado.
+
+**Quién consume y quién decide:** Puerta de órdenes → expediente → historial/eventos y consumidores.
+
+**Cómo comprobarlo:** Revisión antes/después, acción y resultado concordantes; probar lectura, reversión, invalidación e identidad. Un recibo no equivale por sí solo a flujo aprobado.
+
+**Qué ocurre al cambiar o fallar:** Si se modifica una entidad, revalidar consumidores; una señal mal encaminada no autoriza escritura ni cambio de alcance.
+
+**Evidencia:** 5 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+## Transversal · Conocimiento y calidad — Memoria, aprendizaje y evaluación de alternativas
+
+**Qué entra y de dónde:** Experiencia versionada, variables, resultados de tareas, criterios y contexto.
+
+**Transformación / conexión:** La propuesta consulta memoria y matrices; los medidores normalizan variables y la estadística de rangos alimenta análisis de preferencias. El registro de memoria conserva eventos de aprendizaje, no demuestra entrenamiento de pesos de un LLM.
+
+**Qué sale:** Descriptores, evaluación, registro de experiencia y candidatas de mejora.
+
+**Quién consume y quién decide:** Medidores → memoria/evaluación → selector y programa de mejora.
+
+**Cómo comprobarlo:** Datos de origen, casos comparables, faltantes separados, evaluación fuera de muestra y regresión. No aprender una corrección inválida o reducir el objetivo por puntuación.
+
+**Qué ocurre al cambiar o fallar:** Una revisión de criterio o de dato invalida comparación afectada. Conservar casos rechazados; usar aprendizaje con cauce evaluado.
+
+**Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
