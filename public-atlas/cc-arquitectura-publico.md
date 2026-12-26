@@ -20732,3 +20732,8 @@ Ejemplo sintético, mismo encargo y revisión: A, 8 m y valoración 0.62; B, 6 m
 ### Ejemplos de aplicación de los 40 ejes
 
 Cada eje incluye una medición o comparación ilustrativa, interpretación con contraejemplo y evidencia requerida. Los valores didácticos no son mediciones actuales, tarifas, normas, umbrales del código ni una aprobación profesional. [Consultar los 40 ejemplos](https://gooddany-ux.github.io/matematicas.html#casos-ejes).
+
+
+## Capacidades cotejadas desde el código (R12)
+
+Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencias por aclarar, 2753 vínculos y 344 archivos. 194 declaraciones de órdenes y 117 herramientas de servicio revisadas estáticamente. No son pruebas de ejecución. [Doce capacidades y sus límites](https://gooddany-ux.github.io/sistema.html#capacidades-auditadas).
