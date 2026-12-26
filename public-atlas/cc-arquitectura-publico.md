@@ -20031,3 +20031,209 @@ Las tres macroetapas A · Encargo y sitio, B · Ingeniería y dibujo y C · Obra
 **Qué ocurre al cambiar o fallar:** Una revisión de criterio o de dato invalida comparación afectada. Conservar casos rechazados; usar aprendizaje con cauce evaluado.
 
 **Evidencia:** 4 conexiones estáticas cotejadas; ejecución integrada específica no acreditada por este mapa.
+
+# Anatomía del software, los datos y los registros de CC Arquitectura · R09
+
+14 capítulos de lectura técnica, ampliación acumulativa a los 13 tomos. En el corte se cotejó cada entrada declarada por el manifiesto del producto. Los conteos no describen todo el disco, ni certifican ejecución, originalidad, instalación o autonomía.
+
+## Inventario de archivos por extensión del grupo datos/recursos
+
+| Extensión | Entradas declaradas cotejadas |
+|---|---:|
+| .json | 924 |
+| .js | 779 |
+| .ts | 387 |
+| .md | 372 |
+| .svg | 185 |
+| .bcmap | 168 |
+| .css | 66 |
+| .txt | 53 |
+| .html | 27 |
+| (sin extension) | 19 |
+| .jsonl | 11 |
+| .png | 10 |
+| .pfb | 10 |
+| .ttf | 9 |
+| .pdf | 8 |
+| .py | 5 |
+| .mjs | 4 |
+| .jpg | 3 |
+| .woff2 | 3 |
+| .wasm | 3 |
+| .ies | 2 |
+| .sqlite | 1 |
+| .ico | 1 |
+| .jpeg | 1 |
+| .icc | 1 |
+| .gif | 1 |
+| .yaml | 1 |
+
+**Reconciliación:** 1,682 módulos (1,679 .py y 3 .pyw), 3,054 datos/recursos, 5 rutas en ambos grupos y 4,731 rutas únicas. Las respectivas 4,736 huellas coinciden con el manifiesto.
+
+## 01 · Anatomía verificable: archivos, manifiesto y alcance
+
+**Qué es y para qué sirve:** El inventario del producto es un contrato de identificación: contiene módulos, datos y recursos con huellas SHA-256. Sirve para conocer exactamente qué archivos corresponden a una revisión. No incluye automáticamente todo el contenido del disco, los proyectos de clientes, el entorno virtual o los respaldos.
+
+**Evidencia cotejada:** En el corte del 26 de diciembre se cotejó el manifiesto: 1,682 entradas de código Python/PYW y 3,054 entradas de datos/recursos. Hay cinco rutas comunes con la misma huella. Unión=1,682+3,054−5=4,731 rutas distintas. Las 4,736 entradas declaradas coinciden con archivos leídos; el manifiesto no cambió durante el cotejo.
+
+**Relación con el sistema:** Identificación de versión → lectura de módulos/datos → verificación de archivo → análisis de diferencias. El inventario público interno declara 1,458 entradas en su propia unidad de conteo; no es un sinónimo del total de archivos ni de módulos instalados.
+
+**Ejemplo de aplicación:** Un mismo script de render registrado como módulo y como recurso no se convierte en dos capacidades. La huella confirma identidad de bytes, no funcionalidad; una actualización incremental requiere comparar las rutas afectados.
+
+**Qué no demuestra y cómo verificar:** No confundir declaración, código existente, carga efectiva, prueba, instalación ni ejecución. El inventario no permite afirmar 4,731 funciones activas.
+
+## 02 · Python y núcleo de ejecución
+
+**Qué es y para qué sirve:** Python permite implementar cálculos, geometría, coordinación, agentes, lectura y estructuras de datos. Un archivo puede contener muchas funciones, clases, utilidades y adaptadores. El sufijo PYW se usa convencionalmente para programas Windows sin consola visible; su existencia no confirma que esté ejecutándose.
+
+**Evidencia cotejada:** 1,679 archivos .py y 3 .pyw en el grupo módulos; 1,457 rutas bajo el núcleo de scripts. La auditoría anterior parseó los 1,682 con Python 3.12.10; ahora sus huellas vuelven a coincidir. No se contó cada función como capacidad independiente.
+
+**Relación con el sistema:** La parte determinista implementa geometría, cálculo, verificaciones, contratos y operaciones. La parte conversacional puede formular la intención, seleccionar herramientas o interpretar resultados; sigue dependiendo de módulos que ejecuten acciones reales.
+
+**Ejemplo de aplicación:** Una función que calcula una distancia puede tener consumidores de circulación, instalaciones y reporte. Cambiarla exige analizar esos llamadores y sus pruebas, no reescribir todo el sistema.
+
+**Qué no demuestra y cómo verificar:** No declarar arquitectura de microservicios sólo por cantidad de archivos. También hay bibliotecas y adaptadores. El análisis de huella y sintaxis no demuestra que todo módulo se importe o se ejecute en producción.
+
+## 03 · JavaScript, TypeScript, HTML, CSS y WebAssembly
+
+**Qué es y para qué sirve:** La interfaz del navegador representa estado y acciones, mientras el núcleo calcula y consolida datos. HTML estructura la interfaz, CSS controla retícula y estilo, JavaScript responde a acciones, y librerías web incorporadas aportan componentes, visor y PDF. TypeScript puede aparecer como definiciones de tipos y no como aplicación escrita íntegramente en ese lenguaje.
+
+**Evidencia cotejada:** En el grupo datos/recursos: 779 JS, 387 TS, 66 CSS, 27 HTML y 3 WASM. De 387 TS, 381 terminan en .d.ts. 1,617 entradas se encuentran en una ruta de librerías web incorporadas, incluyendo 685 JS y 387 TS. Otras 145 entradas se encuentran en la ruta del visor web del producto.
+
+**Relación con el sistema:** La interfaz consume resultados del núcleo mediante contratos, ofrece interacción y refleja el estado del expediente. Las bibliotecas aportan capacidad reutilizable, no equivalen a código propio del arquitecto ni prueban que cada recurso se use en todas las vistas.
+
+**Ejemplo de aplicación:** Una vista de un plano puede ser HTML/CSS/JS, el PDF puede renderizarse mediante biblioteca y un WASM de decodificación puede procesar formatos de imagen. Ninguna de esas capas debe cambiar por sí sola la geometría ya adoptada.
+
+**Qué no demuestra y cómo verificar:** Los conteos son entradas del manifiesto, no tamaño de aplicación, tecnología activa en cada sesión ni certificación. Los recursos incorporados deben distinguirse del código propio. No se evaluó rendimiento en usuarios simultáneos.
+
+## 04 · JSON, JSONL y catálogos declarativos
+
+**Qué es y para qué sirve:** JSON representa objetos y listas estructurados; JSONL es una secuencia de registros, normalmente un objeto por línea. Un catálogo puede aportar criterios, materiales, fichas, acciones o correspondencias. La configuración declarativa separa contenido de comportamiento ejecutable; su existencia no prueba que un consumidor lo cargue.
+
+**Evidencia cotejada:** 924 entradas JSON y 11 JSONL declaradas y cotejadas. Entre los 13 archivos de estructura inspeccionados se observaron catálogos de contratos, agentes, órdenes, reglas, biblioteca, correspondencia de cantidades y esquemas de estilo y render. No se publican los valores internos.
+
+**Relación con el sistema:** Datos → lector/validador → consumidor; el productor y el consumidor deben compartir el esquema, tipos y versión. Si un registro no contiene información crítica, se mantiene pendiente en lugar de inventar un valor.
+
+**Ejemplo de aplicación:** Un catálogo de ambientes puede declarar categorías y magnitudes; una orden referencia entidades y datos. Una línea de historial documenta episodio y revisión. Una modificación del catálogo requiere comprobar a quién afecta, no ejecutar como instrucción un texto recibido.
+
+**Qué no demuestra y cómo verificar:** 69 menciones literales de nombres de archivo, incluido un nombre genérico, son indicios para rastrear consumidores y no 69 llamadas confirmadas. Los documentos de datos pueden tener estructuras distintas; un JSON válido sintácticamente no garantiza validez semántica.
+
+## 05 · Esquemas, tipado y contratos de intercambio
+
+**Qué es y para qué sirve:** Un contrato define qué campos, tipos, unidades y estados pueden pasar entre productor y consumidor. JSON Schema es una manera formal de declarar propiedades requeridas y restricciones. Otros JSON son catálogos propios con clave de versión pero no necesariamente cumplen el estándar JSON Schema.
+
+**Evidencia cotejada:** Se inspeccionaron 13 perfiles estructurales. Cuatro documentos incluyen declaración explícita de esquema: estilo, dos rutas de contrato de serie visual y solicitud de edición de imagen. Los otros nueve son estructuras declarativas diferenciadas; se registraron títulos de campo y tipo sólo en la documentación privada.
+
+**Relación con el sistema:** El intérprete prepara datos; el verificador contrasta estructura y semántica; el motor consume datos admitidos y la salida deja trazabilidad. Un contrato adecuado conserva campos desconocidos o bloquea cuando la falta de dato afecta seguridad.
+
+**Ejemplo de aplicación:** Para una dimensión, el consumidor necesita valor, unidad, entidad, revisión y procedencia. Un objeto puede cumplir tipos (número) y no cumplir significado si confunde metros con milímetros. Una prueba de esquema no sustituye el control físico.
+
+**Qué no demuestra y cómo verificar:** No afirmar que todos los módulos usen esquema estándar, que toda orden se valide por ese mecanismo o que un documento de fotomontaje esté activado. Las rutas de entrada y su comportamiento se prueban aparte.
+
+## 06 · SQLite y biblioteca de conocimiento
+
+**Qué es y para qué sirve:** SQLite conserva información estructurada en tablas dentro de un archivo de base de datos; SQL permite consultas, filtros y relaciones. Una biblioteca se usa para consultar información y antecedentes. Su almacenamiento es distinto de memoria de trabajo, archivo geométrico o pesos de un modelo de lenguaje.
+
+**Evidencia cotejada:** El manifiesto declara un archivo SQLite de biblioteca maestra. Se inspeccionó su esquema en modo de sólo lectura: 10 tablas y 34 columnas en total; ninguna fila de contenido fue leída. La huella del archivo coincidió. El manifiesto de biblioteca, relaciones y auditoría de alcance también se inspeccionaron por estructura.
+
+**Relación con el sistema:** Consulta de conocimiento → selección de información pertinente → criterio/medidor o registro de experiencia. La procedencia y la revisión permiten distinguir datos de biblioteca de decisiones tomadas para un expediente.
+
+**Ejemplo de aplicación:** Una referencia a un material puede conservar identificador, descripción y fuente. Al cambiar una recomendación, debe mantenerse la relación entre versión del registro y el expediente que la consultó.
+
+**Qué no demuestra y cómo verificar:** Una tabla no demuestra conocimiento correcto, una consulta no implica entrenamiento de un modelo, y el número de tablas/columnas no mide calidad. No se leyó contenido sensible ni se cambió la base.
+
+## 07 · Documentos, recursos y representación gráfica
+
+**Qué es y para qué sirve:** Un producto de arquitectura incorpora documentos de referencia, iconos vectoriales, mapas, tipografías, texturas, datos de iluminación y recursos de representación. No todos son ejecutables; algunos permiten comunicar el diseño y otros son insumos de medición o de bibliotecas.
+
+**Evidencia cotejada:** El manifiesto de datos incluye 372 Markdown, 185 SVG, 168 BCMAP, 53 TXT, 8 PDF, 10 PNG y otros recursos tipográficos/visuales. Parte significativa pertenece a librerías del visor. Los conteos son por extensión; no se presentan como autoría, licencia o uso efectivo de cada archivo.
+
+**Relación con el sistema:** Referencias → lector o biblioteca → representación o criterio. El sistema puede producir planos, modelos y escenas, pero se debe distinguir un recurso de entrada de un archivo final de proyecto.
+
+**Ejemplo de aplicación:** Un SVG puede representar un símbolo de plano, un icono de interfaz o una ilustración; un PDF puede ser manual o referencia. El sufijo no basta para determinar rol ni si existe un documento de proyecto válido.
+
+**Qué no demuestra y cómo verificar:** No sumar tipografías, mapas de fuentes o imágenes como motores. Verificar licencia, procedencia, vigencia y uso en la salida requerida; no publicar recursos privados.
+
+## 08 · Revisión del producto, manifest y expediente
+
+**Qué es y para qué sirve:** La revisión del producto, la versión de un expediente y una revisión geométrica son identidades distintas. El manifiesto vincula archivos a huellas; el historial registra decisiones y cambios del proyecto. Un candidato puede existir en una copia sin ser el producto activo.
+
+**Evidencia cotejada:** El manifiesto declara dos versiones de esquema de expediente, siete disciplinas de organigrama y 71 órdenes revisables. También registra una batería por área fechada con 247 pruebas, un estado declarado y una observación de huellas. No es la batería integral ni un recuento de todos los servicios del programa.
+
+**Relación con el sistema:** Producto y contrato versionado → acción → revisión nueva → recibo/registro → análisis de diferencias. La disponibilidad de una orden, el consentimiento, la ejecución y la comprobación deben registrarse por separado.
+
+**Ejemplo de aplicación:** Si una fachada cambia, primero se identifica la revisión afectada; luego se calcula el delta y se vuelve a medir uso de muebles y vanos. Se conserva la revisión anterior y se evita mezclar láminas de dos estados.
+
+**Qué no demuestra y cómo verificar:** Ni Git commit ni manifiesto por sí solos acreditan instalación real, sesión de ejecución, aprobación profesional o cobertura completa. La batería por área es un antecedente fechado, no H7 cerrado.
+
+## 09 · Configuración de agentes y gobernanza de tareas
+
+**Qué es y para qué sirve:** Un agente requiere objetivo, rol, datos, herramientas, límites, coordinación y criterio de terminación. Un catálogo puede describir focos, responsabilidades y almacenes compartidos; el director coordina, el especialista propone y otro componente verifica. Separar diseño, ejecución y aprendizaje.
+
+**Evidencia cotejada:** Existe un archivo declarativo de fichas de agentes con categorías y roles de datos, cotejado contra el manifiesto. La búsqueda de su nombre literal en los módulos no encontró una mención directa, lo cual no demuestra desconexión: puede estar indexado por variante o cargado por otro medio. R08 confirmó llamadas del director a asesor, juez, órdenes, eventos y memoria.
+
+**Relación con el sistema:** Catálogo y objetivo → director y planificador → agente/herramienta → verificador → expediente/bitácora. El ciclo único organiza el avance, no se instala otro ciclo por tener nuevas fichas.
+
+**Ejemplo de aplicación:** Un agente de fachada puede proponer una modificación; el motor cambia geometría en copia y un medidor de baño detecta una interferencia. La decisión de guardar depende de las compuertas y criterios vigentes.
+
+**Qué no demuestra y cómo verificar:** Archivo declarativo existente no prueba activación, entrenamiento o autonomía. Distinguir la arquitectura de responsabilidades de un ensayo completo que retoma un expediente tras interrupción.
+
+## 10 · Órdenes, interfaz, vistas previas y recibos
+
+**Qué es y para qué sirve:** Una orden expresa una intención de cambio o consulta. La interfaz puede presentar opciones; la puerta de ejecución debe comprobar estado y efectos. El recibo documenta el resultado, que puede ser exitoso, rechazado, pendiente o limitado.
+
+**Evidencia cotejada:** El inventario contiene un índice de órdenes y un catálogo de pantallas/frases; 71 órdenes están declaradas revisables en el manifiesto. Se inspeccionaron estructuras de los dos catálogos. R08 comprobó conexiones de órdenes con vistas previas y registro de recibos.
+
+**Relación con el sistema:** Solicitud → interpretación → propuesta → revisión/compuerta → ejecución autorizada → recibo. El proyecto y el modelo guardan revisión; el visor consulta, presenta y permite decisiones válidas según el flujo.
+
+**Ejemplo de aplicación:** Al pedir mover un muro, la vista previa permite observar impacto e identificar elementos. El cambio real debe demostrar revisión nueva y salida consistente; si falla el validador no se da por consolidado.
+
+**Qué no demuestra y cómo verificar:** No identificar 71 órdenes revisables con el total de todas las capacidades. Un recibo no prueba por sí mismo ejecución de extremo a extremo ni documento profesional aprobado.
+
+## 11 · Pruebas, evidencia y madurez funcional
+
+**Qué es y para qué sirve:** Una prueba de sintaxis permite comprobar que el código se interpreta; una prueba focal valida una función; una integración valida interacciones; un ensayo integrado evalúa un expediente completo y el flujo real. Los estados no son intercambiables: una huella representa identidad, no un caso aprobado.
+
+**Evidencia cotejada:** El cotejo del manifiesto verificó las huellas de todas sus entradas. La edición R08 comprobó 59 conexiones estáticas. El manifiesto contiene un resultado por área con 247 pruebas fechadas. Los ensayos H7 siguen con pendientes de integración y de criterios; no registramos un cierre por conteos.
+
+**Relación con el sistema:** Requisito → caso → entrada/versión → esperado/observado → evidencia → decisión. Cuando hay discrepancia, mantener prueba original, explicar cambios de criterio autorizados y enlazar su prueba sucesora; no suprimir un rojo sin justificación.
+
+**Ejemplo de aplicación:** Si un test de jardín antiguo acepta un patio no transitable, se conserva como evidencia histórica y se compara con el nuevo criterio. Una prueba aislada de baño puede pasar aunque la planta compleja no sea adoptable.
+
+**Qué no demuestra y cómo verificar:** No certificar H7 ni un programa completo por una prueba focal o un manifiesto coincidente; distinguir invocaciones de pruebas únicas y separar fallos funcionales de tiempo/entorno.
+
+## 12 · Dependencias, bibliotecas y entornos
+
+**Qué es y para qué sirve:** Las dependencias aportan funciones que el producto llama o incorpora; pueden ser bibliotecas de geometría, representación, lectura, tratamiento numérico, modelos o herramientas externas. El entorno ejecutable y sus versiones determinan qué operación puede funcionar. Un adaptador no garantiza que el proveedor esté disponible.
+
+**Evidencia cotejada:** El manifiesto contiene grupos de dependencias fijadas y de runtime, y un grupo condicionado a Windows. Se cotejaron 1,617 recursos de biblioteca web por ruta. El inventario de código y recursos no verifica todos los procesos, versiones cargadas o servicios externos.
+
+**Relación con el sistema:** Módulo → dependencia versionada → capacidad de ejecución → verificador. La integración debe comprobar la versión concreta, una operación representativa y aquello que ocurre si falla el servicio.
+
+**Ejemplo de aplicación:** Una exportación BIM puede requerir biblioteca y destino compatible; un cálculo modal puede usar un solver externo. Si ese entorno no está disponible, registrar el motivo en lugar de simular un resultado funcional.
+
+**Qué no demuestra y cómo verificar:** No afirmar que todas las dependencias estén instaladas, actualizadas o sean propias. No cambiar versiones o instalar dependencias sin pruebas de regresión y coordinación con el instalador.
+
+## 13 · Memoria, modelos de IA y aprendizaje
+
+**Qué es y para qué sirve:** La memoria operativa conserva estado de un caso; la memoria episódica registra experiencias; la biblioteca semántica conserva conocimiento consultable; una biblioteca de habilidades puede contener funciones. Un modelo de lenguaje genera propuestas, pero almacenar una lección no modifica sus pesos automáticamente.
+
+**Evidencia cotejada:** El inventario formal y las relaciones de biblioteca aportan evidencia de estructuras de datos; el código contiene módulos de memoria y aprendizaje. R08 cotejó consumidores de normalización, evaluación y rangos. Este análisis no cuantifica tokens, entrenamiento ni qué modelos están atendiendo una sesión viva.
+
+**Relación con el sistema:** Evento y evidencia → registro → recuperación pertinente → agente o evaluador → candidato de mejora → prueba independiente. Si no hay evidencia de aceptación, mantener resultado como sugerencia o candidato.
+
+**Ejemplo de aplicación:** Un caso que falla por puerta mal situada puede guardar contexto y corrección validada. Al encontrar un caso comparable, la memoria sugiere una reparación; el juez debe medirla en la geometría real antes de adoptarla.
+
+**Qué no demuestra y cómo verificar:** No confundir archivos de memoria/RAG y puntuaciones con preentrenamiento, fine-tuning o aprendizaje autónomo activo. Para afirmar inferencia de un modelo concreto, auditar proceso y telemetría de ejecución sin exponer credenciales.
+
+## 14 · Separación entre conocimiento público e índice técnico privado
+
+**Qué es y para qué sirve:** El Atlas público presenta misión, capacidades, procesos, conceptos, evidencias y límites para arquitectos, terceros o IA. La Enciclopedia y el índice técnico privado conservan localizadores, hashes, versiones y vínculos que permiten una auditoría más profunda sin exponer código, umbrales internos o expedientes.
+
+**Evidencia cotejada:** La revisión documental mantiene catálogos de 170 fichas, 14 ramas, 12 recorridos y 16 rutas de datos, ampliadas con esta anatomía. Los 13 tomos son ediciones acumulativas con referencias temáticas. No se confunden con el número de áreas, agentes o archivos.
+
+**Relación con el sistema:** Código y manifiesto → verificación técnica privada → resumen seguro y explicado → Atlas público. Los registros permiten conservar decisiones, diferenciar versiones y responder a cambios sin reconstruir el contexto.
+
+**Ejemplo de aplicación:** El público puede conocer que 4,731 rutas únicas coinciden con el manifiesto. No necesita recibir rutas locales, contenido privado, tablas de configuración, credenciales ni fragmentos de código. El índice técnico conserva el detalle para auditoría autorizada.
+
+**Qué no demuestra y cómo verificar:** Cada nueva edición explica lo que se verificó y lo que no. La publicación de documentación no instala ni mejora por sí misma el producto, y la cantidad de información no equivale a capacidad contractual.
