@@ -20742,3 +20742,8 @@ Inventario: 1458 entradas, 1456 con vínculos estáticos cotejados; 2 referencia
 ## Proyectos y territorio
 - [Proyectos realizados y evidencia](https://gooddany-ux.github.io/proyectos.html): nueve familias documentadas, revisiones y ensayos separados.
 - [Territorio y viabilidad](https://gooddany-ux.github.io/territorio.html): capa transversal desde ubicación y normas hasta riesgos y vínculos pendientes.
+
+
+## Objetivos y ejecución durable
+
+[Mapa de objetivos activos de CC](https://gooddany-ux.github.io/registros.html#objetivos-activos), cuatro frentes de ejecución y ocho reglas de optimización aprobadas. Son método operativo y planificación, no certificación de software en producción.
