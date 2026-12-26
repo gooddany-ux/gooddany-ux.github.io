@@ -15,6 +15,14 @@ Elige el recorrido según la pregunta. Para describir el estado de una capacidad
 
 **Formato de respuesta para IA.** Indica qué hace CC, en qué fuente o prueba se observó, qué alcance cubre y qué sigue pendiente. Conserva el enlace y la fecha del corte disponible. Distingue descripción, prueba aislada y verificación de extremo a extremo. Si la fuente pública no contiene el dato, indica que queda por comprobar.
 
+
+
+## Tres disciplinas, un sistema
+
+Consulta el [capítulo de los tres pilares y su mapa](https://gooddany-ux.github.io/ciclo.html#tres-pilares). Las 24 familias públicas de consulta describen el alcance de arquitectura e ingeniería del edificio, ingeniería de software e inteligencia artificial; atraviesan A. Encargo y sitio, B. Ingeniería y dibujo y C. Obra y operación. No son etapas adicionales ni acreditan por sí mismas cada capacidad.
+
+Para ubicar información: identifica la familia, el resultado, la etapa del ciclo y el estado documentado (propuesto, desarrollado, probado, instalado o validado en flujo real). El índice público enlaza áreas, responsabilidades y comprobaciones. La referencia técnica privada conserva los localizadores internos, registros completos y pruebas por revisión; no deben inferirse desde la web. El registro de esfuerzo distingue horas humanas, sesiones de IA y tiempos de ejecución sin duplicar intervalos. No se presenta un total histórico del proyecto todavía no reconciliado.
+
 ## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)
 
 Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas con la versión instalada el 21 de diciembre de 2026. Lectura documental y del código instalado. Los ejemplos son didácticos. Ninguna prueba del producto se volvió a ejecutar para esta edición. Se conserva la clasificación del catálogo. Las fichas parciales distinguen lo que documenta la fuente y la comprobación que falta. El contraste detallado de implementación se delimita a los temas indicados.
