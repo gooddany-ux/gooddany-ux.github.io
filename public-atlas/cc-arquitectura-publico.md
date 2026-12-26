@@ -32,6 +32,9 @@ En composición y fachada, el catálogo contiene criterios declarados de balance
 
 [Consultar mapa de matemáticas aplicadas](https://gooddany-ux.github.io/ciclo.html#matematicas-aplicadas).
 
+### Familias de aplicación arquitectónica
+El mismo catálogo matemático se consulta desde ocho finalidades: (1) habitar/percepción y recorridos; (2) ambiente, solar, luz, temperatura y ventilación; (3) planta, composición, masas y fachada, con ejes locales y cuadrantes obtenidos por intersección; (4) estructura, cargas, flexión, equilibrio, análisis modal y deflexión; (5) instalaciones hidráulicas y sanitarias, caudal, diámetro y presión; (6) electricidad e iluminación, corriente, caída de tensión y flujo estimado; (7) sitio, levantamiento, fotogrametría multivista y representación, con precisión dependiente de calibración; (8) evaluación, cantidades, presupuesto y aprendizaje. Auditoría del manifiesto: 1,682/1,682 archivos analizados con huella coincidente; conexiones estáticas no prueban ejecuciones. Las estimaciones y recomendaciones no sustituyen revisión profesional.
+
 ## [De la planta a la fachada · IM-01E](https://gooddany-ux.github.io/indice.html#cuaderno-diseno)
 
 Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas con la versión instalada el 21 de diciembre de 2026. Lectura documental y del código instalado. Los ejemplos son didácticos. Ninguna prueba del producto se volvió a ejecutar para esta edición. Se conserva la clasificación del catálogo. Las fichas parciales distinguen lo que documenta la fuente y la comprobación que falta. El contraste detallado de implementación se delimita a los temas indicados.
