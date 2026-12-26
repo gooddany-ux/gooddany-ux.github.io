@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "tipo": "indice_publico_actualizado_para_ia",
-  "edicion_documental": "R21 · sincronización de accesos de R20",
+  "edicion_documental": "R22 · identificación de revisiones por apartado",
   "fecha_editorial": "2026-12-26",
   "alcance": "Índice navegable de información pública; no telemetría, código fuente, expedientes ni certificación. Las fechas de cada prueba permanecen en sus fichas.",
   "lectura_integral": "https://gooddany-ux.github.io/cc-arquitectura-publico.md",
@@ -11,79 +11,144 @@
       "id": 1,
       "nombre": "Inicio",
       "url": "https://gooddany-ux.github.io/#atlas-inicio",
-      "alcance": "Presentación, identidad, mapas y accesos."
+      "alcance": "Presentación, identidad, mapas y accesos.",
+      "ultima_ampliacion_sustantiva": "R21",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Lectura integral e índice actual; portada y navegación R20.",
+      "evidencia_y_limite": "Edición documental; no telemetría ni prueba integral.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 2,
       "nombre": "Ciclo",
       "url": "https://gooddany-ux.github.io/ciclo.html",
-      "alcance": "Encargo, plan único, etapas, misiones, continuidad y límites."
+      "alcance": "Encargo, plan único, etapas, misiones, continuidad y límites.",
+      "ultima_ampliacion_sustantiva": "R16",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Misiones y continuidad; R14 objetivos y coordinación.",
+      "evidencia_y_limite": "31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 3,
       "nombre": "Sistema",
       "url": "https://gooddany-ux.github.io/sistema.html",
-      "alcance": "Arquitectura del software, capacidades, IA, motores, interoperabilidad y conexiones."
+      "alcance": "Arquitectura del software, capacidades, IA, motores, interoperabilidad y conexiones.",
+      "ultima_ampliacion_sustantiva": "R18",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Identidad e interoperabilidad; R15 modelos IA y R12 capacidades.",
+      "evidencia_y_limite": "Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 4,
       "nombre": "Interfaz",
       "url": "https://gooddany-ux.github.io/interfaz.html",
-      "alcance": "Interfaz operativa local; diferencia entre motor, interfaz y biblioteca."
+      "alcance": "Interfaz operativa local; diferencia entre motor, interfaz y biblioteca.",
+      "ultima_ampliacion_sustantiva": "R20",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Motor y expedientes locales, interfaz operativa independiente y Atlas documental.",
+      "evidencia_y_limite": "Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 5,
       "nombre": "Procesos",
       "url": "https://gooddany-ux.github.io/funcionamiento.html",
-      "alcance": "Flujo del proyecto y relación entre funciones y entregables."
+      "alcance": "Flujo del proyecto y relación entre funciones y entregables.",
+      "ultima_ampliacion_sustantiva": "R10",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "40 ejes y 575 variables; R08 rutas de datos y R09 anatomía.",
+      "evidencia_y_limite": "Catálogo, código y relaciones cotejadas con alcance acotado; no demuestra una ejecución integral.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 6,
       "nombre": "Elementos",
       "url": "https://gooddany-ux.github.io/elementos.html",
-      "alcance": "Componentes, elementos arquitectónicos y representación."
+      "alcance": "Componentes, elementos arquitectónicos y representación.",
+      "ultima_ampliacion_sustantiva": "R28 / base pública",
+      "fecha_publicacion_ampliacion": "25 dic 2026",
+      "contenido_de_esa_revision": "Catálogo, representación y fichas históricas; navegación revisada R20.",
+      "evidencia_y_limite": "Consultar la fecha particular de cada ficha; no se reejecutaron todas las pruebas de elementos.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 7,
       "nombre": "Matemáticas",
       "url": "https://gooddany-ux.github.io/matematicas.html",
-      "alcance": "Catálogo de familias matemáticas, variables, ejemplos y alcance de comprobaciones."
+      "alcance": "Catálogo de familias matemáticas, variables, ejemplos y alcance de comprobaciones.",
+      "ultima_ampliacion_sustantiva": "R19",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Tiempo, avance y estimación de obra; R07 14 ramas y 170 fichas; R10–R11 variables, ejes y casos.",
+      "evidencia_y_limite": "Diez casos ficticios originales R19, ocho concordantes y dos discrepancias. Candidato en copia, no instalado.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 8,
       "nombre": "Registros",
       "url": "https://gooddany-ux.github.io/registros.html",
-      "alcance": "Registros, trazabilidad, objetivos y ejecución durable."
+      "alcance": "Registros, trazabilidad, objetivos y ejecución durable.",
+      "ultima_ampliacion_sustantiva": "R14",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía.",
+      "evidencia_y_limite": "Método y objetivos aprobados; no es registro privado ni certificación de ejecución.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 9,
       "nombre": "Auditoría",
       "url": "https://gooddany-ux.github.io/auditoria.html",
-      "alcance": "Pruebas, evidencias, estados, resultados y límites de validación."
+      "alcance": "Pruebas, evidencias, estados, resultados y límites de validación.",
+      "ultima_ampliacion_sustantiva": "R17",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Entregables y revisión profesional; contraste y criterios para adoptar.",
+      "evidencia_y_limite": "Seis comprobaciones focales; no acredita firma, trámite o cierre integral.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 10,
       "nombre": "Empresa",
       "url": "https://gooddany-ux.github.io/empresa.html",
-      "alcance": "Oferta y gestión empresarial, separadas de las capacidades del software."
+      "alcance": "Oferta y gestión empresarial, separadas de las capacidades del software.",
+      "ultima_ampliacion_sustantiva": "R28 / base pública",
+      "fecha_publicacion_ampliacion": "25 dic 2026",
+      "contenido_de_esa_revision": "Gestión, oferta y organización empresarial; navegación revisada R20.",
+      "evidencia_y_limite": "Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 11,
       "nombre": "13 tomos",
       "url": "https://gooddany-ux.github.io/coleccion.html",
-      "alcance": "Orientaciones públicas de los trece tomos; los materiales reservados no se publican."
+      "alcance": "Orientaciones públicas de los trece tomos; los materiales reservados no se publican.",
+      "ultima_ampliacion_sustantiva": "R28 / base pública",
+      "fecha_publicacion_ampliacion": "25 dic 2026",
+      "contenido_de_esa_revision": "Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20.",
+      "evidencia_y_limite": "Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 12,
       "nombre": "Proyectos",
       "url": "https://gooddany-ux.github.io/proyectos.html",
-      "alcance": "Portafolio, proyectos asistidos, antecedentes, pruebas e historial estimado de interacción."
+      "alcance": "Portafolio, proyectos asistidos, antecedentes, pruebas e historial estimado de interacción.",
+      "ultima_ampliacion_sustantiva": "R20",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Nueve familias históricas y cuatro casos adicionales, antecedentes y ensayos; historial de uso.",
+      "evidencia_y_limite": "Evidencias clasificadas por tipo; horas estimadas, no horas-persona exactas.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     },
     {
       "id": 13,
       "nombre": "Territorio",
       "url": "https://gooddany-ux.github.io/territorio.html",
-      "alcance": "Localización, condiciones del terreno, normativa, riesgos y viabilidad; no es dictamen."
+      "alcance": "Localización, condiciones del terreno, normativa, riesgos y viabilidad; no es dictamen.",
+      "ultima_ampliacion_sustantiva": "R13",
+      "fecha_publicacion_ampliacion": "26 dic 2026",
+      "contenido_de_esa_revision": "Localización, restricciones, normativa y riesgos vinculados al predio.",
+      "evidencia_y_limite": "Lectura documental; viabilidad, uso permitido y riesgos requieren datos reales y comprobación por predio.",
+      "revision_de_etiquetado": "R22 · 26 dic 2026"
     }
   ],
   "capas": {
@@ -106,85 +171,113 @@
       "id": "matematicas",
       "url": "https://gooddany-ux.github.io/matematicas.html",
       "descripcion": "Catálogo matemático, variables 0–1, familias, ejemplos y criterios.",
-      "estado": "documentado_con_cotejos_acotados"
+      "estado": "documentado_con_cotejos_acotados",
+      "revision_fuente": "R07/R10/R11/R19",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "anatomia_software",
       "url": "https://gooddany-ux.github.io/sistema.html#capacidades-auditadas",
       "descripcion": "Lectura de inventario y conexiones declaradas; no prueba toda la ejecución.",
-      "estado": "cotejo_estatico"
+      "estado": "cotejo_estatico",
+      "revision_fuente": "R09/R12",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "registros",
       "url": "https://gooddany-ux.github.io/registros.html",
       "descripcion": "Registro y trazabilidad; no acceso a bitácoras privadas.",
-      "estado": "documental_publico"
+      "estado": "documental_publico",
+      "revision_fuente": "R08/R09/R14",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "objetivos",
       "url": "https://gooddany-ux.github.io/registros.html#objetivos-activos",
       "descripcion": "Objetivos, cuatro frentes y reglas de optimización; metodología de operación.",
-      "estado": "planificacion"
+      "estado": "planificacion",
+      "revision_fuente": "R14",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "ia",
       "url": "https://gooddany-ux.github.io/sistema.html#ia-modelos-tokenizacion",
       "descripcion": "Modelos, tokenización, aprendizaje y límites; disponibilidad no es ejecución.",
-      "estado": "cotejo_acotado"
+      "estado": "cotejo_acotado",
+      "revision_fuente": "R15",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "continuidad",
       "url": "https://gooddany-ux.github.io/ciclo.html#misiones-continuidad",
       "descripcion": "Misiones; 31 identidades declaradas, 21 fuentes y cinco pruebas propuestas.",
-      "estado": "cotejo_estatico"
+      "estado": "cotejo_estatico",
+      "revision_fuente": "R16",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "entrega",
       "url": "https://gooddany-ux.github.io/auditoria.html#entrega-verificable",
       "descripcion": "Generación, revisión, emisión y responsabilidad profesional. Seis comprobaciones focales.",
-      "estado": "prueba_focal"
+      "estado": "prueba_focal",
+      "revision_fuente": "R17",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "interoperabilidad",
       "url": "https://gooddany-ux.github.io/sistema.html#interop-identidad",
       "descripcion": "Once comprobaciones focales de identidad; no certifican conversión BIM integral.",
-      "estado": "prueba_focal"
+      "estado": "prueba_focal",
+      "revision_fuente": "R18",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "obra",
       "url": "https://gooddany-ux.github.io/construccion.html#matematicas-obra",
       "descripcion": "Diez fichas, diez casos ficticios originales: ocho concordantes y dos discrepancias. Corrección candidata en copia, no instalada.",
-      "estado": "candidato_probado_en_copia"
+      "estado": "candidato_probado_en_copia",
+      "revision_fuente": "R19",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "interfaz",
       "url": "https://gooddany-ux.github.io/interfaz.html",
       "descripcion": "Cinco recursos de interfaz servidos localmente coincidieron con fuentes; no valida todos los flujos.",
-      "estado": "verificacion_acotada_local"
+      "estado": "verificacion_acotada_local",
+      "revision_fuente": "R20",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "proyectos",
       "url": "https://gooddany-ux.github.io/proyectos.html#portafolio-ampliado",
       "descripcion": "Nueve familias previamente documentadas y cuatro casos adicionales; no confundir con trece clientes certificados.",
-      "estado": "portafolio_clasificado"
+      "estado": "portafolio_clasificado",
+      "revision_fuente": "R20",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "horas",
       "url": "https://gooddany-ux.github.io/proyectos.html#horas-proyectos",
       "descripcion": "Interacción estimada, intervalos de turnos y horas de despacho; no horas-persona exactas ni suma de categorías solapadas.",
-      "estado": "estimacion_documental"
+      "estado": "estimacion_documental",
+      "revision_fuente": "R20",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "territorio",
       "url": "https://gooddany-ux.github.io/territorio.html",
       "descripcion": "Restricciones y riesgos por predio; no certifica permisos ni condiciones reales sin comprobación.",
-      "estado": "documental_publico"
+      "estado": "documental_publico",
+      "revision_fuente": "R13",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     },
     {
       "id": "indice",
       "url": "https://gooddany-ux.github.io/indice.html",
       "descripcion": "Índice maestro por Programa y Empresa; consulta fuentes y ámbito.",
-      "estado": "documental_publico"
+      "estado": "documental_publico",
+      "revision_fuente": "IM-01E histórico; enlaces R20",
+      "fecha_publicacion_ampliacion": "21 dic 2026 (IM-01E); enlaces 26 dic 2026"
     }
   ],
   "criterio_de_lectura": [
@@ -212,5 +305,7 @@
       "url": "https://gooddany-ux.github.io/resumen.html",
       "tipo": "Índice de las 75 lecturas"
     }
-  ]
+  ],
+  "control_editorial": "R22 revisa etiquetas, accesos y trazabilidad de ediciones. No supone nueva instalación ni repetición de pruebas. R21 sincronizó accesos a R20; las ampliaciones tienen corte propio.",
+  "nota_tomos": "R20 actualizó la enciclopedia y los trece tomos privados. Las orientaciones públicas no son los PDFs privados. Las ediciones históricas no se reetiquetan como si fueran nuevas pruebas."
 }

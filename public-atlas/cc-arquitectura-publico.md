@@ -1,6 +1,28 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
-**Edición documental R21 · 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+**Edición documental R22 · 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos y R22 identifica las revisiones de cada apartado. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+
+## Control de revisiones documentales por apartado · R22
+
+R22 (26 dic 2026) identifica las últimas ampliaciones sustantivas; R20 actualizó navegación y portafolio; R21 sincronizó accesos. La revisión editorial no es la revisión del motor.
+
+| Apartado | Última ampliación sustantiva | Fecha de publicación | Contenido y alcance de evidencia |
+|---|---|---|---|
+| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R21 | 26 dic 2026 | Lectura integral e índice actual; portada y navegación R20. Edición documental; no telemetría ni prueba integral. |
+| [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R16 | 26 dic 2026 | Misiones y continuidad; R14 objetivos y coordinación. 31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente. |
+| [Sistema](https://gooddany-ux.github.io/sistema.html) | R18 | 26 dic 2026 | Identidad e interoperabilidad; R15 modelos IA y R12 capacidades. Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos. |
+| [Interfaz](https://gooddany-ux.github.io/interfaz.html) | R20 | 26 dic 2026 | Motor y expedientes locales, interfaz operativa independiente y Atlas documental. Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados. |
+| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R10 | 26 dic 2026 | 40 ejes y 575 variables; R08 rutas de datos y R09 anatomía. Catálogo, código y relaciones cotejadas con alcance acotado; no demuestra una ejecución integral. |
+| [Elementos](https://gooddany-ux.github.io/elementos.html) | R28 / base pública | 25 dic 2026 | Catálogo, representación y fichas históricas; navegación revisada R20. Consultar la fecha particular de cada ficha; no se reejecutaron todas las pruebas de elementos. |
+| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R19 | 26 dic 2026 | Tiempo, avance y estimación de obra; R07 14 ramas y 170 fichas; R10–R11 variables, ejes y casos. Diez casos ficticios originales R19, ocho concordantes y dos discrepancias. Candidato en copia, no instalado. |
+| [Registros](https://gooddany-ux.github.io/registros.html) | R14 | 26 dic 2026 | Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía. Método y objetivos aprobados; no es registro privado ni certificación de ejecución. |
+| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R17 | 26 dic 2026 | Entregables y revisión profesional; contraste y criterios para adoptar. Seis comprobaciones focales; no acredita firma, trámite o cierre integral. |
+| [Empresa](https://gooddany-ux.github.io/empresa.html) | R28 / base pública | 25 dic 2026 | Gestión, oferta y organización empresarial; navegación revisada R20. Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado. |
+| [13 tomos](https://gooddany-ux.github.io/coleccion.html) | R28 / base pública | 25 dic 2026 | Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20. Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición. |
+| [Proyectos](https://gooddany-ux.github.io/proyectos.html) | R20 | 26 dic 2026 | Nueve familias históricas y cuatro casos adicionales, antecedentes y ensayos; historial de uso. Evidencias clasificadas por tipo; horas estimadas, no horas-persona exactas. |
+| [Territorio](https://gooddany-ux.github.io/territorio.html) | R13 | 26 dic 2026 | Localización, restricciones, normativa y riesgos vinculados al predio. Lectura documental; viabilidad, uso permitido y riesgos requieren datos reales y comprobación por predio. |
+
+[Índice JSON actualizado](https://gooddany-ux.github.io/atlas-indice-ia.json). Las doce guías y el tomo reservado siguen con su propio nivel de acceso.
 
 [Índice maestro · IM-01E](https://gooddany-ux.github.io/indice.html) · El índice reúne dos ámbitos. Programa explica el proyecto en tres megaetapas, 21 pasos y 52 capítulos. Su parte IV aporta 11 temas técnicos con 139 apartados. Empresa reúne el estudio del negocio en ocho apartados independientes del ciclo.
 
