@@ -1,26 +1,26 @@
 # CC Arquitectura · Atlas visual y guía de lectura para IA
 
-**Edición documental R27 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+**Edición documental R28 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
 
-## Control de revisiones documentales por apartado - R27
+## Control de revisiones documentales por apartado - R28
 
-R27 incorpora cuatro contrastes independientes en copia. R26 conserva ocho recorridos y su ensayo local como antecedente; R25 y R24 conservan repertorio y contratos. La conexión territorial de R26 fue comprobada en copia en R27. No instala el núcleo ni acredita autonomía integral o revisión profesional.
+R28 documenta cinco contrastes independientes en copia o por fuente. R27 conserva los cuatro contrastes previos; R26 conserva ocho recorridos como antecedente. No instala el núcleo ni acredita autonomía integral o revisión profesional.
 
 | Apartado | Última ampliación sustantiva | Fecha de publicación | Contenido y alcance de evidencia |
 |---|---|---|---|
-| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R27 | 26 dic 2026 | Cuatro contrastes de capacidades y condiciones de sitio. Resultados corroborados en copias, no autonomía ni instalación integral. |
-| [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R27 | 26 dic 2026 | Relación entre evidencias de geometría, condiciones y decisión. Simulaciones explícitas y verificaciones acotadas; no adopción. |
+| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R28 | 26 dic 2026 | Cinco contrastes de geometría y continuidad. Pruebas en copia y lectura de conexiones; no instalación. |
+| [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R28 | 26 dic 2026 | Distinción entre hipótesis, simulación y selección. No adopción ni aprobación estructural. |
 | [Sistema](https://gooddany-ux.github.io/sistema.html) | R18 | 26 dic 2026 | Identidad e interoperabilidad; R15 modelos IA y R12 capacidades. Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos. |
 | [Interfaz](https://gooddany-ux.github.io/interfaz.html) | R20 | 26 dic 2026 | Motor y expedientes locales, interfaz operativa independiente y Atlas documental. Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados. |
-| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R27 | 26 dic 2026 | Cuatro contrastes independientes de territorio, paisaje, cerramiento y sala hundida. Cuatro avisos, rayos fijos, cierre/contacto y cota local. No instalación. |
-| [Elementos](https://gooddany-ux.github.io/elementos.html) | R27 | 26 dic 2026 | Riel superficial/embutido, faldón y transición física de desnivel. Contrastes de geometría en copia; representación no equivale a apoyo. |
-| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R27 | 26 dic 2026 | Área de franja, cobertura de contacto y cambio de cota/altura. 1.44 m², 100% a 0% de contacto y descenso 0.30 m. No cálculo estructural. |
+| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R28 | 26 dic 2026 | Doble altura, rampa, escaleras, puente y tránsito local. Evidencia física en copia y rutas por fuente; no instalación. |
+| [Elementos](https://gooddany-ux.github.io/elementos.html) | R28 | 26 dic 2026 | Vacío real, rampa, repertorio de escalera y composición. La opción exacta y el apoyo estructural requieren comprobación. |
+| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R28 | 26 dic 2026 | Área de vacío, pendiente, contacto y cotas de transición. 4 m², 7.50%, separación 0.10 m; no cálculo estructural. |
 | [Registros](https://gooddany-ux.github.io/registros.html) | R14 | 26 dic 2026 | Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía. Método y objetivos aprobados; no es registro privado ni certificación de ejecución. |
-| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R27 | 26 dic 2026 | Controles independientes y límites de cuatro contrastes. Mantener incertidumbre óptica y rechazo nativo de transición ausente. |
+| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R28 | 26 dic 2026 | Controles negativos geométricos y candidato de tránsito. Adyacencia no equivale a tránsito; no certificación. |
 | [Empresa](https://gooddany-ux.github.io/empresa.html) | R28 / base pública | 25 dic 2026 | Gestión, oferta y organización empresarial; navegación revisada R20. Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado. |
 | [13 tomos](https://gooddany-ux.github.io/coleccion.html) | R28 / base pública | 25 dic 2026 | Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20. Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición. |
 | [Proyectos](https://gooddany-ux.github.io/proyectos.html) | R23 | 26 dic 2026 | Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial. Relación documental, no certificación de ejecución nativa; las horas son estimadas. |
-| [Territorio](https://gooddany-ux.github.io/territorio.html) | R27 | 26 dic 2026 | Cobertura observada, fuentes municipales y entrega de avisos al evaluador. Cuatro avisos en copia; sin vigencia jurídica ni evaluación de seguridad. |
+| [Territorio](https://gooddany-ux.github.io/territorio.html) | R28 | 26 dic 2026 | Pendiente y contacto en acceso desde sitio. Una pendiente admisible en la probeta no garantiza llegada ni accesibilidad. |
 
 [Índice JSON actualizado](https://gooddany-ux.github.io/atlas-indice-ia.json). Las doce guías y el tomo reservado siguen con su propio nivel de acceso.
 
@@ -20937,3 +20937,31 @@ Con un cancel y una plataforma en una probeta ficticia, retirar el faldón dejó
 En una planta ficticia de **14.8225 m²**, el piso de una sala descendió **0.30 m**. La altura libre pasó de **2.80 a 3.10 m sobre el nuevo piso** y se midieron **2.95 m sobre el peldaño**. El sofá conservó su huella y apoyo geométrico al seguir la cota del piso. La verificación nativa de la vista previa rechazó el caso en que se retiró la transición. La conexión entre los recintos siguió apareciendo en el grafo: esa adyacencia indica relación entre espacios, mientras que el tránsito físico requiere comprobar el desnivel y la pieza que lo salva.
 
 Estas comprobaciones corresponden a geometría, sección y procedencia en copias de prueba. Quedan fuera de su alcance la instalación, la adopción automática de una variante y la revisión profesional de resistencia, anclajes o normativa.
+
+## R28 - Cinco contrastes de geometría y continuidad
+
+[Ampliación detallada](https://gooddany-ux.github.io/funcionamiento.html#contrastes-capacidades-r27). Sin instalación.
+
+### Doble altura y continuidad entre plantas
+
+En un caso ficticio de **4 m²**, el vacío retiró el material de la losa en esa región. El corte mostró la abertura y la planta alta identificó el mismo vacío con dos diagonales y su rótulo. El control que sólo declaraba mayor altura conservó la losa maciza. La comparación se hizo con el modelo y los dibujos vinculados al mismo ejemplar de cada alternativa.
+
+En una versión candidata del proceso, una hipótesis con un único vacío explícito pudo simularse. El resultado quedó **fuera de las alternativas elegibles** y conservó la advertencia de revisión estructural. El origen del plan se recibió como declaración. Falta verificar ese recorrido con el registro real de una misión autorizada.
+
+### Acceso desde el sitio
+
+La rampa de prueba subía **0.30 m en 4.00 m**, con pendiente de **7.50%** y contacto geométrico en ambos extremos. Al acortarla a **3.90 m**, la pendiente fue **7.69%** y quedó una separación de **10 cm** en el extremo superior. El resultado de llegada quedó pendiente. La pendiente mide una relación entre cotas y distancia horizontal. La llegada requiere también continuidad física con las superficies receptoras.
+
+### Escaleras especiales
+
+La revisión del código localizó recorridos existentes para escaleras rectas, en L o U, helicoidales, de arco y de medio punto, con condiciones que dependen del caso. Sigue pendiente comprobar que **la opción exacta ofrecida durante el estudio de partido** se selecciona y se materializa conservando su identidad. La escalera compensada sigue pendiente de un armado propio.
+
+### Composición escalonada y casa puente
+
+La lectura del proceso confirmó que el esquema y sus parámetros llegan al generador de celdas y a las órdenes de geometría. Queda por seguir una alternativa reabierta, desde los elementos del nivel superior hasta sus receptores y apoyos inferiores, con sus IDs y cotas. Una columna dibujada o una coincidencia de ejes requieren comprobación adicional para acreditar continuidad de apoyo.
+
+Las verificaciones geométricas corresponden a pruebas en copia. La revisión estática identifica recorridos presentes en el código. La capacidad resistente, la cimentación, la accesibilidad, la aprobación profesional y la adopción integral permanecen fuera de estos resultados.
+
+### Tránsito en un desnivel local
+
+En copia, el candidato de verificación conserva la relación de tránsito para el caso plano y para el desnivel con transición coordinada. Rechaza el tránsito cuando falta esa transición o su cota se desvía 0.10 m. La adyacencia permanece distinta del tránsito y se preserva el control de vista previa. No está instalado ni acredita accesibilidad general.

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "tipo": "indice_publico_actualizado_para_ia",
-  "edicion_documental": "R27 - contrastes físicos y territoriales verificados",
+  "edicion_documental": "R28 - geometría, sección y continuidad",
   "fecha_editorial": "2026-12-26",
   "alcance": "Índice navegable de información pública; no telemetría, código fuente, expedientes ni certificación. Las fechas de cada prueba permanecen en sus fichas.",
   "lectura_integral": "https://gooddany-ux.github.io/cc-arquitectura-publico.md",
@@ -12,22 +12,22 @@
       "nombre": "Inicio",
       "url": "https://gooddany-ux.github.io/#atlas-inicio",
       "alcance": "Presentación, identidad, mapas y accesos.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Cuatro contrastes de capacidades y condiciones de sitio.",
-      "evidencia_y_limite": "Resultados corroborados en copias, no autonomía ni instalación integral.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Cinco contrastes de geometría y continuidad.",
+      "evidencia_y_limite": "Pruebas en copia y lectura de conexiones; no instalación.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 2,
       "nombre": "Ciclo",
       "url": "https://gooddany-ux.github.io/ciclo.html",
       "alcance": "Encargo, plan único, etapas, misiones, continuidad y límites.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Relación entre evidencias de geometría, condiciones y decisión.",
-      "evidencia_y_limite": "Simulaciones explícitas y verificaciones acotadas; no adopción.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Distinción entre hipótesis, simulación y selección.",
+      "evidencia_y_limite": "No adopción ni aprobación estructural.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 3,
@@ -38,7 +38,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Identidad e interoperabilidad; R15 modelos IA y R12 capacidades.",
       "evidencia_y_limite": "Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 4,
@@ -49,40 +49,40 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Motor y expedientes locales, interfaz operativa independiente y Atlas documental.",
       "evidencia_y_limite": "Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 5,
       "nombre": "Procesos",
       "url": "https://gooddany-ux.github.io/funcionamiento.html",
       "alcance": "Flujo del proyecto y relación entre funciones y entregables.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Cuatro contrastes independientes de territorio, paisaje, cerramiento y sala hundida.",
-      "evidencia_y_limite": "Cuatro avisos, rayos fijos, cierre/contacto y cota local. No instalación.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Doble altura, rampa, escaleras, puente y tránsito local.",
+      "evidencia_y_limite": "Evidencia física en copia y rutas por fuente; no instalación.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 6,
       "nombre": "Elementos",
       "url": "https://gooddany-ux.github.io/elementos.html",
       "alcance": "Componentes, elementos arquitectónicos y representación.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Riel superficial/embutido, faldón y transición física de desnivel.",
-      "evidencia_y_limite": "Contrastes de geometría en copia; representación no equivale a apoyo.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Vacío real, rampa, repertorio de escalera y composición.",
+      "evidencia_y_limite": "La opción exacta y el apoyo estructural requieren comprobación.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 7,
       "nombre": "Matemáticas",
       "url": "https://gooddany-ux.github.io/matematicas.html",
       "alcance": "Catálogo de familias matemáticas, variables, ejemplos y alcance de comprobaciones.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Área de franja, cobertura de contacto y cambio de cota/altura.",
-      "evidencia_y_limite": "1.44 m², 100% a 0% de contacto y descenso 0.30 m. No cálculo estructural.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Área de vacío, pendiente, contacto y cotas de transición.",
+      "evidencia_y_limite": "4 m², 7.50%, separación 0.10 m; no cálculo estructural.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 8,
@@ -93,18 +93,18 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía.",
       "evidencia_y_limite": "Método y objetivos aprobados; no es registro privado ni certificación de ejecución.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 9,
       "nombre": "Auditoría",
       "url": "https://gooddany-ux.github.io/auditoria.html",
       "alcance": "Pruebas, evidencias, estados, resultados y límites de validación.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Controles independientes y límites de cuatro contrastes.",
-      "evidencia_y_limite": "Mantener incertidumbre óptica y rechazo nativo de transición ausente.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Controles negativos geométricos y candidato de tránsito.",
+      "evidencia_y_limite": "Adyacencia no equivale a tránsito; no certificación.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 10,
@@ -115,7 +115,7 @@
       "fecha_publicacion_ampliacion": "25 dic 2026",
       "contenido_de_esa_revision": "Gestión, oferta y organización empresarial; navegación revisada R20.",
       "evidencia_y_limite": "Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 11,
@@ -126,7 +126,7 @@
       "fecha_publicacion_ampliacion": "25 dic 2026",
       "contenido_de_esa_revision": "Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20.",
       "evidencia_y_limite": "Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 12,
@@ -137,18 +137,18 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial.",
       "evidencia_y_limite": "Relación documental, no certificación de ejecución nativa; las horas son estimadas.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     },
     {
       "id": 13,
       "nombre": "Territorio",
       "url": "https://gooddany-ux.github.io/territorio.html",
       "alcance": "Localización, condiciones del terreno, normativa, riesgos y viabilidad; no es dictamen.",
-      "ultima_ampliacion_sustantiva": "R27",
+      "ultima_ampliacion_sustantiva": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Cobertura observada, fuentes municipales y entrega de avisos al evaluador.",
-      "evidencia_y_limite": "Cuatro avisos en copia; sin vigencia jurídica ni evaluación de seguridad.",
-      "revision_de_etiquetado": "R27 - 26 dic 2026"
+      "contenido_de_esa_revision": "Pendiente y contacto en acceso desde sitio.",
+      "evidencia_y_limite": "Una pendiente admisible en la probeta no garantiza llegada ni accesibilidad.",
+      "revision_de_etiquetado": "R28 - 26 dic 2026"
     }
   ],
   "capas": {
@@ -366,6 +366,30 @@
       "estado": "comprobacion_acotada_en_copia",
       "revision_fuente": "R27",
       "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "geometria-contrastes-r28",
+      "url": "https://gooddany-ux.github.io/funcionamiento.html#geometria-contrastes-r28",
+      "descripcion": "Cinco contrastes de geometría y continuidad.",
+      "estado": "evidencia_acotada_en_copia_o_fuente",
+      "revision_fuente": "R28",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "territorio-rampa-r28",
+      "url": "https://gooddany-ux.github.io/territorio.html#territorio-rampa-r28",
+      "descripcion": "Pendiente y llegada.",
+      "estado": "evidencia_acotada_en_copia_o_fuente",
+      "revision_fuente": "R28",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "matematicas-geometria-r28",
+      "url": "https://gooddany-ux.github.io/matematicas.html#matematicas-geometria-r28",
+      "descripcion": "Área, pendiente, contacto y cotas.",
+      "estado": "evidencia_acotada_en_copia_o_fuente",
+      "revision_fuente": "R28",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     }
   ],
   "criterio_de_lectura": [
@@ -394,7 +418,7 @@
       "tipo": "Índice de las 75 lecturas"
     }
   ],
-  "control_editorial": "R27 incorpora cuatro contrastes independientes en copia. R26 conserva ocho recorridos y su ensayo local como antecedente; R25 y R24 conservan repertorio y contratos. La conexión territorial de R26 fue comprobada en copia en R27. No instala el núcleo ni acredita autonomía integral o revisión profesional.",
+  "control_editorial": "R28 documenta cinco contrastes independientes en copia o por fuente. R27 conserva los cuatro contrastes previos; R26 conserva ocho recorridos como antecedente. No instala el núcleo ni acredita autonomía integral o revisión profesional.",
   "nota_tomos": "R20 actualizó la enciclopedia y los trece tomos privados. Las orientaciones públicas no son los PDFs privados. Las ediciones históricas no se reetiquetan como si fueran nuevas pruebas.",
   "matriz_capacidades": [
     {
@@ -722,5 +746,31 @@
       "mutante_sin_transicion": "rechazado"
     },
     "limite": "Sin instalación, adopción automática, certificación estructural o vigencia jurídica."
+  },
+  "contrastes_r28": {
+    "url": "https://gooddany-ux.github.io/funcionamiento.html#geometria-contrastes-r28",
+    "estado": "copia_y_fuente",
+    "doble_altura": {
+      "vacio_m2": 4,
+      "simulable": true,
+      "elegible": false,
+      "estructura": "pendiente"
+    },
+    "rampa": {
+      "pendiente_pct": [
+        7.5,
+        7.69
+      ],
+      "separacion_mutante_m": 0.1,
+      "llegada": "pendiente"
+    },
+    "escaleras": "rutas existentes; transferencia exacta pendiente",
+    "composicion": "generador existente; continuidad de apoyo pendiente",
+    "transito": {
+      "candidato": "probado_en_copia",
+      "transicion": "obligatoria_para_transito_en_el_caso",
+      "desviacion_rechazada_m": 0.1
+    },
+    "limite": "Sin instalación, adopción ni certificación."
   }
 }
