@@ -1,26 +1,26 @@
 # CC Arquitectura · Atlas visual
 
-**Edición documental R25 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+**Edición documental R26 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
 
-## Control de revisiones documentales por apartado - R25
+## Control de revisiones documentales por apartado - R26
 
-R25 explica el repertorio creativo y el protagonismo como preferencia flexible, no una obligación de forma. R24 documenta sección, volumen y escaleras; R23 mantiene la matriz de evidencia. No modifica el núcleo ni acredita ejecución integral.
+R26 amplía ocho recorridos de integración, ejemplo geométrico local y continuidad territorial. R25 conserva repertorio, R24 conserva contratos y composición, R23 conserva la matriz de evidencia. No modifica el núcleo ni acredita autonomía o instalación integral.
 
 | Apartado | Última ampliación sustantiva | Fecha de publicación | Contenido y alcance de evidencia |
 |---|---|---|---|
-| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R25 | 26 dic 2026 | Índice del repertorio creativo, principios y directrices transversales. Cotejo estático, no resultado de una ejecución integral. |
-| [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R16 | 26 dic 2026 | Misiones y continuidad; R14 objetivos y coordinación. 31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente. |
+| [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R26 | 26 dic 2026 | Índice de ocho recorridos de integración creativa y continuidad territorial. Ensayo geométrico local en copia; no instalación ni autonomía integral. |
+| [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R26 | 26 dic 2026 | Relación del repertorio y activación contextual con el Ciclo Único. Entrada de hipótesis explícita en copia; productor automático y validación integral pendientes. |
 | [Sistema](https://gooddany-ux.github.io/sistema.html) | R18 | 26 dic 2026 | Identidad e interoperabilidad; R15 modelos IA y R12 capacidades. Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos. |
 | [Interfaz](https://gooddany-ux.github.io/interfaz.html) | R20 | 26 dic 2026 | Motor y expedientes locales, interfaz operativa independiente y Atlas documental. Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados. |
-| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R25 | 26 dic 2026 | Repertorio de generación conceptual, semillas paramétricas, principios y protagonismo espacial. 161 diagramas en tres grupos sin solape, 21 principios y 19 huellas cotejadas. Uso contextual pendiente de prueba. |
-| [Elementos](https://gooddany-ux.github.io/elementos.html) | R25 | 26 dic 2026 | Vínculo entre la geometría y las directrices del repertorio creativo (R24 conserva su cotejo de contratos). R25 documenta relaciones y límites; no nuevas capacidades instaladas. |
-| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R24 | 26 dic 2026 | Vínculo a relaciones entre cota de piso, altura libre y techo físico. Ejemplos dimensionales ilustrativos, no ejecución ni valores normativos. |
+| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R26 | 26 dic 2026 | Mapa de ocho recorridos, responsable, resultado y verificación; condición territorial transversal. Prueba de altura local medida, conexiones automáticas pendientes. |
+| [Elementos](https://gooddany-ux.github.io/elementos.html) | R26 | 26 dic 2026 | Diferencia entre elemento registrado, disponible, sugerido, materializado y validado. Prueba local de altura, otros recorridos por comprobar. |
+| [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R26 | 26 dic 2026 | Ejemplo medido de cambio de altura y volumen interior. Ejemplo prismático en copia, no cálculo estructural. |
 | [Registros](https://gooddany-ux.github.io/registros.html) | R14 | 26 dic 2026 | Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía. Método y objetivos aprobados; no es registro privado ni certificación de ejecución. |
-| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R25 | 26 dic 2026 | Vínculo al repertorio y distinción de propuesta, simulación, verificación y adopción. Cotejo estático R25; no se acredita ejecución integral ni cambia H7. |
+| [Auditoría](https://gooddany-ux.github.io/auditoria.html) | R26 | 26 dic 2026 | Contraste geométrico independiente y límites de la evidencia de integración. Sala 2.80 a 3.20 m; +4.761 m³; no aprobación integral. |
 | [Empresa](https://gooddany-ux.github.io/empresa.html) | R28 / base pública | 25 dic 2026 | Gestión, oferta y organización empresarial; navegación revisada R20. Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado. |
 | [13 tomos](https://gooddany-ux.github.io/coleccion.html) | R28 / base pública | 25 dic 2026 | Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20. Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición. |
 | [Proyectos](https://gooddany-ux.github.io/proyectos.html) | R23 | 26 dic 2026 | Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial. Relación documental, no certificación de ejecución nativa; las horas son estimadas. |
-| [Territorio](https://gooddany-ux.github.io/territorio.html) | R13 | 26 dic 2026 | Localización, restricciones, normativa y riesgos vinculados al predio. Lectura documental; viabilidad, uso permitido y riesgos requieren datos reales y comprobación por predio. |
+| [Territorio](https://gooddany-ux.github.io/territorio.html) | R26 | 26 dic 2026 | Continuidad de avisos de sitio y distinción de obligación, condición, orientación e incertidumbre. Brecha localizada en prueba acotada; conexión y vigencia jurídica pendientes. |
 
 [Índice JSON actualizado](https://gooddany-ux.github.io/atlas-indice-ia.json). Las doce guías y el tomo reservado siguen con su propio nivel de acceso.
 
@@ -247,3 +247,34 @@ Una sala concebida como centro social puede expresarse con altura y media o dobl
 ### Encadenamiento por responsabilidades
 
 Interpretación del encargo y memoria de precedentes → idea rectora y repertorio creativo → generación de candidatos → solver y modelo geométrico en simulación → verificadores de programa/recorridos/estructura/instalaciones/normativa → evaluación de mérito y evidencia → coordinación de decisión y aprobación según competencia. Una intención debe llegar a alternativa comprobada o a rechazo motivado; una idea no materializada no acredita el resultado. En caso de limitación de cómputo se registra qué alternativa no se exploró. Los límites físicos, normativos y la aprobación no se retiran. No se han reactivado aprendizajes, instalado cambios ni cerrado la prueba integrada de vivienda.
+
+## R26 · Conexiones de capacidades y ensayo local
+
+[Ampliación detallada](https://gooddany-ux.github.io/funcionamiento.html#conexiones-capacidades-r26). No instalación.
+
+### Del repertorio a un resultado físico
+
+La intención del encargo se transforma en una dirección creativa contextual, no en una orden de forma obligatoria. El área arquitectónica propone alternativas que el motor puede representar; los verificadores evalúan geometría, uso, continuidad y restricciones; la selección y adopción siguen el flujo único. Distinguir capacidad catalogada, sugerencia, operación disponible, prueba en copia y activación validada.
+
+En una probeta ficticia con cinco locales, una alternativa de altura propia de la sala fue materializada por el motor en copia: 2.80 a 3.20 m de altura libre, misma superficie interior de 11.9025 m², volumen de aire 33.327 a 38.088 m³ (+4.761 m³). Cuatro locales vecinos conservados, cubierta propia y contactos geométricos comprobados independientemente. Es evidencia de una operación geométrica local; no cálculo estructural, accesibilidad integral ni decisión autónoma. La hipótesis de altura se suministró explícitamente en el ensayo.
+
+### Ocho recorridos de integración
+
+- Encargo y dirección creativa: conciliar programa e intención antes de proponer. Se alcanzó el receptor existente con un perfil explícito en pruebas; falta demostrar que la hipótesis localizada se produce automáticamente a partir de un encargo.
+- Alturas y niveles: un desnivel, una sala elevada, un plafón o una altura propia requieren medidas y transición físicamente coherentes. Una preferencia no obliga a materializar todas las posibilidades.
+- Circulación vertical: comprobar que la escalera o rampa realmente enlaza niveles, y que la planta, corte y ruta coinciden. La sugerencia no equivale a una escalera materializada.
+- Dobles alturas: comprobar el vacío real en el nivel superior y la coordinación de los elementos de protección; elevar un techo no demuestra un vacío entre niveles.
+- Fachadas, cerramientos y encuentros: revisar la continuidad material, cierre, apoyo y vano en secciones y modelo; una apariencia visual favorable no basta.
+- Composición y percepción: relacionar cualidades de espacios, recorridos, escala, jerarquía, luz y material con una alternativa evaluable; la solución convencional puede ser la más adecuada.
+- Paisaje: la jerarquía puede provenir de la vista, el recorrido y el lugar de estancia sin cambiar alturas. Caso de contraste pendiente con elementos preexistentes protegidos, conectividad y visibilidad físicas comprobables.
+- Mobiliario: conservar identidad, huella, apoyo, giros y paso libre; no asumir habitabilidad por un símbolo gráfico.
+
+### El contexto territorial también requiere continuidad
+
+El sistema cuenta con una consulta territorial y reglas de sitio. En una prueba sintética se recuperaron avisos de una zona reconocida, se mantuvo pendiente el dato cuando no había zona y se evitó trasladar los avisos a otro municipio. Se encontró que los avisos consultados no quedaban reflejados en el contexto recibido por una evaluación posterior. La conexión está pendiente de prueba y debe distinguir obligaciones verificadas, condiciones, recomendaciones y datos desconocidos. Una advertencia orientativa no debe volverse una prohibición arbitraria ni certificar la seguridad de un terreno o la vigencia normativa.
+
+### Qué significa cerrar una conexión
+
+Una capacidad se considera operativa en el alcance probado cuando se identifica su entrada, responsable, salida, comprobación independiente y efecto observable en el recorrido correspondiente. Los casos positivos se contrastan con casos negativos (datos incompletos, requisitos contradictorios, elementos inexistentes y revisiones distintas). Si la evidencia es insuficiente, el sistema conserva la condición pendiente o rechaza la propuesta concreta. No debe aprobar un resultado por tener una etiqueta, un catálogo o una imagen.
+
+Este mapa es una revisión documental de conexiones y ensayos acotados en copia, no una declaración de instalación del nuevo comportamiento, de autonomía integral, de adopción del proyecto ni de aprobación profesional. La prioridad sigue siendo la validación integrada del Ciclo Único.

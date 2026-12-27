@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "tipo": "indice_publico_actualizado_para_ia",
-  "edicion_documental": "R25 - repertorio creativo y directrices transversales",
+  "edicion_documental": "R26 - conexiones de capacidades y evidencia física local",
   "fecha_editorial": "2026-12-26",
   "alcance": "Índice navegable de información pública; no telemetría, código fuente, expedientes ni certificación. Las fechas de cada prueba permanecen en sus fichas.",
   "lectura_integral": "https://gooddany-ux.github.io/cc-arquitectura-publico.md",
@@ -12,22 +12,22 @@
       "nombre": "Inicio",
       "url": "https://gooddany-ux.github.io/#atlas-inicio",
       "alcance": "Presentación, identidad, mapas y accesos.",
-      "ultima_ampliacion_sustantiva": "R25",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Índice del repertorio creativo, principios y directrices transversales.",
-      "evidencia_y_limite": "Cotejo estático, no resultado de una ejecución integral.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Índice de ocho recorridos de integración creativa y continuidad territorial.",
+      "evidencia_y_limite": "Ensayo geométrico local en copia; no instalación ni autonomía integral.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 2,
       "nombre": "Ciclo",
       "url": "https://gooddany-ux.github.io/ciclo.html",
       "alcance": "Encargo, plan único, etapas, misiones, continuidad y límites.",
-      "ultima_ampliacion_sustantiva": "R16",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Misiones y continuidad; R14 objetivos y coordinación.",
-      "evidencia_y_limite": "31 identidades declaradas y 21 fuentes estáticas; cinco pruebas propuestas. H7 no acreditado integralmente.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Relación del repertorio y activación contextual con el Ciclo Único.",
+      "evidencia_y_limite": "Entrada de hipótesis explícita en copia; productor automático y validación integral pendientes.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 3,
@@ -38,7 +38,7 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Identidad e interoperabilidad; R15 modelos IA y R12 capacidades.",
       "evidencia_y_limite": "Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 4,
@@ -49,40 +49,40 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Motor y expedientes locales, interfaz operativa independiente y Atlas documental.",
       "evidencia_y_limite": "Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 5,
       "nombre": "Procesos",
       "url": "https://gooddany-ux.github.io/funcionamiento.html",
       "alcance": "Flujo del proyecto y relación entre funciones y entregables.",
-      "ultima_ampliacion_sustantiva": "R25",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Repertorio de generación conceptual, semillas paramétricas, principios y protagonismo espacial.",
-      "evidencia_y_limite": "161 diagramas en tres grupos sin solape, 21 principios y 19 huellas cotejadas. Uso contextual pendiente de prueba.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Mapa de ocho recorridos, responsable, resultado y verificación; condición territorial transversal.",
+      "evidencia_y_limite": "Prueba de altura local medida, conexiones automáticas pendientes.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 6,
       "nombre": "Elementos",
       "url": "https://gooddany-ux.github.io/elementos.html",
       "alcance": "Componentes, elementos arquitectónicos y representación.",
-      "ultima_ampliacion_sustantiva": "R25",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Vínculo entre la geometría y las directrices del repertorio creativo (R24 conserva su cotejo de contratos).",
-      "evidencia_y_limite": "R25 documenta relaciones y límites; no nuevas capacidades instaladas.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Diferencia entre elemento registrado, disponible, sugerido, materializado y validado.",
+      "evidencia_y_limite": "Prueba local de altura, otros recorridos por comprobar.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 7,
       "nombre": "Matemáticas",
       "url": "https://gooddany-ux.github.io/matematicas.html",
       "alcance": "Catálogo de familias matemáticas, variables, ejemplos y alcance de comprobaciones.",
-      "ultima_ampliacion_sustantiva": "R24",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Vínculo a relaciones entre cota de piso, altura libre y techo físico.",
-      "evidencia_y_limite": "Ejemplos dimensionales ilustrativos, no ejecución ni valores normativos.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Ejemplo medido de cambio de altura y volumen interior.",
+      "evidencia_y_limite": "Ejemplo prismático en copia, no cálculo estructural.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 8,
@@ -93,18 +93,18 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía.",
       "evidencia_y_limite": "Método y objetivos aprobados; no es registro privado ni certificación de ejecución.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 9,
       "nombre": "Auditoría",
       "url": "https://gooddany-ux.github.io/auditoria.html",
       "alcance": "Pruebas, evidencias, estados, resultados y límites de validación.",
-      "ultima_ampliacion_sustantiva": "R25",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Vínculo al repertorio y distinción de propuesta, simulación, verificación y adopción.",
-      "evidencia_y_limite": "Cotejo estático R25; no se acredita ejecución integral ni cambia H7.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Contraste geométrico independiente y límites de la evidencia de integración.",
+      "evidencia_y_limite": "Sala 2.80 a 3.20 m; +4.761 m³; no aprobación integral.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 10,
@@ -115,7 +115,7 @@
       "fecha_publicacion_ampliacion": "25 dic 2026",
       "contenido_de_esa_revision": "Gestión, oferta y organización empresarial; navegación revisada R20.",
       "evidencia_y_limite": "Análisis del negocio separado de la validación técnica; no certifica ingresos ni mercado.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 11,
@@ -126,7 +126,7 @@
       "fecha_publicacion_ampliacion": "25 dic 2026",
       "contenido_de_esa_revision": "Orientaciones públicas de los 13 tomos. Colección privada ampliada R20 (26 dic); navegación R20.",
       "evidencia_y_limite": "Guías públicas, no acceso a documentos reservados; las fuentes históricas conservan su edición.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 12,
@@ -137,18 +137,18 @@
       "fecha_publicacion_ampliacion": "26 dic 2026",
       "contenido_de_esa_revision": "Cruce de siete grupos de casos con capacidades relacionadas por alcance; R20 portafolio e historial.",
       "evidencia_y_limite": "Relación documental, no certificación de ejecución nativa; las horas son estimadas.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     },
     {
       "id": 13,
       "nombre": "Territorio",
       "url": "https://gooddany-ux.github.io/territorio.html",
       "alcance": "Localización, condiciones del terreno, normativa, riesgos y viabilidad; no es dictamen.",
-      "ultima_ampliacion_sustantiva": "R13",
+      "ultima_ampliacion_sustantiva": "R26",
       "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Localización, restricciones, normativa y riesgos vinculados al predio.",
-      "evidencia_y_limite": "Lectura documental; viabilidad, uso permitido y riesgos requieren datos reales y comprobación por predio.",
-      "revision_de_etiquetado": "R25 - 26 dic 2026"
+      "contenido_de_esa_revision": "Continuidad de avisos de sitio y distinción de obligación, condición, orientación e incertidumbre.",
+      "evidencia_y_limite": "Brecha localizada en prueba acotada; conexión y vigencia jurídica pendientes.",
+      "revision_de_etiquetado": "R26 - 26 dic 2026"
     }
   ],
   "capas": {
@@ -318,6 +318,30 @@
       "estado": "cotejo_estatico",
       "revision_fuente": "R25",
       "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "conexiones_capacidades",
+      "url": "https://gooddany-ux.github.io/funcionamiento.html#conexiones-capacidades-r26",
+      "descripcion": "Ocho recorridos de integración y prueba geométrica local.",
+      "estado": "ensayo_acotado_en_copia",
+      "revision_fuente": "R26",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "conexion_territorial_r26",
+      "url": "https://gooddany-ux.github.io/territorio.html#conexion-territorial-r26",
+      "descripcion": "Continuidad entre consulta territorial y contexto de evaluación.",
+      "estado": "brecha_en_prueba_acotada",
+      "revision_fuente": "R26",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "volumen_local_r26",
+      "url": "https://gooddany-ux.github.io/matematicas.html#volumen-local-r26",
+      "descripcion": "Volumen prismático medido en copia.",
+      "estado": "medicion_en_copia",
+      "revision_fuente": "R26",
+      "fecha_publicacion_ampliacion": "26 dic 2026"
     }
   ],
   "criterio_de_lectura": [
@@ -346,7 +370,7 @@
       "tipo": "Índice de las 75 lecturas"
     }
   ],
-  "control_editorial": "R25 explica el repertorio creativo y el protagonismo como preferencia flexible, no una obligación de forma. R24 documenta sección, volumen y escaleras; R23 mantiene la matriz de evidencia. No modifica el núcleo ni acredita ejecución integral.",
+  "control_editorial": "R26 amplía ocho recorridos de integración, ejemplo geométrico local y continuidad territorial. R25 conserva repertorio, R24 conserva contratos y composición, R23 conserva la matriz de evidencia. No modifica el núcleo ni acredita autonomía o instalación integral.",
   "nota_tomos": "R20 actualizó la enciclopedia y los trece tomos privados. Las orientaciones públicas no son los PDFs privados. Las ediciones históricas no se reetiquetan como si fueran nuevas pruebas.",
   "matriz_capacidades": [
     {
@@ -606,5 +630,38 @@
       }
     ],
     "limite": "No prueba de uso contextual, adopción, instalación ni ejecución integral."
+  },
+  "conexiones_capacidades_r26": {
+    "url": "https://gooddany-ux.github.io/funcionamiento.html#conexiones-capacidades-r26",
+    "estado": "mapa_estatico_y_ensayo_acotado_en_copia",
+    "recorridos": 8,
+    "ensayo": {
+      "superficie_m2": 11.9025,
+      "altura_control_m": 2.8,
+      "altura_variante_m": 3.2,
+      "volumen_control_m3": 33.327,
+      "volumen_variante_m3": 38.088,
+      "incremento_m3": 4.761,
+      "locales_vecinos_preservados": 4
+    },
+    "secciones": [
+      {
+        "tema": "Del repertorio a un resultado físico",
+        "descripcion": "La intención del encargo se transforma en una dirección creativa contextual, no en una orden de forma obligatoria. El área arquitectónica propone alternativas que el motor puede representar; los verificadores evalúan geometría, uso, continuidad y restricciones; la selección y adopción siguen el flujo único. Distinguir capacidad catalogada, sugerencia, operación disponible, prueba en copia y activación validada.\n\nEn una probeta ficticia con cinco locales, una alternativa de altura propia de la sala fue materializada por el motor en copia: 2.80 a 3.20 m de altura libre, misma superficie interior de 11.9025 m², volumen de aire 33.327 a 38.088 m³ (+4.761 m³). Cuatro locales vecinos conservados, cubierta propia y contactos geométricos comprobados independientemente. Es evidencia de una operación geométrica local; no cálculo estructural, accesibilidad integral ni decisión autónoma. La hipótesis de altura se suministró explícitamente en el ensayo."
+      },
+      {
+        "tema": "Ocho recorridos de integración",
+        "descripcion": "- Encargo y dirección creativa: conciliar programa e intención antes de proponer. Se alcanzó el receptor existente con un perfil explícito en pruebas; falta demostrar que la hipótesis localizada se produce automáticamente a partir de un encargo.\n- Alturas y niveles: un desnivel, una sala elevada, un plafón o una altura propia requieren medidas y transición físicamente coherentes. Una preferencia no obliga a materializar todas las posibilidades.\n- Circulación vertical: comprobar que la escalera o rampa realmente enlaza niveles, y que la planta, corte y ruta coinciden. La sugerencia no equivale a una escalera materializada.\n- Dobles alturas: comprobar el vacío real en el nivel superior y la coordinación de los elementos de protección; elevar un techo no demuestra un vacío entre niveles.\n- Fachadas, cerramientos y encuentros: revisar la continuidad material, cierre, apoyo y vano en secciones y modelo; una apariencia visual favorable no basta.\n- Composición y percepción: relacionar cualidades de espacios, recorridos, escala, jerarquía, luz y material con una alternativa evaluable; la solución convencional puede ser la más adecuada.\n- Paisaje: la jerarquía puede provenir de la vista, el recorrido y el lugar de estancia sin cambiar alturas. Caso de contraste pendiente con elementos preexistentes protegidos, conectividad y visibilidad físicas comprobables.\n- Mobiliario: conservar identidad, huella, apoyo, giros y paso libre; no asumir habitabilidad por un símbolo gráfico."
+      },
+      {
+        "tema": "El contexto territorial también requiere continuidad",
+        "descripcion": "El sistema cuenta con una consulta territorial y reglas de sitio. En una prueba sintética se recuperaron avisos de una zona reconocida, se mantuvo pendiente el dato cuando no había zona y se evitó trasladar los avisos a otro municipio. Se encontró que los avisos consultados no quedaban reflejados en el contexto recibido por una evaluación posterior. La conexión está pendiente de prueba y debe distinguir obligaciones verificadas, condiciones, recomendaciones y datos desconocidos. Una advertencia orientativa no debe volverse una prohibición arbitraria ni certificar la seguridad de un terreno o la vigencia normativa."
+      },
+      {
+        "tema": "Qué significa cerrar una conexión",
+        "descripcion": "Una capacidad se considera operativa en el alcance probado cuando se identifica su entrada, responsable, salida, comprobación independiente y efecto observable en el recorrido correspondiente. Los casos positivos se contrastan con casos negativos (datos incompletos, requisitos contradictorios, elementos inexistentes y revisiones distintas). Si la evidencia es insuficiente, el sistema conserva la condición pendiente o rechaza la propuesta concreta. No debe aprobar un resultado por tener una etiqueta, un catálogo o una imagen.\n\nEste mapa es una revisión documental de conexiones y ensayos acotados en copia, no una declaración de instalación del nuevo comportamiento, de autonomía integral, de adopción del proyecto ni de aprobación profesional. La prioridad sigue siendo la validación integrada del Ciclo Único."
+      }
+    ],
+    "limite": "Sin aprobación estructural o accesibilidad integral, productor automático, instalación ni adopción."
   }
 }
