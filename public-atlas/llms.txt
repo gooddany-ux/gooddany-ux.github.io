@@ -1,8 +1,8 @@
 # CC Arquitectura · Atlas visual
 
-**Edición documental R28 - 26 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
+**Edición documental R29-SEL - 27 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
 
-## Control de revisiones documentales por apartado - R28
+## Control de revisiones documentales por apartado - R29-SEL
 
 R28 documenta cinco contrastes independientes en copia o por fuente. R27 conserva los cuatro contrastes previos; R26 conserva ocho recorridos como antecedente. No instala el núcleo ni acredita autonomía integral o revisión profesional.
 
@@ -10,9 +10,9 @@ R28 documenta cinco contrastes independientes en copia o por fuente. R27 conserv
 |---|---|---|---|
 | [Inicio](https://gooddany-ux.github.io/#atlas-inicio) | R28 | 26 dic 2026 | Cinco contrastes de geometría y continuidad. Pruebas en copia y lectura de conexiones; no instalación. |
 | [Ciclo](https://gooddany-ux.github.io/ciclo.html) | R28 | 26 dic 2026 | Distinción entre hipótesis, simulación y selección. No adopción ni aprobación estructural. |
-| [Sistema](https://gooddany-ux.github.io/sistema.html) | R18 | 26 dic 2026 | Identidad e interoperabilidad; R15 modelos IA y R12 capacidades. Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos. |
+| [Sistema](https://gooddany-ux.github.io/sistema.html) | R29-SEL | 27 dic 2026 | Catálogo de especialistas y coordinación; pruebas focales, no instalación. |
 | [Interfaz](https://gooddany-ux.github.io/interfaz.html) | R20 | 26 dic 2026 | Motor y expedientes locales, interfaz operativa independiente y Atlas documental. Cinco recursos HTTP del servicio local cotejados; no todos los recorridos validados. |
-| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R28 | 26 dic 2026 | Doble altura, rampa, escaleras, puente y tránsito local. Evidencia física en copia y rutas por fuente; no instalación. |
+| [Procesos](https://gooddany-ux.github.io/funcionamiento.html) | R29-SEL | 27 dic 2026 | Selector y cadena de especialidades; ejecución integral pendiente. |
 | [Elementos](https://gooddany-ux.github.io/elementos.html) | R28 | 26 dic 2026 | Vacío real, rampa, repertorio de escalera y composición. La opción exacta y el apoyo estructural requieren comprobación. |
 | [Matemáticas](https://gooddany-ux.github.io/matematicas.html) | R28 | 26 dic 2026 | Área de vacío, pendiente, contacto y cotas de transición. 4 m², 7.50%, separación 0.10 m; no cálculo estructural. |
 | [Registros](https://gooddany-ux.github.io/registros.html) | R14 | 26 dic 2026 | Mapa de objetivos, cuatro frentes y ejecución durable; R08–R09 trazabilidad y anatomía. Método y objetivos aprobados; no es registro privado ni certificación de ejecución. |
@@ -332,3 +332,11 @@ Las verificaciones geométricas corresponden a pruebas en copia. La revisión es
 ### Tránsito en un desnivel local
 
 En copia, el candidato de verificación conserva la relación de tránsito para el caso plano y para el desnivel con transición coordinada. Rechaza el tránsito cuando falta esa transición o su cota se desvía 0.10 m. La adyacencia permanece distinta del tránsito y se preserva el control de vista previa. No está instalado ni acredita accesibilidad general.
+
+## R29-SEL · Especialistas y coordinación del ciclo (27 dic 2026)
+
+R29-SEL · 27 dic 2026: 10 disciplinas técnicas, 18 ámbitos, 15 jefes, 7 grupos de coordinación y 11 dimensiones BIM; son niveles distintos.
+
+El catálogo de interoperabilidad enumera 17 programas o categorías, no 17 conexiones nativas demostradas. Los ensayos aislados detectaron 10/10 solicitudes técnicas y 6/6 combinaciones adicionales; el candidato conserva el alcance y las reservas en 8 comprobaciones instrumentadas y 4 controles focales en copia. Las órdenes explícitas llegan al plan de prueba; sigue pendiente demostrar la ejecución de la solicitud libre compuesta y su resultado integrado. No constituye instalación ni acreditación de autonomía integral.
+
+[Consultar la ficha y sus límites](https://gooddany-ux.github.io/funcionamiento.html#especialistas-ciclo-r29).

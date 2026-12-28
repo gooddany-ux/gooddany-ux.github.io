@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "tipo": "indice_publico_actualizado_para_ia",
-  "edicion_documental": "R28 - geometría, sección y continuidad",
-  "fecha_editorial": "2026-12-26",
+  "edicion_documental": "R29-SEL - especialidades y coordinación del ciclo",
+  "fecha_editorial": "2026-12-27",
   "alcance": "Índice navegable de información pública; no telemetría, código fuente, expedientes ni certificación. Las fechas de cada prueba permanecen en sus fichas.",
   "lectura_integral": "https://gooddany-ux.github.io/cc-arquitectura-publico.md",
   "descubrimiento": "https://gooddany-ux.github.io/llms.txt",
@@ -34,11 +34,11 @@
       "nombre": "Sistema",
       "url": "https://gooddany-ux.github.io/sistema.html",
       "alcance": "Arquitectura del software, capacidades, IA, motores, interoperabilidad y conexiones.",
-      "ultima_ampliacion_sustantiva": "R18",
-      "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Identidad e interoperabilidad; R15 modelos IA y R12 capacidades.",
-      "evidencia_y_limite": "Once pruebas focales en copia; no certifican conversión BIM integral. Inventario y conexiones estáticos.",
-      "revision_de_etiquetado": "R28 - 26 dic 2026"
+      "ultima_ampliacion_sustantiva": "R29-SEL",
+      "fecha_publicacion_ampliacion": "27 dic 2026",
+      "contenido_de_esa_revision": "Catálogo de especialidades, coordinación y estado de validación.",
+      "evidencia_y_limite": "Inventario estático y pruebas focales en copia; no instalación ni ejecución integrada de varias especialidades.",
+      "revision_de_etiquetado": "R29-SEL - 27 dic 2026"
     },
     {
       "id": 4,
@@ -56,11 +56,11 @@
       "nombre": "Procesos",
       "url": "https://gooddany-ux.github.io/funcionamiento.html",
       "alcance": "Flujo del proyecto y relación entre funciones y entregables.",
-      "ultima_ampliacion_sustantiva": "R28",
-      "fecha_publicacion_ampliacion": "26 dic 2026",
-      "contenido_de_esa_revision": "Doble altura, rampa, escaleras, puente y tránsito local.",
-      "evidencia_y_limite": "Evidencia física en copia y rutas por fuente; no instalación.",
-      "revision_de_etiquetado": "R28 - 26 dic 2026"
+      "ultima_ampliacion_sustantiva": "R29-SEL",
+      "fecha_publicacion_ampliacion": "27 dic 2026",
+      "contenido_de_esa_revision": "Catálogo de especialidades, coordinación y estado de validación.",
+      "evidencia_y_limite": "Inventario estático y pruebas focales en copia; no instalación ni ejecución integrada de varias especialidades.",
+      "revision_de_etiquetado": "R29-SEL - 27 dic 2026"
     },
     {
       "id": 6,
@@ -390,6 +390,14 @@
       "estado": "evidencia_acotada_en_copia_o_fuente",
       "revision_fuente": "R28",
       "fecha_publicacion_ampliacion": "26 dic 2026"
+    },
+    {
+      "id": "especialistas-ciclo-r29",
+      "url": "https://gooddany-ux.github.io/funcionamiento.html#especialistas-ciclo-r29",
+      "descripcion": "Selección de especialistas, identidad y límites de validación del ciclo.",
+      "estado": "evidencia_focal_en_copia_no_instalada",
+      "revision_fuente": "R29-SEL",
+      "fecha_publicacion_ampliacion": "27 dic 2026"
     }
   ],
   "criterio_de_lectura": [
@@ -418,7 +426,7 @@
       "tipo": "Índice de las 75 lecturas"
     }
   ],
-  "control_editorial": "R28 documenta cinco contrastes independientes en copia o por fuente. R27 conserva los cuatro contrastes previos; R26 conserva ocho recorridos como antecedente. No instala el núcleo ni acredita autonomía integral o revisión profesional.",
+  "control_editorial": "R29-SEL documenta el selector y evidencia focal de coordinación. R28 y anteriores conservan sus alcances históricos. No cambia código vivo ni certifica ejecución integral.",
   "nota_tomos": "R20 actualizó la enciclopedia y los trece tomos privados. Las orientaciones públicas no son los PDFs privados. Las ediciones históricas no se reetiquetan como si fueran nuevas pruebas.",
   "matriz_capacidades": [
     {
@@ -772,5 +780,15 @@
       "desviacion_rechazada_m": 0.1
     },
     "limite": "Sin instalación, adopción ni certificación."
+  },
+  "especialistas_r29": {
+    "disciplinas_tecnicas": 10,
+    "ambitos": 18,
+    "jefes": 15,
+    "grupos_coordinacion": 7,
+    "dimensiones_bim": 11,
+    "catalogo_interoperabilidad": 17,
+    "estado": "inventario y contraste focal; no integración real de todas las disciplinas",
+    "lectura": "https://gooddany-ux.github.io/funcionamiento.html#especialistas-ciclo-r29"
   }
 }
