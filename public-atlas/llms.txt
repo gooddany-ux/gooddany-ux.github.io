@@ -37,6 +37,10 @@ Catálogo BI-R02 del 20 de octubre de 2026. Se contrastaron fichas seleccionadas
 
 [Croquis](https://gooddany-ux.github.io/indice.html#croquis) · [Crujías](https://gooddany-ux.github.io/indice.html#crujias) · [Patrones de planta](https://gooddany-ux.github.io/indice.html#patrones-planta) · [Volumetría](https://gooddany-ux.github.io/indice.html#volumetria) · [Ornamentación](https://gooddany-ux.github.io/indice.html#ornamentos) · [Elementos de fachada](https://gooddany-ux.github.io/indice.html#piezas-fachada) · [Volado](https://gooddany-ux.github.io/indice.html#volado) · [Balcón francés](https://gooddany-ux.github.io/indice.html#balcon-frances) · [47 fichas parciales](https://gooddany-ux.github.io/indice.html#limites-elementos)
 
+## [Radiografía del registro de instalaciones · corte 31 dic 2026](https://gooddany-ux.github.io/#evolucion-verificable-cc)
+
+338 primeras anotaciones de instalación por paquete entre el 6 y el 31 de diciembre (140, 111, 53 y 34 por semana; la última, parcial). Son registros por lotes: no son capacidades validadas y no demuestran crecimiento ni autonomía integral.
+
 ## [Qué se ha comprobado · IM-01E](https://gooddany-ux.github.io/indice.html#verificacion)
 
 Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada integra el índice y conserva folios por clave. La web publica la explicación funcional y sus límites. Una prueba de componente cubre el caso indicado. El séptimo hito de diseño sigue abierto. En los dos estudios de la vivienda de 8 × 18 m no hay planta adoptada al corte del 20 de diciembre.

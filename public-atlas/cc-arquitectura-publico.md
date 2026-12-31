@@ -243,6 +243,21 @@ Se distinguen el límite del catálogo y la prueba propuesta. El catálogo anter
 - [ORG-CLASIF · Clasificación del elemento](https://gooddany-ux.github.io/indice.html#limite-ORG-CLASIF) · p. 450. Se asignan familia y clase IFC. La clasificación externa es un alcance adicional. **Por comprobar** · Comprobar código, esquema y versión después de exportar. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-CLASIF)
 - [ORG-PROPIEDAD · Propiedad personalizada](https://gooddany-ux.github.io/indice.html#limite-ORG-PROPIEDAD) · p. 450. Se copian propiedades existentes. Falta confirmar la creación libre de una nueva. **Por comprobar** · Añadir un campo con unidad y cotejarlo después de reabrir. [Ficha](https://gooddany-ux.github.io/elementos.html#ORG-PROPIEDAD)
 
+## [Radiografía del registro de instalaciones · corte 31 dic 2026](https://gooddany-ux.github.io/#evolucion-verificable-cc)
+
+El progreso se mide por evidencia, no por tamaño de código. La gráfica de la portada registra la primera anotación de instalación de cada paquete en el registro histórico, desde el 6 de diciembre; no es un recuento de capacidades validadas en un proyecto completo.
+
+| Periodo | Primeras anotaciones de instalación |
+|---|---|
+| 6–12 dic. | 140 |
+| 13–19 dic. | 111 |
+| 20–26 dic. | 53 |
+| 27–31 dic. | 34 (periodo parcial) |
+
+338 primeras anotaciones acumuladas. El registro muestra una evolución por lotes: no son capacidades validadas y no demuestran crecimiento, crecimiento exponencial ni autonomía integral. Último periodo incompleto al corte.
+
+Cómo se comprobará la evolución: capacidad (proyectos testigo terminados y reabiertos con el mismo modelo, planos y cantidades); calidad (defectos críticos y cobertura de las verificaciones, sin confundir un dato faltante con éxito); velocidad (tiempo total y tiempo humano de corrección sobre encargos comparables); aprendizaje (decisiones reutilizadas y mejora comprobada en casos distintos al original). Los indicadores de calidad, autonomía y velocidad aún necesitan una serie homogénea; se incorporarán con sus fechas, condiciones de prueba y límites, sin identificar expedientes ni publicar código.
+
 ## [Qué se ha comprobado · IM-01E](https://gooddany-ux.github.io/indice.html#verificacion)
 
 Consulta editorial del 21 de diciembre de 2026. El libro de consulta privada integra el índice y conserva folios por clave. La web publica la explicación funcional y sus límites. Una prueba de componente cubre el caso indicado. El séptimo hito de diseño sigue abierto. En los dos estudios de la vivienda de 8 × 18 m no hay planta adoptada al corte del 20 de diciembre.

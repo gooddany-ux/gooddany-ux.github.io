@@ -157,7 +157,7 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0;color:var(--muted)}
 <h3><a href="#mapa-auditoria"><svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-Layers"></use></svg>Sistema</a></h3>
 <div><a class="" href="#mapa-auditoria">Mapa técnico</a><a class="" href="#mapa-conexiones">Etapas 3D</a><a class="" href="#cc-sistema-3d">Capas en 3D</a><a class="" href="#cc-motores">Motores</a><a class="" href="#areas-de-consulta">Áreas</a><a class="" href="#cc-conexiones">Conexiones</a><a class="" href="#cc-organigrama">Organigrama</a><a class="" href="#cc-grupos-trabajo">Grupos de trabajo</a></div></div><div class="at-toc-part" data-at-group="evidencia">
 <h3><a href="#plan-unico-diseno"><svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-ClipboardCheck"></use></svg>Evidencia</a></h3>
-<div><a class="" href="#plan-unico-diseno">Plan Único</a><a class="" href="#cc-hallazgos">Hallazgos</a><a class="" href="#cc-deuda">Deuda y pruebas</a><a class="" href="#cc-impacto-codigo">Efectos del código</a><a class="" href="#cc-inventario-local">Inventario</a><a class="" href="#cc-bases-datos">Datos y archivos</a><a class="" href="#alcance">Alcance</a></div></div><div class="at-toc-part" data-at-group="biblioteca">
+<div><a class="" href="#plan-unico-diseno">Plan Único</a><a class="" href="#evolucion-verificable-cc">Radiografía</a><a class="" href="#cc-hallazgos">Hallazgos</a><a class="" href="#cc-deuda">Deuda y pruebas</a><a class="" href="#cc-impacto-codigo">Efectos del código</a><a class="" href="#cc-inventario-local">Inventario</a><a class="" href="#cc-bases-datos">Datos y archivos</a><a class="" href="#alcance">Alcance</a></div></div><div class="at-toc-part" data-at-group="biblioteca">
 <h3><a href="#tomos"><svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-BookOpen"></use></svg>Biblioteca</a></h3>
 <div><a class="" href="#explorar-temas">75 lecturas</a><a class="" href="#tomos">Los 13 tomos</a><a class="" href="#documentos-maestros">Tres maestros</a><a class="" href="#lectura-para-una-ia">Guía para IA</a><a class="" href="#cc-inicio-atlas">Lectura guiada</a><a class="" href="#cronologia">Historia</a><a class="" href="#cc-archivo">Archivo</a></div></div>
 <div class="at-toc-links"><a href="/lectura/atlas-visual.html#estado-operativo">Estado por función<svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-ArrowUpRight"></use></svg></a><a href="/lectura/conexiones-auditadas.html#hallazgos">Hallazgos y conexiones<svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-ArrowUpRight"></use></svg></a><a href="/">Explorador general de CC<svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-ArrowUpRight"></use></svg></a></div></nav>
@@ -255,7 +255,25 @@ header.cc-visual-hero{padding-block:clamp(1rem,2.3vw,2.1rem)}
 <section aria-labelledby="quick-label" class="quick-evidence">
 <div><p class="at-kicker">Corte documental · 20 dic 2026</p><h2 id="quick-label">¿Qué está comprobado?</h2><p><a href="/auditoria.html#quien-ejecuta">¿Qué hace CC por sí solo?</a> Distingue las funciones del visor, los asistentes y los requisitos para llevar CC a la nube.</p></div>
 <nav aria-label="Resultados y tareas"><a href="/lectura/atlas-visual.html#funciones"><strong>43</strong><span>Funciones</span>↗</a><a href="/lectura/conexiones-auditadas.html#conexiones"><strong>40</strong><span>Conexiones</span>↗</a><a href="/lectura/conexiones-auditadas.html#hallazgos"><strong>16</strong><span>Hallazgos</span>↗</a></nav>
-</section><section aria-labelledby="at-watch-title" class="at-watch">
+</section>
+<section id="evolucion-verificable-cc" aria-labelledby="evolucion-verificable-titulo" style="margin-block:2rem;padding:1.5rem;border:1px solid #dce3ec;border-radius:14px;background:#f7f9fc;color:#102a43">
+  <p style="margin:0;font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#816025">Evolución del producto · corte 31 diciembre 2026</p>
+  <h2 id="evolucion-verificable-titulo">Radiografía del registro de instalaciones</h2>
+  <p>El progreso se mide por evidencia, no por tamaño de código. La gráfica registra la primera anotación de instalación de cada paquete en el registro histórico, desde el 6 de diciembre; no es un recuento de capacidades validadas en un proyecto completo.</p>
+  <figure style="margin:1.2rem 0" aria-label="Primeros registros de instalación por periodo">
+    <div style="display:grid;gap:.85rem;max-width:46rem">
+      <div><strong>6–12 dic. · 140</strong><div aria-hidden="true" style="height:.8rem;width:100%;background:#276d9f;border-radius:2px"></div></div>
+      <div><strong>13–19 dic. · 111</strong><div aria-hidden="true" style="height:.8rem;width:79.29%;background:#276d9f;border-radius:2px"></div></div>
+      <div><strong>20–26 dic. · 53</strong><div aria-hidden="true" style="height:.8rem;width:37.86%;background:#276d9f;border-radius:2px"></div></div>
+      <div><strong>27–31 dic. · 34 (periodo parcial)</strong><div aria-hidden="true" style="height:.8rem;width:24.29%;background:#a87633;border-radius:2px"></div></div>
+    </div>
+    <figcaption style="margin-top:1rem;color:#43576b">338 primeras anotaciones acumuladas. El registro muestra una evolución por lotes: no son capacidades validadas y no demuestran crecimiento, crecimiento exponencial ni autonomía integral. Último periodo incompleto al corte.</figcaption>
+  </figure>
+  <h3>Cómo se comprobará la evolución</h3>
+  <ul><li>Capacidad: proyectos testigo terminados y reabiertos con el mismo modelo, planos y cantidades.</li><li>Calidad: defectos críticos y cobertura de las verificaciones, sin confundir un dato faltante con éxito.</li><li>Velocidad: tiempo total y tiempo humano de corrección sobre encargos comparables.</li><li>Aprendizaje: decisiones reutilizadas y mejora comprobada en casos distintos al original.</li></ul>
+  <p><small>Los indicadores de calidad, autonomía y velocidad aún necesitan una serie homogénea. Se incorporarán con sus fechas, condiciones de prueba y límites, sin identificar expedientes ni publicar código.</small></p>
+</section>
+<section aria-labelledby="at-watch-title" class="at-watch">
 <div class="at-watch-lead"><p class="at-kicker">Estado del proyecto · <time datetime="2026-12-20">20 dic 2026</time></p><h2 id="at-watch-title">Casa 8×18</h2>
 <p>Se generaron alternativas. La elección de una planta y la comprobación en corte siguen pendientes.</p>
 <a href="#plan-unico-diseno-hito-7">Revisar el séptimo hito <svg aria-hidden="true" class="at-icon" focusable="false" height="20" width="20"><use href="#at-icon-ArrowRight"></use></svg></a></div>
