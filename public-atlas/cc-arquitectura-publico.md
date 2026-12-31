@@ -254,7 +254,7 @@ El progreso se mide por evidencia, no por tamaño de código. La gráfica de la 
 | 20–26 dic. | 53 |
 | 27–31 dic. | 34 (periodo parcial) |
 
-338 primeras anotaciones acumuladas. El registro muestra una evolución por lotes: no son capacidades validadas y no demuestran crecimiento, crecimiento exponencial ni autonomía integral. Último periodo incompleto al corte.
+338 primeras anotaciones acumuladas. El registro muestra una evolución por lotes: no son capacidades validadas y no demuestran por sí solas crecimiento exponencial, eficacia ni autonomía integral. Último periodo incompleto al corte.
 
 Cómo se comprobará la evolución: capacidad (proyectos testigo terminados y reabiertos con el mismo modelo, planos y cantidades); calidad (defectos críticos y cobertura de las verificaciones, sin confundir un dato faltante con éxito); velocidad (tiempo total y tiempo humano de corrección sobre encargos comparables); aprendizaje (decisiones reutilizadas y mejora comprobada en casos distintos al original). Los indicadores de calidad, autonomía y velocidad aún necesitan una serie homogénea; se incorporarán con sus fechas, condiciones de prueba y límites, sin identificar expedientes ni publicar código.
 
