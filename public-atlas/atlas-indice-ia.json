@@ -1,4 +1,17 @@
 {
+  "estado_de_lectura_31dic": {
+    "corte": "2026-12-31",
+    "servicio_actual": "Servicios profesionales asistidos por IA: 7 encargos remunerados documentados. Consultoria como siguiente frente; plataforma comercial no demostrada.",
+    "limite": "No se acredita autonomia integral, licencia, firma profesional, obra ejecutada por CC, utilidad neta ni venta de plataforma.",
+    "inventario": "1694 modulos declarados con huellas cotejadas; 1470 entradas de inventario, no ejecuciones; 6274 pruebas registradas por area, 2 inestables, bateria integral pendiente.",
+    "pruebas_sucesivas": "Primera prueba focal: 169 cumplen, 17 incumplen, 47 desconocidos, 2 no aplican y 1 regresion detectada. Posterior: 170 cumplen, 16 incumplen, 47 desconocidos, 2 no aplican, 11 preferencias mejoradas y ninguna regresion nueva frente a base original. No adoptado.",
+    "historial": "Los cortes R29-SEL 27-dic, R28 26-dic y otros conservan su alcance; no sumar ni usar como corte vigente de la adenda 31-dic.",
+    "fuentes": [
+      "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic",
+      "https://gooddany-ux.github.io/empresa.html#direccion-2027",
+      "https://gooddany-ux.github.io/proyectos.html#evidencia-aplicada-2027"
+    ]
+  },
   "schema_version": "1.0",
   "lectura_actual_31dic": {
     "corte_adenda": "2026-12-31",
@@ -6,7 +19,7 @@
     "evidencia_comercial": "7 encargos remunerados apoyados por IA; no ventas de plataforma, prueba de autonomía completa, utilidad neta ni obras ejecutadas por el sistema.",
     "corte_tecnico_previo": "R29-SEL, 2026-12-27; el cotejo focal nuevo del 31-dic es separado.",
     "coleccion": "Guías públicas de la colección R28, con fecha propia; los tomos privados y candidatos posteriores no son parte de esta publicación.",
-    "cotejo_nuevo": "34 componentes referenciados en código local y una prueba focal en copia: 11 preferencias mejoradas, 1 regresión nueva, 47 desconocidos; no adoptado.",
+    "cotejo_nuevo": "34 componentes referenciados en código local y dos pruebas focales sucesivas en copia, no adoptadas: la primera mejoró 11 preferencias pero detectó una regresión de interferencia; la posterior corrigió esa interferencia y, frente a la base original, conservó 11 mejoras sin nuevas regresiones (16 incumplimientos y 47 desconocidos). Son cortes distintos, no un resultado integrado.",
     "leer_direccion": "https://gooddany-ux.github.io/empresa.html#direccion-2027",
     "leer_proyectos": "https://gooddany-ux.github.io/proyectos.html#evidencia-aplicada-2027",
     "leer_tecnica": "https://gooddany-ux.github.io/auditoria.html#evidencia-funcional-31-dic",
