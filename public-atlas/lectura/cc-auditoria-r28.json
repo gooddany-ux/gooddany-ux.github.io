@@ -17,7 +17,8 @@
     "leer_matematicas": "https://gooddany-ux.github.io/matematicas.html#medicion-a-entregable-31dic",
     "leer_entregables": "https://gooddany-ux.github.io/planos.html#entregables-trazables-31dic",
     "leer_estado_verificacion": "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic",
-    "leer_demostracion_visual": "https://gooddany-ux.github.io/auditoria.html#demostracion-visual-31dic"
+    "leer_demostracion_visual": "https://gooddany-ux.github.io/auditoria.html#demostracion-visual-31dic",
+    "leer_prueba_plano_costo": "https://gooddany-ux.github.io/construccion.html#plano-a-costo-31dic"
   },
   "direccion_comercial_2027": {
     "id": "direccion-2027",
@@ -382,6 +383,76 @@
       }
     ],
     "lectura": "https://gooddany-ux.github.io/auditoria.html#demostracion-visual-31dic"
+  },
+  "prueba_plano_costo_31dic": {
+    "corte": "2026-12-31",
+    "estado": "Prueba sintética en copia, no presupuesto de cliente ni oferta aprobada",
+    "frente": "Planta baja / colindancia (frente declarado para esta probeta), cuatro muros sintéticos, sólo una cara exterior por muro.",
+    "dimension_muro_focal": {
+      "longitud_m": 4.0,
+      "altura_m": 2.6,
+      "bruto_m2": 10.4,
+      "vano_alto_m": 2.1,
+      "ancho_vano_antes_m": 0.9,
+      "ancho_vano_despues_m": 1.1,
+      "neto_antes_m2": 8.51,
+      "neto_despues_m2": 8.09,
+      "delta_m2": -0.42
+    },
+    "cuantificacion_nativa": "Se reprodujo medición de mampostería y acabados, su origen por muro, niveles y valoración en copia. Tres muros restantes idénticos; el muro focal cambia en ambas filas.",
+    "valoracion_ficticia": {
+      "moneda": "unidades monetarias ficticias de ensayo, no precios comerciales",
+      "filas": [
+        {
+          "concepto": "Mampostería",
+          "unidad": "m²",
+          "antes": 29.31,
+          "despues": 28.89,
+          "pu_efectivo_ficticio": 100.0,
+          "importe_antes_ficticio": 2931.0,
+          "importe_despues_ficticio": 2889.0
+        },
+        {
+          "concepto": "Aplanado exterior, una cara",
+          "unidad": "m²",
+          "antes": 29.31,
+          "despues": 28.89,
+          "pu_efectivo_ficticio": 60.0,
+          "importe_antes_ficticio": 1758.6,
+          "importe_despues_ficticio": 1733.4
+        },
+        {
+          "concepto": "Piso (control sin cambio)",
+          "unidad": "m²",
+          "antes": 7.12,
+          "despues": 7.12,
+          "pu_efectivo_ficticio": 10.0,
+          "importe_antes_ficticio": 71.2,
+          "importe_despues_ficticio": 71.2
+        },
+        {
+          "concepto": "Plafón (control sin cambio)",
+          "unidad": "m²",
+          "antes": 7.12,
+          "despues": 7.12,
+          "pu_efectivo_ficticio": 20.0,
+          "importe_antes_ficticio": 142.4,
+          "importe_despues_ficticio": 142.4
+        }
+      ],
+      "costo_directo_recorte_antes": 4903.2,
+      "costo_directo_recorte_despues": 4836.0,
+      "delta_recorte": -67.2,
+      "alcance": "Cuatro filas seleccionadas. Otras dos cantidades (acabado interior y zoclo) también cambiaron y no se valoraron; no es costo integral ni ahorro real."
+    },
+    "prueba_negativa": {
+      "omision": "Aplanado exterior",
+      "estado": "COBERTURA INCOMPLETA",
+      "quien_detecta": "Control externo explícito de cobertura de la probeta; no se atribuye al motor nativo como función ya instalada.",
+      "consecuencia": "Un subtotal menor al omitir una fila obligatoria del alcance no es una economía; no se emite oferta."
+    },
+    "comprobaciones": 9,
+    "lectura": "https://gooddany-ux.github.io/construccion.html#plano-a-costo-31dic"
   },
   "edicion": "CC-WEB-20261221-IM01E",
   "fecha_editorial": "2026-12-21",

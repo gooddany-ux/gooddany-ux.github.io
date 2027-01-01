@@ -6,6 +6,8 @@
 
 > **Demostración visual de una prueba sintética · 31 dic 2026.** La [galería de evidencia](https://gooddany-ux.github.io/auditoria.html#demostracion-visual-31dic) vincula el diagnóstico con recortes de la planta nativa, antes y después, y conserva vistas de planta alta, corte y fachada. El cajón se desplazó 8 cm, reproducido en cuatro primitivas SVG; las demás geometrías comparadas no variaron visualmente. El caso no fue adoptado, ni es un plano para construir.
 
+> **Del plano al costo directo · probeta sintética del 31 dic 2026.** Se amplió un vano: el muro conserva 10.40 m² brutos y pasa de 8.51 a 8.09 m² netos. La medición nativa traslada la diferencia de −0.42 m² a mampostería y aplanado exterior de una cara; se congelaron los P.U. ficticios y sólo se valoraron cuatro filas. El control externo rechaza una omisión deliberada. [Ver prueba reproducida](https://gooddany-ux.github.io/construccion.html#plano-a-costo-31dic). No es presupuesto integral ni precio de cliente.
+
 **Edición documental R29-SEL - 27 de diciembre de 2026.** Consulte primero el [índice actualizado para IA](https://gooddany-ux.github.io/atlas-indice-ia.json) y esta lectura integral. R21 sincronizó los accesos, R22 identificó las revisiones y R23 añade la matriz de evidencia y el cotejo de elementos. Las ampliaciones hasta R20 incluyen los tres pilares, matemáticas, registros, objetivos, territorio, proyectos, interfaz y horas estimadas. La auditoría R28 y el compendio de las 75 lecturas son cortes históricos; conservan sus fechas. La actualización documental no altera la instalación ni certifica autonomía integral.
 
 ## Control de revisiones documentales por apartado - R29-SEL
