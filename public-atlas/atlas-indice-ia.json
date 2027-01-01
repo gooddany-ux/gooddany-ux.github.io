@@ -1,5 +1,145 @@
 {
   "schema_version": "1.0",
+  "lectura_actual_31dic": {
+    "corte_adenda": "2026-12-31",
+    "direccion": "Servicios profesionales → Consultoría → Plataforma",
+    "evidencia_comercial": "7 encargos remunerados apoyados por IA; no ventas de plataforma, prueba de autonomía completa, utilidad neta ni obras ejecutadas por el sistema.",
+    "corte_tecnico_previo": "R29-SEL, 2026-12-27; el cotejo focal nuevo del 31-dic es separado.",
+    "coleccion": "Guías públicas de la colección R28, con fecha propia; los tomos privados y candidatos posteriores no son parte de esta publicación.",
+    "cotejo_nuevo": "34 componentes referenciados en código local y una prueba focal en copia: 11 preferencias mejoradas, 1 regresión nueva, 47 desconocidos; no adoptado.",
+    "leer_direccion": "https://gooddany-ux.github.io/empresa.html#direccion-2027",
+    "leer_proyectos": "https://gooddany-ux.github.io/proyectos.html#evidencia-aplicada-2027",
+    "leer_tecnica": "https://gooddany-ux.github.io/auditoria.html#evidencia-funcional-31-dic",
+    "leer_coleccion": "https://gooddany-ux.github.io/coleccion.html#actualizacion-editorial-2027",
+    "leer_capacidades": "https://gooddany-ux.github.io/sistema.html#capacidad-por-entregable-31-dic",
+    "leer_interfaz": "https://gooddany-ux.github.io/interfaz.html#salidas-visibles-cc"
+  },
+  "direccion_comercial_2027": {
+    "id": "direccion-2027",
+    "corte": "2026-12-31",
+    "estado": "direccion comercial acordada; desarrollo y validación continuos",
+    "mision": "Mejorar la forma en que los despachos producen, coordinan y presentan proyectos de arquitectura, combinando criterio profesional, herramientas digitales y evidencia trazable.",
+    "vision": "Consolidar un flujo integral y reutilizable para distintos géneros de proyecto, con una propuesta de valor comprobable para arquitectos y constructores; ampliar funciones de plataforma únicamente después de validar su utilidad.",
+    "etapas": [
+      {
+        "orden": 1,
+        "titulo": "Servicios profesionales",
+        "texto": "Diseño, planimetría, visualización y documentación coordinada para otros despachos. El despacho conserva su identidad, su relación con el cliente y sus decisiones profesionales."
+      },
+      {
+        "orden": 2,
+        "titulo": "Consultoría",
+        "texto": "Modernización de procesos, organización, costos, comunicación y productividad a partir de resultados comprobables."
+      },
+      {
+        "orden": 3,
+        "titulo": "Plataforma",
+        "texto": "Evaluar acceso modular y funciones específicas sólo después de demostrar repetibilidad, seguridad, soporte y rentabilidad. Sin prometer una licencia ni una fecha."
+      }
+    ],
+    "evidencia": {
+      "estado": "actividad profesional documentada",
+      "encargos_remunerados_apoyados_por_ia": 7,
+      "cobertura": "Géneros residenciales, comerciales, industriales y presupuestación; registros privados de trabajos y cobros. El conjunto puede coincidir con casos ya reseñados; no se suma a otros inventarios.",
+      "limites": "No demuestra atribución exclusiva al sistema, autonomía completa, utilidad neta, cumplimiento normativo ni obra ejecutada. No se publican expedientes, nombres, montos ni rutas privadas."
+    },
+    "medir": [
+      "Calidad y coordinación por revisión",
+      "Tiempo de producción, revisión y correcciones",
+      "Costo y margen por encargo sin duplicar recursos",
+      "Repetición del flujo con casos comparables"
+    ],
+    "anclas": {
+      "direccion": "/empresa.html#direccion-2027",
+      "evidencia": "/proyectos.html#evidencia-aplicada-2027",
+      "registro": "/registros.html#registro-evidencia-2027",
+      "coleccion": "/coleccion.html#actualizacion-editorial-2027"
+    }
+  },
+  "evidencia_cotejo_31dic": {
+    "corte": "2026-12-31",
+    "alcance": "Cotejo de 34 componentes declarados y referenciados en la versión local; presencia y referencia estática no demuestran ejecución integrada. No se exponen nombres, rutas ni mecanismos internos.",
+    "temas": [
+      {
+        "tema": "Habitabilidad, geometría y uso",
+        "entrada": "Ficha, medidas y preferencias del usuario.",
+        "salida": "Planos por nivel, vanos, circulación, mobiliario en uso, contraste de cada requisito.",
+        "evidencia_y_limite": "Prueba en copia: 11 preferencias mejoraron, pero apareció un conflicto nuevo entre puerta y cajón. No adoptar la alternativa.",
+        "lectura": "https://gooddany-ux.github.io/auditoria.html#evidencia-funcional-31-dic"
+      },
+      {
+        "tema": "Representación y documentación",
+        "entrada": "Modelo y alcance de entrega.",
+        "salida": "Plantas, cortes, alzadas, cotas y láminas según destinatario; registro de revisión y emisión.",
+        "evidencia_y_limite": "Conexiones de código cotejadas; no prueba de emisión coordinada de todos los formatos.",
+        "lectura": "https://gooddany-ux.github.io/auditoria.html#entrega-verificable"
+      },
+      {
+        "tema": "Estructura y respaldo de cálculo",
+        "entrada": "Geometría, materiales, cargas e hipótesis.",
+        "salida": "Propuesta y reportes de análisis o memoria según alcance, con requisitos pendientes.",
+        "evidencia_y_limite": "Conexiones de código cotejadas; predimensionamiento no sustituye firma, suelo ni cálculo validado.",
+        "lectura": "https://gooddany-ux.github.io/sistema.html#area-est"
+      },
+      {
+        "tema": "Instalaciones y coordinación",
+        "entrada": "Redes, aparatos, cargas, ubicaciones y restricciones.",
+        "salida": "Trazados, cálculos, diagramas unifilares e isométricos según disciplina.",
+        "evidencia_y_limite": "Conexiones de código cotejadas; no certificación de funcionamiento o permiso de obra.",
+        "lectura": "https://gooddany-ux.github.io/sistema.html#area-mep"
+      },
+      {
+        "tema": "Ambiente y energía",
+        "entrada": "Orientación, ubicación, envolvente y vanos.",
+        "salida": "Indicadores solares y contexto para decisiones; distinguir dato medido de supuesto.",
+        "evidencia_y_limite": "Conexión de código cotejada; no se midió ahorro o comportamiento real.",
+        "lectura": "https://gooddany-ux.github.io/matematicas.html"
+      },
+      {
+        "tema": "Presupuesto y consecuencias de un cambio",
+        "entrada": "Cantidad, unidad, revisión, supuesto, fuente de costo.",
+        "salida": "Estimación por alcance, impacto económico y actualización por revisión; separar estudio de oferta.",
+        "evidencia_y_limite": "Conexiones de código cotejadas; precios requieren homologación y autorización.",
+        "lectura": "https://gooddany-ux.github.io/construccion.html#matematicas-obra"
+      },
+      {
+        "tema": "Interoperabilidad e identidad",
+        "entrada": "Modelo, identidad de elementos y formato solicitado.",
+        "salida": "Intercambio IFC/3D, control de identidad y verificaciones de exportación.",
+        "evidencia_y_limite": "Conexiones de código cotejadas; reabrir archivo y comprobar pérdidas antes de atribuir compatibilidad integral.",
+        "lectura": "https://gooddany-ux.github.io/sistema.html#interop-identidad"
+      },
+      {
+        "tema": "Revisión, aprendizaje y continuidad",
+        "entrada": "Encargo, decisión, revisión vigente y prueba.",
+        "salida": "Registro de cambios, aprendizaje documentado y estado del ciclo; distinguir candidato y adoptado.",
+        "evidencia_y_limite": "Conexiones de código cotejadas; no prueba de operación autónoma completa.",
+        "lectura": "https://gooddany-ux.github.io/ciclo.html#misiones-continuidad"
+      }
+    ],
+    "caso_focal": {
+      "estado": "candidato probado en copia, no adoptado",
+      "hallazgos_por_corte": 235,
+      "antes": {
+        "cumple": 159,
+        "incumple": 27,
+        "desconocido": 47,
+        "no_aplica": 2
+      },
+      "despues": {
+        "cumple": 169,
+        "incumple": 17,
+        "desconocido": 47,
+        "no_aplica": 2
+      },
+      "preferencias_mejoradas": 11,
+      "regresiones_nuevas": 1,
+      "regresion": "Interferencia de uso entre una puerta y un cajón, detectada por la revisión integrada pese a un contraste geométrico favorable.",
+      "limite": "47 desconocidos permanecen; un dato territorial obligatorio sigue pendiente. Ninguna adopción, cierre de ciclo ni validación profesional. No generalizar a otros proyectos.",
+      "lectura": "https://gooddany-ux.github.io/auditoria.html#evidencia-funcional-31-dic"
+    },
+    "interfaz": "Salida deseada a la interfaz: separar visualización 2D/3D, nivel del proyecto, criterio evaluado, revisión, decisión y entrega. No afirmar integración funcional sin prueba."
+  },
   "tipo": "indice_publico_actualizado_para_ia",
   "edicion_documental": "R29-SEL - especialidades y coordinación del ciclo",
   "fecha_editorial": "2026-12-27",
@@ -790,47 +930,5 @@
     "catalogo_interoperabilidad": 17,
     "estado": "inventario y contraste focal; no integración real de todas las disciplinas",
     "lectura": "https://gooddany-ux.github.io/funcionamiento.html#especialistas-ciclo-r29"
-  },
-  "direccion_comercial_2027": {
-    "id": "direccion-2027",
-    "corte": "2026-12-31",
-    "estado": "direccion comercial acordada; desarrollo y validación continuos",
-    "mision": "Mejorar la forma en que los despachos producen, coordinan y presentan proyectos de arquitectura, combinando criterio profesional, herramientas digitales y evidencia trazable.",
-    "vision": "Consolidar un flujo integral y reutilizable para distintos géneros de proyecto, con una propuesta de valor comprobable para arquitectos y constructores; ampliar funciones de plataforma únicamente después de validar su utilidad.",
-    "etapas": [
-      {
-        "orden": 1,
-        "titulo": "Servicios profesionales",
-        "texto": "Diseño, planimetría, visualización y documentación coordinada para otros despachos. El despacho conserva su identidad, su relación con el cliente y sus decisiones profesionales."
-      },
-      {
-        "orden": 2,
-        "titulo": "Consultoría",
-        "texto": "Modernización de procesos, organización, costos, comunicación y productividad a partir de resultados comprobables."
-      },
-      {
-        "orden": 3,
-        "titulo": "Plataforma",
-        "texto": "Evaluar acceso modular y funciones específicas sólo después de demostrar repetibilidad, seguridad, soporte y rentabilidad. Sin prometer una licencia ni una fecha."
-      }
-    ],
-    "evidencia": {
-      "estado": "actividad profesional documentada",
-      "encargos_remunerados_apoyados_por_ia": 7,
-      "cobertura": "Géneros residenciales, comerciales, industriales y presupuestación; registros privados de trabajos y cobros. El conjunto puede coincidir con casos ya reseñados; no se suma a otros inventarios.",
-      "limites": "No demuestra atribución exclusiva al sistema, autonomía completa, utilidad neta, cumplimiento normativo ni obra ejecutada. No se publican expedientes, nombres, montos ni rutas privadas."
-    },
-    "medir": [
-      "Calidad y coordinación por revisión",
-      "Tiempo de producción, revisión y correcciones",
-      "Costo y margen por encargo sin duplicar recursos",
-      "Repetición del flujo con casos comparables"
-    ],
-    "anclas": {
-      "direccion": "/empresa.html#direccion-2027",
-      "evidencia": "/proyectos.html#evidencia-aplicada-2027",
-      "registro": "/registros.html#registro-evidencia-2027",
-      "coleccion": "/coleccion.html#actualizacion-editorial-2027"
-    }
   }
 }
