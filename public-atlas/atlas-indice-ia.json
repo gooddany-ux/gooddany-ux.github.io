@@ -16,7 +16,8 @@
     "cotejo_complementario": "Cotejo complementario del 31-dic: 1,694 módulos declarados con huellas coincidentes; 575 variables (210 medidores declarados y 365 núcleos), 40 ejes; 59 relaciones estáticas en 16 rutas. Batería por área: 6,274 pruebas registradas, 2 inestables, batería completa pendiente. En copia, 11 preferencias mejoraron sin nuevas regresiones; 16 incumplimientos y 47 desconocidos permanecen. ",
     "leer_matematicas": "https://gooddany-ux.github.io/matematicas.html#medicion-a-entregable-31dic",
     "leer_entregables": "https://gooddany-ux.github.io/planos.html#entregables-trazables-31dic",
-    "leer_estado_verificacion": "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic"
+    "leer_estado_verificacion": "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic",
+    "leer_demostracion_visual": "https://gooddany-ux.github.io/auditoria.html#demostracion-visual-31dic"
   },
   "direccion_comercial_2027": {
     "id": "direccion-2027",
@@ -314,6 +315,73 @@
       "auditoria": "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic",
       "planos": "https://gooddany-ux.github.io/planos.html#entregables-trazables-31dic"
     }
+  },
+  "demostracion_visual_31dic": {
+    "corte": "2026-12-31",
+    "estado": "Prueba sintética en copia, no adoptada; recortes rasterizados de salida nativa y diagrama editorial. No es un cliente, proyecto ejecutado, plano para construir ni certificación.",
+    "comparacion": {
+      "antes": "Alerta de interferencia entre puerta y cajón; superposición máxima de 0.0525 m².",
+      "despues": "Desplazamiento de 8 cm del cajón; superposición máxima de 0.0125 m². El revisor no genera una nueva alerta; la superposición residual no es cero.",
+      "prueba_de_entrega": "Cuatro primitivas de la planta baja nativa se desplazaron 0.8 mm en papel SVG a escala 1:100, equivalentes a 8 cm del modelo. 803 nodos visibles restantes conservados; 9 claves de procedencia cambiaron. No es medición física impresa.",
+      "vistas_seleccionadas_sin_delta_visual": {
+        "planta_alta": 644,
+        "corte_longitudinal": 502,
+        "fachada_principal": 462
+      },
+      "limite": "Una salida por vista seleccionada, comparación de SVG reabierto y representación; no demuestra preservación de todos los entregables, cierre de 8×18, autonomía completa ni validación profesional."
+    },
+    "galeria": [
+      {
+        "id": "probeta-antes",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-probeta-antes.png",
+        "tipo": "diagrama derivado",
+        "width": 760,
+        "height": 882
+      },
+      {
+        "id": "probeta-despues",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-probeta-despues.png",
+        "tipo": "diagrama derivado",
+        "width": 760,
+        "height": 882
+      },
+      {
+        "id": "planta-detalle-antes",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-planta-detalle-antes.png",
+        "tipo": "recorte de salida nativa",
+        "width": 760,
+        "height": 962
+      },
+      {
+        "id": "planta-detalle-despues",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-planta-detalle-despues.png",
+        "tipo": "recorte de salida nativa",
+        "width": 760,
+        "height": 962
+      },
+      {
+        "id": "pa-detalle",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-pa-detalle.png",
+        "tipo": "recorte de salida nativa",
+        "width": 760,
+        "height": 497
+      },
+      {
+        "id": "corte-detalle",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-corte-detalle.png",
+        "tipo": "recorte de salida nativa",
+        "width": 760,
+        "height": 1144
+      },
+      {
+        "id": "fachada-detalle",
+        "url": "https://gooddany-ux.github.io/lectura/atlas-recursos/cc-prueba-31dic-fachada-detalle.png",
+        "tipo": "recorte de salida nativa",
+        "width": 760,
+        "height": 539
+      }
+    ],
+    "lectura": "https://gooddany-ux.github.io/auditoria.html#demostracion-visual-31dic"
   },
   "tipo": "indice_publico_actualizado_para_ia",
   "edicion_documental": "R29-SEL - especialidades y coordinación del ciclo",

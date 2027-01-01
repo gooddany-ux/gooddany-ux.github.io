@@ -86,6 +86,13 @@ jobs:
           lectura/aprendizaje.html
           lectura/atlas-guia.css
           lectura/direccion-2027.css
+          lectura/atlas-recursos/cc-prueba-31dic-probeta-antes.png
+          lectura/atlas-recursos/cc-prueba-31dic-probeta-despues.png
+          lectura/atlas-recursos/cc-prueba-31dic-planta-detalle-antes.png
+          lectura/atlas-recursos/cc-prueba-31dic-planta-detalle-despues.png
+          lectura/atlas-recursos/cc-prueba-31dic-pa-detalle.png
+          lectura/atlas-recursos/cc-prueba-31dic-corte-detalle.png
+          lectura/atlas-recursos/cc-prueba-31dic-fachada-detalle.png
           lectura/atlas-guia.js
           lectura/atlas-indice.css
           lectura/atlas-indice.js
@@ -211,7 +218,7 @@ jobs:
           vivienda-isometrica.webp
           ATLAS
           cp _pages/index.html _pages/lectura/coleccion-r26.html
-          test "$(find _pages -type f | wc -l)" -eq 171
+          test "$(find _pages -type f | wc -l)" -eq 178
       - uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-${{ github.run_attempt }}
