@@ -21023,3 +21023,9 @@ El catálogo de interoperabilidad enumera 17 programas o categorías, no 17 cone
 **Próximas mediciones:** Calidad y coordinación por revisión; Tiempo de producción, revisión y correcciones; Costo y margen por encargo sin duplicar recursos; Repetición del flujo con casos comparables. Las tres macroetapas técnicas y los criterios profesionales se mantienen.
 
 [Dirección](/empresa.html#direccion-2027) · [Proyectos](/proyectos.html#evidencia-aplicada-2027) · [Registro](/registros.html#registro-evidencia-2027) · [Colección](/coleccion.html#actualizacion-editorial-2027).
+
+## Evidencia por encargo: documental, diagnóstico y prueba (31-dic-2026)
+- Presupuestación profesional: dos documentos de presupuesto y programa de una misma revisión nominal se localizaron en biblioteca, con conversación de revisión. No acredita recepción del destinatario, construcción ni autonomía completa.
+- Vivienda: una condición de sitio vigente no coincidía con una referencia técnica histórica; el diagnóstico en copia distingue la discrepancia y la necesidad de retener la salida afectada. No acredita solución corregida ni validación profesional.
+- Comercial: revisión de elementos visuales distingue capas gráficas y suministro, sin asignar costo a una representación sólo por estar dibujada. No acredita enlace económico de todos los elementos.
+Los ejemplos no incrementan el conteo de siete encargos remunerados, ni demuestran rentabilidad o certificación. Son estados de evidencia diferentes. [Ver sección por encargo](/proyectos.html#prueba-por-encargo-31dic).
