@@ -12,7 +12,11 @@
     "leer_tecnica": "https://gooddany-ux.github.io/auditoria.html#evidencia-funcional-31-dic",
     "leer_coleccion": "https://gooddany-ux.github.io/coleccion.html#actualizacion-editorial-2027",
     "leer_capacidades": "https://gooddany-ux.github.io/sistema.html#capacidad-por-entregable-31-dic",
-    "leer_interfaz": "https://gooddany-ux.github.io/interfaz.html#salidas-visibles-cc"
+    "leer_interfaz": "https://gooddany-ux.github.io/interfaz.html#salidas-visibles-cc",
+    "cotejo_complementario": "Cotejo complementario del 31-dic: 1,694 módulos declarados con huellas coincidentes; 575 variables (210 medidores declarados y 365 núcleos), 40 ejes; 59 relaciones estáticas en 16 rutas. Batería por área: 6,274 pruebas registradas, 2 inestables, batería completa pendiente. En copia, 11 preferencias mejoraron sin nuevas regresiones; 16 incumplimientos y 47 desconocidos permanecen. ",
+    "leer_matematicas": "https://gooddany-ux.github.io/matematicas.html#medicion-a-entregable-31dic",
+    "leer_entregables": "https://gooddany-ux.github.io/planos.html#entregables-trazables-31dic",
+    "leer_estado_verificacion": "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic"
   },
   "direccion_comercial_2027": {
     "id": "direccion-2027",
@@ -139,6 +143,177 @@
       "lectura": "https://gooddany-ux.github.io/auditoria.html#evidencia-funcional-31-dic"
     },
     "interfaz": "Salida deseada a la interfaz: separar visualización 2D/3D, nivel del proyecto, criterio evaluado, revisión, decisión y entrega. No afirmar integración funcional sin prueba."
+  },
+  "cotejo_integral_31dic": {
+    "corte": "2026-12-31",
+    "estado": "cotejo estático y casos focales en copia; no certificación",
+    "inventario_declarado": {
+      "modulos": 1694,
+      "huellas_iguales": 1694,
+      "entradas_catalogo_capacidades": 1470,
+      "limite": "Son conteos del manifiesto y su inventario, no funciones ejecutadas ni capacidades autónomas verificadas."
+    },
+    "matematicas": {
+      "variables_catalogadas": 575,
+      "ejes": 40,
+      "tipos": {
+        "ley": 42,
+        "espacio": 229,
+        "forma": 195,
+        "nodo": 109
+      },
+      "medidores_declarados": 210,
+      "nucleos_normalizados": 365,
+      "fuentes_catalogo_coincidentes": 12,
+      "limite": "El catálogo identifica variables y medidores con su método o núcleo; no equivale a 575 fórmulas independientes ni a 575 pruebas de ejecución. Se conservaron las definiciones de las fuentes del corte previo."
+    },
+    "cadenas": {
+      "relaciones_estaticas": 59,
+      "rutas": 16,
+      "sin_cambio_por_huella": 20,
+      "recontrastadas_literal_y_definicion": 39,
+      "alcance": "Cotejo de relación declarada y referencia estática; no ejecución dinámica de los 16 recorridos completos.",
+      "grupos": [
+        {
+          "grupo": "A · Encargo y sitio",
+          "rutas": [
+            "encargo",
+            "sitio",
+            "lectura e interpretación"
+          ],
+          "flujo": "Texto, documentos y datos confirmados → ficha de requisitos y territorio → criterios pendientes y decisiones de programa.",
+          "salida": "Ficha, levantamiento o estudio de sitio; no inventar información ausente.",
+          "lectura": "https://gooddany-ux.github.io/funcionamiento.html#programa"
+        },
+        {
+          "grupo": "B · Diseño y uso",
+          "rutas": [
+            "partidos",
+            "uso",
+            "ambiente"
+          ],
+          "flujo": "Programa, orientación y geometría → contraste espacial, ambiental y de uso → alternativas y observaciones.",
+          "salida": "Plantas, composición, cortes y visualización de decisiones.",
+          "lectura": "https://gooddany-ux.github.io/matematicas.html#medicion-a-entregable-31dic"
+        },
+        {
+          "grupo": "B · Ingeniería",
+          "rutas": [
+            "estructura",
+            "hidráulica",
+            "eléctrica"
+          ],
+          "flujo": "Geometría, hipótesis, aparatos y cargas → cálculos y trazados → revisión profesional según alcance.",
+          "salida": "Planos técnicos, diagramas y memorias o reportes. No autorizados para construir sin validación.",
+          "lectura": "https://gooddany-ux.github.io/sistema.html#area-est"
+        },
+        {
+          "grupo": "B/C · Documentación, visualización y costo",
+          "rutas": [
+            "planos",
+            "visualización",
+            "costo",
+            "intercambio BIM"
+          ],
+          "flujo": "Modelo y revisión → representación, cantidades, intercambio, costo y control de cambios.",
+          "salida": "PDF, 2D/3D, archivo interoperable o presupuesto según alcance; reabrir, verificar y mantener versión.",
+          "lectura": "https://gooddany-ux.github.io/planos.html#entregables-trazables-31dic"
+        },
+        {
+          "grupo": "Transversal · Agentes y aprendizaje",
+          "rutas": [
+            "agentes",
+            "continuidad",
+            "aprendizaje"
+          ],
+          "flujo": "Decisión, revisión, evidencia y tarea → seguimiento, control y retroalimentación por expediente.",
+          "salida": "Registro de ejecución y cambios; no afirmar adopción por avance parcial.",
+          "lectura": "https://gooddany-ux.github.io/ciclo.html#misiones-continuidad"
+        }
+      ]
+    },
+    "bateria_area": {
+      "pruebas_registradas": 6274,
+      "inestables": 2,
+      "estado_reportado": "resultado con fallas",
+      "recibo_coincidente_con_huellas": true,
+      "bateria_completa": "pendiente",
+      "limite": "La ejecución por área no equivale a una batería integral limpia; no se afirma que todas las pruebas pasaron."
+    },
+    "prueba_focal": {
+      "estado": "candidato no adoptado",
+      "hallazgos": 235,
+      "antes": {
+        "cumple": 159,
+        "incumple": 27,
+        "desconocido": 47,
+        "no_aplica": 2
+      },
+      "despues": {
+        "cumple": 170,
+        "incumple": 16,
+        "desconocido": 47,
+        "no_aplica": 2
+      },
+      "preferencias_mejoradas": 11,
+      "nuevas_regresiones": 0,
+      "limite": "La corrección posterior resolvió la interferencia detectada en la revisión R11; no demuestra el cierre del ciclo ni validación de construcción."
+    },
+    "ejemplos": [
+      {
+        "variable": "Ancho de paso",
+        "dato": "Geometría nominal del vano y espesor supuesto del marco.",
+        "medicion": "Longitud libre estimada, en metros. En la prueba, la preferencia pasó de incumplir a cumplir.",
+        "decisión": "Revisar el paso y la interferencia con muebles; confirmar el marco y la hoja física antes de construir.",
+        "salida": "Planta, detalle de vano y ficha de revisión.",
+        "estado": "Probado en copia; dato de marco supuesto."
+      },
+      {
+        "variable": "Iluminación y ventilación natural",
+        "dato": "Área de local, huecos y operación supuesta del vano.",
+        "medicion": "Área de vano iluminante y área estimada de apertura, en m². El caso de prueba cumple ambos criterios del modelo.",
+        "decisión": "Verificar área efectiva de vidrio y apertura, orientación y criterios aplicables al predio.",
+        "salida": "Planta, fachada y cuadro de vanos; reporte ambiental.",
+        "estado": "Probado en copia; no mide iluminación real ni flujo de aire."
+      },
+      {
+        "variable": "Ergonomía y circulación",
+        "dato": "Huella de mobiliario, ocupación y distancias circundantes.",
+        "medicion": "Holguras alrededor de una cama en metros; caso medido conforme a su criterio de prueba.",
+        "decisión": "Preservar el espacio utilizable y el recorrido; un mueble dibujado no prueba que se pueda usar.",
+        "salida": "Planta amueblada, recorrido y evidencia de interferencias.",
+        "estado": "Prueba focal de geometría; sin comprobación física."
+      },
+      {
+        "variable": "Coordinación vertical de áreas húmedas",
+        "dato": "Posición de servicios por nivel y distribución inferior.",
+        "medicion": "Superposición de áreas húmedas y recorrido estimado; la alternativa conserva una alerta de coordinación.",
+        "decisión": "Investigar rutas y cruces, sin tomar el indicador como predimensionamiento de tubería.",
+        "salida": "Planta por nivel, esquema de instalaciones y observación de coordinación.",
+        "estado": "Incumple criterio en copia; ingeniería ejecutiva pendiente."
+      },
+      {
+        "variable": "Ventilación cruzada y confort",
+        "dato": "Vanos operables, continuidad espacial y relación con fachadas.",
+        "medicion": "Potencial geométrico de circulación de aire; un caso no alcanza el criterio. Riesgo acústico por contacto de recámara con otra área, no medición en decibeles.",
+        "decisión": "Replantear el espacio cuando sea pertinente, contrastar exposición y estudiar condiciones reales.",
+        "salida": "Plano, diagrama ambiental y observación de confort.",
+        "estado": "Indicadores de diseño, no simulación física validada."
+      },
+      {
+        "variable": "Ocupación territorial",
+        "dato": "Superficie del predio, huella de construcción y condición territorial aplicable.",
+        "medicion": "Proporción medible; faltan datos de dictamen del predio para resolver el criterio obligatorio.",
+        "decisión": "Mantener desconocido, nunca convertir una hipótesis de zona en aprobación.",
+        "salida": "Cuadro de superficies y condición pendiente en expediente.",
+        "estado": "Desconocido obligatorio, no autorización ni cumplimiento normativo."
+      }
+    ],
+    "lecturas": {
+      "matematicas": "https://gooddany-ux.github.io/matematicas.html#medicion-a-entregable-31dic",
+      "auditoria": "https://gooddany-ux.github.io/auditoria.html#estado-verificacion-31dic",
+      "planos": "https://gooddany-ux.github.io/planos.html#entregables-trazables-31dic"
+    }
   },
   "tipo": "indice_publico_actualizado_para_ia",
   "edicion_documental": "R29-SEL - especialidades y coordinación del ciclo",
