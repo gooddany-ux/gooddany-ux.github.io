@@ -71832,5 +71832,47 @@
         "prueba": "Repetir las rutas en el servidor y reabrir los mismos entregables. Separar lo que funciona allí de lo que sigue dependiendo de una estación de trabajo."
       }
     ]
+  },
+  "direccion_comercial_2027": {
+    "id": "direccion-2027",
+    "corte": "2026-12-31",
+    "estado": "direccion comercial acordada; desarrollo y validación continuos",
+    "mision": "Mejorar la forma en que los despachos producen, coordinan y presentan proyectos de arquitectura, combinando criterio profesional, herramientas digitales y evidencia trazable.",
+    "vision": "Consolidar un flujo integral y reutilizable para distintos géneros de proyecto, con una propuesta de valor comprobable para arquitectos y constructores; ampliar funciones de plataforma únicamente después de validar su utilidad.",
+    "etapas": [
+      {
+        "orden": 1,
+        "titulo": "Servicios profesionales",
+        "texto": "Diseño, planimetría, visualización y documentación coordinada para otros despachos. El despacho conserva su identidad, su relación con el cliente y sus decisiones profesionales."
+      },
+      {
+        "orden": 2,
+        "titulo": "Consultoría",
+        "texto": "Modernización de procesos, organización, costos, comunicación y productividad a partir de resultados comprobables."
+      },
+      {
+        "orden": 3,
+        "titulo": "Plataforma",
+        "texto": "Evaluar acceso modular y funciones específicas sólo después de demostrar repetibilidad, seguridad, soporte y rentabilidad. Sin prometer una licencia ni una fecha."
+      }
+    ],
+    "evidencia": {
+      "estado": "actividad profesional documentada",
+      "encargos_remunerados_apoyados_por_ia": 7,
+      "cobertura": "Géneros residenciales, comerciales, industriales y presupuestación; registros privados de trabajos y cobros. El conjunto puede coincidir con casos ya reseñados; no se suma a otros inventarios.",
+      "limites": "No demuestra atribución exclusiva al sistema, autonomía completa, utilidad neta, cumplimiento normativo ni obra ejecutada. No se publican expedientes, nombres, montos ni rutas privadas."
+    },
+    "medir": [
+      "Calidad y coordinación por revisión",
+      "Tiempo de producción, revisión y correcciones",
+      "Costo y margen por encargo sin duplicar recursos",
+      "Repetición del flujo con casos comparables"
+    ],
+    "anclas": {
+      "direccion": "/empresa.html#direccion-2027",
+      "evidencia": "/proyectos.html#evidencia-aplicada-2027",
+      "registro": "/registros.html#registro-evidencia-2027",
+      "coleccion": "/coleccion.html#actualizacion-editorial-2027"
+    }
   }
 }

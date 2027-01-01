@@ -20766,3 +20766,19 @@ Error comprobado · Existe un caso reproducible con diferencia entre lo esperado
 Propuesto · Hay una intención o un criterio documentado pendiente de implementación.
 
 Retirado · Se conserva como antecedente y se identifica el alcance que dejó de estar vigente.
+
+## Dirección comercial 2027 y evidencia aplicada (31-dic-2026)
+
+**Misión.** Mejorar la forma en que los despachos producen, coordinan y presentan proyectos de arquitectura, combinando criterio profesional, herramientas digitales y evidencia trazable.
+
+**Visión.** Consolidar un flujo integral y reutilizable para distintos géneros de proyecto, con una propuesta de valor comprobable para arquitectos y constructores; ampliar funciones de plataforma únicamente después de validar su utilidad.
+
+1. **Servicios profesionales.** Diseño, planimetría, visualización y documentación coordinada para otros despachos. El despacho conserva su identidad, su relación con el cliente y sus decisiones profesionales.
+2. **Consultoría.** Modernización de procesos, organización, costos, comunicación y productividad a partir de resultados comprobables.
+3. **Plataforma.** Evaluar acceso modular y funciones específicas sólo después de demostrar repetibilidad, seguridad, soporte y rentabilidad. Sin prometer una licencia ni una fecha.
+
+**Evidencia.** Siete encargos remunerados apoyados por IA. Géneros residenciales, comerciales, industriales y presupuestación; registros privados de trabajos y cobros. El conjunto puede coincidir con casos ya reseñados; no se suma a otros inventarios. No demuestra atribución exclusiva al sistema, autonomía completa, utilidad neta, cumplimiento normativo ni obra ejecutada. No se publican expedientes, nombres, montos ni rutas privadas.
+
+**Próximas mediciones:** Calidad y coordinación por revisión; Tiempo de producción, revisión y correcciones; Costo y margen por encargo sin duplicar recursos; Repetición del flujo con casos comparables. Las tres macroetapas técnicas y los criterios profesionales se mantienen.
+
+[Dirección](/empresa.html#direccion-2027) · [Proyectos](/proyectos.html#evidencia-aplicada-2027) · [Registro](/registros.html#registro-evidencia-2027) · [Colección](/coleccion.html#actualizacion-editorial-2027).
